@@ -1,0 +1,162 @@
+{
+  "conditional_record_group": 60,
+  "group_word_diameter": 3,
+  "exact_tuple_checks": 12,
+  "actual_block_controls": 45,
+  "maximum_native_word_residual": 2.830524433501838e-15,
+  "parity_obstruction": [
+    {
+      "d": 1,
+      "word_length": 1,
+      "parity_residual": 4.440892098500626e-16
+    },
+    {
+      "d": 1,
+      "word_length": 2,
+      "parity_residual": 4.0029660424867215e-16
+    },
+    {
+      "d": 1,
+      "word_length": 3,
+      "parity_residual": 1.0235750533041808e-15
+    },
+    {
+      "d": 1,
+      "word_length": 4,
+      "parity_residual": 6.473657049138937e-16
+    },
+    {
+      "d": 1,
+      "word_length": 7,
+      "parity_residual": 8.005932084973443e-16
+    },
+    {
+      "d": 1,
+      "word_length": 10,
+      "parity_residual": 5.4672143489065705e-16
+    },
+    {
+      "d": 3,
+      "word_length": 1,
+      "parity_residual": 4.3021142204224816e-16
+    },
+    {
+      "d": 3,
+      "word_length": 2,
+      "parity_residual": 5.440730028703117e-16
+    },
+    {
+      "d": 3,
+      "word_length": 3,
+      "parity_residual": 4.172577943820896e-16
+    },
+    {
+      "d": 3,
+      "word_length": 4,
+      "parity_residual": 3.925231146709438e-16
+    },
+    {
+      "d": 3,
+      "word_length": 7,
+      "parity_residual": 4.1080361655775567e-16
+    },
+    {
+      "d": 3,
+      "word_length": 10,
+      "parity_residual": 4.742874840267547e-16
+    },
+    {
+      "d": 3,
+      "word_length": 1,
+      "parity_residual": 3.015825618693614e-16
+    },
+    {
+      "d": 3,
+      "word_length": 2,
+      "parity_residual": 8.400361489980554e-16
+    },
+    {
+      "d": 3,
+      "word_length": 3,
+      "parity_residual": 5.214799211354908e-16
+    },
+    {
+      "d": 3,
+      "word_length": 4,
+      "parity_residual": 6.546139416680338e-16
+    },
+    {
+      "d": 3,
+      "word_length": 7,
+      "parity_residual": 4.308824046522781e-16
+    },
+    {
+      "d": 3,
+      "word_length": 10,
+      "parity_residual": 4.847302891456678e-16
+    },
+    {
+      "d": 4,
+      "word_length": 1,
+      "parity_residual": 2.0014830212433607e-16
+    },
+    {
+      "d": 4,
+      "word_length": 2,
+      "parity_residual": 7.301351988545592e-16
+    },
+    {
+      "d": 4,
+      "word_length": 3,
+      "parity_residual": 3.376611507232129e-16
+    },
+    {
+      "d": 4,
+      "word_length": 4,
+      "parity_residual": 5.661048867003677e-16
+    },
+    {
+      "d": 4,
+      "word_length": 7,
+      "parity_residual": 7.135936359693696e-16
+    },
+    {
+      "d": 4,
+      "word_length": 10,
+      "parity_residual": 5.578801654593729e-16
+    },
+    {
+      "d": 5,
+      "word_length": 1,
+      "parity_residual": 4.577566798522237e-16
+    },
+    {
+      "d": 5,
+      "word_length": 2,
+      "parity_residual": 2.7336071744532853e-16
+    },
+    {
+      "d": 5,
+      "word_length": 3,
+      "parity_residual": 3.477763656540197e-16
+    },
+    {
+      "d": 5,
+      "word_length": 4,
+      "parity_residual": 3.554447978966673e-16
+    },
+    {
+      "d": 5,
+      "word_length": 7,
+      "parity_residual": 4.90457592513324e-16
+    },
+    {
+      "d": 5,
+      "word_length": 10,
+      "parity_residual": 5.578801654593729e-16
+    }
+  ],
+  "local_transport": "T_j = W_j L_j, L_j = W_j (iC_j) W_j^dagger (iC_j)^dagger",
+  "pure_transport_scale": 2,
+  "quaternion_gauge": "B_j -> C_j times involution h_j; A_j -> C_j times involution t0 t_partner h_j"
+}

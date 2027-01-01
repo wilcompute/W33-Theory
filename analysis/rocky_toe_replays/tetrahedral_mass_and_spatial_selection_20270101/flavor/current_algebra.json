@@ -1,0 +1,245 @@
+{
+  "E8_roots": 240,
+  "grades": {
+    "1": 64,
+    "3": 64,
+    "2": 60,
+    "0": 52
+  },
+  "nonzero_root_brackets": {
+    "(0, 0, 0)": 528,
+    "(0, 1, 1)": 832,
+    "(0, 2, 2)": 720,
+    "(0, 3, 3)": 832,
+    "(1, 0, 1)": 832,
+    "(1, 1, 2)": 960,
+    "(1, 2, 3)": 960,
+    "(1, 3, 0)": 832,
+    "(2, 0, 2)": 720,
+    "(2, 1, 3)": 960,
+    "(2, 2, 0)": 720,
+    "(2, 3, 1)": 960,
+    "(3, 0, 3)": 832,
+    "(3, 1, 0)": 832,
+    "(3, 2, 1)": 960,
+    "(3, 3, 2)": 960
+  },
+  "grading_relations": [
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      0,
+      -1,
+      2
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      2,
+      -1,
+      0
+    ]
+  ],
+  "smith": [
+    1,
+    1,
+    4
+  ],
+  "ordered_16_16_10_root_triples": 960,
+  "all_Wilson_neutral": true,
+  "alternate_embedding_weight_and_charge": {
+    "((-8, 0, 0, 8), 0)": 12,
+    "((-6, 2, 2, 2), -1)": 32,
+    "((-6, 2, 2, 2), 1)": 32,
+    "((-4, -4, 4, 4), -2)": 6,
+    "((-4, -4, 4, 4), 0)": 48,
+    "((-4, -4, 4, 4), 2)": 6,
+    "((-2, -2, -2, 6), -1)": 32,
+    "((-2, -2, -2, 6), 1)": 32,
+    "((0, 0, 0, 0), -2)": 8,
+    "((0, 0, 0, 0), 0)": 24,
+    "((0, 0, 0, 0), 2)": 8
+  },
+  "alternate_embedding_charges": {
+    "('A3', 0)": 12,
+    "('D5', -2)": 8,
+    "('D5', 0)": 24,
+    "('D5', 2)": 8,
+    "('six', -2)": 6,
+    "('six', 0)": 48,
+    "('six', 2)": 6,
+    "('spinor', -1)": 64,
+    "('spinor', 1)": 64
+  },
+  "hidden_classes": [
+    {
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "class_counts": [
+        4,
+        1,
+        0
+      ],
+      "invariant_spinor": 96,
+      "invariant_vector_lower": 33,
+      "factors": [
+        {
+          "factor": "B4",
+          "dual_Coxeter": 7,
+          "spinor_index": "12",
+          "vector_index_lower": "3",
+          "vector_index_upper": "5",
+          "beta_lower": "4",
+          "beta_upper": "6",
+          "beta_upper_without_vector": "9"
+        }
+      ]
+    },
+    {
+      "q": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "class_counts": [
+        2,
+        2,
+        1
+      ],
+      "invariant_spinor": 112,
+      "invariant_vector_lower": 33,
+      "factors": [
+        {
+          "factor": "B2",
+          "dual_Coxeter": 3,
+          "spinor_index": "14",
+          "vector_index_lower": "3",
+          "vector_index_upper": "5",
+          "beta_lower": "-10",
+          "beta_upper": "-8",
+          "beta_upper_without_vector": "-5"
+        },
+        {
+          "factor": "A1",
+          "dual_Coxeter": 2,
+          "spinor_index": "16",
+          "vector_index_lower": "3",
+          "vector_index_upper": "4",
+          "beta_lower": "-14",
+          "beta_upper": "-13",
+          "beta_upper_without_vector": "-10"
+        }
+      ]
+    },
+    {
+      "q": [
+        1,
+        1,
+        1,
+        2,
+        7
+      ],
+      "class_counts": [
+        0,
+        3,
+        2
+      ],
+      "invariant_spinor": 108,
+      "invariant_vector_lower": 33,
+      "factors": [
+        {
+          "factor": "A2",
+          "dual_Coxeter": 3,
+          "spinor_index": "13",
+          "vector_index_lower": "3",
+          "vector_index_upper": "4",
+          "beta_lower": "-8",
+          "beta_upper": "-7",
+          "beta_upper_without_vector": "-4"
+        },
+        {
+          "factor": "A1",
+          "dual_Coxeter": 2,
+          "spinor_index": "13",
+          "vector_index_lower": "3",
+          "vector_index_upper": "4",
+          "beta_lower": "-11",
+          "beta_upper": "-10",
+          "beta_upper_without_vector": "-7"
+        }
+      ]
+    },
+    {
+      "q": [
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "class_counts": [
+        1,
+        0,
+        4
+      ],
+      "invariant_spinor": 100,
+      "invariant_vector_lower": 33,
+      "factors": [
+        {
+          "factor": "A1(short B1)",
+          "dual_Coxeter": 2,
+          "spinor_index": "25",
+          "vector_index_lower": "6",
+          "vector_index_upper": "10",
+          "beta_lower": "-29",
+          "beta_upper": "-25",
+          "beta_upper_without_vector": "-19"
+        },
+        {
+          "factor": "A3",
+          "dual_Coxeter": 4,
+          "spinor_index": "12",
+          "vector_index_lower": "3",
+          "vector_index_upper": "4",
+          "beta_lower": "-4",
+          "beta_upper": "-3",
+          "beta_upper_without_vector": "0"
+        }
+      ]
+    }
+  ],
+  "hidden_residue_counts": {
+    "(4, 1, 0)": 10,
+    "(2, 2, 1)": 240,
+    "(1, 0, 4)": 80,
+    "(0, 3, 2)": 320
+  }
+}

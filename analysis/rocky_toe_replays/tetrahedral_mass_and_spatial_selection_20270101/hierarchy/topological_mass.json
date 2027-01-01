@@ -1,0 +1,905 @@
+{
+  "gamma_product_trace": 4,
+  "winding_and_chern": [
+    {
+      "j": 0,
+      "serial_stages": 1,
+      "chain_length": 1,
+      "determinant_winding": 1.0,
+      "Schur_winding": 1.0,
+      "Schur_relative_residual": 0.0,
+      "positive_branch_Chern_by_homotopy": 1,
+      "maximum_square_residual": 8.673617379884035e-19,
+      "heavy_floor_control": null
+    },
+    {
+      "j": 0,
+      "serial_stages": 2,
+      "chain_length": 2,
+      "determinant_winding": 2.0,
+      "Schur_winding": 2.0,
+      "Schur_relative_residual": 2.403484260448437e-16,
+      "positive_branch_Chern_by_homotopy": 2,
+      "maximum_square_residual": 1.776356840017809e-15,
+      "heavy_floor_control": 3.001066477104431
+    },
+    {
+      "j": 0,
+      "serial_stages": 3,
+      "chain_length": 3,
+      "determinant_winding": 3.0,
+      "Schur_winding": 3.0,
+      "Schur_relative_residual": 2.8117344705982174e-16,
+      "positive_branch_Chern_by_homotopy": 3,
+      "maximum_square_residual": 1.776356840017809e-15,
+      "heavy_floor_control": 2.9613618398033905
+    },
+    {
+      "j": 0,
+      "serial_stages": 7,
+      "chain_length": 7,
+      "determinant_winding": 7.0,
+      "Schur_winding": 7.0,
+      "Schur_relative_residual": 7.768726688429265e-16,
+      "positive_branch_Chern_by_homotopy": 7,
+      "maximum_square_residual": 1.776356840017809e-15,
+      "heavy_floor_control": 2.928188774682858
+    },
+    {
+      "j": 1,
+      "serial_stages": 1,
+      "chain_length": 3,
+      "determinant_winding": 3.0,
+      "Schur_winding": 3.0,
+      "Schur_relative_residual": 5.139681925999201e-16,
+      "positive_branch_Chern_by_homotopy": 3,
+      "maximum_square_residual": 3.55271367910928e-15,
+      "heavy_floor_control": 4.2035977425325095
+    },
+    {
+      "j": 1,
+      "serial_stages": 2,
+      "chain_length": 6,
+      "determinant_winding": 6.0,
+      "Schur_winding": 6.0,
+      "Schur_relative_residual": 6.777047440016704e-16,
+      "positive_branch_Chern_by_homotopy": 6,
+      "maximum_square_residual": 3.55271367910928e-15,
+      "heavy_floor_control": 2.99656063366209
+    },
+    {
+      "j": 1,
+      "serial_stages": 3,
+      "chain_length": 9,
+      "determinant_winding": 9.0,
+      "Schur_winding": 9.0,
+      "Schur_relative_residual": 8.492698805964803e-16,
+      "positive_branch_Chern_by_homotopy": 9,
+      "maximum_square_residual": 3.552713678800501e-15,
+      "heavy_floor_control": 2.9585586371965173
+    },
+    {
+      "j": 1,
+      "serial_stages": 7,
+      "chain_length": 21,
+      "determinant_winding": 21.00000000000001,
+      "Schur_winding": 21.00000000000001,
+      "Schur_relative_residual": 3.0010387481631723e-15,
+      "positive_branch_Chern_by_homotopy": 21,
+      "maximum_square_residual": 3.552713678800501e-15,
+      "heavy_floor_control": 2.9278787894838736
+    },
+    {
+      "j": 2,
+      "serial_stages": 1,
+      "chain_length": 5,
+      "determinant_winding": 5.0,
+      "Schur_winding": 5.0,
+      "Schur_relative_residual": 7.34188189883419e-16,
+      "positive_branch_Chern_by_homotopy": 5,
+      "maximum_square_residual": 7.105427357601002e-15,
+      "heavy_floor_control": 5.999423653665781
+    },
+    {
+      "j": 2,
+      "serial_stages": 2,
+      "chain_length": 10,
+      "determinant_winding": 10.0,
+      "Schur_winding": 10.0,
+      "Schur_relative_residual": 1.377479344893801e-15,
+      "positive_branch_Chern_by_homotopy": 10,
+      "maximum_square_residual": 7.105427357601002e-15,
+      "heavy_floor_control": 2.9986186514332602
+    },
+    {
+      "j": 2,
+      "serial_stages": 3,
+      "chain_length": 15,
+      "determinant_winding": 15.000000000000004,
+      "Schur_winding": 15.000000000000004,
+      "Schur_relative_residual": 2.036453194956518e-15,
+      "positive_branch_Chern_by_homotopy": 15,
+      "maximum_square_residual": 7.105427357601002e-15,
+      "heavy_floor_control": 2.9595726596638645
+    },
+    {
+      "j": 2,
+      "serial_stages": 7,
+      "chain_length": 35,
+      "determinant_winding": 35.00000000000003,
+      "Schur_winding": 35.00000000000003,
+      "Schur_relative_residual": 4.440892098500626e-15,
+      "positive_branch_Chern_by_homotopy": 35,
+      "maximum_square_residual": 1.7763568394002505e-15,
+      "heavy_floor_control": 2.927991630637736
+    }
+  ],
+  "propagation_controls": [
+    {
+      "m": 1,
+      "j": 0,
+      "rest_mass": 1.0,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 1.0016628431437578,
+          "ordinary_speed_squared": 1.9983338887896935
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 1.0004164246348421,
+          "ordinary_speed_squared": 1.9995833680539472
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 1.0001041514914986,
+          "ordinary_speed_squared": 1.9998958355031955
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 1.0000260407181825,
+          "ordinary_speed_squared": 1.9999739584704908
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 4.0
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 4.0
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 8.0
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 4.0
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 8.0
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 8.0
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 12.0
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "j": 1,
+      "rest_mass": 0.05249415884832408,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9967107960501022,
+          "ordinary_speed_squared": 1.0047084896315686
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9991768782894934,
+          "ordinary_speed_squared": 1.0071390139195435
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9997941682683626,
+          "ordinary_speed_squared": 1.0077474957257275
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999485388604621,
+          "ordinary_speed_squared": 1.0078996693790614
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 1.688521536560207
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 1.688521536560207
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 5.318900142408187
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 1.688521536560207
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 5.318900142408187
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 5.318900142408187
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 9.204720264487603
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "j": 2,
+      "rest_mass": 0.0005002453737821462,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9966711141142602,
+          "ordinary_speed_squared": 0.9966723718329701
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9991669459407033,
+          "ordinary_speed_squared": 0.999168188203612
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.999791684413585,
+          "ordinary_speed_squared": 0.9997929228696587
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.999947917848377,
+          "ordinary_speed_squared": 0.9999491553562954
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 0.32615528971316704
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 0.32615528971316704
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 2.888665057765501
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 0.32615528971316704
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 2.888665057765501
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 2.888665057765501
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 6.507849895984431
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "j": 0,
+      "rest_mass": 0.3027756377319946,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9975094843444802,
+          "ordinary_speed_squared": 1.165541258407572
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9993767944831864,
+          "ordinary_speed_squared": 1.1673466696618726
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9998441628496166,
+          "ordinary_speed_squared": 1.1677988888028954
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999610384809008,
+          "ordinary_speed_squared": 1.1679119978297512
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 2.772001872658765
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 2.772001872658765
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 6.639410298049853
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 2.772001872658765
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 6.639410298049853
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 6.639410298049853
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 10.593386622447825
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "j": 1,
+      "rest_mass": 0.0018404239556189487,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9966712055950258,
+          "ordinary_speed_squared": 0.9966911723499444
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9991669688366694,
+          "ordinary_speed_squared": 0.9991866302289135
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9997916901393212,
+          "ordinary_speed_squared": 0.9998112764871713
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999479192799223,
+          "ordinary_speed_squared": 0.999967486947146
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 1.210609592767083
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 1.210609592767083
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 4.919179624112627
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 1.210609592767083
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 4.919179624112627
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 4.919179624112627
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 8.851369419258083
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "j": 2,
+      "rest_mass": 1.899323183016113e-06,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9966711079380945,
+          "ordinary_speed_squared": 0.9966711079748789
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9991669443948907,
+          "ordinary_speed_squared": 0.9991669444305592
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9997916840270136,
+          "ordinary_speed_squared": 0.9997916840624113
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999479177517265,
+          "ordinary_speed_squared": 0.999947917787057
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 0.3484915487746427
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 0.3484915487746427
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 3.603920456454962
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 0.3484915487746427
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 3.603920456454962
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 3.603920456454962
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 7.4408058303547016
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "j": 0,
+      "rest_mass": 0.09911499026915109,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9968069543902207,
+          "ordinary_speed_squared": 1.0241604467489767
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9992009467494857,
+          "ordinary_speed_squared": 1.0264489277804945
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9998001872453225,
+          "ordinary_speed_squared": 1.027022013109796
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999500437219309,
+          "ordinary_speed_squared": 1.02716534479923
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 2.210266207587412
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 2.210266207587412
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 6.032965625399922
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 2.210266207587412
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 6.032965625399922
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 6.032965625399922
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 9.978583293893482
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "j": 1,
+      "rest_mass": 6.778687648026803e-05,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9966711081387531,
+          "ordinary_speed_squared": 0.9966711498243807
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9991669444451085,
+          "ordinary_speed_squared": 0.9991669850281739
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9997916840395719,
+          "ordinary_speed_squared": 0.9997917243541647
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999479177548664,
+          "ordinary_speed_squared": 0.9999479580027825
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 1.0627911526529012
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 1.0627911526529012
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 4.849493472608017
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 1.0627911526529012
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 4.849493472608017
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 4.849493472608017
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 8.805557166509187
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "j": 2,
+      "rest_mass": 7.751502211060178e-09,
+      "small_momentum": [
+        {
+          "k": 0.1,
+          "improved_speed_squared": 0.9966711079379184,
+          "ordinary_speed_squared": 0.9966711079379192
+        },
+        {
+          "k": 0.05,
+          "improved_speed_squared": 0.9991669443948467,
+          "ordinary_speed_squared": 0.9991669443948475
+        },
+        {
+          "k": 0.025,
+          "improved_speed_squared": 0.9997916840270026,
+          "ordinary_speed_squared": 0.9997916840270035
+        },
+        {
+          "k": 0.0125,
+          "improved_speed_squared": 0.9999479177517239,
+          "ordinary_speed_squared": 0.9999479177517248
+        }
+      ],
+      "nonzero_corners": [
+        {
+          "corner": [
+            0.0,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 0.41501021501891455
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 0.41501021501891455
+        },
+        {
+          "corner": [
+            0.0,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 3.918121111133127
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            0.0
+          ],
+          "gap_at_h0_zero": 0.41501021501891455
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            0.0,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 3.918121111133127
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            0.0
+          ],
+          "gap_at_h0_zero": 3.918121111133127
+        },
+        {
+          "corner": [
+            3.141592653589793,
+            3.141592653589793,
+            3.141592653589793
+          ],
+          "gap_at_h0_zero": 7.78305435586304
+        }
+      ]
+    }
+  ],
+  "scope": "constructed chiral mass and supplied spatial Wilson kinetic symbol, no autonomous selection or physical chiral gauge claim"
+}

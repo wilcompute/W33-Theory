@@ -1,0 +1,65 @@
+{
+  "scope": "Mixed t_H\u00b2t_L\u00b2 same-link fourth-order diagonal coefficient for gapped reference matter occupancy, full native heavy Cayley parent; separate species occupancy preserved.",
+  "cases": [
+    {
+      "initial_light_allowed": true,
+      "states": 3920,
+      "controls": [
+        {
+          "delta_over_J": "1",
+          "exact_rational": "171/39788",
+          "numerical_full_native_resolvent": 0.004297778224590108,
+          "error": 2.203098814490545e-16
+        },
+        {
+          "delta_over_J": "7",
+          "exact_rational": "27/48020",
+          "numerical_full_native_resolvent": 0.0005622657226155773,
+          "error": 5.421010862427522e-19
+        },
+        {
+          "delta_over_J": "28",
+          "exact_rational": "9/76832",
+          "numerical_full_native_resolvent": 0.00011713869221157834,
+          "error": 1.6263032587282567e-19
+        },
+        {
+          "delta_over_J": "56",
+          "exact_rational": "1/19208",
+          "numerical_full_native_resolvent": 5.2061640982923804e-05,
+          "error": 2.0328790734103208e-20
+        }
+      ]
+    },
+    {
+      "initial_light_allowed": false,
+      "states": 2842,
+      "controls": [
+        {
+          "delta_over_J": "1",
+          "exact_rational": "-3/39788",
+          "numerical_full_native_resolvent": -7.539961797526902e-05,
+          "error": 9.486769009248164e-20
+        },
+        {
+          "delta_over_J": "7",
+          "exact_rational": "-3/48020",
+          "numerical_full_native_resolvent": -6.247396917950863e-05,
+          "error": 9.486769009248164e-20
+        },
+        {
+          "delta_over_J": "28",
+          "exact_rational": "-3/76832",
+          "numerical_full_native_resolvent": -3.9046230737192636e-05,
+          "error": 2.0328790734103208e-19
+        },
+        {
+          "delta_over_J": "56",
+          "exact_rational": "-1/38416",
+          "numerical_full_native_resolvent": -2.6030820491461848e-05,
+          "error": 4.404571325722362e-20
+        }
+      ]
+    }
+  ]
+}

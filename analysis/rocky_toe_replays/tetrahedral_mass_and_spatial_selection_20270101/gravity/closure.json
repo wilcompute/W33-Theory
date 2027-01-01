@@ -1,0 +1,143 @@
+{
+  "meshes": [
+    {
+      "L": 3,
+      "d": 2,
+      "V": 9,
+      "edges": 18,
+      "faces": 9,
+      "overlap_connected": true,
+      "diameter": 3,
+      "column_rank": 8,
+      "mod1009_rank": 8,
+      "path_wedge_pairs": 153,
+      "local_wedge_recursion_checks": 270,
+      "real_shift_lie_dimension": 28,
+      "traceless_lie_dimension": 63,
+      "full_lie_dimension": 64,
+      "normalized_pure_su_moment_square": "7/8"
+    },
+    {
+      "L": 4,
+      "d": 2,
+      "V": 16,
+      "edges": 32,
+      "faces": 16,
+      "overlap_connected": true,
+      "diameter": 4,
+      "column_rank": 15,
+      "mod1009_rank": 15,
+      "path_wedge_pairs": 496,
+      "local_wedge_recursion_checks": 300,
+      "real_shift_lie_dimension": 105,
+      "traceless_lie_dimension": 224,
+      "full_lie_dimension": 225,
+      "normalized_pure_su_moment_square": "14/15"
+    },
+    {
+      "L": 3,
+      "d": 3,
+      "V": 27,
+      "edges": 81,
+      "faces": 81,
+      "overlap_connected": true,
+      "diameter": 4,
+      "column_rank": 52,
+      "mod1009_rank": 52,
+      "path_wedge_pairs": 3240,
+      "local_wedge_recursion_checks": 300,
+      "real_shift_lie_dimension": 1326,
+      "traceless_lie_dimension": 2703,
+      "full_lie_dimension": 2704,
+      "normalized_pure_su_moment_square": "51/52"
+    },
+    {
+      "L": 4,
+      "d": 3,
+      "V": 64,
+      "edges": 192,
+      "faces": 192,
+      "overlap_connected": true,
+      "diameter": 6,
+      "column_rank": 126,
+      "mod1009_rank": 126,
+      "path_wedge_pairs": 18336,
+      "local_wedge_recursion_checks": 300,
+      "real_shift_lie_dimension": 7875,
+      "traceless_lie_dimension": 15875,
+      "full_lie_dimension": 15876,
+      "normalized_pure_su_moment_square": "125/126"
+    },
+    {
+      "L": 5,
+      "d": 3,
+      "V": 125,
+      "edges": 375,
+      "faces": 375,
+      "overlap_connected": true,
+      "diameter": 7,
+      "column_rank": 248,
+      "mod1009_rank": 248,
+      "path_wedge_pairs": 70125,
+      "local_wedge_recursion_checks": 300,
+      "real_shift_lie_dimension": 30628,
+      "traceless_lie_dimension": 61503,
+      "full_lie_dimension": 61504,
+      "normalized_pure_su_moment_square": "247/248"
+    },
+    {
+      "L": 6,
+      "d": 3,
+      "V": 216,
+      "edges": 648,
+      "faces": 648,
+      "overlap_connected": true,
+      "diameter": 9,
+      "column_rank": 430,
+      "mod1009_rank": null,
+      "path_wedge_pairs": 209628,
+      "local_wedge_recursion_checks": 300,
+      "real_shift_lie_dimension": 92235,
+      "traceless_lie_dimension": 184899,
+      "full_lie_dimension": 184900,
+      "normalized_pure_su_moment_square": "429/430"
+    }
+  ],
+  "exact_nonlocal_witnesses": [
+    {
+      "L": 4,
+      "steps": 2,
+      "distant_xz_face_distance": 2,
+      "final_wedge_nonzero_entry": 1,
+      "local_shift_depth_upper_bound": 2
+    },
+    {
+      "L": 6,
+      "steps": 3,
+      "distant_xz_face_distance": 3,
+      "final_wedge_nonzero_entry": 1,
+      "local_shift_depth_upper_bound": 3
+    },
+    {
+      "L": 8,
+      "steps": 4,
+      "distant_xz_face_distance": 4,
+      "final_wedge_nonzero_entry": 1,
+      "local_shift_depth_upper_bound": 4
+    },
+    {
+      "L": 12,
+      "steps": 6,
+      "distant_xz_face_distance": 6,
+      "final_wedge_nonzero_entry": 1,
+      "local_shift_depth_upper_bound": 6
+    },
+    {
+      "L": 16,
+      "steps": 8,
+      "distant_xz_face_distance": 8,
+      "final_wedge_nonzero_entry": 1,
+      "local_shift_depth_upper_bound": 8
+    }
+  ]
+}

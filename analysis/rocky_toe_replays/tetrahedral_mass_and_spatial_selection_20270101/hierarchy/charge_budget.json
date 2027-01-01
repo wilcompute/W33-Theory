@@ -1,0 +1,84 @@
+{
+  "finite_record_controls": [
+    {
+      "m": 1,
+      "charge": 5,
+      "reference_charge_levels": 6,
+      "states_in_fixed_charge": 1344,
+      "candidate_forward_reverse_counts": {
+        "-1": 4032,
+        "0": 672,
+        "1": 4032
+      },
+      "admitted_counts": {
+        "-1": 0,
+        "0": 672,
+        "1": 4032
+      },
+      "unit_hops": 4704,
+      "max_outdegree": 13
+    },
+    {
+      "m": 2,
+      "charge": 10,
+      "reference_charge_levels": 11,
+      "states_in_fixed_charge": 2688,
+      "candidate_forward_reverse_counts": {
+        "-1": 6048,
+        "0": 1344,
+        "1": 6048
+      },
+      "admitted_counts": {
+        "-1": 0,
+        "0": 1344,
+        "1": 6048
+      },
+      "unit_hops": 7392,
+      "max_outdegree": 13
+    },
+    {
+      "m": 3,
+      "charge": 15,
+      "reference_charge_levels": 16,
+      "states_in_fixed_charge": 4032,
+      "candidate_forward_reverse_counts": {
+        "-1": 8064,
+        "0": 2016,
+        "1": 8064
+      },
+      "admitted_counts": {
+        "-1": 0,
+        "0": 2016,
+        "1": 8064
+      },
+      "unit_hops": 10080,
+      "max_outdegree": 13
+    },
+    {
+      "m": 7,
+      "charge": 35,
+      "reference_charge_levels": 36,
+      "states_in_fixed_charge": 9408,
+      "candidate_forward_reverse_counts": {
+        "-1": 16128,
+        "0": 4704,
+        "1": 16128
+      },
+      "admitted_counts": {
+        "-1": 0,
+        "0": 4704,
+        "1": 16128
+      },
+      "unit_hops": 20832,
+      "max_outdegree": 13
+    }
+  ],
+  "grade": "m*subset_weight+stage",
+  "flag_charges": [
+    0,
+    1
+  ],
+  "conserved_charge": "grade+flag+reference",
+  "primitive_rule": "one record step and at most one reference-charge step; flag reverses on every hop",
+  "scope": "supplied local primitive and global conserved integer charge, not a derivation of microscopic conservation"
+}

@@ -1,0 +1,422 @@
+{
+  "cases": [
+    {
+      "coins": "shortest_return",
+      "rows": [
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              1.77614766795423,
+              1.7761476679542298,
+              1.7761476679542305
+            ],
+            "intertwiner_residual": 5.551115123125783e-16,
+            "canonical_dispersion_residual": 1.4210854715202004e-13,
+            "unnormalized_dispersion_residual": 1.1368683772161603e-13,
+            "unnormalized_velocity_squared": [
+              0.6000000000000001
+            ]
+          },
+          "d": 1,
+          "masses": [
+            0.6324555320336758
+          ],
+          "native_chord_gap_residual": 1.1102230246251565e-16,
+          "quaternionic_frame_residual": 1.1102230246251565e-16,
+          "finite_word_hamiltonian_residual": 1.7763568394002505e-15,
+          "squared_dispersion_residual": 1.4210854715202004e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 1.701316776347994e-08,
+          "seven_doubler_corner_min_gap": 4.632455532033676
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.5471073487304782,
+              0.5471073487304785,
+              1.0069148754524198
+            ],
+            "intertwiner_residual": 4.760081218080359e-15,
+            "canonical_dispersion_residual": 4.547473508864641e-13,
+            "unnormalized_dispersion_residual": 3.410605131648481e-13,
+            "unnormalized_velocity_squared": [
+              0.7450118504807113,
+              0.6776877040524982,
+              0.0773004454667906
+            ]
+          },
+          "d": 3,
+          "masses": [
+            0.5049635130574176,
+            0.5677255463227824,
+            0.9605725139380209
+          ],
+          "native_chord_gap_residual": 1.7763568394002505e-15,
+          "quaternionic_frame_residual": 1.2250248319363891e-15,
+          "finite_word_hamiltonian_residual": 9.012017851447574e-16,
+          "squared_dispersion_residual": 2.2737367544323206e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 1.4691126182242442e-07,
+          "seven_doubler_corner_min_gap": 4.504963513057418
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.7694249641885891,
+              0.769424964188589,
+              0.394093784865397
+            ],
+            "intertwiner_residual": 2.525757381022231e-15,
+            "canonical_dispersion_residual": 2.8421709430404007e-13,
+            "unnormalized_dispersion_residual": 2.2737367544323206e-13,
+            "unnormalized_velocity_squared": [
+              0.9562253878105522,
+              0.4260121788856899,
+              0.1177624333037588
+            ]
+          },
+          "d": 3,
+          "masses": [
+            0.20922383274724649,
+            0.7576198394408044,
+            0.9392750218632673
+          ],
+          "native_chord_gap_residual": 3.3306690738754696e-16,
+          "quaternionic_frame_residual": 6.826704527099571e-16,
+          "finite_word_hamiltonian_residual": 4.965068306494546e-16,
+          "squared_dispersion_residual": 2.8421709430404007e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 2.2872575966559339e-07,
+          "seven_doubler_corner_min_gap": 4.209223832747247
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.8734468983651908,
+              0.8734468983651906,
+              0.9194016867619655
+            ],
+            "intertwiner_residual": 1.6653345369377348e-15,
+            "canonical_dispersion_residual": 3.694822225952521e-13,
+            "unnormalized_dispersion_residual": 4.547473508864641e-13,
+            "unnormalized_velocity_squared": [
+              0.9869632399743674,
+              0.8314898334435774,
+              0.24050782017312322,
+              0.041039106408931936
+            ]
+          },
+          "d": 4,
+          "masses": [
+            0.11417863208863793,
+            0.41049989836347406,
+            0.8714884851946564,
+            0.9792654867762205
+          ],
+          "native_chord_gap_residual": 5.551115123125783e-16,
+          "quaternionic_frame_residual": 2.722192331287656e-15,
+          "finite_word_hamiltonian_residual": 8.95090418262362e-16,
+          "squared_dispersion_residual": 3.126388037344441e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 2.7624503984302606e-07,
+          "seven_doubler_corner_min_gap": 4.114178632088638
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.6530585444896827,
+              0.6530585444896825,
+              1.1333305406524334
+            ],
+            "intertwiner_residual": 3.608224830031759e-15,
+            "canonical_dispersion_residual": 6.536993168992922e-13,
+            "unnormalized_dispersion_residual": 5.115907697472721e-13,
+            "unnormalized_velocity_squared": [
+              0.999979861085557,
+              0.6522089399884008,
+              0.5662706757588586,
+              0.15210058451692876,
+              0.029439938650255515
+            ]
+          },
+          "d": 5,
+          "masses": [
+            0.004487640186436381,
+            0.5897381283346018,
+            0.6585812966074435,
+            0.9208145391353632,
+            0.9851700672217688
+          ],
+          "native_chord_gap_residual": 6.661338147750939e-16,
+          "quaternionic_frame_residual": 1.5874063891789842e-14,
+          "finite_word_hamiltonian_residual": 9.036560719766055e-16,
+          "squared_dispersion_residual": 3.126388037344441e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 3.310894710617518e-07,
+          "seven_doubler_corner_min_gap": 4.004487640186436
+        }
+      ]
+    },
+    {
+      "coins": "reflected_eps_0.2",
+      "rows": [
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              1.7761476679542296,
+              1.7761476679542303,
+              1.7761476679542305
+            ],
+            "intertwiner_residual": 8.881784197001252e-16,
+            "canonical_dispersion_residual": 8.526512829121202e-14,
+            "unnormalized_dispersion_residual": 2.5579538487363607e-13,
+            "unnormalized_velocity_squared": [
+              0.9615384615384616
+            ]
+          },
+          "d": 1,
+          "masses": [
+            0.19611613513818404
+          ],
+          "native_chord_gap_residual": 2.7755575615628914e-17,
+          "quaternionic_frame_residual": 2.7755575615628914e-17,
+          "finite_word_hamiltonian_residual": 8.95090418262362e-16,
+          "squared_dispersion_residual": 1.1368683772161603e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 2.352760755108818e-07,
+          "seven_doubler_corner_min_gap": 4.196116135138184
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.5415386521338534,
+              0.5415386521338541,
+              0.768921538900299
+            ],
+            "intertwiner_residual": 1.6653345369377348e-15,
+            "canonical_dispersion_residual": 3.979039320256561e-13,
+            "unnormalized_dispersion_residual": 3.694822225952521e-13,
+            "unnormalized_velocity_squared": [
+              0.7154716476028639,
+              0.6341181031482408,
+              0.15041024924889546
+            ]
+          },
+          "d": 3,
+          "masses": [
+            0.5334119912386074,
+            0.6048817213734923,
+            0.9217319299834983
+          ],
+          "native_chord_gap_residual": 2.220446049250313e-16,
+          "quaternionic_frame_residual": 6.933731310016077e-16,
+          "finite_word_hamiltonian_residual": 9.155133597044475e-16,
+          "squared_dispersion_residual": 3.126388037344441e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 1.275933811939467e-07,
+          "seven_doubler_corner_min_gap": 4.533411991238608
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.7046967456278691,
+              0.704696745627869,
+              0.43280810350153137
+            ],
+            "intertwiner_residual": 1.4849232954361469e-15,
+            "canonical_dispersion_residual": 3.126388037344441e-13,
+            "unnormalized_dispersion_residual": 4.973799150320701e-13,
+            "unnormalized_velocity_squared": [
+              0.7432310466669932,
+              0.6033985642320623,
+              0.1533703891009448
+            ]
+          },
+          "d": 3,
+          "masses": [
+            0.5067237445916727,
+            0.6297629996815768,
+            0.9201247800701029
+          ],
+          "native_chord_gap_residual": 2.220446049250313e-16,
+          "quaternionic_frame_residual": 8.840006838446348e-16,
+          "finite_word_hamiltonian_residual": 8.95090418262362e-16,
+          "squared_dispersion_residual": 2.5579538487363607e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 1.268162250767091e-07,
+          "seven_doubler_corner_min_gap": 4.506723744591673
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.919276819219736,
+              0.9192768192197364,
+              0.9194016867619657
+            ],
+            "intertwiner_residual": 2.942091015256665e-15,
+            "canonical_dispersion_residual": 5.684341886080801e-13,
+            "unnormalized_dispersion_residual": 6.536993168992922e-13,
+            "unnormalized_velocity_squared": [
+              0.9999860527345364,
+              0.9829686091508844,
+              0.29322631673106925,
+              0.18535748292197085
+            ]
+          },
+          "d": 4,
+          "masses": [
+            0.003734603789364222,
+            0.1305043709962069,
+            0.8406983307161557,
+            0.9025754910687688
+          ],
+          "native_chord_gap_residual": 3.3306690738754696e-16,
+          "quaternionic_frame_residual": 9.117120736648711e-15,
+          "finite_word_hamiltonian_residual": 8.95090418262362e-16,
+          "squared_dispersion_residual": 2.8421709430404007e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 3.3146598565902963e-07,
+          "seven_doubler_corner_min_gap": 4.003734603789364
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.486641425624502,
+              0.48664142562450186,
+              0.8183443908156719
+            ],
+            "intertwiner_residual": 2.4424906541753444e-15,
+            "canonical_dispersion_residual": 1.780335878720507e-10,
+            "unnormalized_dispersion_residual": 1.7811885300034191e-10,
+            "unnormalized_velocity_squared": [
+              0.9999999999128604,
+              0.5110812912499418,
+              0.5084161168455206,
+              0.011366938995721276,
+              0.007597191457493713
+            ]
+          },
+          "d": 5,
+          "masses": [
+            9.33486309417945e-06,
+            0.6992272225464753,
+            0.7011304323408587,
+            0.9943002871387893,
+            0.9961941620700787
+          ],
+          "native_chord_gap_residual": 3.3306690738754696e-16,
+          "quaternionic_frame_residual": 5.543687199681107e-12,
+          "finite_word_hamiltonian_residual": 8.989550626504553e-16,
+          "squared_dispersion_residual": 4.263256414560601e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 3.333286214823872e-07,
+          "seven_doubler_corner_min_gap": 4.000009334863094
+        }
+      ]
+    },
+    {
+      "coins": "uniform_identical",
+      "rows": [
+        {
+          "canonical": null,
+          "d": 1,
+          "masses": [
+            0.0
+          ],
+          "native_chord_gap_residual": 1.1431617609267338e-16,
+          "quaternionic_frame_residual": 0.0,
+          "finite_word_hamiltonian_residual": 0.0,
+          "squared_dispersion_residual": 4.973799150320701e-14,
+          "coefficient_E_squared_max_error_at_1e_3": 3.333332888599827e-07,
+          "seven_doubler_corner_min_gap": 4.0
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.6280161258325904,
+              0.6280161258325904,
+              0.6280161258325899
+            ],
+            "intertwiner_residual": 2.609024107869118e-15,
+            "canonical_dispersion_residual": 2.5579538487363607e-13,
+            "unnormalized_dispersion_residual": 5.115907697472721e-13,
+            "unnormalized_velocity_squared": [
+              0.6666666666666665,
+              0.6666666666666665,
+              0.16666666666666663
+            ]
+          },
+          "d": 3,
+          "masses": [
+            0.5773502691896258,
+            0.5773502691896258,
+            0.9128709291752769
+          ],
+          "native_chord_gap_residual": 3.3306690738754696e-16,
+          "quaternionic_frame_residual": 2.982635911549737e-16,
+          "finite_word_hamiltonian_residual": 1.7798229048217483e-15,
+          "squared_dispersion_residual": 2.2737367544323206e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 1.2315248909544607e-07,
+          "seven_doubler_corner_min_gap": 4.577350269189626
+        },
+        {
+          "canonical": {
+            "polar_intertwiner_min_singular_values": [
+              0.6280161258325899,
+              0.6280161258325906,
+              0.6280161258325896
+            ],
+            "intertwiner_residual": 3.400058012914542e-15,
+            "canonical_dispersion_residual": 2.4158453015843406e-13,
+            "unnormalized_dispersion_residual": 3.410605131648481e-13,
+            "unnormalized_velocity_squared": [
+              0.6666666666666669,
+              0.6666666666666669,
+              0.16666666666666674
+            ]
+          },
+          "d": 3,
+          "masses": [
+            0.5773502691896256,
+            0.5773502691896256,
+            0.9128709291752768
+          ],
+          "native_chord_gap_residual": 2.220446049250313e-16,
+          "quaternionic_frame_residual": 5.003918821982476e-16,
+          "finite_word_hamiltonian_residual": 8.920730087951354e-16,
+          "squared_dispersion_residual": 1.9895196601282805e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 1.2304146679298356e-07,
+          "seven_doubler_corner_min_gap": 4.577350269189625
+        },
+        {
+          "canonical": null,
+          "d": 4,
+          "masses": [
+            0.0,
+            0.0,
+            0.8660254037844388,
+            0.8660254037844388
+          ],
+          "native_chord_gap_residual": 4.440892098500626e-16,
+          "quaternionic_frame_residual": 4.440892098500626e-16,
+          "finite_word_hamiltonian_residual": 8.95090418262362e-16,
+          "squared_dispersion_residual": 5.115907697472721e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 3.333332888599827e-07,
+          "seven_doubler_corner_min_gap": 4.0
+        },
+        {
+          "canonical": null,
+          "d": 5,
+          "masses": [
+            0.0,
+            0.7071067811865477,
+            0.7071067811865477,
+            1.0,
+            1.0
+          ],
+          "native_chord_gap_residual": 3.3306690738754696e-16,
+          "quaternionic_frame_residual": 7.223426978585687e-16,
+          "finite_word_hamiltonian_residual": 8.920730087951354e-16,
+          "squared_dispersion_residual": 4.547473508864641e-13,
+          "coefficient_E_squared_max_error_at_1e_3": 3.333332888599827e-07,
+          "seven_doubler_corner_min_gap": 4.0
+        }
+      ]
+    }
+  ],
+  "regular_dirac_quartets": 60,
+  "supplied_controls": "coherent signed linear combinations of translation words, programmable onsite quaternionic gates; not a single fixed-length word",
+  "dispersion": "E^2=sum sin(p_j)^2 + [g + sum (1-cos p_j)^2]^2",
+  "unique_minima": "per branch p=0 on the supplied scaled two-step lattice; disconnected parity copies outside that choice remain",
+  "global_species": "all 60 Dirac quartets (regular multiplicities) retained; no physical selection"
+}

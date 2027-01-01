@@ -1,0 +1,632 @@
+{
+  "scope": "external relative matter twist in actual projected spin-half Gauss hopping + supplied heavy ring comparator, not internal photon stiffness",
+  "controls": [
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "states": 108,
+      "links": 12,
+      "plaquettes": 6,
+      "probe": [
+        {
+          "probe": "flat_x",
+          "sum_plaquette_curls_squared": 0.0,
+          "results": [
+            {
+              "ring_over_t": 0.0,
+              "ground_over_t": -5.723221066147809,
+              "gap_over_t": 1.5032384582389406,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -7.105427357601002e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 8.881784197001252e-16
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -7.105427357601002e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 3.552713678800501e-15
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -7.105427357601002e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 8.881784197001252e-16
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 1.9077403553826047,
+                "static_paramagnetic_over_t": 1.9077403553826044,
+                "static_stiffness_zero_residual": 2.220446049250313e-16,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.0026960957201846835,
+                    "independent_kernel_over_t": 0.0026960957201855873,
+                    "residual": 9.037909309839165e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.023988311824638592,
+                    "independent_kernel_over_t": 0.02398831182463912,
+                    "residual": 5.273559366969494e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.2359741201405063,
+                    "independent_kernel_over_t": 0.23597412014050656,
+                    "residual": 2.498001805406602e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 1.0607306082920978,
+                    "independent_kernel_over_t": 1.060730608292098,
+                    "residual": 2.220446049250313e-16
+                  }
+                ]
+              },
+              "exact_static_curvature_over_t": -8.881784197001252e-16,
+              "static_positive_upper_bound_over_t": 0.0
+            },
+            {
+              "ring_over_t": 7.012384295659121e-05,
+              "ground_over_t": -5.723242572739894,
+              "gap_over_t": 1.5032548197010058,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -8.881784197001252e-16,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": -4.440892098500626e-15
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -8.881784197001252e-16,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 1.7763568394002505e-15
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -8.881784197001252e-16,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": -1.7763568394002505e-15
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 1.9077403551924834,
+                "static_paramagnetic_over_t": 1.907740355192483,
+                "static_stiffness_zero_residual": 4.440892098500626e-16,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.002696070084165442,
+                    "independent_kernel_over_t": 0.002696070084165836,
+                    "residual": 3.937822290467352e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.023988086442773695,
+                    "independent_kernel_over_t": 0.02398808644277417,
+                    "residual": 4.753142324176451e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.23597216756991088,
+                    "independent_kernel_over_t": 0.23597216756991135,
+                    "residual": 4.718447854656915e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 1.060726335423125,
+                    "independent_kernel_over_t": 1.0607263354231256,
+                    "residual": 4.440892098500626e-16
+                  }
+                ]
+              },
+              "exact_static_curvature_over_t": -1.1102230246251565e-15,
+              "static_positive_upper_bound_over_t": 0.0
+            },
+            {
+              "ring_over_t": 0.01,
+              "ground_over_t": -5.726299561559439,
+              "gap_over_t": 1.5055478218625957,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 8.881784197001252e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 7.993605777301127e-15
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 8.881784197001252e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 8.881784197001252e-16
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 8.881784197001252e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": 0.0
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 1.9077364665051613,
+                "static_paramagnetic_over_t": 1.907736466505164,
+                "static_stiffness_zero_residual": 2.6645352591003757e-15,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.0026924278651902613,
+                    "independent_kernel_over_t": 0.002692427865187863,
+                    "residual": 2.398255205537936e-15
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.023956064340093577,
+                    "independent_kernel_over_t": 0.02395606434009112,
+                    "residual": 2.456368441983159e-15
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.23569464263728965,
+                    "independent_kernel_over_t": 0.23569464263728634,
+                    "residual": 3.3029134982598407e-15
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 1.0601175214469052,
+                    "independent_kernel_over_t": 1.0601175214469025,
+                    "residual": 2.6645352591003757e-15
+                  }
+                ]
+              },
+              "exact_static_curvature_over_t": 6.661338147750939e-15,
+              "static_positive_upper_bound_over_t": 0.0
+            }
+          ]
+        },
+        {
+          "probe": "curl_xy",
+          "sum_plaquette_curls_squared": 2.0,
+          "results": [
+            {
+              "ring_over_t": 0.0,
+              "ground_over_t": -5.723221066147809,
+              "gap_over_t": 1.5032384582389406,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -7.105427357601002e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": -1.2434497875801753e-14
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -7.105427357601002e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": -8.881784197001252e-16
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -7.105427357601002e-15,
+                  "positive_upper_bound_over_t": 0.0,
+                  "ground_shift_over_t": -5.329070518200751e-15
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 0.9538701776913023,
+                "static_paramagnetic_over_t": 0.9538701776913022,
+                "static_stiffness_zero_residual": 1.1102230246251565e-16,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.001834990904612235,
+                    "independent_kernel_over_t": 0.0018349909046121438,
+                    "residual": 9.128982292327947e-17
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.016176471316773206,
+                    "independent_kernel_over_t": 0.016176471316773133,
+                    "residual": 7.28583859910259e-17
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.14717485021574303,
+                    "independent_kernel_over_t": 0.14717485021574261,
+                    "residual": 4.163336342344337e-16
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 0.5618756557207515,
+                    "independent_kernel_over_t": 0.5618756557207516,
+                    "residual": 1.1102230246251565e-16
+                  }
+                ]
+              },
+              "exact_static_curvature_over_t": -5.551115123125783e-16,
+              "static_positive_upper_bound_over_t": 0.0
+            },
+            {
+              "ring_over_t": 7.012384295659121e-05,
+              "ground_over_t": -5.723242572739894,
+              "gap_over_t": 1.5032548197010058,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 1.3555976325273636e-20,
+                  "trial_energy_shift_over_t": 1.7557010956181784e-08,
+                  "positive_upper_bound_over_t": 3.4346654727950807e-07,
+                  "ground_shift_over_t": 1.7556070375235322e-08
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 1.811497366113046e-21,
+                  "trial_energy_shift_over_t": 5.659180066786007e-07,
+                  "positive_upper_bound_over_t": 1.1071012919382194e-05,
+                  "ground_shift_over_t": 5.65887514625274e-07
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 1.3655763081324834e-20,
+                  "trial_energy_shift_over_t": 4.571291784216669e-06,
+                  "positive_upper_bound_over_t": 8.942784937513183e-05,
+                  "ground_shift_over_t": 4.571045705503707e-06
+                }
+              ],
+              "exact_static_curvature_over_t": 7.168667883861168e-06,
+              "static_positive_upper_bound_over_t": 0.00014024768591318243
+            },
+            {
+              "ring_over_t": 0.01,
+              "ground_over_t": -5.726299561559439,
+              "gap_over_t": 1.5055478218625957,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 1.734965878188795e-18,
+                  "trial_energy_shift_over_t": 2.522602028598442e-06,
+                  "positive_upper_bound_over_t": 4.89799949344083e-05,
+                  "ground_shift_over_t": 2.503277515053526e-06
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 4.135096720329224e-20,
+                  "trial_energy_shift_over_t": 8.131144004774882e-05,
+                  "positive_upper_bound_over_t": 0.001578780119942298,
+                  "ground_shift_over_t": 8.06886728810241e-05
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 1.7678701983887883e-18,
+                  "trial_energy_shift_over_t": 0.0006568059549190153,
+                  "positive_upper_bound_over_t": 0.012752844910466528,
+                  "ground_shift_over_t": 0.0006517824310305897
+                }
+              ],
+              "exact_static_curvature_over_t": 0.0010221631871892845,
+              "static_positive_upper_bound_over_t": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "states": 9792,
+      "links": 20,
+      "plaquettes": 11,
+      "probe": [
+        {
+          "probe": "flat_x",
+          "sum_plaquette_curls_squared": 0.0,
+          "results": [
+            {
+              "ring_over_t": 0.0,
+              "ground_over_t": -8.564807195145724,
+              "gap_over_t": 0.15523143039604292,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 1.7763568394002505e-15,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 1.7763568394002505e-15,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 1.7763568394002505e-15,
+                  "positive_upper_bound_over_t": 0.0
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 3.1479233019963146,
+                "static_paramagnetic_over_t": 3.1479233019963244,
+                "static_stiffness_zero_residual": 9.769962616701378e-15,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.005337119075304556,
+                    "independent_kernel_over_t": 0.005337119075294439,
+                    "residual": 1.0117774673634727e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.04725939164908004,
+                    "independent_kernel_over_t": 0.04725939164906956,
+                    "residual": 1.0477729794899915e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.4464252945251609,
+                    "independent_kernel_over_t": 0.44642529452515056,
+                    "residual": 1.0325074129013956e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 1.8310783275525528,
+                    "independent_kernel_over_t": 1.8310783275525424,
+                    "residual": 1.0436096431476471e-14
+                  }
+                ]
+              }
+            },
+            {
+              "ring_over_t": 7.012384295659121e-05,
+              "ground_over_t": -8.564983012263255,
+              "gap_over_t": 0.15533421762583188,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -3.552713678800501e-15,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -3.552713678800501e-15,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -3.552713678800501e-15,
+                  "positive_upper_bound_over_t": 0.0
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 3.147939471398082,
+                "static_paramagnetic_over_t": 3.147939471398069,
+                "static_stiffness_zero_residual": 1.2878587085651816e-14,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.005337005065754646,
+                    "independent_kernel_over_t": 0.005337005065767286,
+                    "residual": 1.2640062607705005e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.047258423718870256,
+                    "independent_kernel_over_t": 0.04725842371888245,
+                    "residual": 1.2191636589165e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.44641905248801805,
+                    "independent_kernel_over_t": 0.4464190524880305,
+                    "residual": 1.2434497875801753e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 1.8310740138291148,
+                    "independent_kernel_over_t": 1.831074013829128,
+                    "residual": 1.3100631690576847e-14
+                  }
+                ]
+              }
+            },
+            {
+              "ring_over_t": 0.01,
+              "ground_over_t": -8.589962238403062,
+              "gap_over_t": 0.16990836439401846,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -2.6645352591003757e-14,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -2.6645352591003757e-14,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": -2.6645352591003757e-14,
+                  "positive_upper_bound_over_t": 0.0
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 3.1499572602187174,
+                "static_paramagnetic_over_t": 3.1499572602187,
+                "static_stiffness_zero_residual": 1.7319479184152442e-14,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.00532000993801493,
+                    "independent_kernel_over_t": 0.005320009938032388,
+                    "residual": 1.7458257062230587e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.04711386362507117,
+                    "independent_kernel_over_t": 0.04711386362508829,
+                    "residual": 1.712519015484304e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.44547157201242915,
+                    "independent_kernel_over_t": 0.4454715720124458,
+                    "residual": 1.6653345369377348e-14
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 1.8302890250288932,
+                    "independent_kernel_over_t": 1.8302890250289106,
+                    "residual": 1.7319479184152442e-14
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "probe": "curl_xy",
+          "sum_plaquette_curls_squared": 1.0,
+          "results": [
+            {
+              "ring_over_t": 0.0,
+              "ground_over_t": -8.564807195145724,
+              "gap_over_t": 0.15523143039604292,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 1.7763568394002505e-15,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 1.7763568394002505e-15,
+                  "positive_upper_bound_over_t": 0.0
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 0.0,
+                  "trial_energy_shift_over_t": 1.7763568394002505e-15,
+                  "positive_upper_bound_over_t": 0.0
+                }
+              ],
+              "ward": {
+                "diamagnetic_over_t": 1.1476790467535163,
+                "static_paramagnetic_over_t": 1.1476790467535214,
+                "static_stiffness_zero_residual": 5.10702591327572e-15,
+                "matsubara": [
+                  {
+                    "imag_frequency_over_t": 0.1,
+                    "screened_kernel_over_t": 0.004001217593990325,
+                    "independent_kernel_over_t": 0.004001217593985196,
+                    "residual": 5.1295773184634186e-15
+                  },
+                  {
+                    "imag_frequency_over_t": 0.3,
+                    "screened_kernel_over_t": 0.026364488813785145,
+                    "independent_kernel_over_t": 0.02636448881377995,
+                    "residual": 5.1937620870745604e-15
+                  },
+                  {
+                    "imag_frequency_over_t": 1.0,
+                    "screened_kernel_over_t": 0.17477029985092696,
+                    "independent_kernel_over_t": 0.17477029985092174,
+                    "residual": 5.218048215738236e-15
+                  },
+                  {
+                    "imag_frequency_over_t": 3.0,
+                    "screened_kernel_over_t": 0.6480772046227499,
+                    "independent_kernel_over_t": 0.6480772046227445,
+                    "residual": 5.329070518200751e-15
+                  }
+                ]
+              }
+            },
+            {
+              "ring_over_t": 7.012384295659121e-05,
+              "ground_over_t": -8.564983012263255,
+              "gap_over_t": 0.15533421762583188,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 1.3557730448385793e-20,
+                  "trial_energy_shift_over_t": 3.641962464939752e-08,
+                  "positive_upper_bound_over_t": 1.7178587769446773e-07
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 1.2312013364342142e-21,
+                  "trial_energy_shift_over_t": 1.1853746038070767e-06,
+                  "positive_upper_bound_over_t": 5.591232660192831e-06
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 1.4511131919376813e-21,
+                  "trial_energy_shift_over_t": 1.0386712620658045e-05,
+                  "positive_upper_bound_over_t": 4.8992551640733155e-05
+                }
+              ]
+            },
+            {
+              "ring_over_t": 0.01,
+              "ground_over_t": -8.589962238403062,
+              "gap_over_t": 0.16990836439401846,
+              "twists": [
+                {
+                  "theta": 0.07,
+                  "unitary_equivalence_residual": 2.6099642931888397e-20,
+                  "trial_energy_shift_over_t": 5.25044321264545e-06,
+                  "positive_upper_bound_over_t": 2.4497499060456287e-05
+                },
+                {
+                  "theta": 0.4,
+                  "unitary_equivalence_residual": 2.056659893695751e-19,
+                  "trial_energy_shift_over_t": 0.00017088977335433242,
+                  "positive_upper_bound_over_t": 0.000797336886350335,
+                  "ground_shift_over_t": 0.00015808963696528622
+                },
+                {
+                  "theta": 1.2,
+                  "unitary_equivalence_residual": 6.846718980151973e-19,
+                  "trial_energy_shift_over_t": 0.0014974025506777622,
+                  "positive_upper_bound_over_t": 0.006986575403612867
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

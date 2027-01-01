@@ -1,0 +1,225 @@
+{
+  "primitive_graphs": [
+    {
+      "m": 1,
+      "orbitals": 1344,
+      "unit_hops": 4704,
+      "maximum_degree": 13,
+      "quotient_dimension": 9,
+      "light_gaps_ascending": [
+        0.0005002453737821462,
+        0.05249415884832408,
+        1.0
+      ]
+    },
+    {
+      "m": 2,
+      "orbitals": 2688,
+      "unit_hops": 7392,
+      "maximum_degree": 13,
+      "quotient_dimension": 18,
+      "light_gaps_ascending": [
+        1.899323183016113e-06,
+        0.0018404239556189487,
+        0.3027756377319946
+      ]
+    },
+    {
+      "m": 3,
+      "orbitals": 4032,
+      "unit_hops": 10080,
+      "maximum_degree": 13,
+      "quotient_dimension": 27,
+      "light_gaps_ascending": [
+        7.751502211060178e-09,
+        6.778687648026803e-05,
+        0.09911499026915109
+      ]
+    },
+    {
+      "m": 7,
+      "orbitals": 9408,
+      "unit_hops": 20832,
+      "maximum_degree": 13,
+      "quotient_dimension": 63,
+      "light_gaps_ascending": [
+        2.2208214500308563e-18,
+        1.2746543513792674e-10,
+        0.001219327880122846
+      ]
+    }
+  ],
+  "serial_hierarchy": [
+    {
+      "m": 1,
+      "masses_j0_j1_j2": [
+        1.0,
+        0.05249415884832408,
+        0.0005002453737821462
+      ],
+      "normalized_absolute_prefactors": [
+        1.0,
+        0.9448948592698334,
+        0.9724770066324921
+      ],
+      "middle_to_heavy": 0.05249415884832408,
+      "light_to_heavy": 0.0005002453737821462,
+      "scale_free_ratio": 0.1815353131953628
+    },
+    {
+      "m": 2,
+      "masses_j0_j1_j2": [
+        0.3027756377319946,
+        0.0018404239556189487,
+        1.899323183016113e-06
+      ],
+      "normalized_absolute_prefactors": [
+        0.9083269131959839,
+        0.894446042430809,
+        0.8972250770713477
+      ],
+      "middle_to_heavy": 0.006078507403716614,
+      "light_to_heavy": 6.273038337045205e-06,
+      "scale_free_ratio": 0.1697790275276242
+    },
+    {
+      "m": 3,
+      "masses_j0_j1_j2": [
+        0.09911499026915109,
+        6.778687648026803e-05,
+        7.751502211060178e-09
+      ],
+      "normalized_absolute_prefactors": [
+        0.8920349124223598,
+        0.8894993931740771,
+        0.889804674694375
+      ],
+      "middle_to_heavy": 0.0006839215369561133,
+      "light_to_heavy": 7.820716311438497e-08,
+      "scale_free_ratio": 0.16719911428004378
+    },
+    {
+      "m": 4,
+      "masses_j0_j1_j2": [
+        0.03293911839552436,
+        2.50909312484412e-06,
+        3.1869998725776006e-11
+      ],
+      "normalized_absolute_prefactors": [
+        0.8893561966791577,
+        0.8889566395735226,
+        0.8889905153354052
+      ],
+      "middle_to_heavy": 7.617365755560251e-05,
+      "light_to_heavy": 9.675425536011425e-10,
+      "scale_free_ratio": 0.1667479319902073
+    },
+    {
+      "m": 5,
+      "masses_j0_j1_j2": [
+        0.01097474238158714,
+        9.292307933859295e-08,
+        1.3113893088452698e-13
+      ],
+      "normalized_absolute_prefactors": [
+        0.8889541329085583,
+        0.8888964157220611,
+        0.8889001791439404
+      ],
+      "middle_to_heavy": 8.466994131406176e-06,
+      "light_to_heavy": 1.1949158014364434e-11,
+      "scale_free_ratio": 0.16667819422894364
+    },
+    {
+      "m": 7,
+      "masses_j0_j1_j2": [
+        0.001219327880122846,
+        1.2746543513792674e-10,
+        2.2208214500308563e-18
+      ],
+      "normalized_absolute_prefactors": [
+        0.8888900246095547,
+        0.8888889818112005,
+        0.8888890282723576
+      ],
+      "middle_to_heavy": 1.0453745642647384e-07,
+      "light_to_heavy": 1.8213488645950676e-15,
+      "scale_free_ratio": 0.16666687090281393
+    },
+    {
+      "m": 10,
+      "masses_j0_j1_j2": [
+        4.516023426950238e-05,
+        6.475914333753785e-15,
+        1.5477284104424006e-25
+      ],
+      "normalized_absolute_prefactors": [
+        0.8888888911266153,
+        0.8888888890163543,
+        0.8888888890800872
+      ],
+      "middle_to_heavy": 1.4339859919918754e-10,
+      "light_to_heavy": 3.4271930504302385e-21,
+      "scale_free_ratio": 0.16666666707429054
+    },
+    {
+      "m": 12,
+      "masses_j0_j1_j2": [
+        5.017803795277992e-06,
+        8.883284407183284e-18,
+        2.6210916528875984e-30
+      ],
+      "normalized_absolute_prefactors": [
+        0.8888888889221105,
+        0.8888888888904627,
+        0.8888888888912498
+      ],
+      "middle_to_heavy": 1.7703530806730437e-12,
+      "light_to_heavy": 5.223583383938166e-25,
+      "scale_free_ratio": 0.1666666666727482
+    },
+    {
+      "m": 16,
+      "masses_j0_j1_j2": [
+        6.194819500111721e-08,
+        1.6715466829182464e-23,
+        7.517217445761537e-40
+      ],
+      "normalized_absolute_prefactors": [
+        0.8888888888888957,
+        0.8888888888888891,
+        0.8888888888888898
+      ],
+      "middle_to_heavy": 2.6982976386771247e-16,
+      "light_to_heavy": 1.2134683578151014e-32,
+      "scale_free_ratio": 0.16666666666666805
+    },
+    {
+      "m": 20,
+      "masses_j0_j1_j2": [
+        7.647925308779845e-10,
+        3.1453099834567617e-29,
+        2.1559169083140385e-49
+      ],
+      "normalized_absolute_prefactors": [
+        0.8888888888888891,
+        0.8888888888888884,
+        0.8888888888888897
+      ],
+      "middle_to_heavy": 4.112631669984976e-20,
+      "light_to_heavy": 2.818956542160576e-40,
+      "scale_free_ratio": 0.16666666666666707
+    }
+  ],
+  "rigorous_prefactor_interval": [
+    "8/9",
+    "1"
+  ],
+  "rigorous_ratio_interval": [
+    "32/243",
+    "27/128"
+  ],
+  "limiting_ratio": "1/6",
+  "nonzero_heavy_singular_lower_bound": 2,
+  "scope": "provided serial stage register and uniform Fano address plus S4 gauge-invariant sector; no selected m or physical mass assignment"
+}

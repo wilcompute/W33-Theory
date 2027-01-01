@@ -20298,5 +20298,285 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13203_law.py",
   "kill": "a replay with another factor"
- }
+ },
+{
+  "id": "L2901",
+  "claim": "Four anonymous binary records with a tetrahedral edge reference have a nine-dimensional simultaneous-invariant sector of two ternary counts, one each of spins zero, one, two",
+  "status": "exact finite representation certificate",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/tetra_ladders.py",
+  "kill": "A noninvariant orbit or a different Casimir multiplicity"
+},
+{
+  "id": "L2902",
+  "claim": "Unit-strength Boolean raising and Fano incidence give three selected chiral light gaps 1, 0.0524941588 and 0.0005002454 without an adjustable continuous mass ratio",
+  "status": "exact graph and conditional spectral theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/tetra_ladders.py",
+  "kill": "A discrepancy of the integer compression or selected singular spectra"
+},
+{
+  "id": "L2903",
+  "claim": "In each selected spin j ladder the product of chiral singular gaps is h to power 2j+1 and the small gap has leading coefficient inverse factorial of 2j times the appropriate exchange power",
+  "status": "conditional asymptotic theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/tetra_ladders.py",
+  "kill": "A different triangular determinant or heavy-limit singular product"
+},
+{
+  "id": "L2904",
+  "claim": "Serial local exchange stages produce arbitrarily separated chiral gaps with fixed maximum microscopic degree thirteen and exactly three selected small singular pairs",
+  "status": "conditional exact construction and asymptotic theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/serial_ladders.py",
+  "kill": "A growth of local degree or failure of the weighted-chain reduction"
+},
+{
+  "id": "L2905",
+  "claim": "The serial ladder light gaps have the rigorous prefactor interval 8/9 to one after dividing out the geometric product, with common endpoint-normalization limit 8/9",
+  "status": "conditional analytic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/serial_ladders.py",
+  "kill": "An inverse-chain norm outside the geometric-series bound"
+},
+{
+  "id": "L2906",
+  "claim": "Positive nilpotent ladder composition imposes the scale-free mass ratio lower bound inverse binomial of the summed ladder lengths",
+  "status": "conditional binomial theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/pascal_mass.py",
+  "kill": "A nonnegative inverse polynomial exceeding the binomial tensor comparison"
+},
+{
+  "id": "L2907",
+  "claim": "The original one-parameter ladder and all fixed-degree serial Fano ladders have scale-free ratio lower bounds above the measured charged-lepton comparator, ruling out the stated direct common-scale tree-level assignment",
+  "status": "conditional physical falsifier",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/pascal_mass.py",
+  "kill": "A model ratio below the proved bound or a corrected empirical comparator within it"
+},
+{
+  "id": "L2908",
+  "claim": "Symmetry-preserving backward raising-block terms change the determinant to the stated product and close the native light gaps at explicit reverse-step amplitudes",
+  "status": "exact symbolic perturbation obstruction",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/pascal_mass.py",
+  "kill": "A failed ladder determinant or closure threshold"
+},
+{
+  "id": "L2909",
+  "claim": "A finite integer reference budget with flag reversal and one-unit charge moves admits precisely the forward ladder and matching, excluding reversed offdiagonal grade moves",
+  "status": "conditional exact graph certificate",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/charge_budget.py",
+  "kill": "An admitted reverse transition satisfying the supplied locality and conserved charge"
+},
+{
+  "id": "L2910",
+  "claim": "The nilpotent chiral ladder has complex mass determinant and light Schur winding equal to its chain length and the supplied five-parameter Dirac positive branch carries the corresponding local second Chern charge",
+  "status": "conditional exact homotopy theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/topological_mass.py",
+  "kill": "A nonzero additional zero on the enclosing sphere or wrong complex winding"
+},
+{
+  "id": "L2911",
+  "claim": "A squared-difference Wilson mass preserves the common order-p-squared kinetic coefficient for the three selected native masses and removes additional corner zeros of the massless comparator",
+  "status": "conditional finite-range propagation comparator",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/topological_mass.py",
+  "kill": "A corner zero or failure of the monotone minimum and small-momentum identity"
+},
+{
+  "id": "L2912",
+  "claim": "The two ternary tetrahedral record counts are the single spin-one qutrit adjoint operator ladder with scalar vector quadrupole ranks one three five",
+  "status": "exact operator correspondence",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/temporal_ladder.py",
+  "kill": "A failed temporal vectorization intertwiner or Casimir decomposition"
+},
+{
+  "id": "L2913",
+  "claim": "The nilpotent qutrit operator-amplitude map is trace preserving but not Hermiticity preserving, while a supplied nine-term coherent combination of qutrit conjugations realizes its block amplitude",
+  "status": "exact operational obstruction and conditional construction",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/temporal_ladder.py",
+  "kill": "A Hermitian Choi counterexample or failure of the coherent conjugation identity"
+},
+{
+  "id": "L2914",
+  "claim": "Actual moving-blank two-tick exchange words extract record-only A5 and pure record-independent conditional shifts without independent transport ports",
+  "status": "exact native word certificate",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/native_words.py",
+  "kill": "A failed phase-register factorization"
+},
+{
+  "id": "L2915",
+  "claim": "Native localized exchange controls simultaneously generate compact symplectic blocks of dimensions one three three four five with total Lie dimension 136",
+  "status": "exact finite Lie-algebra certificate",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/native_control.py",
+  "kill": "A rank or invariant-form certificate mismatch"
+},
+{
+  "id": "L2916",
+  "claim": "Complementary native exchange operators have a polar normalization yielding common Clifford propagation on the scaled lattice with all original onsite chord gaps",
+  "status": "conditional exact Hamiltonian construction",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/common_cone.py",
+  "kill": "A failed normalized Clifford relation or differing squared dispersion"
+},
+{
+  "id": "L2917",
+  "claim": "Every fixed-length native two-tick exchange word pairs zero nodes with either zero or pi quasienergy nodes on the full momentum torus",
+  "status": "exact native fixed-word obstruction",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/common_cone.py",
+  "kill": "A fixed native word violating the momentum-shift parity identity"
+},
+{
+  "id": "L2918",
+  "claim": "One fixed massive incidence auxiliary band has strictly positive all-length closed nonbacktracking orbit energy and dominates the earlier native collapse terms",
+  "status": "conditional spectral theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/finite_selector.py",
+  "kill": "A negative combined loop coefficient or violated rational dominance bound"
+},
+{
+  "id": "L2919",
+  "claim": "A finite 175-orbital-per-sheet native and auxiliary selector has locally rank-three periodic static ground and near-ground sequences over all permutation covers, without imposing hard flatness or connectedness",
+  "status": "conditional thermodynamic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/finite_selector.py",
+  "kill": "A counterexample to the extensive defect and nonzero-relation lower bound"
+},
+{
+  "id": "L2920",
+  "claim": "For the supplied finite selector with nonnegative intensive permutation-switch kinetic, the normalized defect and closure cost is at most 4J plus vanishing error in the near-ground state",
+  "status": "conditional intensive-rate bound",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/finite_selector.py",
+  "kill": "A violated trial kinetic or cost bound"
+},
+{
+  "id": "L2921",
+  "claim": "Connected flat prime kernels sharing a nonzero reference can be connected by at most four p physical swaps through subextensive route-defect and energy barriers",
+  "status": "conditional constructive theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/local_excursions.py",
+  "kill": "A path exceeding the swap bound or losing reference-connectedness"
+},
+{
+  "id": "L2922",
+  "claim": "On a spin-half Gauss star the fermionic hopping is a signed simplicial boundary with nonzero energy magnitude t square root of degree, unlike the unsigned bosonic comparator",
+  "status": "exact finite statistics theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/junction_statistics.py",
+  "kill": "A star CAR spectrum outside the exact boundary singular values"
+},
+{
+  "id": "L2923",
+  "claim": "The actual 9792-state light Gauss box contains 6540 distinct negative six-hop CAR cycles returning all matter and link bits, with the stated boson comparison energy",
+  "status": "exact finite cycle and spectrum certificate",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/junction_statistics.py",
+  "kill": "A wrong history sign or trace-six difference"
+},
+{
+  "id": "L2924",
+  "claim": "An external matter hopping twist is exactly screened by link electric rephasing at zero ring, with positive relative static stiffness bounded by the supplied ring scale at nonzero ring",
+  "status": "conditional nonperturbative response theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/relative_gauge_response.py",
+  "kill": "A phase-twisted static energy violating the unitary equivalence or bound"
+},
+{
+  "id": "L2925",
+  "claim": "In the supplied gapped staggered light ice sector the fourth-order plaquette coefficient is positive 2t to the fourth over the charge gap cubed, with scalar diagonal terms",
+  "status": "conditional exact perturbative theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/staggered_ring.py",
+  "kill": "A nonconstant diagonal correction or inconsistent virtual denominator"
+},
+{
+  "id": "L2926",
+  "claim": "For the native gapped light plus heavy spin-half system all mixed fourth-order terms are scalar on fixed-divergence reference ice and the two ring coefficients add",
+  "status": "conditional exact perturbative theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/mixed_staggered.py",
+  "kill": "A nonzero mixed offdiagonal or nonscalar connected correction"
+},
+{
+  "id": "L2927",
+  "claim": "The specified active cubic rank-one normal brackets generate the full skew algebra SO(r) and weak closure of all normals kills pure nonzero active states",
+  "status": "exact algebraic closure theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/closure.py",
+  "kill": "An independent active wedge omitted or a nonzero pure state satisfying all moment constraints"
+},
+{
+  "id": "L2928",
+  "claim": "Hurwitz conjugation compensates local clock order preserving the product and braid coherence, but on the cubic overlap graph conjugated projectors have infinite orbit and unbounded support",
+  "status": "conditional exact algebraic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/braid_transport.py",
+  "kill": "A failed braid conjugation identity or finite support orbit contrary to the exact witness"
+},
+{
+  "id": "L2929",
+  "claim": "The full eight-component Hodge-Dirac smeared normal commutator gives a first-order shift and spin connection, whereas the coexact six-component Hermitian smearing leaks",
+  "status": "conditional continuum theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/dirac_shift.py",
+  "kill": "An inconsistent Clifford normal bracket or different finite leakage norm"
+},
+{
+  "id": "L2930",
+  "claim": "The curl Poisson structure yields exact finite Gauss preservation and local lapse-lapse Poynting shift, with the continuum fixed-metric shear defect canceled by the dynamical metric variation",
+  "status": "conditional exact continuum and finite Gauss theorem",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/maxwell_shift.py",
+  "kill": "A Gauss violation or residual stress after the stated continuum variation"
+},
+{
+  "id": "L2931",
+  "claim": "The E8 Spin6 times Spin10 root-bracket scalar grading is Z4, not a scalar continuous U1 on these multiplets, and every tested physical cubic triple is neutral under the deck Wilson",
+  "status": "exact finite algebra and conditional physical discriminator",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/current_algebra.py",
+  "kill": "A nonzero continuous grading or charged allowed root triple"
+},
+{
+  "id": "L2932",
+  "claim": "Among 650 anomaly-compatible hidden Spin11 quintic Wilson residues only the Spin9 class rigorously permits the stated one-loop positive beta coefficient at computed massless spectrum",
+  "status": "exact arithmetic and conditional field-theory discriminator",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/current_algebra.py",
+  "kill": "A different residue class or a forbidden beta-sign calculation"
+},
+{
+  "id": "L2933",
+  "claim": "The new parallel SU5 bicubic admits a full-rank equivariant rank-four symplectic hidden band, repairing the formal mixed and pure torsion classes with the stated Spin11 Wilson line",
+  "status": "conditional exact algebraic construction",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_hidden.py",
+  "kill": "A map rank, pairing, or equivariant Chern mismatch"
+},
+{
+  "id": "L2934",
+  "claim": "The Spin9 hidden repair of the bicubic is the unique potentially asymptotically free class, with the stated unresolved zero to three coefficient interval",
+  "status": "conditional cohomological beta bound",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_hidden.py",
+  "kill": "A contradictory charged cohomology bound or different Wilson orbit"
+},
+{
+  "id": "L2935",
+  "claim": "The new A4 times A4 E8 root-bracket scalar grading is Z5; the actual deck and center charges allow the dimension-five proton-decay operators and heavy-triplet mediator vertices",
+  "status": "exact finite algebra and conditional selection rule",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_selection.py",
+  "kill": "An incorrect bracket lattice or nonneutral stated operator"
+},
+{
+  "id": "L2936",
+  "claim": "Uniform causal stabilizer supports have typical simultaneous coherent and total memory profile min(2x,1/2,1−x), requiring peak coherent dimension q to power n/2 plus sublinear exponent even with free classical memory",
+  "status": "conditional asymptotic theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/outside/memory_profile.py",
+  "kill": "A failure of the profile large-deviation proof or rank control"
+},
+{
+  "id": "L2937",
+  "claim": "Every normalized causal stabilizer-projector comb simultaneously realizes its individual cut-optimal hybrid memories by conditional expectation onto predictive Weyl algebras",
+  "status": "conditional all-cut theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/outside/simultaneous.py",
+  "kill": "A mismatch of the multi-cut preservation identity or explicit Choi control"
+},
+{
+  "id": "L2938",
+  "claim": "The actual parallel support-16960 bicubic at prime seven seed one has nonzero fixed-eigenspace resultants and full Jacobian and tear Macaulay ranks over the algebraic closure of the finite field",
+  "status": "exact finite-characteristic geometry certificate",
+  "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_geom.py",
+  "kill": "A zero eigenspace resultant or deficient ideal-rank block"
+},
+{
+  "id": "L2939",
+  "claim": "The parallel minimally positive reflected six-address coin pair has full spatial rank and rigorously nonzero global gaps in all record blocks, with anisotropic curvatures",
+  "status": "parallel exact polynomial certificate",
+  "evidence": "analysis/rocky_toe_replays/exchange_rank_20270101/cert.py",
+  "kill": "A root below the certified corner minimum or failed interval coefficient test"
+},
+{
+  "id": "L2940",
+  "claim": "The parallel six-swap return trace reconstructs three matching products and the reflected onsite gap products using four probes, distinguishing full spatial rank from gap existence",
+  "status": "parallel conditional exact identity",
+  "evidence": "analysis/rocky_toe_replays/exchange_rank_20270101/echo.py",
+  "kill": "A disagreement of the trace probes with direct word products"
+}
 ]

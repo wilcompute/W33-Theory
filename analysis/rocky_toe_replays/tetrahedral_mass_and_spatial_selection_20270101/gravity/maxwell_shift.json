@@ -1,0 +1,37 @@
+{
+  "meshes": [
+    {
+      "L": 3,
+      "cells": 27,
+      "constraints": 54,
+      "incidence_entries": 324,
+      "max_normal_bracket_poynting_entries": 318,
+      "integer_bracket_and_constraint_checks": 10
+    },
+    {
+      "L": 4,
+      "cells": 64,
+      "constraints": 128,
+      "incidence_entries": 768,
+      "max_normal_bracket_poynting_entries": 749,
+      "integer_bracket_and_constraint_checks": 10
+    },
+    {
+      "L": 6,
+      "cells": 216,
+      "constraints": 432,
+      "incidence_entries": 2592,
+      "max_normal_bracket_poynting_entries": 2522,
+      "integer_bracket_and_constraint_checks": 10
+    },
+    {
+      "L": 8,
+      "cells": 512,
+      "constraints": 1024,
+      "incidence_entries": 6144,
+      "max_normal_bracket_poynting_entries": 5963,
+      "integer_bracket_and_constraint_checks": 10
+    }
+  ],
+  "fixed_metric_shear_stress_witness": 1
+}

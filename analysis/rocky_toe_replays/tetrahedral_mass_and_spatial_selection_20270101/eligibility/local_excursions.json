@@ -1,0 +1,300 @@
+{
+  "three_prime_complete_paths": [
+    {
+      "prime": 3,
+      "ordered_paths": 72,
+      "worst_defects": 9,
+      "worst_swaps": 4
+    },
+    {
+      "prime": 5,
+      "ordered_paths": 600,
+      "worst_defects": 14,
+      "worst_swaps": 8
+    }
+  ],
+  "scaling": [
+    {
+      "prime": 7,
+      "start": [
+        1,
+        3,
+        5
+      ],
+      "end": [
+        1,
+        4,
+        2
+      ],
+      "multiplier": 1,
+      "max_centered_increment": 3,
+      "pigeonhole_width": 7,
+      "explicit_collision_multiplier": 1,
+      "swap_count": 12,
+      "peak_commutator_defects": 13,
+      "peak_at_prefix": 4,
+      "proved_barrier": 132,
+      "normalized_peak": 1.8571428571428572,
+      "supplied_log_penalty_barrier": 25.296831937719073,
+      "energy_controls": [
+        {
+          "fraction": 0.14285714285714285,
+          "actual_band_energy": -762.7254455045249,
+          "endpoint_mixture": -762.7246271822627,
+          "entry_norm_bound": 162.0,
+          "certified_upper": 1020,
+          "actual_mixture_error": 0.0008183222622619724
+        },
+        {
+          "fraction": 0.2857142857142857,
+          "actual_band_energy": -762.7197106493903,
+          "endpoint_mixture": -762.7238088600003,
+          "entry_norm_bound": 270.0,
+          "certified_upper": 1020,
+          "actual_mixture_error": 0.004098210609981834
+        },
+        {
+          "fraction": 0.5714285714285714,
+          "actual_band_energy": -762.6780346950432,
+          "endpoint_mixture": -762.7221722154758,
+          "entry_norm_bound": 378.0,
+          "certified_upper": 1020,
+          "actual_mixture_error": 0.04413752043262775
+        },
+        {
+          "fraction": 0.8571428571428571,
+          "actual_band_energy": -762.674698517477,
+          "endpoint_mixture": -762.7205355709511,
+          "entry_norm_bound": 198.0,
+          "certified_upper": 1020,
+          "actual_mixture_error": 0.04583705347408795
+        },
+        {
+          "fraction": 1.0,
+          "actual_band_energy": -762.7197172486889,
+          "endpoint_mixture": -762.7197172486889,
+          "entry_norm_bound": 0.0,
+          "certified_upper": 1020,
+          "actual_mixture_error": 0.0
+        }
+      ],
+      "endpoint_shortest_relations": [
+        3,
+        3
+      ]
+    },
+    {
+      "prime": 17,
+      "start": [
+        1,
+        13,
+        10
+      ],
+      "end": [
+        1,
+        13,
+        11
+      ],
+      "multiplier": 3,
+      "max_centered_increment": 5,
+      "pigeonhole_width": 17,
+      "explicit_collision_multiplier": 1,
+      "swap_count": 16,
+      "peak_commutator_defects": 22,
+      "peak_at_prefix": 7,
+      "proved_barrier": 204,
+      "normalized_peak": 1.2941176470588236,
+      "supplied_log_penalty_barrier": 62.33069356923676,
+      "energy_controls": [
+        {
+          "fraction": 0.058823529411764705,
+          "actual_band_energy": -1852.429744852214,
+          "endpoint_mixture": -1852.4314420047785,
+          "entry_norm_bound": 162.0,
+          "certified_upper": 1620,
+          "actual_mixture_error": 0.0016971525644748908
+        },
+        {
+          "fraction": 0.29411764705882354,
+          "actual_band_energy": -1852.4342488212633,
+          "endpoint_mixture": -1852.4382306150371,
+          "entry_norm_bound": 621.0,
+          "certified_upper": 1620,
+          "actual_mixture_error": 0.003981793773846221
+        },
+        {
+          "fraction": 0.5294117647058824,
+          "actual_band_energy": -1852.447732259237,
+          "endpoint_mixture": -1852.4450192252957,
+          "entry_norm_bound": 621.0,
+          "certified_upper": 1620,
+          "actual_mixture_error": 0.0027130339412906324
+        },
+        {
+          "fraction": 0.7647058823529411,
+          "actual_band_energy": -1852.4501451874498,
+          "endpoint_mixture": -1852.451807835554,
+          "entry_norm_bound": 567.0,
+          "certified_upper": 1620,
+          "actual_mixture_error": 0.0016626481042294472
+        },
+        {
+          "fraction": 1.0,
+          "actual_band_energy": -1852.4585964458124,
+          "endpoint_mixture": -1852.4585964458124,
+          "entry_norm_bound": 0.0,
+          "certified_upper": 1620,
+          "actual_mixture_error": 0.0
+        }
+      ],
+      "endpoint_shortest_relations": [
+        4,
+        4
+      ]
+    },
+    {
+      "prime": 31,
+      "start": [
+        1,
+        17,
+        25
+      ],
+      "end": [
+        1,
+        13,
+        6
+      ],
+      "multiplier": 5,
+      "max_centered_increment": 8,
+      "pigeonhole_width": 31,
+      "explicit_collision_multiplier": 1,
+      "swap_count": 60,
+      "peak_commutator_defects": 53,
+      "peak_at_prefix": 15,
+      "proved_barrier": 312,
+      "normalized_peak": 1.7096774193548387,
+      "supplied_log_penalty_barrier": 182.00132183771277,
+      "energy_controls": [],
+      "endpoint_shortest_relations": [
+        5,
+        4
+      ]
+    },
+    {
+      "prime": 127,
+      "start": [
+        1,
+        74,
+        6
+      ],
+      "end": [
+        1,
+        45,
+        72
+      ],
+      "multiplier": 5,
+      "max_centered_increment": 30,
+      "pigeonhole_width": 64,
+      "explicit_collision_multiplier": 2,
+      "swap_count": 252,
+      "peak_commutator_defects": 173,
+      "peak_at_prefix": 81,
+      "proved_barrier": 1104,
+      "normalized_peak": 1.3622047244094488,
+      "supplied_log_penalty_barrier": 838.0443659573363,
+      "energy_controls": [],
+      "endpoint_shortest_relations": [
+        7,
+        6
+      ]
+    },
+    {
+      "prime": 509,
+      "start": [
+        1,
+        261,
+        146
+      ],
+      "end": [
+        1,
+        226,
+        90
+      ],
+      "multiplier": 45,
+      "max_centered_increment": 47,
+      "pigeonhole_width": 170,
+      "explicit_collision_multiplier": 18,
+      "swap_count": 1016,
+      "peak_commutator_defects": 434,
+      "peak_at_prefix": 98,
+      "proved_barrier": 1716,
+      "normalized_peak": 0.8526522593320236,
+      "supplied_log_penalty_barrier": 2704.8824391829266,
+      "energy_controls": [],
+      "endpoint_shortest_relations": [
+        11,
+        9
+      ]
+    },
+    {
+      "prime": 2039,
+      "start": [
+        1,
+        428,
+        1099
+      ],
+      "end": [
+        1,
+        1542,
+        1687
+      ],
+      "multiplier": 267,
+      "max_centered_increment": 267,
+      "pigeonhole_width": 510,
+      "explicit_collision_multiplier": 24,
+      "swap_count": 4076,
+      "peak_commutator_defects": 2053,
+      "peak_at_prefix": 522,
+      "proved_barrier": 9636,
+      "normalized_peak": 1.0068661108386463,
+      "supplied_log_penalty_barrier": 15644.300923989356,
+      "energy_controls": [],
+      "endpoint_shortest_relations": [
+        17,
+        15
+      ]
+    },
+    {
+      "prime": 8191,
+      "start": [
+        1,
+        813,
+        5540
+      ],
+      "end": [
+        1,
+        7068,
+        5039
+      ],
+      "multiplier": 343,
+      "max_centered_increment": 365,
+      "pigeonhole_width": 1366,
+      "explicit_collision_multiplier": 161,
+      "swap_count": 16380,
+      "peak_commutator_defects": 3277,
+      "peak_at_prefix": 919,
+      "proved_barrier": 13164,
+      "normalized_peak": 0.40007325112928827,
+      "supplied_log_penalty_barrier": 29528.36299020263,
+      "energy_controls": [],
+      "endpoint_shortest_relations": [
+        32,
+        28
+      ]
+    }
+  ],
+  "barrier_constant": "36D+24 commutator defects, O(p^(4/5))",
+  "bare_band_barrier_constant": "300D+120 energy units above endpoint mixture",
+  "route_cost_upper_per_defect": 1093500000,
+  "soft_log_penalty_barrier": "(300D+120)+(36D+24)*(1500000*729+Jlogp) = o(p)"
+}

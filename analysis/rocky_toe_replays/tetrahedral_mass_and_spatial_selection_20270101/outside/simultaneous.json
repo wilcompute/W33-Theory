@@ -1,0 +1,468 @@
+[
+  {
+    "path": [
+      1,
+      1,
+      2
+    ],
+    "seed": 79,
+    "support": [
+      [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "cuts": [
+      {
+        "cut": 1,
+        "coherent": 0,
+        "classical": 1,
+        "prefix_purifier": 3,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 3,
+        "twirl_generators": 1,
+        "pullback_error": 3.510833468576701e-16,
+        "conditional_expectation_error": 8.881823939628729e-16,
+        "physical_step_isometry_error": 6.661476532471227e-16
+      },
+      {
+        "cut": 2,
+        "coherent": 1,
+        "classical": 0,
+        "prefix_purifier": 9,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 9,
+        "twirl_generators": 2,
+        "pullback_error": 9.453208419344607e-16,
+        "conditional_expectation_error": 9.436898028333024e-16,
+        "physical_step_isometry_error": 1.3322676295501878e-15
+      }
+    ],
+    "target_trace": 0.9999999999999998,
+    "uncompressed_error": 1.727117385890906e-17,
+    "all_cut_twirl_error": 3.0345267417838767e-17,
+    "minimum_eigenvalue": -3.57002901374847e-17
+  },
+  {
+    "path": [
+      2,
+      0,
+      2
+    ],
+    "seed": 83,
+    "support": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "cuts": [
+      {
+        "cut": 1,
+        "coherent": 0,
+        "classical": 0,
+        "prefix_purifier": 1,
+        "compressed_dimension": 1,
+        "predictive_operator_dimension": 1,
+        "twirl_generators": 0,
+        "pullback_error": 0.0,
+        "conditional_expectation_error": 0.0,
+        "physical_step_isometry_error": 6.661338147750939e-16
+      },
+      {
+        "cut": 2,
+        "coherent": 1,
+        "classical": 0,
+        "prefix_purifier": 9,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 9,
+        "twirl_generators": 2,
+        "pullback_error": 3.907804864640288e-16,
+        "conditional_expectation_error": 3.3307928007039697e-16,
+        "physical_step_isometry_error": 6.661338147750939e-16
+      }
+    ],
+    "target_trace": 1.0,
+    "uncompressed_error": 1.1275881781460102e-17,
+    "all_cut_twirl_error": 1.1337590464664282e-17,
+    "minimum_eigenvalue": -6.691526951002386e-17
+  },
+  {
+    "path": [
+      1,
+      2,
+      1
+    ],
+    "seed": 96,
+    "support": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        0
+      ]
+    ],
+    "cuts": [
+      {
+        "cut": 1,
+        "coherent": 1,
+        "classical": 0,
+        "prefix_purifier": 3,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 9,
+        "twirl_generators": 0,
+        "pullback_error": 0.0,
+        "conditional_expectation_error": 0.0,
+        "physical_step_isometry_error": 3.3341208457339304e-16
+      },
+      {
+        "cut": 2,
+        "coherent": 0,
+        "classical": 1,
+        "prefix_purifier": 3,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 3,
+        "twirl_generators": 1,
+        "pullback_error": 4.3466507513761424e-16,
+        "conditional_expectation_error": 5.551232731268865e-16,
+        "physical_step_isometry_error": 6.661338147750939e-16
+      }
+    ],
+    "target_trace": 1.0,
+    "uncompressed_error": 5.857863663177409e-18,
+    "all_cut_twirl_error": 4.34204803554302e-18,
+    "minimum_eigenvalue": -8.660209395841966e-17
+  },
+  {
+    "path": [
+      0,
+      2,
+      2
+    ],
+    "seed": 102,
+    "support": [
+      [
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "cuts": [
+      {
+        "cut": 1,
+        "coherent": 1,
+        "classical": 1,
+        "prefix_purifier": 9,
+        "compressed_dimension": 9,
+        "predictive_operator_dimension": 27,
+        "twirl_generators": 1,
+        "pullback_error": 0.0,
+        "conditional_expectation_error": 4.2367047432750185e-16,
+        "physical_step_isometry_error": 1.1102230246251565e-16
+      },
+      {
+        "cut": 2,
+        "coherent": 1,
+        "classical": 0,
+        "prefix_purifier": 9,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 9,
+        "twirl_generators": 2,
+        "pullback_error": 4.2724939735645355e-16,
+        "conditional_expectation_error": 3.886252230355663e-16,
+        "physical_step_isometry_error": 6.661338147750939e-16
+      }
+    ],
+    "target_trace": 1.0,
+    "uncompressed_error": 6.844227486010978e-18,
+    "all_cut_twirl_error": 3.7947076036992655e-18,
+    "minimum_eigenvalue": -8.424910625052254e-17
+  },
+  {
+    "path": [
+      1,
+      1,
+      1
+    ],
+    "seed": 111,
+    "support": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "cuts": [
+      {
+        "cut": 1,
+        "coherent": 1,
+        "classical": 0,
+        "prefix_purifier": 3,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 9,
+        "twirl_generators": 0,
+        "pullback_error": 0.0,
+        "conditional_expectation_error": 0.0,
+        "physical_step_isometry_error": 0.0
+      },
+      {
+        "cut": 2,
+        "coherent": 0,
+        "classical": 1,
+        "prefix_purifier": 9,
+        "compressed_dimension": 3,
+        "predictive_operator_dimension": 3,
+        "twirl_generators": 3,
+        "pullback_error": 6.418476861114185e-16,
+        "conditional_expectation_error": 4.996173808214673e-16,
+        "physical_step_isometry_error": 1.1102230246251565e-15
+      }
+    ],
+    "target_trace": 1.0,
+    "uncompressed_error": 9.59074725721849e-18,
+    "all_cut_twirl_error": 1.9081978708929465e-17,
+    "minimum_eigenvalue": -3.1588185497499684e-17
+  }
+]
