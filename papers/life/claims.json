@@ -14740,5 +14740,201 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13178_partners.py",
   "kill": "threshold effects that bring the partners below 10 TeV"
+ },
+ {
+  "id": "L2107",
+  "claim": "Minimum coin dimension of tetrahedral positive effects fixes common spinor and spin-one slope 1/3 in primitive step units",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/clockcal.py",
+  "kill": "a smaller legal shift coin at interior slope"
+ },
+ {
+  "id": "L2108",
+  "claim": "Spin-one reflection walk characteristic polynomial factors as spinor times scalar; both low branches have exact shared finite-momentum dispersion",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/clockcal.py",
+  "kill": "a momentum violating the polynomial identity"
+ },
+ {
+  "id": "L2109",
+  "claim": "Inherited spin-one eigenline has twice spinor Chern charge; same exchange-count Ramsey signals match",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/clockcal.py",
+  "kill": "a failed eigenline lift, Chern or Ramsey check"
+ },
+ {
+  "id": "L2110",
+  "claim": "Finite-range polynomial spectral constraint selects four inherited bands generically but admits other modes at shared roots",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/clockcal.py",
+  "kill": "a failed generic kernel or commutator identity"
+ },
+ {
+  "id": "L2111",
+  "claim": "Soft signed uniform star rates retain a positive face-mismatch bound when opposite apex labels disagree",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/dynamicglue.py",
+  "kill": "a positive-rate metric matching the incompatible labels"
+ },
+ {
+  "id": "L2112",
+  "claim": "All ten interior timelike hinges of the face-matched cone have exact deficit pi; uniform timelike softening cannot flatten it",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/dynamicglue.py",
+  "kill": "a differing hinge angle or vanishing deficit in branch"
+ },
+ {
+  "id": "L2113",
+  "claim": "Quantum apex model of 15625 states on boundary has 30 minima and fourth-order group tunneling gap g^4/80",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/dynamicglue.py",
+  "kill": "a different minimum census or leading tunneling"
+ },
+ {
+  "id": "L2114",
+  "claim": "Four projective null tetra rays recover a unique normalized rest normal; finite frame has no continuous boost stabilizer",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/boost.py",
+  "kill": "a continuous nontrivial projective stabilizer"
+ },
+ {
+  "id": "L2115",
+  "claim": "Passive Lorentz row changes preserve all signed tree minors; normalized tree records cannot measure such boosts",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/boost.py",
+  "kill": "a passive boost changing normalized minor probabilities"
+ },
+ {
+  "id": "L2116",
+  "claim": "Fixed positive Hilbert fibre cannot realize deterministic normalized Lorentz two-form boost; varying positive frame metric gives exact isometric transport",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/boost.py",
+  "kill": "a deterministic channel increasing trace distance or failed varying-fibre isometry"
+ },
+ {
+  "id": "L2117",
+  "claim": "Closed normal paths can have exact nonzero Thomas-Wigner rotation in flat spacetime; physical link loops obey endpoint gauge covariance",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/boost.py",
+  "kill": "a nonzero flat physical link holonomy or zero tested Wigner phase"
+ },
+ {
+  "id": "L2118",
+  "claim": "Under real stoquastic reciprocal gauge and matter hopping the mixed inverse spectral response equals S C, with matrix series upper bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/repairgauge.py",
+  "kill": "an admissible isolated ground violating series inequality"
+ },
+ {
+  "id": "L2119",
+  "claim": "Five interacting compact cube runs to 5591 Gauss-compatible states satisfy full response identity and four direct twist controls",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/repairgauge.py",
+  "kill": "a converged response violating Ward relation"
+ },
+ {
+  "id": "L2120",
+  "claim": "Finite compact-cube electric response generally remains spread over several poles; mixed probe term can exceed matter self term",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/repairgauge.py",
+  "kill": "a differing measured inverse spectral weight"
+ },
+ {
+  "id": "L2121",
+  "claim": "Quantum relational reference motion flips signed stars without flux changes; positive magnetic cost selects five flat Lorentz minima",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/reference.py",
+  "kill": "a reference star changing flux or a lower fluxful ground"
+ },
+ {
+  "id": "L2122",
+  "claim": "Flux preserving star flips mix Lorentz with split and Euclidean sectors; five time labels tunnel at second order",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/reference.py",
+  "kill": "a different projected ground or tunneling coefficient"
+ },
+ {
+  "id": "L2123",
+  "claim": "Strong continuous binary lock bounds relative harmonic phase frequency squared below by Ue(2K-8/5), obstructing simultaneous massless phase",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/reference.py",
+  "kill": "a lower harmonic mode with positive parameters"
+ },
+ {
+  "id": "L2124",
+  "claim": "All 234 symplectic forms on finite Lorentz tangent module have three orthogonal orbits of sizes 90,72,72; no projective form fixed by full orthogonal group",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/finitecone.py",
+  "kill": "a differing orbit or invariant form"
+ },
+ {
+  "id": "L2125",
+  "claim": "Ten projective null directions give 12 or 15 commuting pairs; all forty Pauli rays arise after one commutator layer for each form",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/finitecone.py",
+  "kill": "a null commutation graph or Lie closure violating census"
+ },
+ {
+  "id": "L2126",
+  "claim": "Primitive ternary congruence null cone has 20 times 27^(m-1) steps and explicit Ramanujan Fourier eigenvalues",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/nulltower.py",
+  "kill": "a primitive Fourier coefficient disagreeing with quadratic sum"
+ },
+ {
+  "id": "L2127",
+  "claim": "Normalized primitive null-step walk has absolute gap 13/20 at all depths, excluding acoustic limit of this uniform rule",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/nulltower.py",
+  "kill": "a nontrivial normalized mode closer to one in magnitude"
+ },
+ {
+  "id": "L2128",
+  "claim": "Matched chiral and vector free heat-exchange determinants each cancel leading flat volume and have opposite Einstein coefficients",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/gradedheat.py",
+  "kill": "a heat coefficient incompatible with signed weights"
+ },
+ {
+  "id": "L2129",
+  "claim": "Exact sphere sums validate opposite curvature terms and combined residual logarithmic slope 1/12",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/gradedheat.py",
+  "kill": "a differing asymptotic coefficient with same zero-mode convention"
+ },
+ {
+  "id": "L2130",
+  "claim": "Flat graded heat determinant with scalar-Weyl squared-mass mismatch yields cosmological ratio Lambda approaching twice that mismatch in minimal pair",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/gradedheat.py",
+  "kill": "a differing small-t coefficient with the supplied action convention"
+ },
+ {
+  "id": "L2131",
+  "claim": "Minimal positive selector for six chirp branches among nine balanced rays requires three records; explicit cubic local projectors realize it",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/heightbranches.py",
+  "kill": "a one or two record PSD selector separating the branches"
+ },
+ {
+  "id": "L2132",
+  "claim": "Six chirp parent kernel exact for chains from three records, finite spectral gap checks through 6561 states",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/heightbranches.py",
+  "kill": "an unaccounted ground vector in tested chains"
+ },
+ {
+  "id": "L2133",
+  "claim": "Chirp order port has opposite conjugate signs, and coherent conditional sparse-ray erasure costs positive defect energy in homogeneous chain",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/heightbranches.py",
+  "kill": "a conditional outcome or defect cost violating formula"
+ },
+ {
+  "id": "L2134",
+  "claim": "Symmetric up and Majorana comparator retains three broad quark candidates; 2566485 lepton cases have zero all-seven matches",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/relational_exchange_dynamics_20270101/heightbranches.py",
+  "kill": "a rank-qualified matching candidate in the deterministic census"
  }
 ]

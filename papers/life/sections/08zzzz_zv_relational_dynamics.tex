@@ -1,0 +1,80 @@
+\section{One exchange clock, relational curvature and reciprocal field response}
+\label{sec:relationaldynamics}
+The \href{https://github.com/wilcompute/W33-Theory/tree/master/analysis/rocky_toe_replays/relational_exchange_dynamics_20270101}{relational exchange dynamics packet} advances Section~\ref{sec:nullexchange} and complements the heat-walk and height-selection developments of Section~\ref{sec:walk}. Nine independent replay modules distinguish exact internal algebra, finite model dynamics and the remaining physical assumptions.
+
+\subsection{A single primitive clock for spin one and spin one-half}
+For four tetrahedral forward directions $n_i$, covariant positive effects on spin $J$ are $E_i=(I+3v n_i\cdot J)/4$. With spinor Pauli matrices, the minimum number of separately shifted coin channels is eight in the interior and four at $|v|=1/3$; for spin-one matrices it is twelve in the interior and eight at the endpoint. Thus the minimum-dimensional construction selects a common extremal speed in primitive step units. It is not a calibration of the original signed metric's speed one. \C{L2107}
+
+Write the spinor isometry as $V$, the four-direction phase shift as $D(k)$, and $U_2=D(2VV^\dagger-I)$. On the doubled coin retain the symmetric spin-one sector $V_3=(V\otimes I)|_{\rm sym}$; one reflection and the same four shifts give
+\[
+ U_3=(D\otimes I)(2V_3V_3^\dagger-I)
+     =(U_2\otimes I)(I-2|s\rangle\langle s|).
+\]
+Here $s$ is the corresponding embedded singlet. The characteristic polynomial satisfies $\chi_3=\chi_2\chi_0$, with $\chi_0$ the scalar reflection walk polynomial. The inherited branches share the exact dispersion
+\[
+ \boxed{\sin^2\theta(k)=\frac13\sum_{j=1}^3\sin^2(k_j/\sqrt3)}.
+\]
+This is a full finite-momentum identity using one spatial shift per tick in each comparator, not independent long-wave fits. The spin-one inherited eigenline has twice the spinor Chern charge: numerical sphere tests give $\pm2$ and $\pm1$. The Ramsey readout at the same $N$ updates is $(1+\cos 2N\theta)/2$ for both, with 48 direct tests and residual below $4.4\cdot10^{-14}$. \C{L2108}\C{L2109}
+The finite-range polynomial $\chi_2(U_3)$ commutes with $U_3$; its kernel generically retains precisely four inherited bands including their quasiphase partners, and all 100 sampled momenta have that rank. At shared roots (including $k=0$) it accepts additional modes. Thus the spectral constraint is not yet a local Maxwell Gauss constraint or a derivation of photon--matter coupling. \C{L2110}
+
+\subsection{Face matching is not flat spacetime}
+Allow a full star to have negative spoke rate $-r$ and positive base rate $b$. In its Lorentzian branch the base interval is $s=2/(4b-r)$, and the apex interval $a=(r-b)/(r(4b-r))$. Their ratio $q=a/s=(r-b)/(2r)<1/2$. Even independently choosing soft rates on neighboring cells leaves squared face mismatch at least $3s_{\min}^2/5$ when one apex is omitted, or $s_{\min}^2$ when two shared apex labels disagree. \C{L2111}
+
+More surprisingly, the perfectly matched null cone of five simplices is curved. The four null apex vectors have Gram diagonal zero and off-diagonal $-s/2$. Three four-simplices meet at each of ten interior timelike triangular hinges. Their Euclidean normal-plane angle has cosine $1/2$, hence deficit
+\[
+ \boxed{\delta=2\pi-3\pi/3=\pi}.
+\]
+For uniform softening with timelike hinges, $q<1/4$ and
+$\cos\theta=(2q-1)/(2(3q-1))$, giving deficit greater than $2.590307$ radians. Face compatibility cannot be substituted for vanishing Riemann curvature. \C{L2112}
+A supplied quantum apex-variable mixer on the five-cell cone selects the matched sector with probability .999075 at mixer .1. On the boundary of the five-simplex the 15625-state model has 30 minima grouped into six majority-label sectors. The group-changing path first occurs at fourth order; 24 histories give amplitude $-g^4/96$ and the leading six-group gap becomes $g^4/80$. Arbitrary metric deformation, local triangulation changes and gravitational continuum dynamics are still open. \C{L2113}
+
+\subsection{Boosts are relational, not fixed-coin rotations}
+Four equally normalized null tetra rays with mutual product $-1/3$ determine $n=\sum_i k_i/2$ with $n^2=-1$. Even the projective directions suffice to reconstruct this normal by equalizing the pair products. The frame therefore has a finite rest stabilizer rather than a continuous boost group. Passive Lorentz row changes leave the signed tree minors and normalized determinant state invariant, verified on 1500 minors. \C{L2114}\C{L2115}
+
+An active boost on the six-dimensional two-form space instead has singular values $e^\eta$, $1$, and $e^{-\eta}$, each twice. On a fixed positive Hilbert fibre it is not unitary, and normalizing the transformed state can increase distinguishability, so no deterministic quantum channel implements that map. The optimal simple heralded boost/inverse succeeds with probability $e^{-4|\eta|}$. There is an exact relational repair. With Minkowski metric $g$ and normal $n$ define
+\[
+ h_n=g+2(gn)(gn)^T,\qquad B^T h_{Bn} B=h_n.
+\]
+This positive metric supplies a separate fibre for each frame. In the induced two-form orthonormal coordinates, the transport is exactly isometric and compositional, retaining the normal label. \C{L2116}
+A sequence of noncollinear boosts followed by canonical return to rest has a Thomas--Wigner phase even in Minkowski spacetime: for rapidities $\log2,\log3$ the phase is $35/37-12i/37$. A loop of normal frames is not a loop of the spacetime connection. Physical flat link loops telescope independently; curvature requires an actual physical connection. Neither a dynamical noncompact frame reference nor nonlinear hypersurface constraint closure follows from this construction. \C{L2117}
+
+\subsection{A reciprocal gauge--matter stiffness bound}
+For a real stoquastic hopping and magnetic Hamiltonian under component phase changes, define $D_i=-\langle H_i\rangle$ and the static inverse spectral matrix $R_{ij}=2\Re\langle J_i(H-E_0)^{-1}_{\perp}J_j\rangle$ in an isolated ground state (the expectation denotes the corresponding two-vector pairing). The phase stiffness $K=D-R$ is positive semidefinite by diamagnetism. Gauge link changes $f$ generate a null direction $(Cf,f)$ with $C$ the lattice curl. Thus with magnetic and matter blocks there is a single relative-phase response $S$:
+\[
+ K=(I,-C)^T S(I,-C),\quad R_{Bm}=SC,\quad
+ \boxed{0\preceq S\preceq (D_B^{-1}+CD_m^{-1}C^T)^{-1}}.
+\]
+The upper bound follows by the Schur complement of the positive inverse response, and holds independently of system size with positive diagonal weights. Zero weights require restriction or a limiting prescription. \C{L2118}
+Five interacting compact integer gauge cube simulations, up to 5591 Gauss-compatible states, give all response residuals below $10^{-12}$, with four direct twist-energy checks. At magnetic coupling 5 and matter hopping 1, cutoff two, saturation of the bound has generalized eigenvalues .98217--.99735. The mixed term in the inverse probe response (.253115 before the factor two) is considerably larger than the matter self term (.010802); one cannot consistently retain the latter while neglecting reciprocal response. The finite spectral weights remain distributed over distinct excitations, and the identity alone gives no volume-uniform photon pole. \C{L2119}\C{L2120}
+
+\subsection{Gauge references have a real energy cost}
+For physical relative phase $\theta=a-Dc$, reference motion flips a signed star and preserves triangle flux; independent link motion need not. Strong binary locking yields binary flip amplitudes $J_e=\eta^2/(2K)$ and $J_v=\xi^2/(8K)$. Of the fifty Lorentz minima, five have zero negative triangle fluxes, twenty each have three or seven and five have ten. A positive flux penalty selects five flat negative stars, but star motion preserves flux while changing signature. In the projected model these five time labels tunnel with leading gap $5J_v^2(125/152+125/28)$. Reference kinetic energy can defeat signature selection even when flux remains near zero. \C{L2121}\C{L2122}
+Moreover the same robust continuous lock gives harmonic stiffness $H_\theta\succeq(2K-8/5)I$. With positive independent link kinetic coefficient $U_e$ this implies $\omega^2\ge U_e(2K-8/5)$. The relative phase that locks the geometry is therefore massive in this stable harmonic branch. A massless electromagnetic mode needs another collective mechanism; the bound is not a nonperturbative compact gauge phase theorem. \C{L2123}
+
+\subsection{Finite Lorentz geometry and Pauli algebra are different representations}
+The prior finite AdS construction locates ten celestial contexts in a tangent module. Test instead identifying that tangent space itself with the Pauli coordinate register. The elliptic form $\operatorname{diag}(-1,1,1,1)$ over $\mathbb F_3$ has ten projective null points. Its 1440 orthogonal operations act on all 234 projective nondegenerate alternating forms in orbits of sizes 90,72,72, with common stabilizers 16,20,20. There is no common projective alternating form fixed by the full orthogonal group. The null commutation graphs have 12,15,15 edges respectively. Yet the ten null rays generate all forty projective Pauli directions in one commutator layer when both quadratures are allowed: the complexified generated Lie algebra contains all eighty traceless Weyl directions, hence the compact algebra is $\mathfrak{su}(9)$. Full quantum control is possible given the added frame, not full spacetime covariance. \C{L2124}\C{L2125}
+
+Lift the null rule to $({\mathbb Z}/3^m)^4$ and allow uniformly every primitive vector satisfying $Q(x)=0$ modulo $N=3^m$. Hensel lifting gives $D_m=20\cdot27^{m-1}$ steps. Fourier on the finite group gives for primitive $k$ and $m\ge2$ the integer adjacency eigenvalue $(-1)^m N c_N(Q(k))$, where $c_N$ is the Ramanujan sum. Removing nonprimitive steps leaves this coefficient unchanged. Modes divisible by three inherit normalized eigenvalues from the preceding depth; at depth one the spectrum is $20,2,-7$. Thus newly created modes have normalized magnitude at most $3^{2-m}/10$ and the absolute spectral gap remains exactly $13/20$ at every depth. Exhaustive FFT checks through 531441 vertices, plus 80 fine-residue checks at depth four (43046721 vertices), agree. The native uniform congruence refinement is an expander-like memory, not an acoustic spacetime. Weighted local or coherent walks are not ruled out. \C{L2126}\C{L2127}
+
+\subsection{Grading the heat-exchange gravity proposal}
+The new parallel heat determinant $\operatorname{Tr}'\log(1-e^{-tL})$ uses a positive Euclidean elliptic operator; its diffusion parameter has dimensions of length squared, not a derived physical clock time. The previously established graded heat coefficients can be applied directly to this particular exchange statistic. For signed free determinants with weight one-half, a minimal complex scalar plus Weyl fermion cancels the leading volume term and gives curvature action $-\int R/(384t)$. Maxwell plus Weyl cancels the volume term too but gives the opposite curvature sign; conformal complex scalar plus Weyl gives $-\int R/(1152t)$. Matching degrees of freedom alone does not determine attractive gravity. \C{L2128}
+
+Direct eigenvalue sums of the scalar, coexact vector and squared Weyl operators on the round four-sphere validate these coefficients. At $t=10^{-4}$ the products of action and $t$ are -.821748, +.821824, -.274101 respectively, approaching -.822467, +.822467, -.274156. Combining minimal chiral and vector contents cancels the Einstein term but leaves a residual $(1/12)\log(1/t)$ action with the specified zero-mode convention. \C{L2129}
+For a complex scalar and Weyl with different squared masses $M_S$ and $M_F$, the exact flat density is
+\[
+ -\frac{\operatorname{Li}_3(e^{-tM_S})-\operatorname{Li}_3(e^{-tM_F})}{16\pi^2t^2}.
+\]
+It behaves as $(M_S-M_F)/(96t)$; in the minimal pair's Euclidean Einstein convention $-c(R-2\Lambda)$ the induced ratio is $\Lambda\to2(M_S-M_F)$. Twelve direct checks agree. Broken matching can thus restore a large cosmological term despite exact leading flat cancellation. This is a conditional free determinant, not a prediction of observed $\Lambda$ or $G$. A Lorentzian signed heat operator is not positive elliptic, so real-time continuation and the choice of field measure remain necessary. \C{L2130}
+
+\subsection{Six exact vacuum rays and a stricter flavor test}
+The family-loss rule in Section~\ref{sec:walk} is a useful variational proxy; a marginal eigenvalue cap is not by itself a Knill--Laflamme erasure certificate. We can instead construct an explicit local selector in the earlier balanced discrete record model. Its nine phase branches are $(1,\omega^a,\omega^b)/\sqrt3$; the desired six chirps have $a+b\ne0$ modulo three. Two orthonormal symmetric three-record projectors use the cubic amplitude polynomials
+\[
+ c_0^2c_1+c_1^2c_2+c_2^2c_0,\qquad
+ c_0^2c_2+c_2^2c_1+c_1^2c_0 .
+\]
+They vanish on all six chirps and cost $2/3$ on the other three branches. With at most two records, the available Fourier characters contain no full required diagonal coset; the spans of six and nine branches coincide, proving three is minimal for this positive selection. Adding the terms to the balanced local parent gives exactly the six-branch kernel for $N\ge3$; finite gaps through 6561 states give .266491 at $N=8$. \C{L2131}\C{L2132}
+The CP-odd port $\Im(c_0^{*2}c_1c_2)=\pm\sqrt3/18$ changes sign under conjugation, but no bulk sign is selected. A coherent cat over the three frequencies at fixed chirality allows a sparse coordinate ray to emerge conditionally after measuring the other records; 363 outcomes checked. A sparse insertion has positive interior cost $10/9$ and is not another vacuum branch. \C{L2133}
+
+A correction to the ordered-overlap flavor comparator is necessary: an entrywise product of symmetric Yukawa and complex Hermitian overlap need not be symmetric, while the Majorana tensor must be. Enforce transpose symmetry in both the up and Majorana matrices. At fixed depth $q=1/16$ and height ratio $1/8$ only three of 59049 discrete quark assignments meet all nine broad factor-three magnitude windows; they require sparse directions. The same shared nullspace, symmetric Majorana rank-one and coherent off-diagonal pairing variants give 2566485 rank-qualified lepton tests with no all-seven match. In 518 of 521 six-hit near-successes the missing quantity is atmospheric mixing. This is a sharp target for the next microscopic flavor construction, not evidence of derived measured masses. \C{L2134}
+
+Together these results establish an exact common propagation law, relational boost transport, actual hinge curvature, reciprocal response and a local discrete vacuum selector. The physical clock normalization, Lorentzian action, gapless interacting field, fully gauge-covariant phase selection and predictive mass spectrum remain open.
