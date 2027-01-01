@@ -1,0 +1,151 @@
+{
+  "volume_eigenvalues": [
+    -13.856406460551018,
+    13.856406460551018
+  ],
+  "nullity": 14,
+  "permutation_checks": 24,
+  "permutation_residual": 0,
+  "KL_residual": 2.751762360001573e-16,
+  "two_share_classical_residual": 1.6883057536160646e-16,
+  "three_share_distinguishability_checks": 4,
+  "filter_count": 64,
+  "filter_residual": 4.0010389937048594e-15,
+  "determinant_residual": 2.6645352591003757e-15,
+  "regular_tetra_volume": -3.079201435678005,
+  "product_bound": 3.079201435678004,
+  "violation_ratio": 4.5,
+  "cyclic_exchange_identity_residual": 0.0,
+  "ternary_readout_probabilities": [
+    [
+      2.580765301846699e-32,
+      1.0000000000000004,
+      6.234628816658561e-32
+    ],
+    [
+      1.358345417368169e-32,
+      3.0116425974960373e-32,
+      1.0000000000000004
+    ]
+  ],
+  "invariant_algebra": [
+    {
+      "N": 1,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 2,
+      "singlet": 1,
+      "real_invariant_dimension": 1
+    },
+    {
+      "N": 3,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 4,
+      "singlet": 2,
+      "real_invariant_dimension": 4
+    },
+    {
+      "N": 5,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 6,
+      "singlet": 5,
+      "real_invariant_dimension": 25
+    },
+    {
+      "N": 7,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 8,
+      "singlet": 14,
+      "real_invariant_dimension": 196
+    },
+    {
+      "N": 9,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 10,
+      "singlet": 42,
+      "real_invariant_dimension": 1764
+    },
+    {
+      "N": 11,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 12,
+      "singlet": 132,
+      "real_invariant_dimension": 17424
+    },
+    {
+      "N": 13,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 14,
+      "singlet": 429,
+      "real_invariant_dimension": 184041
+    },
+    {
+      "N": 15,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 16,
+      "singlet": 1430,
+      "real_invariant_dimension": 2044900
+    },
+    {
+      "N": 17,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 18,
+      "singlet": 4862,
+      "real_invariant_dimension": 23639044
+    },
+    {
+      "N": 19,
+      "singlet": 0,
+      "real_invariant_dimension": 0
+    },
+    {
+      "N": 20,
+      "singlet": 16796,
+      "real_invariant_dimension": 282105616
+    }
+  ],
+  "direct_nullity": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      4
+    ]
+  ]
+}

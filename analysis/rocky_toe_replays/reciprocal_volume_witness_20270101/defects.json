@@ -1,0 +1,32 @@
+{
+  "geometry": [
+    {
+      "face_opposite": 2,
+      "reflected_ray": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "defect_tetra_volume": "1/2",
+      "negative_base_edges_per_tetra": 2
+    },
+    {
+      "face_opposite": 3,
+      "reflected_ray": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "defect_tetra_volume": "1/2",
+      "negative_base_edges_per_tetra": 2
+    }
+  ],
+  "symbolic_linked_energy": "-D/2 + sqrt(D**2 + 4*a**2*t**2)/2 + sqrt(D**2 + 4*b**2*t**2)/2 - sqrt(D**2 + 4*t**2*(a**2 + b**2))/2",
+  "series": "-6*a**2*b**4*t**6/D**5 - 6*a**4*b**2*t**6/D**5 + 2*a**2*b**2*t**4/D**3 + O(t**8)",
+  "example_D_1_a_b_1over5": {
+    "linked_energy": 0.00257669677309794,
+    "blocked_defect_probability": 0.0648058601107554
+  }
+}

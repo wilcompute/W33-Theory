@@ -1,0 +1,204 @@
+{
+  "status": "PASS",
+  "scaled_H": "M=2H,U=1,K=2",
+  "results": [
+    {
+      "transformed_spectral_test": {
+        "m1_lower": 3.868432583899608,
+        "m1_upper": 3.8684325841229326,
+        "jensen_deficit_lower": 6.618078331236586e-05,
+        "jensen_deficit_upper": 6.618081341753029e-05,
+        "transformed_variance_lower": 2.2060261104121955e-05,
+        "transformed_variance_upper": 0.001411857352907313
+      },
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "dimension": 69,
+      "lambda_curl": 3.9999999999999907,
+      "ground_lower": -7.8184787839663725,
+      "ground_upper": -7.818478783957376,
+      "second_lower": -7.429406882560212,
+      "tree_gap": 0.3890719014061608,
+      "ground_vector_error": 6.97889009719205e-12,
+      "residual_bound": 1.92e-12,
+      "min_integer_amplitude": 823770613548,
+      "tree_depth": 3,
+      "response": [
+        {
+          "nu": 1,
+          "estimate": 0.23706000096295832,
+          "lower": 0.237060000876,
+          "upper": 0.23706000105,
+          "error": 8.663957372818011e-11,
+          "solve_error": 5.27480769501464e-12,
+          "state_error": 2.308214107298803e-11,
+          "shift_error": 5.828262496017745e-11,
+          "normalized_field_norm": 0.82685573032882,
+          "probe_max": 2.0,
+          "direct": 0.2370600009646059
+        },
+        {
+          "nu": 2,
+          "estimate": 0.21659159704146183,
+          "lower": 0.21659159701,
+          "upper": 0.216591597073,
+          "error": 3.0842818811933327e-11,
+          "solve_error": 4.731092035394955e-12,
+          "state_error": 1.1541070536494015e-11,
+          "shift_error": 1.457065624004436e-11,
+          "normalized_field_norm": 0.82685573032882,
+          "probe_max": 2.0,
+          "direct": 0.21659159704278724
+        },
+        {
+          "nu": 4,
+          "estimate": 0.16111226306903856,
+          "lower": 0.161112263056,
+          "upper": 0.161112263082,
+          "error": 1.2314803038538363e-11,
+          "solve_error": 2.901603710280266e-12,
+          "state_error": 5.770535268247008e-12,
+          "shift_error": 3.64266406001109e-12,
+          "normalized_field_norm": 0.82685573032882,
+          "probe_max": 2.0,
+          "direct": 0.1611122630693914
+        }
+      ]
+    },
+    {
+      "transformed_spectral_test": {
+        "m1_lower": 2.7428018100090794,
+        "m1_upper": 2.74280181389742,
+        "jensen_deficit_lower": 9.685547939242081e-05,
+        "jensen_deficit_upper": 9.68560775982128e-05,
+        "transformed_variance_lower": 3.22851597974736e-05,
+        "transformed_variance_upper": 0.0020662629887618733
+      },
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "dimension": 1815,
+      "lambda_curl": 3.0,
+      "ground_lower": -13.77895865312968,
+      "ground_upper": -13.778958652810841,
+      "second_lower": -13.6821546119354,
+      "tree_gap": 0.09680404119427978,
+      "ground_vector_error": 1.6201419140031562e-10,
+      "residual_bound": 1.109e-11,
+      "min_integer_amplitude": 28260307587,
+      "tree_depth": 6,
+      "response": [
+        {
+          "nu": 1,
+          "estimate": 0.2218867597777188,
+          "lower": 0.221886758675,
+          "upper": 0.22188676088,
+          "error": 1.1019313970383904e-09,
+          "solve_error": 5.0163710370926354e-11,
+          "state_error": 8.399326537400159e-10,
+          "shift_error": 2.1183503292744826e-10,
+          "normalized_field_norm": 0.74829146040344,
+          "probe_max": 3.46410161513776,
+          "direct": 0.22188675978564648
+        },
+        {
+          "nu": 2,
+          "estimate": 0.19734392635115627,
+          "lower": 0.197343925852,
+          "upper": 0.19734392685,
+          "error": 4.983307654625475e-10,
+          "solve_error": 2.5405680360677433e-11,
+          "state_error": 4.1996632687000795e-10,
+          "shift_error": 5.2958758231862064e-11,
+          "normalized_field_norm": 0.74829146040344,
+          "probe_max": 3.46410161513776,
+          "direct": 0.197343926356622
+        },
+        {
+          "nu": 4,
+          "estimate": 0.13692385816933036,
+          "lower": 0.136923857933,
+          "upper": 0.136923858405,
+          "error": 2.3561968856591234e-10,
+          "solve_error": 1.2396835572942855e-11,
+          "state_error": 2.0998316343500398e-10,
+          "shift_error": 1.3239689557965516e-11,
+          "normalized_field_norm": 0.74829146040344,
+          "probe_max": 3.46410161513776,
+          "direct": 0.1369238581703087
+        }
+      ]
+    },
+    {
+      "transformed_spectral_test": {
+        "m1_lower": 2.299752520936096,
+        "m1_upper": 2.2997525680734685,
+        "jensen_deficit_lower": 0.00012025844147920167,
+        "jensen_deficit_upper": 0.00012027304168412277,
+        "transformed_variance_lower": 4.0086147159733884e-05,
+        "transformed_variance_upper": 0.0025658248892612857
+      },
+      "shape": [
+        2,
+        2,
+        4
+      ],
+      "dimension": 48273,
+      "lambda_curl": 2.585786437626896,
+      "ground_lower": -19.76358034634277,
+      "ground_upper": -19.763580332976385,
+      "second_lower": -19.733461193688893,
+      "tree_gap": 0.030119152653880873,
+      "ground_vector_error": 2.278676808353076e-09,
+      "residual_bound": 4.853e-11,
+      "min_integer_amplitude": 772880804,
+      "tree_depth": 9,
+      "response": [
+        {
+          "nu": 1,
+          "estimate": 0.21118617190985048,
+          "lower": 0.2111861457,
+          "upper": 0.21118619812,
+          "error": 2.620919250793836e-08,
+          "solve_error": 2.943630408664072e-10,
+          "state_error": 1.2530040573226845e-08,
+          "shift_error": 1.3384788893845107e-08,
+          "normalized_field_norm": 0.70821926191803,
+          "probe_max": 3.88214732240367,
+          "direct": 0.21118617191092226
+        },
+        {
+          "nu": 2,
+          "estimate": 0.18506504200762283,
+          "lower": 0.185065032247,
+          "upper": 0.185065051768,
+          "error": 9.759695879855454e-09,
+          "solve_error": 1.4847836978075494e-10,
+          "state_error": 6.265020286613423e-09,
+          "shift_error": 3.346197223461277e-09,
+          "normalized_field_norm": 0.70821926191803,
+          "probe_max": 3.88214732240367,
+          "direct": 0.18506504200834029
+        },
+        {
+          "nu": 4,
+          "estimate": 0.12391860757382604,
+          "lower": 0.12391860353,
+          "upper": 0.123918611618,
+          "error": 4.043614708494293e-09,
+          "solve_error": 7.455525932226229e-11,
+          "state_error": 3.1325101433067113e-09,
+          "shift_error": 8.365493058653192e-10,
+          "normalized_field_norm": 0.70821926191803,
+          "probe_max": 3.88214732240367,
+          "direct": 0.12391860757386486
+        }
+      ]
+    }
+  ]
+}
