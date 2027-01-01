@@ -466,3 +466,9 @@ ax[1].axhline(.0501, color="0.5", lw=1, ls="--"); ax[1].text(4.2e16, .055, "meas
 from matplotlib.ticker import NullFormatter
 ax[1].xaxis.set_minor_formatter(NullFormatter()); ax[1].set_xticks([1e16, 2e16, 4e16, 8e16]); ax[1].set_xticklabels(["1e16", "2e16", "4e16", "8e16"]); ax[0].set_xlim(1.7e16, 7e17)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_fullcount.pdf")); f.savefig(os.path.join(H, "fig_fullcount.png"), dpi=110)
+
+f, ax = plt.subplots(1, 2, figsize=(9.4, 3.6)); o22 = [z for z in json.load(open(os.path.join(D8, "toe_pass13192_own.json"))) if z["x"] == .4]; r22 = [r for z in o22 for r in z["rows"]]; g22 = [r for r in r22 if .025 < r["neutrino"] < .1]; e22 = [r for r in r22 if not .025 < r["neutrino"] < .1]
+ax[0].plot([r["h"] for r in e22], [r["miss"] for r in e22], "o", mfc="white", color="0.55", ms=4.5, label="other worlds"); ax[0].plot([r["h"] for r in g22], [r["miss"] for r in g22], "o", color=A, ms=5.5, label="neutrinos fit"); ax[0].axhline(.5, color="0.4", lw=1, ls="--"); ax[0].set_xscale("log"); ax[0].set_ylim(0, 4); ax[0].set_xlim(3e15, 1e17); ax[0].legend(frameon=False, fontsize=9, loc="upper right"); ax[0].set_xlabel("height (GeV)"); ax[0].set_ylabel("miss of the strengths")
+for z in sorted([z for z in o22 if z["f"] == .1], key=lambda z: z["d"]): ok = z["forces"] == 12 and z["light"] == [0, 0, 9]; ax[1].plot(z["d"], z["turn"], "o", color=A, mfc=A if ok else "white", ms=8, mew=1.8)
+ax[1].axvline(.075, color="0.5", lw=1, ls=":"); ax[1].set_xlabel("mass of the partners x radius"); ax[1].set_ylabel("carriers left by the turn (of 78)"); ax[1].text(.01, 27, "right world", fontsize=9); ax[1].text(.095, 62, "wrong worlds", fontsize=9, ha="center"); ax[1].set_ylim(0, 84)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_partner.pdf")); f.savefig(os.path.join(H, "fig_partner.png"), dpi=110)

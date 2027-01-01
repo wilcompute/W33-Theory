@@ -17477,5 +17477,54 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
   "kill": "zero Poisson bracket at the explicit supplied counterexample"
+ },
+ {
+  "id": "L2498",
+  "claim": "In the world with one E8 a rotation combined with an E8 charge and a reflection combined with charge reversal forbid every loop mass for the partners of our twelve carriers",
+  "status": "conditional theorem",
+  "evidence": "analysis/toe_pass13192_partner.py",
+  "kill": "a loop that breaks one of the two symmetries while the turn and the heights and the point respect them"
+ },
+ {
+  "id": "L2499",
+  "claim": "Twisting the walk around the circle by the protecting symmetry gives the partners a mass but the three strengths then miss by at least 2.6",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_partner.py",
+  "kill": "a twist for which they meet"
+ },
+ {
+  "id": "L2500",
+  "claim": "With one mass for all 78 partners at the point the right world survives up to about 0.07 over the radius and the strengths and neutrinos fit only for heights of 1.6e16 to 1.8e16 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_own.py",
+  "kill": "a working case outside this range"
+ },
+ {
+  "id": "L2501",
+  "claim": "A point that stops all mixed carriers and no others must turn E8 by one third and then the net number of carriers that pull the circle turn is never positive",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13192_balance.py",
+  "kill": "a second plane turn with a positive number"
+ },
+ {
+  "id": "L2502",
+  "claim": "If the circle has no preference then contact with the heights alone leaves 24 carriers of SU(5) and not our twelve",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_balance.py",
+  "kill": "a lower state with fewer carriers"
+ },
+ {
+  "id": "L2503",
+  "claim": "On the small circle the force is under control but gravity with all E8 states in its loops is not",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_gravity.py",
+  "kill": "a cancellation between the loops of many kinds"
+ },
+ {
+  "id": "L2504",
+  "claim": "Family clocks of five seven or twelve steps with two different costs miss at least one quark mass ratio or mixing by a factor of 20",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_mix.py",
+  "kill": "a table of this kind with all seven numbers within a factor of three"
  }
 ]

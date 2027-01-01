@@ -1818,5 +1818,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13191_folds.py",
   "kill": "a rotation with a positive coefficient"
+ },
+ {
+  "id": "I193",
+  "claim": "A rotation of the height plane combined with an E8 charge and a reflection combined with charge conjugation forbid masses for the adjoint fermions of the twelve vectors to all orders",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_partner.py",
+  "kill": "a loop that breaks one of these symmetries while the vacuum and the boundary respect them"
+ },
+ {
+  "id": "I194",
+  "claim": "An E6 symmetric boundary mass for these fermions leaves the vacuum intact up to 0.07 over R and the couplings and neutrino scale fit only for heights of 1.6e16 to 1.8e16 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_own.py",
+  "kill": "a working case outside this range"
+ },
+ {
+  "id": "I195",
+  "claim": "A defect that removes exactly the mixed vectors has order three and leaves a non positive net number of adjoint states",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13192_balance.py",
+  "kill": "a second plane rotation with a positive number"
  }
 ]
