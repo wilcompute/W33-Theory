@@ -1,0 +1,25 @@
+# Tree record quantum realization and collision-depth bridge
+
+Review of [tree_exchange](../tree_exchange_20261231/README.md) (d2a78136a), [vacuum flags](../vacuum_flags_20261231/README.md), and [Pass 13176](../../PASS13176_DEPTH.md) (c9762086c). The latter selects depths (2,1,0) with two fitted numbers q=.061 and height ratio q^.75, and explicitly finds that its free vacuum does not select the Standard Model. The following is an independent finite-model bridge, not a fit or complete TOE.
+
+## A local quantum parent for the sixteen tree records
+Let D be the real 3-by-6 matrix of oriented tetrahedral edge differences, Z=diag(z_e)>0, B=D sqrt(Z), A=B B^T. Fill the three negative orbitals of the one-body Hamiltonian h=-B^T B (three fermions in six modes). The other three orbitals have zero energy. The fixed-number ground state is unique; the gap is lambda_min(A)>0. Couplings occur only between incident edges, since opposite edge vectors are orthogonal. The ground-state amplitudes in the sorted occupation basis are det(B_S)/sqrt(det A), up to a common phase. Cauchy-Binet and the actual 20 triples give 16 nonzero (trees) and four zero (triangles). The tree probability is p_S=prod_{e in S}z_e/T(z). The one-body density is the projection B^T A^-1 B. At equal weights its parent has h^2=-16h, and the measurement probabilities are uniformly 1/16. This is a physical six-mode comparator for the abstract weighted tree distribution, independently of the previous sampling protocol. The standard determinantal measure background is [Lyons](https://rdlyons.pages.iu.edu/pdf/bases.pdf). No physical coupling scale or autonomous selection of z has been derived.
+
+## A permutation-invariant depth event
+Without choosing a preferred tree, independently prepare two such cells and compare the three occupied edges. The probability of equality is
+
+    C(z)=sum_S p_S^2=T(z^2)/T(z)^2 >= 1/16,
+
+by Cauchy-Schwarz, with equality precisely when the sixteen probabilities are uniform. At the symmetric geometry it is exactly 1/16. The collision event is invariant under simultaneous relabeling of all four vertices. If two independent such comparisons are required to advance a three-state reset clock, its advance probability is C^2=1/256 at equal weights. With the previously supplied reset and square-root prescription, its stationary age weights are proportional to (1,C^2,C^4), giving relative amplitude depths (1,C,C^2)=(1,1/16,1/256). A single comparison would instead give amplitude ratio 1/4. This is close to, not equal to, the independently fitted q=.061: 0.0625 is about 2.46% larger. The independent identical-record model cannot go below 1/16. The number 16.0356745 in the other track's CP bound is distinct. This mechanism does not by itself select two comparisons, a clock orientation, flavor coefficients or the second height. A coherent equality test could use reversible comparison of occupation patterns; operation costs and phase retention must be counted. It is not yet a native autonomous microscopic rule.
+
+## Gravity response vs quantum distinguishability
+For an affine fractional-rate variation z_e(s)=z_e(1+s u_e), set S=sum_e in tree u_e, B0=sum_e in tree u_e^2. Direct differentiation gives T''/T=E[S^2-B0]. In the tree kinetic formula the ADM combination is exactly
+
+    -T''/(4T) = (E[B0] - Var(S) - E[S]^2)/4.
+
+The Fisher information of the normalized tree distribution is Var(S), positive semidefinite, and equals the pure-state quantum Fisher information for the real ground-state family (the signs of the nonzero occupation amplitudes are constant). At unit rates the Fisher matrix has diagonal 1/4, incident offdiagonal -1/16, opposite offdiagonal 0, and spectrum 0,1/4 (three),3/8 (two). A uniform rate scaling changes det A by the cube of the scale, but leaves the normalized quantum state exactly unchanged. Uniform u_e=u gives S=3u, B0=3u² and ADM response -3u²/2, despite zero Fisher information. Thus no positive distinguishability geometry of the normalized tree state alone is the indefinite ADM kinetic metric. The actual exchange activity or an independent volume record is essential. This sharpens the distinction between counts and probabilities in d2a78136a.
+
+The continuum shift/horizon and normal-bracket results in d2a78136a are conditional on the imposed metric connection, Lorentzian continuation, independently variable lapse and shift and variational principle. Reconstructing these from a genuinely local record law and fixing G and Lambda are not completed. The quantum comparator has real amplitudes and does not establish a time orientation or CP violation. Detailed balance still cancels oppositely oriented histories in the supplied reversible model.
+
+## Replay
+Run node verify.mjs. The body was evaluated in JavaScript with exact integer and BigInt arithmetic: 272 explicit projection/covariance/response/collision assertions (plus initial determinant/support checks), 100 weight/velocity examples. Results are in results.json. No Node wrapper, full repo CI, hardware, or manuscript compilation was performed in this focused commit-review pass.
