@@ -1692,5 +1692,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13185_grow.py",
   "kill": "a correct treatment of the motion with much less growth"
+ },
+ {
+  "id": "I175",
+  "claim": "The cost of bulk scalars at the heights aligns the order three turn with the heights, so that the unbroken group is exactly that of the Standard Model in all sixteen cases tried",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_full.py",
+  "kill": "a contact strength at which the lowest state leaves another group"
+ },
+ {
+  "id": "I176",
+  "claim": "The heights shift the turn off the order three point and give the bulk Q and D masses with ratio one to two, vanishing to first order at cubic over force equal to three quarters",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_shift.py",
+  "kill": "a full minimisation that disagrees with this shift"
+ },
+ {
+  "id": "I177",
+  "claim": "With these masses the gauge couplings meet for four bulk 27s at cubic over force from 0.97 to 1.18 or just above one half, and for two only after an adjustment to a few parts in 100000",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_solve.py",
+  "kill": "a second order running that removes the window for four sets"
  }
 ]

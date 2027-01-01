@@ -1,0 +1,5 @@
+# Pass 13186 (Claude track)
+
+All at once: V(t) over the full E6 torus (winding of carriers, 78s, 27s, one bulk scalar 27 with the 13185 cost at two fixed heights). Without cost the order three turn is unaligned (a run left 8 forces); with cost always aligned, unbroken = SU(3) x SU(2) x U(1), 12 forces, 16 of 16; at natural cost m = g2 2 pi |X|^2 R^2 = .0046 also 24 forces before heights and light quark nine. Shift off order three: M_D = 2 M_Q = phase/R, first order zero at l2/g2 = 3/4. CORRECTS 13182 to 13185: with calculated masses 2 sets (9e7 GeV) work only for l2/g2 in .74985 to .74988; 4 sets meet for l2/g2 .97 to 1.18 and .50 to .52, with a gap around 3/4 (Q 2.6e12, D 5.3e12 GeV), 3 only in .736 to .745 and .755 to .764, 5 at 2.9 to 4.3. Neutrino slip in 13182 (1/R vs 1/(3R)): .046, .067, .18 eV at x = 2/3, 1, 3/2. Proton 3e39 years (KK sum 1.462). One ternary cubic as family field: ten masses yes, CKM no (chi2 510). No field flat enough for ripples. Open: decay of heavy quarks, ripples, 1/16, tension.
+
+Builds on Passes 13182 to 13185. Scripts: toe_pass13186_{full,shift,solve,circle,slow,cubic}.py; data/toe_pass13186_*.json; tests/test_toe_pass13186.py.

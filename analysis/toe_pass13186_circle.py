@@ -1,0 +1,5 @@
+"""Pass 13186 B: numbers on the circle.  first turned carrier 1/(3R) = meeting point.  neutrinos: strength of gravity M5^3 = MP^2/(2 pi R).  protons: all copies (n + 1/3)/R add: sum (1/3)^2/(n + 1/3)^2 = (pi/3)^2/sin^2(pi/3)."""
+import json
+import numpy as np
+M = 1.04e17; iR = 3 * M; MP = 2.435e18; M5 = (MP ** 2 * iR / 2 / np.pi) ** (1 / 3); s = MP / M5; N = json.load(open("../data/toe_pass13180_neutrino.json")); U = json.load(open("../data/toe_pass13182_unify.json"))["copies"]; n = np.arange(-200000, 200001)
+o = dict(one_over_R=iR, M5=M5, strength=s, neutrino_step={x: [v / s for v in N[x]["splitting_given_mixing"]] for x in ("0.667", "1.000", "1.500")}, seen=.0501, copies_sum=float((1 / 9 / (n + 1 / 3) ** 2).sum()), exact=float((np.pi / 3) ** 2 / np.sin(np.pi / 3) ** 2)); t = next(r["proton_years"] for r in U if r["copies"] == {"Q": 2, "D": 2}); o["proton_years"] = t / o["exact"] ** 2; o["planned_reach_years"] = 1e35; print(o); json.dump(o, open("../data/toe_pass13186_circle.json", "w"), indent=1)

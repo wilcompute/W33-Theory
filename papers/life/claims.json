@@ -16182,5 +16182,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13185_axion.py",
   "kill": "observed primordial gravitational waves"
+ },
+ {
+  "id": "L2313",
+  "claim": "With contact between matter on the circle and the two heights the lowest turn always aligns with the heights so that exactly twelve force carriers survive, in all sixteen cases tried, while without contact the alignment is free",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_full.py",
+  "kill": "a contact strength at which the lowest state leaves another number of carriers"
+ },
+ {
+  "id": "L2314",
+  "claim": "The heights push the turn slightly off a third of a round, which gives the heavy quarks masses with the down type exactly twice the doublet, vanishing to first order when the cubic cost is three quarters of the force",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_shift.py",
+  "kill": "a full minimisation that disagrees with this shift"
+ },
+ {
+  "id": "L2315",
+  "claim": "With calculated heavy quark masses the three strengths meet within half a unit for four full sets at ratios from 0.97 to 1.18 and in a small window just above one half, for five between 2.9 and 4.3, while three sets need a ratio adjusted to one per cent, two sets to a few parts in 100000, and one or six to eight sets do not work for ratios up to eight",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_solve.py",
+  "kill": "a second order running that removes the window for four sets"
+ },
+ {
+  "id": "L2316",
+  "claim": "With the first turned carrier at the meeting point the neutrino mass step is 0.046 eV at step price two thirds, with a 90 per cent range from 0.012 to 0.16, against 0.050 measured",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_circle.py",
+  "kill": "a neutrino mass step outside this range"
+ },
+ {
+  "id": "L2317",
+  "claim": "The copies of the turned carriers on the circle add up to 1.46 times the first one and give a proton lifetime of about 3e39 years",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_circle.py",
+  "kill": "an observed proton decay"
+ },
+ {
+  "id": "L2318",
+  "claim": "A single family field of ten components at rest under the family force can make all ten neutral particles heavy but cannot fit quark masses and mixings, the best of 123 fits leaving two mixings at zero",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_cubic.py",
+  "kill": "a fit with this field that reproduces all quark mixings"
+ },
+ {
+  "id": "L2319",
+  "claim": "None of the fields of this model is flat enough to drive the growth that made the ripples, because their range is about two hundred times below the Planck mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13186_slow.py",
+  "kill": "a flat direction in this model that survives corrections"
  }
 ]
