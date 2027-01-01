@@ -1,0 +1,7271 @@
+{
+  "ambient_chart_ideals_t0": [
+    [
+      "x2 + 2*x4**2/3",
+      "x3**2 + 2*x4**3",
+      "x3*x4",
+      "x4**4"
+    ],
+    [
+      "1"
+    ],
+    [
+      "1"
+    ],
+    [
+      "x1",
+      "x2",
+      "x3"
+    ]
+  ],
+  "fat_point_basis": [
+    "1",
+    "d",
+    "d\u00b2",
+    "d\u00b3",
+    "c"
+  ],
+  "fat_point_character_weights": [
+    0,
+    3,
+    1,
+    4,
+    2
+  ],
+  "generic_orbit_equations": "a=1, b=-2d\u00b2/3, c=-4d\u2074/(3t), d\u2075=-9t\u00b2/8 plus d-axis",
+  "base_orbit_quintic_value": "(9*t**2 - 8)*(2*t**4 + 81*t**3 - 12)/96",
+  "generic_joint_Pfaffian_screen_quotient": {
+    "(False, True)": 10,
+    "(False, False)": 5,
+    "(True, True)": 50,
+    "(True, False)": 10
+  },
+  "quotient_transition_counts": {
+    "((False, True), (False, True))": 9,
+    "((False, False), (False, True))": 1,
+    "((False, False), (False, False))": 5,
+    "((True, True), (True, True))": 49,
+    "((False, True), (True, True))": 1,
+    "((False, False), (True, False))": 5,
+    "((True, False), (True, False))": 5
+  },
+  "new_joint_first_derivative": [
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_det_first_derivative": "4/3"
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_det_first_derivative": "4*zeta**2/3"
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_det_first_derivative": "-4/3 - 4*zeta/3 - 4*zeta**2/3 - 4*zeta**3/3"
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_det_first_derivative": "4*zeta/3"
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_det_first_derivative": "4*zeta**3/3"
+    }
+  ],
+  "rows": [
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": false,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": false
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        0,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        1,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        2,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        3,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        0
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        1
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        2
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        3
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "phases": [
+        4,
+        4
+      ],
+      "visible_nonzero": true,
+      "hidden_nonzero": true
+    }
+  ]
+}

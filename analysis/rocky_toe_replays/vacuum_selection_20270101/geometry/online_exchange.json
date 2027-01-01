@@ -1,0 +1,874 @@
+{
+  "exact": {
+    "histories": 1024,
+    "max_microevents": 21
+  },
+  "autonomous_growth": [
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 123,
+      "fresh_factors": 128,
+      "total_selected_parents": 59,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5203252032520326,
+      "global_order_fraction": 0.09623015873015874
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 122,
+      "fresh_factors": 128,
+      "total_selected_parents": 58,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5245901639344263,
+      "global_order_fraction": 0.09523809523809523
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 124,
+      "fresh_factors": 128,
+      "total_selected_parents": 60,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5161290322580645,
+      "global_order_fraction": 0.08283730158730158
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 122,
+      "fresh_factors": 128,
+      "total_selected_parents": 58,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5245901639344263,
+      "global_order_fraction": 0.07142857142857142
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 506,
+      "fresh_factors": 512,
+      "total_selected_parents": 250,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5059288537549407,
+      "global_order_fraction": 0.03259803921568628
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 507,
+      "fresh_factors": 512,
+      "total_selected_parents": 251,
+      "max_hidden_per_observed": 1,
+      "retention": 0.504930966469428,
+      "global_order_fraction": 0.03259803921568628
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 506,
+      "fresh_factors": 512,
+      "total_selected_parents": 250,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5059288537549407,
+      "global_order_fraction": 0.036887254901960785
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 507,
+      "fresh_factors": 512,
+      "total_selected_parents": 251,
+      "max_hidden_per_observed": 1,
+      "retention": 0.504930966469428,
+      "global_order_fraction": 0.02886029411764706
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 1022,
+      "fresh_factors": 1024,
+      "total_selected_parents": 510,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5009784735812133,
+      "global_order_fraction": 0.025753730430528376
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 1017,
+      "fresh_factors": 1024,
+      "total_selected_parents": 505,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5034414945919371,
+      "global_order_fraction": 0.02167166095890411
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 1016,
+      "fresh_factors": 1024,
+      "total_selected_parents": 504,
+      "max_hidden_per_observed": 1,
+      "retention": 0.5039370078740157,
+      "global_order_fraction": 0.021702238258317026
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 1014,
+      "fresh_factors": 1024,
+      "total_selected_parents": 502,
+      "max_hidden_per_observed": 1,
+      "retention": 0.504930966469428,
+      "global_order_fraction": 0.017581947162426614
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 64,
+      "micro_events": 227,
+      "fresh_factors": 178,
+      "total_selected_parents": 113,
+      "max_hidden_per_observed": 3,
+      "retention": 0.28193832599118945,
+      "global_order_fraction": 0.2594246031746032
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 64,
+      "micro_events": 226,
+      "fresh_factors": 178,
+      "total_selected_parents": 112,
+      "max_hidden_per_observed": 3,
+      "retention": 0.2831858407079646,
+      "global_order_fraction": 0.31994047619047616
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 64,
+      "micro_events": 227,
+      "fresh_factors": 178,
+      "total_selected_parents": 113,
+      "max_hidden_per_observed": 3,
+      "retention": 0.28193832599118945,
+      "global_order_fraction": 0.2584325396825397
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 64,
+      "micro_events": 222,
+      "fresh_factors": 176,
+      "total_selected_parents": 110,
+      "max_hidden_per_observed": 3,
+      "retention": 0.2882882882882883,
+      "global_order_fraction": 0.23412698412698413
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 256,
+      "micro_events": 988,
+      "fresh_factors": 751,
+      "total_selected_parents": 493,
+      "max_hidden_per_observed": 3,
+      "retention": 0.2591093117408907,
+      "global_order_fraction": 0.1635110294117647
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 256,
+      "micro_events": 991,
+      "fresh_factors": 753,
+      "total_selected_parents": 494,
+      "max_hidden_per_observed": 3,
+      "retention": 0.25832492431886983,
+      "global_order_fraction": 0.16810661764705884
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 256,
+      "micro_events": 981,
+      "fresh_factors": 748,
+      "total_selected_parents": 489,
+      "max_hidden_per_observed": 3,
+      "retention": 0.2609582059123344,
+      "global_order_fraction": 0.15113357843137254
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 256,
+      "micro_events": 989,
+      "fresh_factors": 751,
+      "total_selected_parents": 494,
+      "max_hidden_per_observed": 3,
+      "retention": 0.25884732052578363,
+      "global_order_fraction": 0.17570465686274508
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 512,
+      "micro_events": 2006,
+      "fresh_factors": 1517,
+      "total_selected_parents": 1001,
+      "max_hidden_per_observed": 3,
+      "retention": 0.25523429710867396,
+      "global_order_fraction": 0.1211472602739726
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 512,
+      "micro_events": 2000,
+      "fresh_factors": 1513,
+      "total_selected_parents": 999,
+      "max_hidden_per_observed": 3,
+      "retention": 0.256,
+      "global_order_fraction": 0.12193462573385519
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 512,
+      "micro_events": 2014,
+      "fresh_factors": 1520,
+      "total_selected_parents": 1006,
+      "max_hidden_per_observed": 3,
+      "retention": 0.2542204568023833,
+      "global_order_fraction": 0.12179702788649706
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        2,
+        1
+      ],
+      "N": 512,
+      "micro_events": 1999,
+      "fresh_factors": 1512,
+      "total_selected_parents": 999,
+      "max_hidden_per_observed": 3,
+      "retention": 0.256128064032016,
+      "global_order_fraction": 0.11042227250489237
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 350,
+      "fresh_factors": 240,
+      "total_selected_parents": 174,
+      "max_hidden_per_observed": 5,
+      "retention": 0.18285714285714286,
+      "global_order_fraction": 0.4494047619047619
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 345,
+      "fresh_factors": 238,
+      "total_selected_parents": 171,
+      "max_hidden_per_observed": 5,
+      "retention": 0.1855072463768116,
+      "global_order_fraction": 0.4365079365079365
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 340,
+      "fresh_factors": 235,
+      "total_selected_parents": 169,
+      "max_hidden_per_observed": 5,
+      "retention": 0.18823529411764706,
+      "global_order_fraction": 0.4459325396825397
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 64,
+      "micro_events": 355,
+      "fresh_factors": 242,
+      "total_selected_parents": 177,
+      "max_hidden_per_observed": 5,
+      "retention": 0.18028169014084508,
+      "global_order_fraction": 0.46378968253968256
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 1479,
+      "fresh_factors": 998,
+      "total_selected_parents": 737,
+      "max_hidden_per_observed": 5,
+      "retention": 0.17308992562542258,
+      "global_order_fraction": 0.2905330882352941
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 1499,
+      "fresh_factors": 1007,
+      "total_selected_parents": 748,
+      "max_hidden_per_observed": 5,
+      "retention": 0.17078052034689792,
+      "global_order_fraction": 0.28324142156862747
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 1479,
+      "fresh_factors": 997,
+      "total_selected_parents": 738,
+      "max_hidden_per_observed": 5,
+      "retention": 0.17308992562542258,
+      "global_order_fraction": 0.30631127450980394
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 256,
+      "micro_events": 1470,
+      "fresh_factors": 992,
+      "total_selected_parents": 734,
+      "max_hidden_per_observed": 5,
+      "retention": 0.17414965986394557,
+      "global_order_fraction": 0.3118566176470588
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 3030,
+      "fresh_factors": 2028,
+      "total_selected_parents": 1514,
+      "max_hidden_per_observed": 5,
+      "retention": 0.16897689768976898,
+      "global_order_fraction": 0.24148422211350293
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 3024,
+      "fresh_factors": 2025,
+      "total_selected_parents": 1511,
+      "max_hidden_per_observed": 5,
+      "retention": 0.1693121693121693,
+      "global_order_fraction": 0.24640716731898238
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 3014,
+      "fresh_factors": 2020,
+      "total_selected_parents": 1506,
+      "max_hidden_per_observed": 5,
+      "retention": 0.16987392169873922,
+      "global_order_fraction": 0.23737921966731898
+    },
+    {
+      "kind": "bounded",
+      "t": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "N": 512,
+      "micro_events": 3012,
+      "fresh_factors": 2020,
+      "total_selected_parents": 1504,
+      "max_hidden_per_observed": 5,
+      "retention": 0.1699867197875166,
+      "global_order_fraction": 0.26817056017612523
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 64,
+      "micro_events": 219,
+      "fresh_factors": 182,
+      "total_selected_parents": 101,
+      "max_hidden_per_observed": 15,
+      "retention": 0.2922374429223744,
+      "global_order_fraction": 0.1324404761904762
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 64,
+      "micro_events": 220,
+      "fresh_factors": 184,
+      "total_selected_parents": 100,
+      "max_hidden_per_observed": 11,
+      "retention": 0.2909090909090909,
+      "global_order_fraction": 0.11359126984126984
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 64,
+      "micro_events": 210,
+      "fresh_factors": 179,
+      "total_selected_parents": 95,
+      "max_hidden_per_observed": 11,
+      "retention": 0.3047619047619048,
+      "global_order_fraction": 0.13442460317460317
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 64,
+      "micro_events": 242,
+      "fresh_factors": 192,
+      "total_selected_parents": 114,
+      "max_hidden_per_observed": 13,
+      "retention": 0.2644628099173554,
+      "global_order_fraction": 0.19593253968253968
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 256,
+      "micro_events": 3198,
+      "fresh_factors": 1864,
+      "total_selected_parents": 1590,
+      "max_hidden_per_observed": 39,
+      "retention": 0.08005003126954346,
+      "global_order_fraction": 0.5465992647058824
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 256,
+      "micro_events": 3223,
+      "fresh_factors": 1875,
+      "total_selected_parents": 1604,
+      "max_hidden_per_observed": 35,
+      "retention": 0.0794291033198883,
+      "global_order_fraction": 0.5407169117647059
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 256,
+      "micro_events": 3290,
+      "fresh_factors": 1911,
+      "total_selected_parents": 1635,
+      "max_hidden_per_observed": 39,
+      "retention": 0.07781155015197569,
+      "global_order_fraction": 0.5729779411764706
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 256,
+      "micro_events": 3252,
+      "fresh_factors": 1892,
+      "total_selected_parents": 1616,
+      "max_hidden_per_observed": 35,
+      "retention": 0.07872078720787208,
+      "global_order_fraction": 0.530422794117647
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 512,
+      "micro_events": 13287,
+      "fresh_factors": 7168,
+      "total_selected_parents": 6631,
+      "max_hidden_per_observed": 75,
+      "retention": 0.03853390532099044,
+      "global_order_fraction": 0.7338628302348337
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 512,
+      "micro_events": 13155,
+      "fresh_factors": 7100,
+      "total_selected_parents": 6567,
+      "max_hidden_per_observed": 75,
+      "retention": 0.038920562523755226,
+      "global_order_fraction": 0.7464759662426614
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 512,
+      "micro_events": 13347,
+      "fresh_factors": 7197,
+      "total_selected_parents": 6662,
+      "max_hidden_per_observed": 73,
+      "retention": 0.03836068030268974,
+      "global_order_fraction": 0.7481118517612525
+    },
+    {
+      "kind": "geometric",
+      "t": 0.05,
+      "N": 512,
+      "micro_events": 13087,
+      "fresh_factors": 7064,
+      "total_selected_parents": 6535,
+      "max_hidden_per_observed": 67,
+      "retention": 0.03912279361198136,
+      "global_order_fraction": 0.7438692514677103
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 64,
+      "micro_events": 797,
+      "fresh_factors": 465,
+      "total_selected_parents": 396,
+      "max_hidden_per_observed": 33,
+      "retention": 0.08030112923462986,
+      "global_order_fraction": 0.7237103174603174
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 64,
+      "micro_events": 808,
+      "fresh_factors": 470,
+      "total_selected_parents": 402,
+      "max_hidden_per_observed": 29,
+      "retention": 0.07920792079207921,
+      "global_order_fraction": 0.7465277777777778
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 64,
+      "micro_events": 741,
+      "fresh_factors": 437,
+      "total_selected_parents": 368,
+      "max_hidden_per_observed": 41,
+      "retention": 0.08636977058029689,
+      "global_order_fraction": 0.6398809523809523
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 64,
+      "micro_events": 813,
+      "fresh_factors": 475,
+      "total_selected_parents": 402,
+      "max_hidden_per_observed": 31,
+      "retention": 0.07872078720787208,
+      "global_order_fraction": 0.7633928571428571
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 256,
+      "micro_events": 12837,
+      "fresh_factors": 6677,
+      "total_selected_parents": 6416,
+      "max_hidden_per_observed": 115,
+      "retention": 0.019942354132585494,
+      "global_order_fraction": 0.9301164215686275
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 256,
+      "micro_events": 13001,
+      "fresh_factors": 6760,
+      "total_selected_parents": 6497,
+      "max_hidden_per_observed": 117,
+      "retention": 0.019690793015921852,
+      "global_order_fraction": 0.9294117647058824
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 256,
+      "micro_events": 13208,
+      "fresh_factors": 6862,
+      "total_selected_parents": 6602,
+      "max_hidden_per_observed": 121,
+      "retention": 0.019382192610539067,
+      "global_order_fraction": 0.928186274509804
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 256,
+      "micro_events": 13054,
+      "fresh_factors": 6785,
+      "total_selected_parents": 6525,
+      "max_hidden_per_observed": 125,
+      "retention": 0.019610847249885092,
+      "global_order_fraction": 0.9284007352941176
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 512,
+      "micro_events": 52218,
+      "fresh_factors": 26623,
+      "total_selected_parents": 26107,
+      "max_hidden_per_observed": 239,
+      "retention": 0.009805048067716112,
+      "global_order_fraction": 0.9617172211350293
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 512,
+      "micro_events": 52313,
+      "fresh_factors": 26671,
+      "total_selected_parents": 26154,
+      "max_hidden_per_observed": 233,
+      "retention": 0.009787242176896756,
+      "global_order_fraction": 0.9612203400195695
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 512,
+      "micro_events": 52127,
+      "fresh_factors": 26578,
+      "total_selected_parents": 26061,
+      "max_hidden_per_observed": 233,
+      "retention": 0.009822165096782857,
+      "global_order_fraction": 0.963505993150685
+    },
+    {
+      "kind": "geometric",
+      "t": 0.2,
+      "N": 512,
+      "micro_events": 51927,
+      "fresh_factors": 26477,
+      "total_selected_parents": 25962,
+      "max_hidden_per_observed": 231,
+      "retention": 0.00985999576328307,
+      "global_order_fraction": 0.9644921110567515
+    }
+  ],
+  "geometric_expected_cost": [
+    {
+      "N": 64,
+      "p": 0.05,
+      "expected_micro_events": 220.8495172157777,
+      "retention_ratio_N_over_expected_micro": 0.2897900833419969
+    },
+    {
+      "N": 64,
+      "p": 0.2,
+      "expected_micro_events": 811.3999968614493,
+      "retention_ratio_N_over_expected_micro": 0.0788760170662514
+    },
+    {
+      "N": 256,
+      "p": 0.05,
+      "expected_micro_events": 3283.999960347283,
+      "retention_ratio_N_over_expected_micro": 0.07795371592298314
+    },
+    {
+      "N": 256,
+      "p": 0.2,
+      "expected_micro_events": 13061.0,
+      "retention_ratio_N_over_expected_micro": 0.019600336880790138
+    },
+    {
+      "N": 512,
+      "p": 0.05,
+      "expected_micro_events": 13101.599999999922,
+      "retention_ratio_N_over_expected_micro": 0.03907919643402356
+    },
+    {
+      "N": 512,
+      "p": 0.2,
+      "expected_micro_events": 52331.4,
+      "retention_ratio_N_over_expected_micro": 0.009783800930225448
+    },
+    {
+      "N": 2048,
+      "p": 0.05,
+      "expected_micro_events": 209632.80000000002,
+      "retention_ratio_N_over_expected_micro": 0.009769463557229593
+    },
+    {
+      "N": 2048,
+      "p": 0.2,
+      "expected_micro_events": 838456.2000000001,
+      "retention_ratio_N_over_expected_micro": 0.0024425843592068373
+    },
+    {
+      "N": 8192,
+      "p": 0.05,
+      "expected_micro_events": 3355053.6,
+      "retention_ratio_N_over_expected_micro": 0.002441689754226281
+    },
+    {
+      "N": 8192,
+      "p": 0.2,
+      "expected_micro_events": 13420139.4,
+      "retention_ratio_N_over_expected_micro": 0.0006104258499729146
+    }
+  ]
+}

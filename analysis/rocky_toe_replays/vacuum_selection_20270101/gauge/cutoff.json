@@ -1,0 +1,291 @@
+{
+  "polarization_cutoff": [
+    {
+      "mu": 0.5,
+      "plaquettes": 1536,
+      "target": 0.01,
+      "cutoff": 9,
+      "local_dimension": 19,
+      "epsilon_local": 1.5228695913831574e-07,
+      "global_relative_density_bound": 0.0004679349859069028
+    },
+    {
+      "mu": 0.5,
+      "plaquettes": 393216,
+      "target": 0.01,
+      "cutoff": 10,
+      "local_dimension": 21,
+      "epsilon_local": 7.974733607952234e-10,
+      "global_relative_density_bound": 0.0006273552751325241
+    },
+    {
+      "mu": 0.5,
+      "plaquettes": 100663296,
+      "target": 0.01,
+      "cutoff": 11,
+      "local_dimension": 23,
+      "epsilon_local": 2.5349981162786924e-12,
+      "global_relative_density_bound": 0.0005104927885920844
+    },
+    {
+      "mu": 0.5,
+      "plaquettes": 25769803776,
+      "target": 0.01,
+      "cutoff": 12,
+      "local_dimension": 25,
+      "epsilon_local": 4.889976113505868e-15,
+      "global_relative_density_bound": 0.00025205921141468806
+    },
+    {
+      "mu": 0.5,
+      "plaquettes": 6597069766656,
+      "target": 0.01,
+      "cutoff": 13,
+      "local_dimension": 27,
+      "epsilon_local": 5.722933701218289e-18,
+      "global_relative_density_bound": 7.551203668409309e-05
+    },
+    {
+      "mu": 1.2,
+      "plaquettes": 1536,
+      "target": 0.01,
+      "cutoff": 5,
+      "local_dimension": 11,
+      "epsilon_local": 2.2228611130470227e-08,
+      "global_relative_density_bound": 6.828862495480815e-05
+    },
+    {
+      "mu": 1.2,
+      "plaquettes": 393216,
+      "target": 0.01,
+      "cutoff": 6,
+      "local_dimension": 13,
+      "epsilon_local": 9.105231388682966e-12,
+      "global_relative_density_bound": 7.160670968946697e-06
+    },
+    {
+      "mu": 1.2,
+      "plaquettes": 100663296,
+      "target": 0.01,
+      "cutoff": 6,
+      "local_dimension": 13,
+      "epsilon_local": 9.105231388682966e-12,
+      "global_relative_density_bound": 0.001834806405990417
+    },
+    {
+      "mu": 1.2,
+      "plaquettes": 25769803776,
+      "target": 0.01,
+      "cutoff": 7,
+      "local_dimension": 15,
+      "epsilon_local": 1.1235779131007257e-15,
+      "global_relative_density_bound": 5.791044144018675e-05
+    },
+    {
+      "mu": 1.2,
+      "plaquettes": 6597069766656,
+      "target": 0.01,
+      "cutoff": 8,
+      "local_dimension": 17,
+      "epsilon_local": 4.176266427781143e-20,
+      "global_relative_density_bound": 5.510225715771901e-07
+    },
+    {
+      "mu": 1.5,
+      "plaquettes": 1536,
+      "target": 0.01,
+      "cutoff": 4,
+      "local_dimension": 9,
+      "epsilon_local": 1.8873359392400445e-07,
+      "global_relative_density_bound": 0.0005799577110129918
+    },
+    {
+      "mu": 1.5,
+      "plaquettes": 393216,
+      "target": 0.01,
+      "cutoff": 5,
+      "local_dimension": 11,
+      "epsilon_local": 4.929825808176241e-11,
+      "global_relative_density_bound": 3.877047925536204e-05
+    },
+    {
+      "mu": 1.5,
+      "plaquettes": 100663296,
+      "target": 0.01,
+      "cutoff": 5,
+      "local_dimension": 11,
+      "epsilon_local": 4.929825808176241e-11,
+      "global_relative_density_bound": 0.009974466955095521
+    },
+    {
+      "mu": 1.5,
+      "plaquettes": 25769803776,
+      "target": 0.01,
+      "cutoff": 6,
+      "local_dimension": 13,
+      "epsilon_local": 2.8736952277191225e-15,
+      "global_relative_density_bound": 0.0001481200929585582
+    },
+    {
+      "mu": 1.5,
+      "plaquettes": 6597069766656,
+      "target": 0.01,
+      "cutoff": 7,
+      "local_dimension": 15,
+      "epsilon_local": 3.737863147888265e-20,
+      "global_relative_density_bound": 4.931790009093495e-07
+    },
+    {
+      "mu": 2.0,
+      "plaquettes": 1536,
+      "target": 0.01,
+      "cutoff": 3,
+      "local_dimension": 7,
+      "epsilon_local": 1.4975303430778405e-06,
+      "global_relative_density_bound": 0.004611011360526874
+    },
+    {
+      "mu": 2.0,
+      "plaquettes": 393216,
+      "target": 0.01,
+      "cutoff": 4,
+      "local_dimension": 9,
+      "epsilon_local": 1.847902052070185e-10,
+      "global_relative_density_bound": 0.00014533549084064806
+    },
+    {
+      "mu": 2.0,
+      "plaquettes": 100663296,
+      "target": 0.01,
+      "cutoff": 5,
+      "local_dimension": 11,
+      "epsilon_local": 3.0862661456757152e-15,
+      "global_relative_density_bound": 6.21347638150231e-07
+    },
+    {
+      "mu": 2.0,
+      "plaquettes": 25769803776,
+      "target": 0.01,
+      "cutoff": 5,
+      "local_dimension": 11,
+      "epsilon_local": 3.0862661456757152e-15,
+      "global_relative_density_bound": 0.0001590775974484594
+    },
+    {
+      "mu": 2.0,
+      "plaquettes": 6597069766656,
+      "target": 0.01,
+      "cutoff": 6,
+      "local_dimension": 13,
+      "epsilon_local": 6.975964492796117e-21,
+      "global_relative_density_bound": 9.204185313323314e-08
+    }
+  ],
+  "magnetic_lift_tail": [
+    {
+      "beta": 1.0,
+      "L": 4,
+      "plaquettes": 1536,
+      "F_bound": 5.026978074401291,
+      "probability_union_bound": 0.009999999999999974
+    },
+    {
+      "beta": 1.0,
+      "L": 16,
+      "plaquettes": 393216,
+      "F_bound": 6.029996969275394,
+      "probability_union_bound": 0.009999999999999985
+    },
+    {
+      "beta": 1.0,
+      "L": 64,
+      "plaquettes": 100663296,
+      "F_bound": 6.888484473266203,
+      "probability_union_bound": 0.009999999999999978
+    },
+    {
+      "beta": 1.0,
+      "L": 256,
+      "plaquettes": 25769803776,
+      "F_bound": 7.651246514613725,
+      "probability_union_bound": 0.010000000000000007
+    },
+    {
+      "beta": 1.0,
+      "L": 1024,
+      "plaquettes": 6597069766656,
+      "F_bound": 8.344574771451677,
+      "probability_union_bound": 0.01
+    },
+    {
+      "beta": 1.2,
+      "L": 4,
+      "plaquettes": 1536,
+      "F_bound": 4.588982145722451,
+      "probability_union_bound": 0.009999999999999993
+    },
+    {
+      "beta": 1.2,
+      "L": 16,
+      "plaquettes": 393216,
+      "F_bound": 5.504608936266532,
+      "probability_union_bound": 0.009999999999999985
+    },
+    {
+      "beta": 1.2,
+      "L": 64,
+      "plaquettes": 100663296,
+      "F_bound": 6.288297221719986,
+      "probability_union_bound": 0.010000000000000014
+    },
+    {
+      "beta": 1.2,
+      "L": 256,
+      "plaquettes": 25769803776,
+      "F_bound": 6.98460051514453,
+      "probability_union_bound": 0.010000000000000007
+    },
+    {
+      "beta": 1.2,
+      "L": 1024,
+      "plaquettes": 6597069766656,
+      "F_bound": 7.617519725187666,
+      "probability_union_bound": 0.01
+    },
+    {
+      "beta": 2.0,
+      "L": 4,
+      "plaquettes": 1536,
+      "F_bound": 3.5546102852852455,
+      "probability_union_bound": 0.009999999999999993
+    },
+    {
+      "beta": 2.0,
+      "L": 16,
+      "plaquettes": 393216,
+      "F_bound": 4.26385174750896,
+      "probability_union_bound": 0.010000000000000021
+    },
+    {
+      "beta": 2.0,
+      "L": 64,
+      "plaquettes": 100663296,
+      "F_bound": 4.870894083144775,
+      "probability_union_bound": 0.009999999999999978
+    },
+    {
+      "beta": 2.0,
+      "L": 256,
+      "plaquettes": 25769803776,
+      "F_bound": 5.410248295013302,
+      "probability_union_bound": 0.010000000000000007
+    },
+    {
+      "beta": 2.0,
+      "L": 1024,
+      "plaquettes": 6597069766656,
+      "F_bound": 5.900505407011666,
+      "probability_union_bound": 0.01
+    }
+  ]
+}

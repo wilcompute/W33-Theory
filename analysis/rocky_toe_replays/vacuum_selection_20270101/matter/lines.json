@@ -1,0 +1,11513 @@
+{
+ "joint_quotient_counts": {
+  "(2, 0)": 9,
+  "(2, 7)": 1,
+  "(2, 1)": 5,
+  "(0, 0)": 49,
+  "(1, 0)": 1,
+  "(1, 1)": 5,
+  "(0, 1)": 5
+ },
+ "hidden_quotient_counts": {
+  "0": 59,
+  "7": 1,
+  "1": 15
+ },
+ "visible_splitting_quotient": {
+  "(-1, -1, 0, 2)": 15,
+  "(0, 0, 0, 0)": 54,
+  "(-1, 0, 0, 1)": 6
+ },
+ "raw_count": 375,
+ "quotient_count": 75,
+ "h0_counts": {
+  "2": 75,
+  "0": 270,
+  "1": 30
+ },
+ "quotient_h0_counts": {
+  "2": 15,
+  "0": 54,
+  "1": 6
+ },
+ "by_missing": {
+  "0": {
+   "2": 75
+  },
+  "1": {
+   "0": 75
+  },
+  "2": {
+   "1": 30,
+   "0": 45
+  },
+  "3": {
+   "0": 75
+  },
+  "4": {
+   "0": 75
+  }
+ },
+ "rows": [
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 7,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 7,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 7,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 7,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 7,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 0,
+   "pairs": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 2,
+   "h0_Vminus2": 1,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    -1,
+    0,
+    2
+   ],
+   "positive_degrees": [
+    2
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 1,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": false
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": false
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": false
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": false
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": false
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 1,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "positive_degrees": [
+    1
+   ],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 2,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 1,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 3,
+   "pairs": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    0,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    1,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    2,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    3,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    0
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    1
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    2
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    3
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  },
+  {
+   "missing": 4,
+   "pairs": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "phases": [
+    4,
+    4
+   ],
+   "h0_hidden": 0,
+   "h0_Vminus1": 0,
+   "h0_Vminus2": 0,
+   "h0_Vminus3": 0,
+   "dual_minus2": 0,
+   "splitting": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "positive_degrees": [],
+   "connecting_nonzero": true
+  }
+ ]
+}

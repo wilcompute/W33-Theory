@@ -1,0 +1,616 @@
+{
+  "spacelike_slices": [
+    {
+      "M": 1,
+      "dimension": 3,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 8.881784197001252e-16,
+      "max_equal_areal_time_bracket": 3.2143298231770965e-34,
+      "max_tilted_spacelike_bracket": 0.30344877528811465,
+      "pair_first_order_coeff": 1.5891426754055558,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": 0.00158808229977279,
+          "first_order_prediction": 0.0015891426754055557,
+          "scaled_error": 0.001060375632765842
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": 0.000794306156725722,
+          "first_order_prediction": 0.0007945713377027778,
+          "scaled_error": 0.0005303619541119353
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": 0.00039721936271726755,
+          "first_order_prediction": 0.0003972856688513889,
+          "scaled_error": 0.0002652245364855865
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": 0.00019862625653032078,
+          "first_order_prediction": 0.00019864283442569446,
+          "scaled_error": 0.00013262316298945365
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "dimension": 5,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 8.881784197001252e-16,
+      "max_equal_areal_time_bracket": 3.82390848359063e-33,
+      "max_tilted_spacelike_bracket": 0.3744174865745998,
+      "pair_first_order_coeff": 1.8494097337363502,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": 0.0018481756347381057,
+          "first_order_prediction": 0.0018494097337363503,
+          "scaled_error": 0.0012340989982444484
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": 0.0009243962478955642,
+          "first_order_prediction": 0.0009247048668681752,
+          "scaled_error": 0.000617237945221838
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": 0.00046227526690614085,
+          "first_order_prediction": 0.0004623524334340876,
+          "scaled_error": 0.000308666111786815
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": 0.0002311569236113313,
+          "first_order_prediction": 0.0002311762167170438,
+          "scaled_error": 0.00015434484569998297
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "dimension": 9,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 3.3306690738754696e-15,
+      "max_equal_areal_time_bracket": 1.6466758660101386e-32,
+      "max_tilted_spacelike_bracket": 0.4262500422795736,
+      "pair_first_order_coeff": 0.15199780328710527,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": 0.00015189775343646102,
+          "first_order_prediction": 0.00015199780328710528,
+          "scaled_error": 0.00010004985064424043
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": 7.597370933350471e-05,
+          "first_order_prediction": 7.599890164355264e-05,
+          "scaled_error": 5.038462009585021e-05
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": 3.799313025191831e-05,
+          "first_order_prediction": 3.799945082177632e-05,
+          "scaled_error": 2.5282279432048416e-05
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": 1.899814245623575e-05,
+          "first_order_prediction": 1.899972541088816e-05,
+          "scaled_error": 1.2663637219273438e-05
+        }
+      ]
+    },
+    {
+      "M": 8,
+      "dimension": 17,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 1.3322676295501878e-15,
+      "max_equal_areal_time_bracket": 2.465190328815662e-32,
+      "max_tilted_spacelike_bracket": 0.4472384735915564,
+      "pair_first_order_coeff": -0.8993155005930189,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": -0.0008987140453601967,
+          "first_order_prediction": -0.0008993155005930189,
+          "scaled_error": 0.0006014552328221789
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": -0.0004495075091004835,
+          "first_order_prediction": -0.00044965775029650945,
+          "scaled_error": 0.0003004823920519373
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": -0.0002247913301830481,
+          "first_order_prediction": -0.00022482887514825472,
+          "scaled_error": 0.00015017986082654922
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": -0.00011240505324949054,
+          "first_order_prediction": -0.00011241443757412736,
+          "scaled_error": 7.507459709454878e-05
+        }
+      ]
+    },
+    {
+      "M": 12,
+      "dimension": 25,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 1.609823385706477e-15,
+      "max_equal_areal_time_bracket": 3.0814879110195774e-32,
+      "max_tilted_spacelike_bracket": 0.4622141724853812,
+      "pair_first_order_coeff": 1.4891421201838615,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": 0.0014881365026425122,
+          "first_order_prediction": 0.0014891421201838615,
+          "scaled_error": 0.001005617541349313
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": 0.0007443210696834483,
+          "first_order_prediction": 0.0007445710600919308,
+          "scaled_error": 0.0004999808169650066
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": 0.00037222320927932513,
+          "first_order_prediction": 0.0003722855300459654,
+          "scaled_error": 0.0002492830665610235
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": 0.00018612720694085973,
+          "first_order_prediction": 0.0001861427650229827,
+          "scaled_error": 0.0001244646569837915
+        }
+      ]
+    },
+    {
+      "M": 24,
+      "dimension": 49,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 3.552713678800501e-15,
+      "max_equal_areal_time_bracket": 4.930380657631324e-32,
+      "max_tilted_spacelike_bracket": 0.47608149170181874,
+      "pair_first_order_coeff": -1.5191892164740481,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": -0.0015181124187303749,
+          "first_order_prediction": -0.001519189216474048,
+          "scaled_error": 0.0010767977436731968
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": -0.0007593332102922385,
+          "first_order_prediction": -0.000759594608237024,
+          "scaled_error": 0.0005227958895710483
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": -0.000379732930321606,
+          "first_order_prediction": -0.000379797304118512,
+          "scaled_error": 0.00025749518762419044
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": -0.00018988268060254112,
+          "first_order_prediction": -0.000189898652059256,
+          "scaled_error": 0.00012777165371913313
+        }
+      ]
+    },
+    {
+      "M": 48,
+      "dimension": 97,
+      "max_graph_slope": 0.2692042598354833,
+      "symplectic_flux_error": 2.886579864025407e-14,
+      "max_equal_areal_time_bracket": 1.232595164407831e-31,
+      "max_tilted_spacelike_bracket": 0.08140298993014675,
+      "pair_first_order_coeff": 1.864912337942553,
+      "finite_tilt_checks": [
+        {
+          "epsilon": 0.001,
+          "bracket": 0.001863385821660046,
+          "first_order_prediction": 0.001864912337942553,
+          "scaled_error": 0.0015265162825071066
+        },
+        {
+          "epsilon": 0.0005,
+          "bracket": 0.000932109690989836,
+          "first_order_prediction": 0.0009324561689712766,
+          "scaled_error": 0.0006929559628809923
+        },
+        {
+          "epsilon": 0.00025,
+          "bracket": 0.00046614586133588917,
+          "first_order_prediction": 0.0004662280844856383,
+          "scaled_error": 0.00032889259899637757
+        },
+        {
+          "epsilon": 0.000125,
+          "bracket": 0.00023309403614353764,
+          "first_order_prediction": 0.00023311404224281914,
+          "scaled_error": 0.0001600487942519102
+        }
+      ]
+    }
+  ],
+  "lapse_bracket": {
+    "max_fixed_band_defect": 0.19855634272933334,
+    "max_padded_defect": 3.83026943495679e-15,
+    "max_discarded_mode_residual": 4.826000710167477e-15,
+    "cases": [
+      {
+        "M": 1,
+        "case": 0,
+        "full_bracket": -0.027988092398987596,
+        "fixed_band_bracket": -0.03569268553793811,
+        "padded_bracket": -0.027988092398987724,
+        "fixed_band_defect": 0.007704593138950517,
+        "discarded_mode_identity": 4.839878497975292e-16
+      },
+      {
+        "M": 1,
+        "case": 1,
+        "full_bracket": -0.19414457307868727,
+        "fixed_band_bracket": -0.14976917097253475,
+        "padded_bracket": -0.19414457307868715,
+        "fixed_band_defect": -0.04437540210615251,
+        "discarded_mode_identity": 1.5959455978986625e-16
+      },
+      {
+        "M": 1,
+        "case": 2,
+        "full_bracket": -0.008021971640925883,
+        "fixed_band_bracket": -0.0137104116789291,
+        "padded_bracket": -0.008021971640925843,
+        "fixed_band_defect": 0.005688440038003216,
+        "discarded_mode_identity": 1.0321604682062002e-16
+      },
+      {
+        "M": 1,
+        "case": 3,
+        "full_bracket": -0.01080890665064332,
+        "fixed_band_bracket": -0.00994411838779282,
+        "padded_bracket": -0.010808906650643345,
+        "fixed_band_defect": -0.0008647882628505001,
+        "discarded_mode_identity": 5.2692225582795515e-17
+      },
+      {
+        "M": 1,
+        "case": 4,
+        "full_bracket": -0.010112763275712297,
+        "fixed_band_bracket": 0.006778841233162164,
+        "padded_bracket": -0.010112763275711062,
+        "fixed_band_defect": -0.01689160450887446,
+        "discarded_mode_identity": 1.249000902703301e-16
+      },
+      {
+        "M": 1,
+        "case": 5,
+        "full_bracket": 0.004014570807345463,
+        "fixed_band_bracket": 0.005638449782906008,
+        "padded_bracket": 0.004014570807345408,
+        "fixed_band_defect": -0.0016238789755605443,
+        "discarded_mode_identity": 1.684850176042474e-16
+      },
+      {
+        "M": 1,
+        "case": 6,
+        "full_bracket": -0.03289508413304899,
+        "fixed_band_bracket": -0.0291057107461314,
+        "padded_bracket": -0.03289508413304901,
+        "fixed_band_defect": -0.003789373386917587,
+        "discarded_mode_identity": 1.1362438767648086e-16
+      },
+      {
+        "M": 1,
+        "case": 7,
+        "full_bracket": 0.013992756142086324,
+        "fixed_band_bracket": 0.06582879990594576,
+        "padded_bracket": 0.013992756142086532,
+        "fixed_band_defect": -0.05183604376385943,
+        "discarded_mode_identity": 2.914335439641036e-16
+      },
+      {
+        "M": 2,
+        "case": 0,
+        "full_bracket": -0.37262122182524793,
+        "fixed_band_bracket": -0.43356943436490636,
+        "padded_bracket": -0.372621221825248,
+        "fixed_band_defect": 0.06094821253965843,
+        "discarded_mode_identity": 6.800116025829084e-16
+      },
+      {
+        "M": 2,
+        "case": 1,
+        "full_bracket": -0.06072894526876407,
+        "fixed_band_bracket": -0.07459051163829267,
+        "padded_bracket": -0.06072894526876449,
+        "fixed_band_defect": 0.013861566369528594,
+        "discarded_mode_identity": 1.3877787807814457e-16
+      },
+      {
+        "M": 2,
+        "case": 2,
+        "full_bracket": -0.001300623623596578,
+        "fixed_band_bracket": 0.011680007845047163,
+        "padded_bracket": -0.0013006236235969804,
+        "fixed_band_defect": -0.012980631468643741,
+        "discarded_mode_identity": 4.579669976578771e-16
+      },
+      {
+        "M": 2,
+        "case": 3,
+        "full_bracket": 0.02788417584356596,
+        "fixed_band_bracket": 0.009019422509915526,
+        "padded_bracket": 0.027884175843566172,
+        "fixed_band_defect": 0.018864753333650435,
+        "discarded_mode_identity": 5.898059818321144e-17
+      },
+      {
+        "M": 2,
+        "case": 4,
+        "full_bracket": 0.01960680649141565,
+        "fixed_band_bracket": -0.0036032831705175017,
+        "padded_bracket": 0.019606806491415663,
+        "fixed_band_defect": 0.02321008966193315,
+        "discarded_mode_identity": 2.8033131371785203e-15
+      },
+      {
+        "M": 2,
+        "case": 5,
+        "full_bracket": -0.021334243950787424,
+        "fixed_band_bracket": -0.031715719660408925,
+        "padded_bracket": -0.021334243950786647,
+        "fixed_band_defect": 0.010381475709621502,
+        "discarded_mode_identity": 6.869504964868156e-16
+      },
+      {
+        "M": 2,
+        "case": 6,
+        "full_bracket": 0.021679727689447217,
+        "fixed_band_bracket": -0.11871615544765912,
+        "padded_bracket": 0.02167972768944626,
+        "fixed_band_defect": 0.14039588313710633,
+        "discarded_mode_identity": 8.604228440844963e-16
+      },
+      {
+        "M": 2,
+        "case": 7,
+        "full_bracket": -0.06540474059934191,
+        "fixed_band_bracket": -0.12236796318802057,
+        "padded_bracket": -0.06540474059934176,
+        "fixed_band_defect": 0.056963222588678655,
+        "discarded_mode_identity": 7.7021722333370235e-16
+      },
+      {
+        "M": 4,
+        "case": 0,
+        "full_bracket": 0.020908140941286162,
+        "fixed_band_bracket": -0.026760542192798553,
+        "padded_bracket": 0.020908140941284348,
+        "fixed_band_defect": 0.04766868313408472,
+        "discarded_mode_identity": 7.355227538141662e-16
+      },
+      {
+        "M": 4,
+        "case": 1,
+        "full_bracket": 0.04344276079695749,
+        "fixed_band_bracket": 0.0005882703605680217,
+        "padded_bracket": 0.0434427607969573,
+        "fixed_band_defect": 0.04285449043638947,
+        "discarded_mode_identity": 1.0130785099704553e-15
+      },
+      {
+        "M": 4,
+        "case": 2,
+        "full_bracket": 0.14879008922243597,
+        "fixed_band_bracket": 0.025855079243367128,
+        "padded_bracket": 0.14879008922243508,
+        "fixed_band_defect": 0.12293500997906884,
+        "discarded_mode_identity": 2.498001805406602e-16
+      },
+      {
+        "M": 4,
+        "case": 3,
+        "full_bracket": -0.17758805065569722,
+        "fixed_band_bracket": -0.11763594604713787,
+        "padded_bracket": -0.17758805065569755,
+        "fixed_band_defect": -0.05995210460855935,
+        "discarded_mode_identity": 2.220446049250313e-16
+      },
+      {
+        "M": 4,
+        "case": 4,
+        "full_bracket": 0.28647228321484475,
+        "fixed_band_bracket": 0.36426884619500766,
+        "padded_bracket": 0.28647228321484486,
+        "fixed_band_defect": -0.07779656298016291,
+        "discarded_mode_identity": 1.3877787807814457e-16
+      },
+      {
+        "M": 4,
+        "case": 5,
+        "full_bracket": 0.06633625765460303,
+        "fixed_band_bracket": 0.07382850321208717,
+        "padded_bracket": 0.0663362576546033,
+        "fixed_band_defect": -0.007492245557484137,
+        "discarded_mode_identity": 2.0209528495129803e-16
+      },
+      {
+        "M": 4,
+        "case": 6,
+        "full_bracket": -0.01891946767292528,
+        "fixed_band_bracket": -0.028136121258709457,
+        "padded_bracket": -0.01891946767292607,
+        "fixed_band_defect": 0.009216653585784176,
+        "discarded_mode_identity": 6.002143226879753e-16
+      },
+      {
+        "M": 4,
+        "case": 7,
+        "full_bracket": -0.020480621999706253,
+        "fixed_band_bracket": -0.03957932141753964,
+        "padded_bracket": -0.020480621999706627,
+        "fixed_band_defect": 0.01909869941783339,
+        "discarded_mode_identity": 3.365363543395006e-16
+      },
+      {
+        "M": 8,
+        "case": 0,
+        "full_bracket": -0.05179203805952903,
+        "fixed_band_bracket": -0.03890815636030931,
+        "padded_bracket": -0.051792038059528256,
+        "fixed_band_defect": -0.012883881699219724,
+        "discarded_mode_identity": 8.031769693772617e-16
+      },
+      {
+        "M": 8,
+        "case": 1,
+        "full_bracket": -0.24145156390271028,
+        "fixed_band_bracket": -0.15698967775325223,
+        "padded_bracket": -0.2414515639027086,
+        "fixed_band_defect": -0.08446188614945804,
+        "discarded_mode_identity": 8.049116928532385e-16
+      },
+      {
+        "M": 8,
+        "case": 2,
+        "full_bracket": 0.03444349036852996,
+        "fixed_band_bracket": 0.0754888108117201,
+        "padded_bracket": 0.03444349036852978,
+        "fixed_band_defect": -0.04104532044319014,
+        "discarded_mode_identity": 3.400058012914542e-16
+      },
+      {
+        "M": 8,
+        "case": 3,
+        "full_bracket": -0.07363694543910781,
+        "fixed_band_bracket": -0.046544543831875895,
+        "padded_bracket": -0.07363694543910648,
+        "fixed_band_defect": -0.02709240160723192,
+        "discarded_mode_identity": 1.304512053934559e-15
+      },
+      {
+        "M": 8,
+        "case": 4,
+        "full_bracket": -0.024974834932802947,
+        "fixed_band_bracket": -0.04759913803931781,
+        "padded_bracket": -0.02497483493280281,
+        "fixed_band_defect": 0.022624303106514865,
+        "discarded_mode_identity": 1.5404344466674047e-15
+      },
+      {
+        "M": 8,
+        "case": 5,
+        "full_bracket": 0.007523996791656447,
+        "fixed_band_bracket": 0.03660961671304963,
+        "padded_bracket": 0.007523996791655274,
+        "fixed_band_defect": -0.029085619921393184,
+        "discarded_mode_identity": 3.864963904476326e-15
+      },
+      {
+        "M": 8,
+        "case": 6,
+        "full_bracket": -0.13021951113501298,
+        "fixed_band_bracket": -0.17005179821873162,
+        "padded_bracket": -0.1302195111350144,
+        "fixed_band_defect": 0.03983228708371864,
+        "discarded_mode_identity": 9.506284648352903e-16
+      },
+      {
+        "M": 8,
+        "case": 7,
+        "full_bracket": 0.1814343619448868,
+        "fixed_band_bracket": 0.37999070467422014,
+        "padded_bracket": 0.18143436194488594,
+        "fixed_band_defect": -0.19855634272933334,
+        "discarded_mode_identity": 2.914335439641036e-15
+      },
+      {
+        "M": 12,
+        "case": 0,
+        "full_bracket": 0.04045233759257644,
+        "fixed_band_bracket": 0.017277770420149455,
+        "padded_bracket": 0.04045233759257739,
+        "fixed_band_defect": 0.023174567172426982,
+        "discarded_mode_identity": 2.0816681711721685e-17
+      },
+      {
+        "M": 12,
+        "case": 1,
+        "full_bracket": -0.06855768119959589,
+        "fixed_band_bracket": -0.13973351968493963,
+        "padded_bracket": -0.06855768119959382,
+        "fixed_band_defect": 0.07117583848534374,
+        "discarded_mode_identity": 2.1788126858268697e-15
+      },
+      {
+        "M": 12,
+        "case": 2,
+        "full_bracket": 0.07469773086303738,
+        "fixed_band_bracket": 0.0938429003552721,
+        "padded_bracket": 0.07469773086304121,
+        "fixed_band_defect": -0.019145169492234715,
+        "discarded_mode_identity": 2.6680047060523293e-15
+      },
+      {
+        "M": 12,
+        "case": 3,
+        "full_bracket": -0.11903200492651914,
+        "fixed_band_bracket": -0.1485727562436009,
+        "padded_bracket": -0.1190320049265205,
+        "fixed_band_defect": 0.029540751317081754,
+        "discarded_mode_identity": 1.0269562977782698e-15
+      },
+      {
+        "M": 12,
+        "case": 4,
+        "full_bracket": -0.21045138339059222,
+        "fixed_band_bracket": -0.2392281712179672,
+        "padded_bracket": -0.21045138339059205,
+        "fixed_band_defect": 0.028776787827374972,
+        "discarded_mode_identity": 1.3253287356462806e-15
+      },
+      {
+        "M": 12,
+        "case": 5,
+        "full_bracket": -0.05969026404633218,
+        "fixed_band_bracket": -0.08268068071464063,
+        "padded_bracket": -0.05969026404633054,
+        "fixed_band_defect": 0.02299041666830845,
+        "discarded_mode_identity": 9.228728892196614e-16
+      },
+      {
+        "M": 12,
+        "case": 6,
+        "full_bracket": 0.042718550272733954,
+        "fixed_band_bracket": 0.034059255386015064,
+        "padded_bracket": 0.04271855027273519,
+        "fixed_band_defect": 0.00865929488671889,
+        "discarded_mode_identity": 4.826000710167477e-15
+      },
+      {
+        "M": 12,
+        "case": 7,
+        "full_bracket": -0.05120016792485731,
+        "fixed_band_bracket": -0.021316189027059895,
+        "padded_bracket": -0.05120016792485704,
+        "fixed_band_defect": -0.02988397889779741,
+        "discarded_mode_identity": 3.885780586188048e-16
+      }
+    ]
+  }
+}

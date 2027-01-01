@@ -1,0 +1,505 @@
+{
+  "classes": [
+    {
+      "subset_size": 1,
+      "count": 8,
+      "representative": [
+        0
+      ],
+      "gram_charpoly": [
+        1,
+        0
+      ],
+      "factor": "x",
+      "squared_singular_values": [
+        0.0
+      ],
+      "single_echo_split": [
+        2.0943951023931953
+      ]
+    },
+    {
+      "subset_size": 2,
+      "count": 28,
+      "representative": [
+        0,
+        1
+      ],
+      "gram_charpoly": [
+        1,
+        -2,
+        1
+      ],
+      "factor": "(x - 1)**2",
+      "squared_singular_values": [
+        1.0,
+        1.0
+      ],
+      "single_echo_split": [
+        1.8605480282309441,
+        1.8605480282309441
+      ]
+    },
+    {
+      "subset_size": 3,
+      "count": 56,
+      "representative": [
+        0,
+        1,
+        2
+      ],
+      "gram_charpoly": [
+        1,
+        -6,
+        9,
+        -4
+      ],
+      "factor": "(x - 4)*(x - 1)**2",
+      "squared_singular_values": [
+        0.9999999999999994,
+        1.0,
+        4.0
+      ],
+      "single_echo_split": [
+        1.8605480282309441,
+        1.8605480282309441,
+        1.2055891055045298
+      ]
+    },
+    {
+      "subset_size": 4,
+      "count": 42,
+      "representative": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gram_charpoly": [
+        1,
+        -12,
+        42,
+        -52,
+        21
+      ],
+      "factor": "(x - 7)*(x - 3)*(x - 1)**2",
+      "squared_singular_values": [
+        0.9999999999999991,
+        1.0000000000000004,
+        2.9999999999999987,
+        7.000000000000001
+      ],
+      "single_echo_split": [
+        1.8605480282309441,
+        1.860548028230944,
+        1.4274487578895314,
+        0.0
+      ]
+    },
+    {
+      "subset_size": 4,
+      "count": 28,
+      "representative": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "gram_charpoly": [
+        1,
+        -12,
+        48,
+        -64,
+        0
+      ],
+      "factor": "x*(x - 4)**3",
+      "squared_singular_values": [
+        0.0,
+        3.999999999999999,
+        4.0,
+        4.000000000000001
+      ],
+      "single_echo_split": [
+        2.094395102393195,
+        1.2055891055045298,
+        1.2055891055045298,
+        1.2055891055045296
+      ]
+    },
+    {
+      "subset_size": 5,
+      "count": 56,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gram_charpoly": [
+        1,
+        -20,
+        142,
+        -424,
+        497,
+        -196
+      ],
+      "factor": "(x - 7)**2*(x - 4)*(x - 1)**2",
+      "squared_singular_values": [
+        0.9999999999999986,
+        0.9999999999999999,
+        3.999999999999999,
+        6.999999999999995,
+        7.0
+      ],
+      "single_echo_split": [
+        1.8605480282309441,
+        1.8605480282309441,
+        1.2055891055045298,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "subset_size": 6,
+      "count": 28,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gram_charpoly": [
+        1,
+        -30,
+        351,
+        -1988,
+        5439,
+        -6174,
+        2401
+      ],
+      "factor": "(x - 7)**4*(x - 1)**2",
+      "squared_singular_values": [
+        1.0,
+        1.0000000000000018,
+        6.999999999999998,
+        7.000000000000001,
+        7.000000000000003,
+        7.000000000000009
+      ],
+      "single_echo_split": [
+        1.8605480282309441,
+        1.8605480282309435,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "subset_size": 7,
+      "count": 8,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gram_charpoly": [
+        1,
+        -42,
+        735,
+        -6860,
+        36015,
+        -100842,
+        117649,
+        0
+      ],
+      "factor": "x*(x - 7)**6",
+      "squared_singular_values": [
+        0.0,
+        6.999999999999995,
+        6.999999999999999,
+        7.0,
+        7.000000000000001,
+        7.000000000000003,
+        7.000000000000004
+      ],
+      "single_echo_split": [
+        2.094395102393195,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "PSL_orbits": [
+    {
+      "size": 1,
+      "representative": [
+        0
+      ],
+      "orbit_size": 8,
+      "gram_charpoly": [
+        1,
+        0
+      ]
+    },
+    {
+      "size": 2,
+      "representative": [
+        0,
+        1
+      ],
+      "orbit_size": 28,
+      "gram_charpoly": [
+        1,
+        -2,
+        1
+      ]
+    },
+    {
+      "size": 3,
+      "representative": [
+        0,
+        1,
+        2
+      ],
+      "orbit_size": 56,
+      "gram_charpoly": [
+        1,
+        -6,
+        9,
+        -4
+      ]
+    },
+    {
+      "size": 4,
+      "representative": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "orbit_size": 42,
+      "gram_charpoly": [
+        1,
+        -12,
+        42,
+        -52,
+        21
+      ]
+    },
+    {
+      "size": 4,
+      "representative": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "orbit_size": 14,
+      "gram_charpoly": [
+        1,
+        -12,
+        48,
+        -64,
+        0
+      ]
+    },
+    {
+      "size": 4,
+      "representative": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "orbit_size": 14,
+      "gram_charpoly": [
+        1,
+        -12,
+        48,
+        -64,
+        0
+      ]
+    },
+    {
+      "size": 5,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "orbit_size": 56,
+      "gram_charpoly": [
+        1,
+        -20,
+        142,
+        -424,
+        497,
+        -196
+      ]
+    },
+    {
+      "size": 6,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "orbit_size": 28,
+      "gram_charpoly": [
+        1,
+        -30,
+        351,
+        -1988,
+        5439,
+        -6174,
+        2401
+      ]
+    },
+    {
+      "size": 7,
+      "representative": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "orbit_size": 8,
+      "gram_charpoly": [
+        1,
+        -42,
+        735,
+        -6860,
+        36015,
+        -100842,
+        117649,
+        0
+      ]
+    }
+  ],
+  "infinite_order_subsets": 238,
+  "max_phase_and_realification_error": 2.5823128856601332e-15,
+  "qubit_clock": {
+    "beta": 1.8605480282309441,
+    "beta_per_pi": 0.592230831105668,
+    "qubit_optimal_readout": [
+      {
+        "hypotheses": 2,
+        "maximum_gap": 3.7210960564618882,
+        "optimal_guess": 0.979157423749955,
+        "dimension_bound": 1.0
+      },
+      {
+        "hypotheses": 3,
+        "maximum_gap": 2.562089250717698,
+        "optimal_guess": 0.6666666666666666,
+        "dimension_bound": 0.6666666666666666
+      },
+      {
+        "hypotheses": 4,
+        "maximum_gap": 2.562089250717698,
+        "optimal_guess": 0.5,
+        "dimension_bound": 0.5
+      },
+      {
+        "hypotheses": 5,
+        "maximum_gap": 1.4030824449735082,
+        "optimal_guess": 0.4,
+        "dimension_bound": 0.4
+      },
+      {
+        "hypotheses": 8,
+        "maximum_gap": 1.1590068057441902,
+        "optimal_guess": 0.25,
+        "dimension_bound": 0.25
+      },
+      {
+        "hypotheses": 16,
+        "maximum_gap": 0.9149311665148705,
+        "optimal_guess": 0.125,
+        "dimension_bound": 0.125
+      },
+      {
+        "hypotheses": 32,
+        "maximum_gap": 0.2440756392293224,
+        "optimal_guess": 0.0625,
+        "dimension_bound": 0.0625
+      },
+      {
+        "hypotheses": 64,
+        "maximum_gap": 0.18270424882692993,
+        "optimal_guess": 0.03125,
+        "dimension_bound": 0.03125
+      },
+      {
+        "hypotheses": 128,
+        "maximum_gap": 0.061371390402428005,
+        "optimal_guess": 0.015625,
+        "dimension_bound": 0.015625
+      },
+      {
+        "hypotheses": 256,
+        "maximum_gap": 0.05996146802215918,
+        "optimal_guess": 0.0078125,
+        "dimension_bound": 0.0078125
+      }
+    ],
+    "nonintegral_recurrences_checked": 100
+  },
+  "physical_ternary": {
+    "dimension": 24,
+    "actual_label_shift_order": 3,
+    "standard_sector_dimension": 16,
+    "sign_polynomial": {
+      "a": "1201/1008 - sqrt(7)/36",
+      "b": "-86/441 + 25*sqrt(7)/882",
+      "c": "25/7056 - sqrt(7)/1764"
+    },
+    "physical_echo_identity_residual": 1.1102230246251565e-15
+  },
+  "thermal_discriminator": {
+    "free_spectrum": [
+      "0",
+      "0",
+      "6/7",
+      "6/7",
+      "9/7",
+      "9/7",
+      "9/7",
+      "9/7"
+    ],
+    "torsion_spectrum": [
+      "9/14",
+      "9/14",
+      "9/14",
+      "9/14",
+      "9/14",
+      "9/14",
+      "3/2",
+      "3/2"
+    ],
+    "mean": "6/7",
+    "free_variance": "27/98",
+    "torsion_variance": "27/196",
+    "partition_difference_factor": "-2*(x - 1)**2*(x**2 + x + 1)*(x**3 - x**2 - x - 1)"
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "L": 2,
+    "sites": 16,
+    "integer_polarization_components": 96,
+    "acceptance": 0.4655121527777778,
+    "independent_block_means_count": 5,
+    "samples_per_block": 50,
+    "projector_rank": 45,
+    "momentum": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "magnetic_fourier_covariance": [
+      0.5624999999999999,
+      0.25946180555555565
+    ],
+    "block_standard_error": [
+      0.022709235880806842,
+      0.016767971021844866
+    ],
+    "exact_lower": [
+      0.5357142857142857,
+      0.26785714285714285
+    ],
+    "exact_upper": [
+      0.8333333333333334,
+      0.4166666666666667
+    ],
+    "max_projector_residual": 2.7755575615628914e-16,
+    "max_incremental_update_residual": 9.381384558082573e-15
+  },
+  {
+    "L": 3,
+    "sites": 81,
+    "integer_polarization_components": 486,
+    "acceptance": 0.46145404663923184,
+    "independent_block_means_count": 5,
+    "samples_per_block": 50,
+    "projector_rank": 240,
+    "momentum": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "magnetic_fourier_covariance": [
+      0.5395061728395064,
+      0.25698731138545955
+    ],
+    "block_standard_error": [
+      0.005374249440407956,
+      0.013548388146986255
+    ],
+    "exact_lower": [
+      0.5357142857142857,
+      0.26785714285714285
+    ],
+    "exact_upper": [
+      0.8333333333333334,
+      0.4166666666666667
+    ],
+    "max_projector_residual": 3.3306690738754696e-16,
+    "max_incremental_update_residual": 2.2648549702353193e-14
+  },
+  {
+    "L": 4,
+    "sites": 256,
+    "integer_polarization_components": 1536,
+    "acceptance": 0.4611496310763889,
+    "independent_block_means_count": 5,
+    "samples_per_block": 50,
+    "projector_rank": 765,
+    "momentum": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "magnetic_fourier_covariance": [
+      0.5404405381944437,
+      0.2525580512152784
+    ],
+    "block_standard_error": [
+      0.0173947969636812,
+      0.013474620543350403
+    ],
+    "exact_lower": [
+      0.5357142857142857,
+      0.26785714285714285
+    ],
+    "exact_upper": [
+      0.8333333333333334,
+      0.4166666666666667
+    ],
+    "max_projector_residual": 5.412337245047638e-16,
+    "max_incremental_update_residual": 5.229150445984487e-14
+  }
+]

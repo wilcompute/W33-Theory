@@ -1,0 +1,62 @@
+{
+  "k": 7,
+  "J_det": 1,
+  "J_clock_invariant": true,
+  "composition": true,
+  "rank_everywhere_proof": "nonzero banded convolution x or y",
+  "row": [
+    {
+      "char": 0,
+      "h0": 0,
+      "h1": 3,
+      "wedge2_row0": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "char": 1,
+      "h0": 0,
+      "h1": 4,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "char": 2,
+      "h0": 0,
+      "h1": 3,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "char": 3,
+      "h0": 0,
+      "h1": 3,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "char": 4,
+      "h0": 0,
+      "h1": 4,
+      "wedge2_row0": [
+        0,
+        3,
+        1
+      ]
+    }
+  ],
+  "hidden_beta_upper": 12,
+  "spinor": 3,
+  "vector_lower": 3
+}
