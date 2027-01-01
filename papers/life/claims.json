@@ -18688,5 +18688,194 @@
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/composition_foundations_20270101/geometry/causal_foundation.py",
   "kill": "Geometric waiting-time cover law fails"
+ },
+ {
+  "id": "L2671",
+  "claim": "No finite binary-event history admits a lift of the visible Fano symmetry fixing one point and cycling its incident lines; observed symmetry must be at the history-law level in this architecture",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/fano/fano.js",
+  "kill": "Odd-order lift moves a descendant while fixing a binary vertex"
+ },
+ {
+  "id": "L2672",
+  "claim": "For square-free height-two incidence orders the sum of positive degree-minus-two terms is the minimal helper cost; Fano latency at least seven length-three paths and compiler attains it",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/fano/fano.js",
+  "kill": "Smaller helper count or all short Fano visible incidence routes"
+ },
+ {
+  "id": "L2673",
+  "claim": "All 48 ordered Fano routing colorings map onto the 16 oriented and eight unoriented flat Heawood rotation systems; minimal nine-edge route-change graph is a regular S3 cover of K8",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/fano/fano.js",
+  "kill": "Flat embedding or route fiber census mismatch"
+ },
+ {
+  "id": "L2674",
+  "claim": "Minimal route-change graph has exact spectrum ±7, ±sqrt7 each sixteen, ±1 each seven; two-color Kempe dynamics disconnects eight components, nine-edge moves mix symmetrically",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/fano/fano.js",
+  "kill": "Characteristic polynomial or connectivity failure"
+ },
+ {
+  "id": "L2675",
+  "claim": "Local edge-qutrit mismatch plus coherent mixer selects uniform conditional Fano routing ground law and induces ninth-order hopping coefficient 16349/486 on all nearest route transitions",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/fano/fano.js",
+  "kill": "Different rational coefficient or proper-state amplitudes not symmetry-related"
+ },
+ {
+  "id": "L2676",
+  "claim": "Fano nearest route gain connection on eight tori has standard-sector squared adjacency 7I; same-orbit chart sections give symmetric cubic phase conference matrix equivalent to bordered F7 multiplicative character and exact PSL2(7) projective action",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/fano/fano.js",
+  "kill": "Two-step gain residual, cubic character or projective action mismatch"
+ },
+ {
+  "id": "L2677",
+  "claim": "Independent realification of arbitrary unknown complex inputs cannot be universally fused deterministically with exact common orientation; even global heralded real CP operation exact success at most 2^(1-k)",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/composition/fusion.py",
+  "kill": "Perfect universal mixed-orientation fusion or success exceeding bound"
+ },
+ {
+  "id": "L2678",
+  "claim": "Optimal deterministic independent-source fusion fidelity is the sectorwise product optimal transpose bound, with sharp conditional success-fidelity frontier attained by real Kraus families",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/composition/fusion.py",
+  "kill": "Higher fidelity attainable under stated independent realification model"
+ },
+ {
+  "id": "L2679",
+  "claim": "Finite-arity CSG can generate arbitrary future valency, and imposing the binary future-cap constraint directly violates Bell spectator independence",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/geometry/csg_covariance.py",
+  "kill": "Binary-cap memoryless CSG respects all spectator transitions"
+ },
+ {
+  "id": "L2680",
+  "claim": "Every nontrivial CSG with positive empty precursor weight breaks inherited discrete label covariance under uniform deletion at some finite size; relabeling does not guarantee projective prefix consistency",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/geometry/csg_covariance.py",
+  "kill": "Nontrivial positive-empty CSG covariant under all stated deletion tests"
+ },
+ {
+  "id": "L2681",
+  "claim": "Bernoulli retained-clock sampling in random-recursive-forest growth violates inherited label covariance for any nontrivial deletion probability",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/geometry/retention.py",
+  "kill": "Equal retained relation probabilities despite strict birth-gap witness"
+ },
+ {
+  "id": "L2682",
+  "claim": "Four-dimensional local Lorentz area-bilinear invariance leaves precisely parity-even Einstein-Hilbert and parity-odd Holst combinations; signed plaquette action on supplied homogeneous coframes converges to ADM kinetic sign",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gravity/coframe_action.py",
+  "kill": "Third invariant bilinear or kinetic relative sign mismatch"
+ },
+ {
+  "id": "L2683",
+  "claim": "Raw finite homogeneous loop action has time reparametrization defect; exact log-coframe principal action gives finite gluing and time-refoliation constraint on Kasner or cosmological homogeneous branch",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gravity/coframe_action.py",
+  "kill": "Principal interval gluing or lapse constraint failure"
+ },
+ {
+  "id": "L2684",
+  "claim": "Integer matching/flag penalties and bounded local corner terms admit finite-order local Schrieffer-Wolff control independent volume/cutoff at fixed order; high-order truncation controls selected local observables on Wilson time scale",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gauge/local_sw.py",
+  "kill": "Local homological inverse fails support bound or scale estimate"
+ },
+ {
+  "id": "L2685",
+  "claim": "Finite reciprocal SU2 shared-ladder transport with center-parity CAR intertwinement passes multiple volumes and nonzero-coupling flux/matter response",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gauge/ladder.py",
+  "kill": "Nonzero phase inconsistency, normalization or reciprocal transport failure"
+ },
+ {
+  "id": "L2686",
+  "claim": "Flat center spin-structure twist in matter hopping is conjugated by dynamical SU2 electric parity, leaves local flux terms fixed and transforms odd global Wilson probes",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gauge/twist.py",
+  "kill": "Flat twist changes local gauge spectrum or fails conjugation"
+ },
+ {
+  "id": "L2687",
+  "claim": "Generic aligned two-zero monad branch has exact vanishing of all-light QQQL and uude polarized differences over rational-function coefficients, complementing prior heavy external detector",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/matter/light.py",
+  "kill": "Nonzero light-only class under stated genericity"
+ },
+ {
+  "id": "L2688",
+  "claim": "Finitely lifted five-blank covariant history ground space distinguishes binary octahedral and dense SU2 holonomy; invariant dimensions 15 versus 14 at eight spinors",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/history/holonomy_clock.py",
+  "kill": "Incorrect invariant census or history Hamiltonian ground constraint"
+ },
+ {
+  "id": "L2689",
+  "claim": "Four-spin two-dimensional spin-singlet relational clock loses no logical information after one known erasure and remaining exchanges retain noncommuting clock controls",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/history/holonomy_clock.py",
+  "kill": "Logical information disturbance after known single erasure"
+ },
+ {
+  "id": "L2690",
+  "claim": "Equal reciprocal pair exchanges between two protected singlet clocks energetically select Bell-correlated opposite-generator state at second order with gap g²/J; rate competition yields finite threshold",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/history/sync_exchange.py",
+  "kill": "Effective Bell ground or synchronization threshold fails"
+ },
+ {
+  "id": "L2691",
+  "claim": "Chronological shifted Holst contraction is exactly zero under finite torsion and Bianchi while naive coincident contraction is not; independent finite Palatini variation does not automatically agree with the solved torsion connection",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gravity/coframe_action.py",
+  "kill": "Shifted Holst nonzero or independent variations automatically vanish"
+ },
+ {
+  "id": "L2692",
+  "claim": "Local fermionic link reservoir and Gauss-preserving half-link CG exchange generate reciprocal matter hopping at the same fourth-order Wilson scale after local return corrections",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/gauge/matter_relay.py",
+  "kill": "Failed matter leading hop or Gauss law violation"
+ },
+ {
+  "id": "L2693",
+  "claim": "All Higgs-preserving first tangents at the aligned rational matter slice have zero double-light projections in up, down and lepton tables, even allowing neutrino lift; ordinary soft trilinear derivative cannot alone generate light masses",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/matter/spurion.py",
+  "kill": "Nonzero double-light derivative in allowed tangent"
+ },
+ {
+  "id": "L2694",
+  "claim": "One-heavy outer factor suffices for a generic nonzero QQQL detector while all-light polarized products vanish in generic aligned branch",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/matter/light.py",
+  "kill": "Symbolic one-heavy functional identically zero or light-only class nonzero"
+ },
+ {
+  "id": "L2695",
+  "claim": "Independent binary-event retention frontier obeys Catalan branching threshold and fixed positive retention cannot approximate diverging Poisson causal valency in probability",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/geometry/retention.py",
+  "kill": "Fixed positive independent retention produces diverging root covers in probability"
+ },
+ {
+  "id": "L2696",
+  "claim": "Geometry-free bounded-arity uniform precursor growth has vanishing global ordering fraction by ancestral path count; finite interval comparators do not yet settle local dimension",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/geometry/growth_dimension.py",
+  "kill": "Bounded ancestor path probability or global fraction limit violation"
+ },
+ {
+  "id": "L2697",
+  "claim": "One-heavy proton operator can dress onto all-light fields through split mixed squark propagators even at identity CKM; wrong-Higgs soft light-mass terms need additional stability against a D-flat cubic direction",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/history_law_20270101/matter/soft.py",
+  "kill": "Vanishing mixed-propagator dressing or nonzero stabilizing quartic on stated ray"
  }
 ]

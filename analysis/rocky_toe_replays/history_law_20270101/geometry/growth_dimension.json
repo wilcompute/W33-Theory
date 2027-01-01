@@ -1,0 +1,504 @@
+{
+  "rows": [
+    {
+      "K": 1,
+      "N": 256,
+      "reps": 8,
+      "mean_global_order_fraction": 0.032996323529411765,
+      "std_global_order_fraction": 0.004093743763403922,
+      "global_MM_comparator": 5.2960256785555515,
+      "mean_last_100_ancestry": 4.97375,
+      "mean_height": 10.25,
+      "actual_interval_samples": 0,
+      "mean_actual_interval_interior_count": 0,
+      "mean_actual_interval_order_fraction": null,
+      "interval_MM_comparator": null
+    },
+    {
+      "K": 1,
+      "N": 1024,
+      "reps": 8,
+      "mean_global_order_fraction": 0.0104858756414956,
+      "std_global_order_fraction": 0.0005690678192584058,
+      "global_MM_comparator": 6.604807548970565,
+      "mean_last_100_ancestry": 6.2924999999999995,
+      "mean_height": 14.125,
+      "actual_interval_samples": 6,
+      "mean_actual_interval_interior_count": 11.0,
+      "mean_actual_interval_order_fraction": 1.0,
+      "interval_MM_comparator": 1.0
+    },
+    {
+      "K": 1,
+      "N": 4096,
+      "reps": 8,
+      "mean_global_order_fraction": 0.003282260545444139,
+      "std_global_order_fraction": 0.00012919053471090408,
+      "global_MM_comparator": 7.910757549546318,
+      "mean_last_100_ancestry": 7.705,
+      "mean_height": 17.125,
+      "actual_interval_samples": 25,
+      "mean_actual_interval_interior_count": 10.92,
+      "mean_actual_interval_order_fraction": 1.0,
+      "interval_MM_comparator": 1.0
+    },
+    {
+      "K": 1,
+      "N": 16384,
+      "reps": 8,
+      "mean_global_order_fraction": 0.001059836202697251,
+      "std_global_order_fraction": 9.296721026290478e-05,
+      "global_MM_comparator": 9.168479973314495,
+      "mean_last_100_ancestry": 9.7775,
+      "mean_height": 21.625,
+      "actual_interval_samples": 59,
+      "mean_actual_interval_interior_count": 11.847457627118644,
+      "mean_actual_interval_order_fraction": 1.0,
+      "interval_MM_comparator": 1.0
+    },
+    {
+      "K": 2,
+      "N": 256,
+      "reps": 8,
+      "mean_global_order_fraction": 0.1563342524509804,
+      "std_global_order_fraction": 0.008032348998634213,
+      "global_MM_comparator": 3.4644057134866117,
+      "mean_last_100_ancestry": 27.0825,
+      "mean_height": 17.25,
+      "actual_interval_samples": 145,
+      "mean_actual_interval_interior_count": 27.510344827586206,
+      "mean_actual_interval_order_fraction": 0.5354756816465843,
+      "interval_MM_comparator": 1.9081280387414543
+    },
+    {
+      "K": 2,
+      "N": 1024,
+      "reps": 8,
+      "mean_global_order_fraction": 0.0860720995234604,
+      "std_global_order_fraction": 0.004836924315907249,
+      "global_MM_comparator": 4.177735079438702,
+      "mean_last_100_ancestry": 65.1675,
+      "mean_height": 23.5,
+      "actual_interval_samples": 158,
+      "mean_actual_interval_interior_count": 55.107594936708864,
+      "mean_actual_interval_order_fraction": 0.42804615562919546,
+      "interval_MM_comparator": 2.204978621071544
+    },
+    {
+      "K": 2,
+      "N": 4096,
+      "reps": 8,
+      "mean_global_order_fraction": 0.04181957501049298,
+      "std_global_order_fraction": 0.0016457039888799242,
+      "global_MM_comparator": 5.0220882712037165,
+      "mean_last_100_ancestry": 124.735,
+      "mean_height": 29.75,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 114.09375,
+      "mean_actual_interval_order_fraction": 0.32580274889586425,
+      "interval_MM_comparator": 2.556239102680801
+    },
+    {
+      "K": 2,
+      "N": 16384,
+      "reps": 8,
+      "mean_global_order_fraction": 0.021486499476460454,
+      "std_global_order_fraction": 0.0007866532409339498,
+      "global_MM_comparator": 5.788662141538033,
+      "mean_last_100_ancestry": 264.05125000000004,
+      "mean_height": 38.25,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 240.10625,
+      "mean_actual_interval_order_fraction": 0.24827668308340867,
+      "interval_MM_comparator": 2.8974951354865035
+    },
+    {
+      "K": 3,
+      "N": 256,
+      "reps": 8,
+      "mean_global_order_fraction": 0.2992608762254902,
+      "std_global_order_fraction": 0.020871518525404392,
+      "global_MM_comparator": 2.6637440600898223,
+      "mean_last_100_ancestry": 55.17125,
+      "mean_height": 24.5,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 57.78125,
+      "mean_actual_interval_order_fraction": 0.5458743425268665,
+      "interval_MM_comparator": 1.8821713950205006
+    },
+    {
+      "K": 3,
+      "N": 1024,
+      "reps": 8,
+      "mean_global_order_fraction": 0.1914606625733138,
+      "std_global_order_fraction": 0.006430797977078996,
+      "global_MM_comparator": 3.217823723036605,
+      "mean_last_100_ancestry": 158.615,
+      "mean_height": 31.625,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 146.575,
+      "mean_actual_interval_order_fraction": 0.4151837096044755,
+      "interval_MM_comparator": 2.244756274420043
+    },
+    {
+      "K": 3,
+      "N": 4096,
+      "reps": 8,
+      "mean_global_order_fraction": 0.11910546457665598,
+      "std_global_order_fraction": 0.0023610164692719716,
+      "global_MM_comparator": 3.7915933004178632,
+      "mean_last_100_ancestry": 404.27374999999995,
+      "mean_height": 41.0,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 356.60625,
+      "mean_actual_interval_order_fraction": 0.3275185603296003,
+      "interval_MM_comparator": 2.549567926459623
+    },
+    {
+      "K": 3,
+      "N": 16384,
+      "reps": 8,
+      "mean_global_order_fraction": 0.07561475084005953,
+      "std_global_order_fraction": 0.0014577228735584457,
+      "global_MM_comparator": 4.330528775157104,
+      "mean_last_100_ancestry": 1019.38375,
+      "mean_height": 52.25,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 916.1125,
+      "mean_actual_interval_order_fraction": 0.25740463368206346,
+      "interval_MM_comparator": 2.852558930994434
+    },
+    {
+      "K": 4,
+      "N": 256,
+      "reps": 8,
+      "mean_global_order_fraction": 0.43017386642156863,
+      "std_global_order_fraction": 0.036937637219586685,
+      "global_MM_comparator": 2.198500350000863,
+      "mean_last_100_ancestry": 82.5675,
+      "mean_height": 29.0,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 86.21875,
+      "mean_actual_interval_order_fraction": 0.5821243994589607,
+      "interval_MM_comparator": 1.794783548492863
+    },
+    {
+      "K": 4,
+      "N": 1024,
+      "reps": 8,
+      "mean_global_order_fraction": 0.30104853983382207,
+      "std_global_order_fraction": 0.006199261897332527,
+      "global_MM_comparator": 2.6562343522196232,
+      "mean_last_100_ancestry": 254.01999999999998,
+      "mean_height": 40.75,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 240.90625,
+      "mean_actual_interval_order_fraction": 0.4683089113215785,
+      "interval_MM_comparator": 2.086900903731836
+    },
+    {
+      "K": 4,
+      "N": 4096,
+      "reps": 8,
+      "mean_global_order_fraction": 0.21020683689140718,
+      "std_global_order_fraction": 0.002958507900283273,
+      "global_MM_comparator": 3.1032662530064514,
+      "mean_last_100_ancestry": 746.37,
+      "mean_height": 52.25,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 686.0875,
+      "mean_actual_interval_order_fraction": 0.371367124932824,
+      "interval_MM_comparator": 2.389008769774945
+    },
+    {
+      "K": 4,
+      "N": 16384,
+      "reps": 8,
+      "mean_global_order_fraction": 0.14829499801713047,
+      "std_global_order_fraction": 0.0016766659502612847,
+      "global_MM_comparator": 3.5282239672444886,
+      "mean_last_100_ancestry": 2084.6,
+      "mean_height": 67.0,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 1871.39375,
+      "mean_actual_interval_order_fraction": 0.29663074381064153,
+      "interval_MM_comparator": 2.674868074945257
+    },
+    {
+      "K": 8,
+      "N": 256,
+      "reps": 8,
+      "mean_global_order_fraction": 0.6869255514705882,
+      "std_global_order_fraction": 0.016977322844526063,
+      "global_MM_comparator": 1.564717827062613,
+      "mean_last_100_ancestry": 137.5025,
+      "mean_height": 44.375,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 148.48125,
+      "mean_actual_interval_order_fraction": 0.7430592738103281,
+      "interval_MM_comparator": 1.4524432416946969
+    },
+    {
+      "K": 8,
+      "N": 1024,
+      "reps": 8,
+      "mean_global_order_fraction": 0.564147412252566,
+      "std_global_order_fraction": 0.009786298829854606,
+      "global_MM_comparator": 1.8375406558146248,
+      "mean_last_100_ancestry": 516.14625,
+      "mean_height": 69.0,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 473.09375,
+      "mean_actual_interval_order_fraction": 0.6525287577457636,
+      "interval_MM_comparator": 1.6369809973040448
+    },
+    {
+      "K": 8,
+      "N": 4096,
+      "reps": 8,
+      "mean_global_order_fraction": 0.47926189343425674,
+      "std_global_order_fraction": 0.004291507195525093,
+      "global_MM_comparator": 2.056309504217856,
+      "mean_last_100_ancestry": 1827.5349999999999,
+      "mean_height": 94.0,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 1642.13125,
+      "mean_actual_interval_order_fraction": 0.556803152951072,
+      "interval_MM_comparator": 1.8553322286818228
+    },
+    {
+      "K": 8,
+      "N": 16384,
+      "reps": 8,
+      "mean_global_order_fraction": 0.39983533938303756,
+      "std_global_order_fraction": 0.0027798121598726277,
+      "global_MM_comparator": 2.2936734999090334,
+      "mean_last_100_ancestry": 6153.3925,
+      "mean_height": 119.5,
+      "actual_interval_samples": 160,
+      "mean_actual_interval_interior_count": 5399.875,
+      "mean_actual_interval_order_fraction": 0.4812816830886306,
+      "interval_MM_comparator": 2.050734258009785
+    }
+  ],
+  "path_bounds": [
+    {
+      "K": 1,
+      "N": 32,
+      "last_ancestor_expected_upper": 4.027245195436521,
+      "scaling_reference": 3.4657359027997265,
+      "ratio": 1.1620173343800346
+    },
+    {
+      "K": 1,
+      "N": 128,
+      "last_ancestor_expected_upper": 5.425334592589164,
+      "scaling_reference": 4.852030263919617,
+      "ratio": 1.118157615984533
+    },
+    {
+      "K": 1,
+      "N": 512,
+      "last_ancestor_expected_upper": 6.814563409549711,
+      "scaling_reference": 6.238324625039508,
+      "ratio": 1.092370759642306
+    },
+    {
+      "K": 1,
+      "N": 2048,
+      "last_ancestor_expected_upper": 8.201590490567686,
+      "scaling_reference": 7.6246189861593985,
+      "ratio": 1.0756721752858256
+    },
+    {
+      "K": 1,
+      "N": 8192,
+      "last_ancestor_expected_upper": 9.588067975782796,
+      "scaling_reference": 9.010913347279288,
+      "ratio": 1.0640506246437016
+    },
+    {
+      "K": 1,
+      "N": 32768,
+      "last_ancestor_expected_upper": 10.97440811443385,
+      "scaling_reference": 10.39720770839918,
+      "ratio": 1.0555149442256877
+    },
+    {
+      "K": 2,
+      "N": 32,
+      "last_ancestor_expected_upper": 13.0,
+      "scaling_reference": 5.656854249492381,
+      "ratio": 2.2980970388562794
+    },
+    {
+      "K": 2,
+      "N": 128,
+      "last_ancestor_expected_upper": 28.99999999999998,
+      "scaling_reference": 11.313708498984761,
+      "ratio": 2.563262081801233
+    },
+    {
+      "K": 2,
+      "N": 512,
+      "last_ancestor_expected_upper": 60.99999999999996,
+      "scaling_reference": 22.627416997969522,
+      "ratio": 2.6958446032737102
+    },
+    {
+      "K": 2,
+      "N": 2048,
+      "last_ancestor_expected_upper": 125.00000000000013,
+      "scaling_reference": 45.254833995939045,
+      "ratio": 2.762135864009954
+    },
+    {
+      "K": 2,
+      "N": 8192,
+      "last_ancestor_expected_upper": 253.00000000000082,
+      "scaling_reference": 90.50966799187809,
+      "ratio": 2.7952814943780795
+    },
+    {
+      "K": 2,
+      "N": 32768,
+      "last_ancestor_expected_upper": 509.0000000000043,
+      "scaling_reference": 181.01933598375618,
+      "ratio": 2.811854309562154
+    },
+    {
+      "K": 3,
+      "N": 32,
+      "last_ancestor_expected_upper": 19.042857142857144,
+      "scaling_reference": 10.079368399158987,
+      "ratio": 1.8892907163157229
+    },
+    {
+      "K": 3,
+      "N": 128,
+      "last_ancestor_expected_upper": 52.0945945945946,
+      "scaling_reference": 25.3984168314912,
+      "ratio": 2.0510961348584185
+    },
+    {
+      "K": 3,
+      "N": 512,
+      "last_ancestor_expected_upper": 135.547685834502,
+      "scaling_reference": 64.00000000000003,
+      "ratio": 2.117932591164093
+    },
+    {
+      "K": 3,
+      "N": 2048,
+      "last_ancestor_expected_upper": 345.94457599526413,
+      "scaling_reference": 161.26989438654385,
+      "ratio": 2.1451280619436512
+    },
+    {
+      "K": 3,
+      "N": 8192,
+      "last_ancestor_expected_upper": 876.1768958840845,
+      "scaling_reference": 406.3746693038593,
+      "ratio": 2.1560814737420038
+    },
+    {
+      "K": 3,
+      "N": 32768,
+      "last_ancestor_expected_upper": 2212.318105256197,
+      "scaling_reference": 1024.0000000000007,
+      "ratio": 2.1604668996642538
+    },
+    {
+      "K": 4,
+      "N": 32,
+      "last_ancestor_expected_upper": 22.665497076023392,
+      "scaling_reference": 13.454342644059432,
+      "ratio": 1.6846231492425243
+    },
+    {
+      "K": 4,
+      "N": 128,
+      "last_ancestor_expected_upper": 68.84899307540817,
+      "scaling_reference": 38.05462768008707,
+      "ratio": 1.8092147334668298
+    },
+    {
+      "K": 4,
+      "N": 512,
+      "last_ancestor_expected_upper": 199.92650305155172,
+      "scaling_reference": 107.63474115247546,
+      "ratio": 1.8574532805196762
+    },
+    {
+      "K": 4,
+      "N": 2048,
+      "last_ancestor_expected_upper": 570.9299947441106,
+      "scaling_reference": 304.4370214406966,
+      "ratio": 1.8753632263325963
+    },
+    {
+      "K": 4,
+      "N": 8192,
+      "last_ancestor_expected_upper": 1620.479729517774,
+      "scaling_reference": 861.0779292198037,
+      "ratio": 1.8819199453713105
+    },
+    {
+      "K": 4,
+      "N": 32768,
+      "last_ancestor_expected_upper": 4589.187585168054,
+      "scaling_reference": 2435.4961715255727,
+      "ratio": 1.884292670554037
+    },
+    {
+      "K": 8,
+      "N": 32,
+      "last_ancestor_expected_upper": 28.1422785594087,
+      "scaling_reference": 20.749432874416154,
+      "ratio": 1.356291457686434
+    },
+    {
+      "K": 8,
+      "N": 128,
+      "last_ancestor_expected_upper": 100.4321636112905,
+      "scaling_reference": 69.79249489057649,
+      "ratio": 1.4390109390522883
+    },
+    {
+      "K": 8,
+      "N": 512,
+      "last_ancestor_expected_upper": 344.5725549007809,
+      "scaling_reference": 234.75303506039583,
+      "ratio": 1.467808732748147
+    },
+    {
+      "K": 8,
+      "N": 2048,
+      "last_ancestor_expected_upper": 1166.644568402569,
+      "scaling_reference": 789.6119426088657,
+      "ratio": 1.4774910376203192
+    },
+    {
+      "K": 8,
+      "N": 8192,
+      "last_ancestor_expected_upper": 3932.4753852696103,
+      "scaling_reference": 2655.9274079252677,
+      "ratio": 1.4806411400910782
+    },
+    {
+      "K": 8,
+      "N": 32768,
+      "last_ancestor_expected_upper": 13236.189389442705,
+      "scaling_reference": 8933.439345993791,
+      "ratio": 1.4816454085378086
+    }
+  ],
+  "Minkowski_order_fractions": {
+    "1": 0.9999999999999999,
+    "2": 0.5,
+    "3": 0.22857142857142856,
+    "4": 0.10000000000000002,
+    "5": 0.0426240426240426,
+    "6": 0.01785714285714285
+  }
+}

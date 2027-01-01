@@ -1,0 +1,76 @@
+[
+  {
+    "keep_two_zeros": true,
+    "parameters": 26,
+    "tangent_dimension": 26,
+    "derivatives": {
+      "up": {
+        "tree_rank": 1,
+        "raw_derivative_dimension": 1,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 0,
+        "right_null_derivative_dimension": 0
+      },
+      "down": {
+        "tree_rank": 1,
+        "raw_derivative_dimension": 2,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 0,
+        "right_null_derivative_dimension": 2
+      },
+      "lepton": {
+        "tree_rank": 1,
+        "raw_derivative_dimension": 1,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 0,
+        "right_null_derivative_dimension": 0
+      },
+      "neutrino": {
+        "tree_rank": 0,
+        "raw_derivative_dimension": 0,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 0,
+        "right_null_derivative_dimension": 0
+      }
+    },
+    "heavy_quark_joint_map_rank": 1,
+    "heavy_quark_alignment_break_derivative_dimension": 0
+  },
+  {
+    "keep_two_zeros": false,
+    "parameters": 28,
+    "tangent_dimension": 27,
+    "derivatives": {
+      "up": {
+        "tree_rank": 1,
+        "raw_derivative_dimension": 2,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 1,
+        "right_null_derivative_dimension": 1
+      },
+      "down": {
+        "tree_rank": 1,
+        "raw_derivative_dimension": 3,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 1,
+        "right_null_derivative_dimension": 2
+      },
+      "lepton": {
+        "tree_rank": 1,
+        "raw_derivative_dimension": 2,
+        "light_to_light_derivative_dimension": 0,
+        "left_null_derivative_dimension": 1,
+        "right_null_derivative_dimension": 1
+      },
+      "neutrino": {
+        "tree_rank": 0,
+        "raw_derivative_dimension": 1,
+        "light_to_light_derivative_dimension": 1,
+        "left_null_derivative_dimension": 1,
+        "right_null_derivative_dimension": 1
+      }
+    },
+    "heavy_quark_joint_map_rank": 1,
+    "heavy_quark_alignment_break_derivative_dimension": 0
+  }
+]

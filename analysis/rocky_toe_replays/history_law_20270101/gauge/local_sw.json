@@ -1,0 +1,52 @@
+{
+  "ambient_dimension": 256,
+  "defect_ground_dimension": 4,
+  "order": 6,
+  "d2": 2.2800000000000002,
+  "d4": 0.9873000000000003,
+  "offdiagonal_coefficient_residuals": [
+    2.220446049250313e-16,
+    2.220446049250313e-16,
+    4.440892098500626e-16,
+    4.440892098500626e-16,
+    8.881784197001252e-16,
+    3.552713678800501e-15
+  ],
+  "leading_ground_error": 2.220446049250313e-16,
+  "leading_eigenvalues": [
+    -1.3365000000000002,
+    -0.7115000000000001,
+    0.7115000000000005,
+    1.3365000000000005
+  ],
+  "controls": [
+    {
+      "h": 0.12,
+      "offblock_norm": 0.00018432757470188772,
+      "full_remainder_norm": 0.00018563170482965226,
+      "scaled_offblock": 514.4244317838713,
+      "low_error_scaled": 0.03744957907454749
+    },
+    {
+      "h": 0.08,
+      "offblock_norm": 1.0799268241182699e-05,
+      "full_remainder_norm": 1.0876221267025726e-05,
+      "scaled_offblock": 514.9492378798817,
+      "low_error_scaled": 0.016458639241132333
+    },
+    {
+      "h": 0.05,
+      "offblock_norm": 4.0250601253888713e-07,
+      "full_remainder_norm": 4.0538207870802204e-07,
+      "scaled_offblock": 515.2076960497753,
+      "low_error_scaled": 0.00639332447735419
+    },
+    {
+      "h": 0.03,
+      "offblock_norm": 1.1269940472452219e-08,
+      "full_remainder_norm": 1.1350529198422395e-08,
+      "scaled_offblock": 515.3150650412539,
+      "low_error_scaled": 0.002296276128559427
+    }
+  ]
+}

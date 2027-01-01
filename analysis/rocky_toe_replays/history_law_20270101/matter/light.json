@@ -1,0 +1,96 @@
+{
+  "normalization_rank": 5,
+  "cubic_pair_kernel_rank": 4,
+  "normalized_coefficients": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "J"
+  ],
+  "QQQ": {
+    "one_heavy_phi_nonzero": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "one_heavy_phi_term_counts": [
+      [
+        16,
+        63
+      ],
+      [
+        12,
+        63
+      ],
+      [
+        12,
+        63
+      ],
+      [
+        15,
+        63
+      ]
+    ],
+    "one_heavy_phi_rational_control": [
+      "-2/3403",
+      "-190/3403",
+      "-190/3403",
+      "298/10209"
+    ],
+    "pair_rank": 16,
+    "pair_equations": 17,
+    "pair_generators": 20,
+    "boundary_rank": 40,
+    "boundary_columns": 51,
+    "boundary_equations": 84,
+    "outer_basis": [
+      "b^2d",
+      "bc^2"
+    ],
+    "middle_basis": [
+      "b^2d",
+      "bc^2"
+    ],
+    "lift_nonzero_coefficients": [
+      11,
+      11,
+      11,
+      12
+    ],
+    "boundary_nonzero_coefficients": [
+      9,
+      9
+    ]
+  },
+  "ueu": {
+    "one_heavy_phi_nonzero": [],
+    "one_heavy_phi_term_counts": [],
+    "one_heavy_phi_rational_control": [],
+    "pair_rank": 16,
+    "pair_equations": 17,
+    "pair_generators": 20,
+    "boundary_rank": 39,
+    "boundary_columns": 51,
+    "boundary_equations": 84,
+    "outer_basis": [
+      "b^3",
+      "cd^2"
+    ],
+    "middle_basis": [
+      "bd^2",
+      "c^2d"
+    ],
+    "lift_nonzero_coefficients": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "boundary_nonzero_coefficients": [
+      10,
+      10
+    ]
+  }
+}

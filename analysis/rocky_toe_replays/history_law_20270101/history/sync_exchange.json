@@ -1,0 +1,200 @@
+{
+  "single_bridge_first_order_zero": true,
+  "identity_residual": 1.942890293094024e-16,
+  "tested_unique_matchings": 96,
+  "best_equal_sign_rate_candidate": {
+    "bridges": [
+      [
+        [
+          0,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          3,
+          3
+        ],
+        1
+      ]
+    ],
+    "effective": [
+      [
+        -0.7499999999999997,
+        -0.4330127018922193,
+        -0.43301270189221924,
+        -0.25000000000000006
+      ],
+      [
+        -0.4330127018922193,
+        -1.2499999999999996,
+        -0.25000000000000006,
+        0.4330127018922187
+      ],
+      [
+        -0.4330127018922192,
+        -0.25000000000000006,
+        -1.2499999999999996,
+        0.4330127018922187
+      ],
+      [
+        -0.25000000000000006,
+        0.43301270189221863,
+        0.4330127018922187,
+        -0.7499999999999994
+      ]
+    ],
+    "concurrence": 0.9999999999999997,
+    "equal_rate_stationary_residual": 1.0
+  },
+  "all_diagonal_bridges": {
+    "effective": [
+      [
+        -1.4999999999999996,
+        -3.2720146410633064e-16,
+        -2.959764415387481e-16,
+        -0.4999999999999999
+      ],
+      [
+        -3.2720146410633064e-16,
+        -0.4999999999999998,
+        -0.4999999999999999,
+        -3.618791321401078e-16
+      ],
+      [
+        -2.9597644153874807e-16,
+        -0.4999999999999999,
+        -0.4999999999999997,
+        -4.193039152844576e-16
+      ],
+      [
+        -0.4999999999999999,
+        -3.6458105053445894e-16,
+        -4.193039152844576e-16,
+        -1.4999999999999996
+      ]
+    ],
+    "spectrum": [
+      -1.9999999999999996,
+      -0.9999999999999997,
+      -0.9999999999999994,
+      2.220446049250313e-16
+    ],
+    "ground_concurrence": 1.0000000000000002,
+    "opposite_generator_stationary_residual": 1.407887064702665e-15,
+    "sims": [
+      {
+        "g": 0.1,
+        "scaled_eigenvalues": [
+          -2.1521253500877893,
+          -0.9975124224179394,
+          -0.9975124224179394,
+          -7.500647209089806e-14
+        ],
+        "spectral_error": 0.1521253500877897,
+        "leakage": 0.005758311131097482,
+        "logical_ground_concurrence": 1.0,
+        "relative_clock_stationarity": 7.743375773933112e-15
+      },
+      {
+        "g": 0.05,
+        "scaled_eigenvalues": [
+          -2.075692815406881,
+          -0.9993757800315815,
+          -0.9993757800307834,
+          -6.969964053055217e-14
+        ],
+        "spectral_error": 0.07569281540688166,
+        "leakage": 0.0013447155110665188,
+        "logical_ground_concurrence": 0.9999999999999999,
+        "relative_clock_stationarity": 1.8852226778017425e-14
+      },
+      {
+        "g": 0.025,
+        "scaled_eigenvalues": [
+          -2.037691417260929,
+          -0.9998437988092005,
+          -0.999843798806581,
+          -5.606095229318537e-13
+        ],
+        "spectral_error": 0.037691417260929505,
+        "leakage": 0.0003242914835525079,
+        "logical_ground_concurrence": 1.0,
+        "relative_clock_stationarity": 6.572823756420825e-14
+      },
+      {
+        "g": 0.0125,
+        "scaled_eigenvalues": [
+          -2.018800008961805,
+          -0.9999609405489206,
+          -0.9999609405489206,
+          -8.916586722218184e-13
+        ],
+        "spectral_error": 0.018800008961805226,
+        "leakage": 7.959475255459036e-05,
+        "logical_ground_concurrence": 0.9999999999999999,
+        "relative_clock_stationarity": 7.374729184925584e-13
+      }
+    ],
+    "critical_rate": 0.7071067811865475,
+    "rates": [
+      {
+        "relative_rate": 0.0,
+        "effective_ground": -1.9999999999999996,
+        "effective_bell_overlap": 1.0000000000000004,
+        "finite_projected_bell_overlap": 1.0,
+        "finite_leakage": 7.959475255459036e-05
+      },
+      {
+        "relative_rate": 0.25,
+        "effective_ground": -2.0,
+        "effective_bell_overlap": 1.0,
+        "finite_projected_bell_overlap": 1.0,
+        "finite_leakage": 7.959475255459036e-05
+      },
+      {
+        "relative_rate": 0.5,
+        "effective_ground": -1.9999999999999996,
+        "effective_bell_overlap": 1.0,
+        "finite_projected_bell_overlap": 1.0,
+        "finite_leakage": 7.959475255481241e-05
+      },
+      {
+        "relative_rate": 0.7,
+        "effective_ground": -1.9999999999999996,
+        "effective_bell_overlap": 1.0,
+        "finite_projected_bell_overlap": 1.0,
+        "finite_leakage": 7.959475255570059e-05
+      },
+      {
+        "relative_rate": 0.72,
+        "effective_ground": -2.0243359209832983,
+        "effective_bell_overlap": 8.59491771971082e-28,
+        "finite_projected_bell_overlap": 3.207020325186644e-21,
+        "finite_leakage": 2.5932502583647654e-05
+      },
+      {
+        "relative_rate": 1.0,
+        "effective_ground": -2.56155281280883,
+        "effective_bell_overlap": 2.3495965929266296e-30,
+        "finite_projected_bell_overlap": 9.478280859896757e-25,
+        "finite_leakage": 2.426238400121683e-05
+      }
+    ]
+  }
+}

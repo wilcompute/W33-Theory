@@ -1,0 +1,226 @@
+{
+  "dressing_cases": [
+    {
+      "theta": 0.1,
+      "mass_sq": [
+        1,
+        1
+      ],
+      "dressing": -7.95832636283641e-19,
+      "relative_to_degenerate": -1.591665272567282e-18
+    },
+    {
+      "theta": 0.1,
+      "mass_sq": [
+        0.25,
+        4.0
+      ],
+      "dressing": 0.04315147654759297,
+      "relative_to_degenerate": 0.08630295309518594
+    },
+    {
+      "theta": 0.1,
+      "mass_sq": [
+        1.0,
+        4.0
+      ],
+      "dressing": 0.021575738273796483,
+      "relative_to_degenerate": 0.043151476547592965
+    },
+    {
+      "theta": 0.1,
+      "mass_sq": [
+        0.8,
+        1.2
+      ],
+      "dressing": 0.006703328700500846,
+      "relative_to_degenerate": 0.013406657401001693
+    },
+    {
+      "theta": 0.3,
+      "mass_sq": [
+        1,
+        1
+      ],
+      "dressing": -2.1741960212676287e-18,
+      "relative_to_degenerate": -4.3483920425352575e-18
+    },
+    {
+      "theta": 0.3,
+      "mass_sq": [
+        0.25,
+        4.0
+      ],
+      "dressing": 0.12264176031082927,
+      "relative_to_degenerate": 0.24528352062165854
+    },
+    {
+      "theta": 0.3,
+      "mass_sq": [
+        1.0,
+        4.0
+      ],
+      "dressing": 0.061320880155414634,
+      "relative_to_degenerate": 0.12264176031082927
+    },
+    {
+      "theta": 0.3,
+      "mass_sq": [
+        0.8,
+        1.2
+      ],
+      "dressing": 0.019051677892523603,
+      "relative_to_degenerate": 0.038103355785047206
+    },
+    {
+      "theta": 0.6,
+      "mass_sq": [
+        1,
+        1
+      ],
+      "dressing": 7.562007087500745e-19,
+      "relative_to_degenerate": 1.512401417500149e-18
+    },
+    {
+      "theta": 0.6,
+      "mass_sq": [
+        0.25,
+        4.0
+      ],
+      "dressing": 0.20244122531948736,
+      "relative_to_degenerate": 0.4048824506389747
+    },
+    {
+      "theta": 0.6,
+      "mass_sq": [
+        1.0,
+        4.0
+      ],
+      "dressing": 0.10122061265974366,
+      "relative_to_degenerate": 0.20244122531948733
+    },
+    {
+      "theta": 0.6,
+      "mass_sq": [
+        0.8,
+        1.2
+      ],
+      "dressing": 0.03144805657697419,
+      "relative_to_degenerate": 0.06289611315394839
+    }
+  ],
+  "near_degenerate": [
+    {
+      "split": 0.1,
+      "dressing": 0.011991974454835274,
+      "radiative_mass_kernel": 0.0004322915978882517,
+      "dressing_over_split": 0.11991974454835273,
+      "mass_over_split_squared": 0.04322915978882516
+    },
+    {
+      "split": 0.03,
+      "dressing": 0.003587749300480097,
+      "radiative_mass_kernel": 3.862279058537632e-05,
+      "dressing_over_split": 0.11959164334933657,
+      "mass_over_split_squared": 0.04291421176152925
+    },
+    {
+      "split": 0.01,
+      "dressing": 0.00119562935434517,
+      "radiative_mass_kernel": 4.288674436999585e-06,
+      "dressing_over_split": 0.119562935434517,
+      "mass_over_split_squared": 0.04288674436999585
+    },
+    {
+      "split": 0.003,
+      "dressing": 0.0003586790138846336,
+      "radiative_mass_kernel": 3.859525997217935e-07,
+      "dressing_over_split": 0.11955967129487786,
+      "mass_over_split_squared": 0.04288362219131039
+    }
+  ],
+  "leading_analytic": {
+    "dressing": 0.1195593484832538,
+    "radiative": 0.04288331342922037
+  },
+  "fixed_CKM_controls": [
+    {
+      "common_rotation": 0,
+      "heavy_overlap_charm": 0.0,
+      "heavy_overlap_strange": 0.04010455312109024,
+      "CKM23": 0.041987365683890346
+    },
+    {
+      "common_rotation": 0.1,
+      "heavy_overlap_charm": 0.09983341664682815,
+      "heavy_overlap_strange": 0.1371388629095195,
+      "CKM23": 0.041987365683890346
+    },
+    {
+      "common_rotation": 0.4,
+      "heavy_overlap_charm": 0.3894183423086505,
+      "heavy_overlap_strange": 0.4162201818746757,
+      "CKM23": 0.041987365683890346
+    },
+    {
+      "common_rotation": 0.8,
+      "heavy_overlap_charm": 0.7173560908995228,
+      "heavy_overlap_strange": 0.7266237957620106,
+      "CKM23": 0.041987365683890346
+    },
+    {
+      "common_rotation": 1.5707963267948966,
+      "heavy_overlap_charm": 1.0,
+      "heavy_overlap_strange": 0.9739691255023287,
+      "CKM23": 0.041987365683890346
+    }
+  ],
+  "required_direct_terms": {
+    "mu": {
+      "holomorphic_T_over_M": 70.8590593668365,
+      "wrong_Higgs_T_over_M": 1.4171811873367302
+    },
+    "e": {
+      "holomorphic_T_over_M": 0.3370964960169892,
+      "wrong_Higgs_T_over_M": 0.006741929920339784
+    },
+    "s": {
+      "holomorphic_T_over_M": 1.7413785827408244,
+      "wrong_Higgs_T_over_M": 0.03482757165481649
+    },
+    "d": {
+      "holomorphic_T_over_M": 0.08900379422897547,
+      "wrong_Higgs_T_over_M": 0.0017800758845795094
+    },
+    "c": {
+      "holomorphic_T_over_M": 0.38697301838684983,
+      "wrong_Higgs_T_over_M": 19.348650919342493
+    },
+    "u": {
+      "holomorphic_T_over_M": 0.0007739460367736997,
+      "wrong_Higgs_T_over_M": 0.038697301838684986
+    }
+  },
+  "D_flat_ray": {
+    "Hu": [
+      0,
+      1
+    ],
+    "L": [
+      0,
+      1
+    ],
+    "Hd": [
+      2,
+      0
+    ],
+    "e": [
+      1,
+      0
+    ]
+  },
+  "D_Y2": 0,
+  "D_BL": 0,
+  "wrong_Higgs_muon_quartic_needed_equal_mass_comparator": 0.4016805035482289,
+  "assumptions": "Pass13199 alpha conventions; degenerate gaugino/sfermion mass M; small LR insertion; zero-momentum one-loop comparator; no full lifetime, HYM normalization, metastability analysis or flavor fit"
+}

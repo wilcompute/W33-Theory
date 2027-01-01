@@ -1,0 +1,50 @@
+{
+  "ambient_dim": 3,
+  "physical_dim": 2,
+  "left_annihilation": -0.8408964152537147,
+  "right_annihilation": 1.1892071150027212,
+  "direct_gauge_hopping": -1.0000000000000004,
+  "relay_coefficient_matrix": [
+    [
+      -0.0,
+      0.2782608695652176
+    ],
+    [
+      0.2782608695652176,
+      -0.0
+    ]
+  ],
+  "second_order_error": 1.1102230246251565e-16,
+  "controls": [
+    {
+      "h": 0.3,
+      "scaled_low_error": 0.0005602155897472261,
+      "max_reservoir_occupation": 0.002011252094181499
+    },
+    {
+      "h": 0.2,
+      "scaled_low_error": 0.00011092847930005423,
+      "max_reservoir_occupation": 0.00039856979262142876
+    },
+    {
+      "h": 0.12,
+      "scaled_low_error": 1.438381410567846e-05,
+      "max_reservoir_occupation": 5.169050368281314e-05
+    },
+    {
+      "h": 0.08,
+      "scaled_low_error": 2.8414190273995388e-06,
+      "max_reservoir_occupation": 1.0211316975753265e-05
+    },
+    {
+      "h": 0.04,
+      "scaled_low_error": 1.7759157822094807e-07,
+      "max_reservoir_occupation": 6.382195304253031e-07
+    }
+  ],
+  "center_parity": [
+    true,
+    true,
+    true
+  ]
+}

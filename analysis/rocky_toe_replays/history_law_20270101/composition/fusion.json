@@ -1,0 +1,986 @@
+{
+  "moment_controls": [
+    {
+      "d": 2,
+      "trace_A": 6,
+      "trace_B": 6,
+      "preserve_dual": 1,
+      "transpose_dual": "2/3"
+    },
+    {
+      "d": 3,
+      "trace_A": 12,
+      "trace_B": 12,
+      "preserve_dual": 1,
+      "transpose_dual": "1/2"
+    },
+    {
+      "d": 4,
+      "trace_A": 20,
+      "trace_B": 20,
+      "preserve_dual": 1,
+      "transpose_dual": "2/5"
+    },
+    {
+      "d": 5,
+      "trace_A": 30,
+      "trace_B": 30,
+      "preserve_dual": 1,
+      "transpose_dual": "1/3"
+    },
+    {
+      "d": 6,
+      "trace_A": 42,
+      "trace_B": 42,
+      "preserve_dual": 1,
+      "transpose_dual": "2/7"
+    },
+    {
+      "d": 7,
+      "trace_A": 56,
+      "trace_B": 56,
+      "preserve_dual": 1,
+      "transpose_dual": "1/4"
+    },
+    {
+      "d": 8,
+      "trace_A": 72,
+      "trace_B": 72,
+      "preserve_dual": 1,
+      "transpose_dual": "2/9"
+    },
+    {
+      "d": 9,
+      "trace_A": 90,
+      "trace_B": 90,
+      "preserve_dual": 1,
+      "transpose_dual": "1/5"
+    }
+  ],
+  "channel_controls": [
+    {
+      "dimensions": [
+        2,
+        2
+      ],
+      "exact_success": "1/2",
+      "deterministic_fidelity": "5/6",
+      "kraus_count": 4,
+      "trace_residual": 5.551115123125783e-16,
+      "max_fidelity_residual": 1.4432899320127035e-15,
+      "max_exact_success_residual": 6.661338147750939e-16,
+      "max_conditional_target_residual": 1.6653345369377348e-16,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        2,
+        3
+      ],
+      "exact_success": "1/2",
+      "deterministic_fidelity": "5/6",
+      "kraus_count": 4,
+      "trace_residual": 5.551115123125783e-16,
+      "max_fidelity_residual": 1.4432899320127035e-15,
+      "max_exact_success_residual": 6.661338147750939e-16,
+      "max_conditional_target_residual": 1.1102230246251565e-16,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            1
+          ],
+          "output_sign": 1,
+          "kraus_count": 3
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        3,
+        3
+      ],
+      "exact_success": "1/2",
+      "deterministic_fidelity": "3/4",
+      "kraus_count": 7,
+      "trace_residual": 4.440892098500626e-16,
+      "max_fidelity_residual": 1.2212453270876722e-15,
+      "max_exact_success_residual": 6.661338147750939e-16,
+      "max_conditional_target_residual": 5.551115123125783e-17,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 6
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        2,
+        2,
+        2
+      ],
+      "exact_success": "1/4",
+      "deterministic_fidelity": "3/4",
+      "kraus_count": 10,
+      "trace_residual": 6.661338147750939e-16,
+      "max_fidelity_residual": 1.1102230246251565e-15,
+      "max_exact_success_residual": 3.608224830031759e-16,
+      "max_conditional_target_residual": 2.220446049250313e-16,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        },
+        {
+          "bits": [
+            0,
+            1,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        },
+        {
+          "bits": [
+            0,
+            1,
+            1
+          ],
+          "output_sign": 1,
+          "kraus_count": 3
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        2,
+        2,
+        3
+      ],
+      "exact_success": "1/4",
+      "deterministic_fidelity": "17/24",
+      "kraus_count": 13,
+      "trace_residual": 6.661338147750939e-16,
+      "max_fidelity_residual": 1.4432899320127035e-15,
+      "max_exact_success_residual": 4.440892098500626e-16,
+      "max_conditional_target_residual": 6.938893903907228e-17,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 6
+        },
+        {
+          "bits": [
+            0,
+            1,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        },
+        {
+          "bits": [
+            0,
+            1,
+            1
+          ],
+          "output_sign": 1,
+          "kraus_count": 3
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "exact_success": "1/8",
+      "deterministic_fidelity": "5/8",
+      "kraus_count": 40,
+      "trace_residual": 8.881784197001252e-16,
+      "max_fidelity_residual": 1.5543122344752192e-15,
+      "max_exact_success_residual": 2.498001805406602e-16,
+      "max_conditional_target_residual": 1.1102230246251565e-16,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        },
+        {
+          "bits": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        },
+        {
+          "bits": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 9
+        },
+        {
+          "bits": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 3
+        },
+        {
+          "bits": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 9
+        },
+        {
+          "bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 9
+        },
+        {
+          "bits": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output_sign": 1,
+          "kraus_count": 3
+        }
+      ]
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3
+      ],
+      "exact_success": "1/4",
+      "deterministic_fidelity": "5/8",
+      "kraus_count": 19,
+      "trace_residual": 4.440892098500626e-16,
+      "max_fidelity_residual": 1.2212453270876722e-15,
+      "max_exact_success_residual": 4.163336342344337e-16,
+      "max_conditional_target_residual": 2.7755575615628914e-16,
+      "sector_kraus_count": [
+        {
+          "bits": [
+            0,
+            0,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 1
+        },
+        {
+          "bits": [
+            0,
+            0,
+            1
+          ],
+          "output_sign": 0,
+          "kraus_count": 6
+        },
+        {
+          "bits": [
+            0,
+            1,
+            0
+          ],
+          "output_sign": 0,
+          "kraus_count": 6
+        },
+        {
+          "bits": [
+            0,
+            1,
+            1
+          ],
+          "output_sign": 1,
+          "kraus_count": 6
+        }
+      ]
+    }
+  ],
+  "frontiers": [
+    {
+      "d": 2,
+      "k": 2,
+      "deterministic_fidelity": "5/6",
+      "frontier": [
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "8/9",
+          "float_fidelity": 0.8888888888888888
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "5/6",
+          "float_fidelity": 0.8333333333333334
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "k": 3,
+      "deterministic_fidelity": "3/4",
+      "frontier": [
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "5/6",
+          "float_fidelity": 0.8333333333333334
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "7/9",
+          "float_fidelity": 0.7777777777777778
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "3/4",
+          "float_fidelity": 0.75
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "k": 4,
+      "deterministic_fidelity": "5/8",
+      "frontier": [
+        {
+          "success": "1/8",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "5/6",
+          "float_fidelity": 0.8333333333333334
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "3/4",
+          "float_fidelity": 0.75
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "37/54",
+          "float_fidelity": 0.6851851851851852
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "5/8",
+          "float_fidelity": 0.625
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "k": 6,
+      "deterministic_fidelity": "395/864",
+      "frontier": [
+        {
+          "success": "1/32",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "49/72",
+          "float_fidelity": 0.6805555555555556
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "9/16",
+          "float_fidelity": 0.5625
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "331/648",
+          "float_fidelity": 0.5108024691358025
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "395/864",
+          "float_fidelity": 0.45717592592592593
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "k": 8,
+      "deterministic_fidelity": "3425/10368",
+      "frontier": [
+        {
+          "success": "1/128",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "149/288",
+          "float_fidelity": 0.5173611111111112
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "241/576",
+          "float_fidelity": 0.4184027777777778
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "971/2592",
+          "float_fidelity": 0.3746141975308642
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "3425/10368",
+          "float_fidelity": 0.33034336419753085
+        }
+      ]
+    },
+    {
+      "d": 2,
+      "k": 12,
+      "deterministic_fidelity": "84115/497664",
+      "frontier": [
+        {
+          "success": "1/2048",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "3931/13824",
+          "float_fidelity": 0.2843605324074074
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "56275/248832",
+          "float_fidelity": 0.22615660365226337
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "72659/373248",
+          "float_fidelity": 0.19466681670096023
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "84115/497664",
+          "float_fidelity": 0.16901965985082304
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "deterministic_fidelity": "3/4",
+      "frontier": [
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "5/6",
+          "float_fidelity": 0.8333333333333334
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "3/4",
+          "float_fidelity": 0.75
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "k": 3,
+      "deterministic_fidelity": "5/8",
+      "frontier": [
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "3/4",
+          "float_fidelity": 0.75
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "2/3",
+          "float_fidelity": 0.6666666666666666
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "5/8",
+          "float_fidelity": 0.625
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "k": 4,
+      "deterministic_fidelity": "15/32",
+      "frontier": [
+        {
+          "success": "1/8",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "3/4",
+          "float_fidelity": 0.75
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "5/8",
+          "float_fidelity": 0.625
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "13/24",
+          "float_fidelity": 0.5416666666666666
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "15/32",
+          "float_fidelity": 0.46875
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "k": 6,
+      "deterministic_fidelity": "9/32",
+      "frontier": [
+        {
+          "success": "1/32",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "17/32",
+          "float_fidelity": 0.53125
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "25/64",
+          "float_fidelity": 0.390625
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "1/3",
+          "float_fidelity": 0.3333333333333333
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "9/32",
+          "float_fidelity": 0.28125
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "k": 8,
+      "deterministic_fidelity": "339/2048",
+      "frontier": [
+        {
+          "success": "1/128",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "43/128",
+          "float_fidelity": 0.3359375
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "123/512",
+          "float_fidelity": 0.240234375
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "307/1536",
+          "float_fidelity": 0.19986979166666666
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "339/2048",
+          "float_fidelity": 0.16552734375
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "k": 12,
+      "deterministic_fidelity": "3645/65536",
+      "frontier": [
+        {
+          "success": "1/2048",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1029/8192",
+          "float_fidelity": 0.1256103515625
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "713/8192",
+          "float_fidelity": 0.0870361328125
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "841/12288",
+          "float_fidelity": 0.06844075520833333
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "3645/65536",
+          "float_fidelity": 0.0556182861328125
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "k": 2,
+      "deterministic_fidelity": "7/10",
+      "frontier": [
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "4/5",
+          "float_fidelity": 0.8
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "7/10",
+          "float_fidelity": 0.7
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "k": 3,
+      "deterministic_fidelity": "11/20",
+      "frontier": [
+        {
+          "success": "1/4",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "7/10",
+          "float_fidelity": 0.7
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "3/5",
+          "float_fidelity": 0.6
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "11/20",
+          "float_fidelity": 0.55
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "k": 4,
+      "deterministic_fidelity": "77/200",
+      "frontier": [
+        {
+          "success": "1/8",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "7/10",
+          "float_fidelity": 0.7
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "11/20",
+          "float_fidelity": 0.55
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "23/50",
+          "float_fidelity": 0.46
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "77/200",
+          "float_fidelity": 0.385
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "k": 6,
+      "deterministic_fidelity": "161/800",
+      "frontier": [
+        {
+          "success": "1/32",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "89/200",
+          "float_fidelity": 0.445
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "121/400",
+          "float_fidelity": 0.3025
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "247/1000",
+          "float_fidelity": 0.247
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "161/800",
+          "float_fidelity": 0.20125
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "k": 8,
+      "deterministic_fidelity": "329/3200",
+      "frontier": [
+        {
+          "success": "1/128",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "197/800",
+          "float_fidelity": 0.24625
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "1301/8000",
+          "float_fidelity": 0.162625
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "2571/20000",
+          "float_fidelity": 0.12855
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "329/3200",
+          "float_fidelity": 0.1028125
+        }
+      ]
+    },
+    {
+      "d": 4,
+      "k": 12,
+      "deterministic_fidelity": "829913/32000000",
+      "frontier": [
+        {
+          "success": "1/2048",
+          "conditional_fidelity": "1",
+          "float_fidelity": 1.0
+        },
+        {
+          "success": "1/4",
+          "conditional_fidelity": "22433/320000",
+          "float_fidelity": 0.070103125
+        },
+        {
+          "success": "1/2",
+          "conditional_fidelity": "28417/640000",
+          "float_fidelity": 0.0444015625
+        },
+        {
+          "success": "3/4",
+          "conditional_fidelity": "52823/1600000",
+          "float_fidelity": 0.033014375
+        },
+        {
+          "success": "1",
+          "conditional_fidelity": "829913/32000000",
+          "float_fidelity": 0.02593478125
+        }
+      ]
+    }
+  ],
+  "finite_design_controls": [
+    {
+      "d": 2,
+      "states": 6,
+      "haar_moment_residual": 8.326672684688674e-17,
+      "test_pairs": 36,
+      "deterministic_fidelity": 0.8333333333333321,
+      "herald_success": 0.4999999999999997,
+      "herald_correct_numerator": 0.4999999999999992
+    },
+    {
+      "d": 3,
+      "states": 12,
+      "haar_moment_residual": 5.552959965340395e-17,
+      "test_pairs": 144,
+      "deterministic_fidelity": 0.75,
+      "herald_success": 0.4999999999999999,
+      "herald_correct_numerator": 0.5
+    },
+    {
+      "d": 5,
+      "states": 30,
+      "haar_moment_residual": 2.7760381765446115e-17
+    },
+    {
+      "d": 7,
+      "states": 56,
+      "haar_moment_residual": 1.3877792320837674e-17
+    }
+  ]
+}
