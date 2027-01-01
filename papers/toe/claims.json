@@ -1822,7 +1822,7 @@
  {
   "id": "I193",
   "claim": "A rotation of the height plane combined with an E8 charge and a reflection combined with charge conjugation forbid masses for the adjoint fermions of the twelve vectors to all orders",
-  "status": "computed",
+  "status": "withdrawn",
   "evidence": "analysis/toe_pass13192_partner.py",
   "kill": "a loop that breaks one of these symmetries while the vacuum and the boundary respect them"
  },
@@ -1839,5 +1839,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13192_balance.py",
   "kill": "a second plane rotation with a positive number"
+ },
+ {
+  "id": "I196",
+  "claim": "The boundary reflection used before allows an adjoint fermion mass from the three form along the circle and the height plane so the claim of an exact zero is withdrawn and the coefficient is small instead",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_mirror.py",
+  "kill": "an error in the ten dimensional gamma matrices"
+ },
+ {
+  "id": "I197",
+  "claim": "All 15 cover modes of the rank three bundle on the quintic with free order five action give cubics that are diagonal in three orbits",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_curved.py",
+  "kill": "a cubic between modes of different orbits"
+ },
+ {
+  "id": "I198",
+  "claim": "Two singlet vacuum values in different orbits leave one Higgs pair and rank one mass tables but also one light triplet pair",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_third.py",
+  "kill": "a cubic that mixes orbits"
  }
 ]

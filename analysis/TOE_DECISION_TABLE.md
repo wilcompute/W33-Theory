@@ -323,6 +323,7 @@
 | Coupling count corrected, one E8 meets (13190) | height vectors and a factor 2 in adjoint fermions were missing since 13182; two loop recount closes within .5 at h about 1.5e16, neutrino step fits too; 2/5 not dynamical; rotated planes, family masses from the turn, label protection closed |
 | Full coupling count, loop mass, clocks, folds (13191) | meets with height scalars at h .8 to 1.8e16 and neutrino scale; loop coefficient k = 3 needed (1 natural); internal rotations closed (only two planes, never positive); Z5 and Z7 tables fail mixings |
 | Loop mass zero, narrow door, corner, balance, gravity (13192) | k = 0 by two symmetries, plain one E8 model excluded; boundary mass leaves h 1.6 to 1.8e16; order three corner gives u at most 0; contact alone gives SU(5); gravity loops with all E8 states uncontrolled; two cost clocks fail |
+| Exact zero withdrawn, circle world closed, three orbits (13193) | k small, not zero; loop and flux masses miss by 5.6 and 1.8; quintic / Z5: order five turn plus heights gives 12 forces, cubics diagonal in three orbits, two heights leave one Higgs pair and a light triplet |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

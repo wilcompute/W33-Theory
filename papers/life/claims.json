@@ -17481,7 +17481,7 @@
  {
   "id": "L2498",
   "claim": "In the world with one E8 a rotation combined with an E8 charge and a reflection combined with charge reversal forbid every loop mass for the partners of our twelve carriers",
-  "status": "conditional theorem",
+  "status": "withdrawn",
   "evidence": "analysis/toe_pass13192_partner.py",
   "kill": "a loop that breaks one of the two symmetries while the turn and the heights and the point respect them"
  },
@@ -17533,5 +17533,54 @@
   "status": "theorem and computed",
   "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/klein/run.py",
   "kill": "failed exact Pfaffian, fixed-real-structure or Hopf Pluecker identity"
+ },
+ {
+  "id": "L2506",
+  "claim": "The mirror used in the last section allows a mass of the carrier partners built from the circle direction and the plane of the height field so the loop number is not exactly zero",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13193_mirror.py",
+  "kill": "an error in the ten dimensional spin matrices"
+ },
+ {
+  "id": "L2507",
+  "claim": "With a loop number estimated between 1e-5 and 1e-3 the three strengths miss by at least 5.6 in the world with one E8 on a circle",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_door.py",
+  "kill": "a loop mass a hundred times larger than this estimate"
+ },
+ {
+  "id": "L2508",
+  "claim": "A flux as source of the partner mass also makes the heavy quarks heavy and the strengths then miss by at least 1.8",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_door.py",
+  "kill": "a flux that acts on the partners alone"
+ },
+ {
+  "id": "L2509",
+  "claim": "Turns of order five in E6 leave at least 16 carriers in our search and together with two heights several kinds leave exactly our twelve",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_curved.py",
+  "kill": "a turn of order five with fewer than 16 carriers"
+ },
+ {
+  "id": "L2510",
+  "claim": "All 15 modes of the three family bundle on the covering quintic are the functions on 15 points with one residue weight so every cubic is diagonal in three orbits",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_curved.py",
+  "kill": "a cubic between modes of different orbits"
+ },
+ {
+  "id": "L2511",
+  "claim": "Two heights in two different orbits leave exactly one light Higgs pair and one light coloured pair and mass tables of rank one with aligned heavy quarks",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13193_third.py",
+  "kill": "a cubic that mixes orbits"
+ },
+ {
+  "id": "L2512",
+  "claim": "In the curved three family space the strengths meet at first order only with supersymmetry and a coloured twin above about 5e14 GeV and miss by 3.2 or more with a light twin",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13193_third.py",
+  "kill": "other particles below the top scale"
  }
 ]
