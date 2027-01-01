@@ -1,0 +1,116 @@
+{
+  "plucker_basis": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "antiunitary_matrix": [
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "map_matrix": [
+    [
+      "0",
+      "1",
+      "0",
+      "-I",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "I"
+    ],
+    [
+      "1",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "I"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "I",
+      "0",
+      "0"
+    ]
+  ],
+  "complex_basis_determinant": "8",
+  "pfaffian_normalization": "-1",
+  "ordinary_real_signature": [
+    3,
+    3
+  ],
+  "quaternionic_signature_after_pfaffian_normalization": [
+    1,
+    5
+  ],
+  "hopf_rank2_plucker_identity": true,
+  "exact_symbolic_checks": "time reversal, real forms, Pfaffian, Hopf and wedge identity"
+}

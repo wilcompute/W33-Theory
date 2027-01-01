@@ -2,7 +2,7 @@
 import json,math,os,shutil,subprocess,sys,tempfile
 from pathlib import Path
 src=Path(__file__).resolve().parent
-jobs=[('quotient','run.py','results.json'),('monodromy','run.py','results.json'),('gravity','gravity.py','gravity.json'),('glue','glue.py','results.json'),('processor','processor.py','processor.json'),('processor','fixed_cell.py','fixed_cell.json'),('processor','fiber_record.py','fiber_record.json'),('photon','photonlimit.py','photonlimit.json'),('flavor','flavor.py','flavor.json'),('history','history.py','history.json')]
+jobs=[('quotient','run.py','results.json'),('monodromy','run.py','results.json'),('gravity','gravity.py','gravity.json'),('glue','glue.py','results.json'),('processor','processor.py','processor.json'),('processor','fixed_cell.py','fixed_cell.json'),('processor','fiber_record.py','fiber_record.json'),('photon','photonlimit.py','photonlimit.json'),('flavor','flavor.py','flavor.json'),('history','history.py','history.json'),('klein','run.py','results.json')]
 if len(sys.argv)>1:jobs=[j for j in jobs if j[0] in sys.argv[1:] or j[1] in sys.argv[1:]];assert jobs
 def compare(a,b,p='$'):
  if isinstance(a,bool) or isinstance(b,bool):assert a==b,(p,a,b)
