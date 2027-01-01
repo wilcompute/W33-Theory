@@ -1,0 +1,33 @@
+{
+  "intertwiner_U": [
+    [
+      "-sqrt(2)/2",
+      "-sqrt(2)*I/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-sqrt(2)/2",
+      "-sqrt(2)*I/2"
+    ],
+    [
+      "-sqrt(2)*I/2",
+      "-sqrt(2)/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "sqrt(2)*I/2",
+      "sqrt(2)/2"
+    ]
+  ],
+  "complex_kernel_dim": 1,
+  "exact_clifford_intertwiner": true,
+  "spin2_casimir": "{6: 5}",
+  "dirac_velocity_clock_casimir": "{2: 3, 0: 2}",
+  "physical_rotation_equivariant_linear_map_dimension": 0
+}
