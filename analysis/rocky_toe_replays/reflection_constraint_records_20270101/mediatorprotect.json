@@ -1,0 +1,98 @@
+{
+  "parent": [
+    {
+      "delta": 1,
+      "t": 0.05,
+      "home_weight": 0.9950370382571101,
+      "gap": 4.595052138789413e-08,
+      "leading_gap": 4.6875000000000014e-08,
+      "relative_error": 0.019722210391592245,
+      "erasure_recovery_ranks": [
+        12,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "delta": 1,
+      "t": 0.1,
+      "home_weight": 0.9805717194827973,
+      "gap": 2.772856059873874e-06,
+      "leading_gap": 3.000000000000001e-06,
+      "relative_error": 0.075714646708709,
+      "erasure_recovery_ranks": [
+        12,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "delta": 1,
+      "t": 0.25,
+      "home_weight": 0.8931419514083134,
+      "gap": 0.0004640549728973653,
+      "leading_gap": 0.000732421875,
+      "relative_error": 0.3664102770041306,
+      "erasure_recovery_ranks": [
+        12,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "delta": 1,
+      "t": 0.5,
+      "home_weight": 0.6889745297850665,
+      "gap": 0.010569106665038852,
+      "leading_gap": 0.046875,
+      "relative_error": 0.7745257244791711,
+      "erasure_recovery_ranks": [
+        12,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "delta": 1,
+      "t": 1,
+      "home_weight": 0.41767260397385453,
+      "gap": 0.07343652135567269,
+      "leading_gap": 3.0,
+      "relative_error": 0.9755211595481091,
+      "erasure_recovery_ranks": [
+        12,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "delta": 10,
+      "t": 1,
+      "home_weight": 0.9805717194827973,
+      "gap": 2.772856059252149e-05,
+      "leading_gap": 3e-05,
+      "relative_error": 0.07571464691595037,
+      "erasure_recovery_ranks": [
+        12,
+        4,
+        6,
+        6
+      ]
+    }
+  ],
+  "kinematic_dimension": 3888,
+  "matched_tag_dimension": 486,
+  "random_clock_KL_checks": 8640,
+  "bell_outcomes": 729,
+  "nonzero_bell_outcomes": 81,
+  "accepted_bell_outcomes": 9,
+  "accepted_probability": 0.16666666666666666,
+  "erased_column_inference_checks": 243,
+  "deterministic_adaptive_bell_checks": 108,
+  "gauge_multiplicity_checks": 3
+}

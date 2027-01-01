@@ -1,0 +1,568 @@
+{
+  "status": "PASS",
+  "lower": {
+    "cube_dimension": 531441,
+    "divergence_sectors": 130193,
+    "iterations": [
+      [
+        0,
+        -6.0
+      ],
+      [
+        10,
+        -2.501505
+      ],
+      [
+        40,
+        -2.493399
+      ],
+      [
+        80,
+        -2.493399
+      ],
+      [
+        120,
+        -2.493399
+      ]
+    ],
+    "certified_per_site_lower": -2.493399,
+    "numerical_cluster_min": -2.493396370471691
+  },
+  "small": {
+    "shape": [
+      2,
+      2
+    ],
+    "boundary_states": 19,
+    "layers": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "rows": [
+      {
+        "rho": 0.2,
+        "perron_root": 1.0188498279715106,
+        "subleading_transfer_ratio": 0.060622150828821525,
+        "transfer_correlation_length": 0.3567485318464378,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.11706759510614138,
+            "electric_per_site": 0.005481903701976944,
+            "horizontal_plaquette": 0.0816996658720789,
+            "vertical_plaquette": 0.08169966587207889,
+            "normalization_log_per_layer": 0.010542784340355443
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.15736927826976058,
+            "electric_per_site": 0.00773594631593895,
+            "horizontal_plaquette": 0.08280265998371619,
+            "vertical_plaquette": 0.08246926306256097,
+            "normalization_log_per_layer": 0.014596867649564462
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.17754803425864482,
+            "electric_per_site": 0.008876110339037069,
+            "horizontal_plaquette": 0.083358347373556,
+            "vertical_plaquette": 0.08271141194908793,
+            "normalization_log_per_layer": 0.016635598642511056
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.18763746404179832,
+            "electric_per_site": 0.00944622747185497,
+            "horizontal_plaquette": 0.08363619874091519,
+            "vertical_plaquette": 0.08280831580970437,
+            "normalization_log_per_layer": 0.017654985030638694
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.19772689382570746,
+            "electric_per_site": 0.010016344605450724,
+            "horizontal_plaquette": 0.0839140501083739,
+            "vertical_plaquette": 0.08289310668848562,
+            "normalization_log_per_layer": 0.018674371419047143
+          }
+        ]
+      },
+      {
+        "rho": 0.4,
+        "perron_root": 1.4510503245479176,
+        "subleading_transfer_ratio": 0.2166946987437575,
+        "transfer_correlation_length": 0.6539085472016244,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.38953534435858306,
+            "electric_per_site": 0.09203319195237769,
+            "horizontal_plaquette": 0.3210456908739738,
+            "vertical_plaquette": 0.32104569087397383,
+            "normalization_log_per_layer": 0.18715940963814642
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.51629714040735,
+            "electric_per_site": 0.13618447573810344,
+            "horizontal_plaquette": 0.3271513098640476,
+            "vertical_plaquette": 0.3259373074756198,
+            "normalization_log_per_layer": 0.2777828556429269
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.5787890122582455,
+            "electric_per_site": 0.15891374849289952,
+            "horizontal_plaquette": 0.32935808627164437,
+            "vertical_plaquette": 0.3274421243516131,
+            "normalization_log_per_layer": 0.32501532538218725
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.6100163852190257,
+            "electric_per_site": 0.17028040463278,
+            "horizontal_plaquette": 0.3304411688418958,
+            "vertical_plaquette": 0.32804064289645746,
+            "normalization_log_per_layer": 0.34865148661052564
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.6412437432313753,
+            "electric_per_site": 0.1816470578224958,
+            "horizontal_plaquette": 0.3315242340748147,
+            "vertical_plaquette": 0.32856434200823187,
+            "normalization_log_per_layer": 0.372287655966312
+          }
+        ]
+      },
+      {
+        "rho": 0.6,
+        "perron_root": 3.724603509007603,
+        "subleading_transfer_ratio": 0.2778882955769596,
+        "transfer_correlation_length": 0.7809229515959266,
+        "variational_electric_probe": {
+          "curl_lambda": 3.9999999999999996,
+          "variance": 0.8265890801011514,
+          "gaussian_variance": 1.414213562373095,
+          "variance_over_gaussian": 0.5844867437942746
+        },
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.480624158537925,
+            "electric_per_site": 0.2584022558228744,
+            "horizontal_plaquette": 0.49268427624053285,
+            "vertical_plaquette": 0.49268427624053296,
+            "normalization_log_per_layer": 0.7465980762009911
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.5949070234069784,
+            "electric_per_site": 0.3235289616329892,
+            "horizontal_plaquette": 0.45561205452843356,
+            "vertical_plaquette": 0.4604199718505006,
+            "normalization_log_per_layer": 1.030181637376352
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.6523255212386694,
+            "electric_per_site": 0.35562175888768593,
+            "horizontal_plaquette": 0.43765332275900415,
+            "vertical_plaquette": 0.4509260678553447,
+            "normalization_log_per_layer": 1.172570096362217
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.6810363949014608,
+            "electric_per_site": 0.37166730107430235,
+            "horizontal_plaquette": 0.42867601066144273,
+            "vertical_plaquette": 0.44712836834402225,
+            "normalization_log_per_layer": 1.2437652509903039
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.7097472686100128,
+            "electric_per_site": 0.38771284324653177,
+            "horizontal_plaquette": 0.419698698622119,
+            "vertical_plaquette": 0.4438053812727425,
+            "normalization_log_per_layer": 1.3149604056314554
+          }
+        ]
+      },
+      {
+        "rho": 0.8,
+        "perron_root": 10.29403427006082,
+        "subleading_transfer_ratio": 0.2862758411466432,
+        "transfer_correlation_length": 0.7994886768215894,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.42040537749244483,
+            "electric_per_site": 0.3484820235607808,
+            "horizontal_plaquette": 0.5125916007021504,
+            "vertical_plaquette": 0.5125916007021505,
+            "normalization_log_per_layer": 1.4542788008889742
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.5044197277587894,
+            "electric_per_site": 0.42003984369256836,
+            "horizontal_plaquette": 0.45366397410792253,
+            "vertical_plaquette": 0.46508505626493096,
+            "normalization_log_per_layer": 1.8919975446389732
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.5480913134685065,
+            "electric_per_site": 0.4564118508462879,
+            "horizontal_plaquette": 0.4265280229953188,
+            "vertical_plaquette": 0.4521366587526486,
+            "normalization_log_per_layer": 2.1117795682262237
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.5699303781894332,
+            "electric_per_site": 0.4745991480664915,
+            "horizontal_plaquette": 0.41296649445825195,
+            "vertical_plaquette": 0.44695801548095926,
+            "normalization_log_per_layer": 2.221672049273131
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.5917694430399327,
+            "electric_per_site": 0.4927864453297001,
+            "horizontal_plaquette": 0.3994049661935204,
+            "vertical_plaquette": 0.4424267026364363,
+            "normalization_log_per_layer": 2.331564530354691
+          }
+        ]
+      },
+      {
+        "rho": 1.0,
+        "perron_root": 26.62142148437744,
+        "subleading_transfer_ratio": 0.29449622752077254,
+        "transfer_correlation_length": 0.818003212999769,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.34782608695652173,
+            "electric_per_site": 0.3913043478260869,
+            "horizontal_plaquette": 0.4927536231884058,
+            "vertical_plaquette": 0.49275362318840576,
+            "normalization_log_per_layer": 2.11705325229863
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.3808132910736849,
+            "electric_per_site": 0.4798955938102044,
+            "horizontal_plaquette": 0.4185362417914776,
+            "vertical_plaquette": 0.434293842658767,
+            "normalization_log_per_layer": 2.6961569192818153
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.39817134754167716,
+            "electric_per_site": 0.5266945085559996,
+            "horizontal_plaquette": 0.3867182876044395,
+            "vertical_plaquette": 0.418003835597404,
+            "normalization_log_per_layer": 2.988924914858675
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.40685004168244276,
+            "electric_per_site": 0.550110545141321,
+            "horizontal_plaquette": 0.370841794675054,
+            "vertical_plaquette": 0.4114878343926596,
+            "normalization_log_per_layer": 3.135320562351083
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.415528735732293,
+            "electric_per_site": 0.5735265838620588,
+            "horizontal_plaquette": 0.3549653055816604,
+            "vertical_plaquette": 0.4057863334017608,
+            "normalization_log_per_layer": 3.281716210653885
+          }
+        ]
+      }
+    ]
+  },
+  "wide": {
+    "shape": [
+      3,
+      3
+    ],
+    "boundary_states": 3139,
+    "layers": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "rows": [
+      {
+        "rho": 0.2,
+        "perron_root": 1.066657786074837,
+        "subleading_transfer_ratio": 0.1016602807319668,
+        "transfer_correlation_length": 0.4374226243552675,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.17560726227834794,
+            "electric_per_site": 0.008857728794021165,
+            "horizontal_plaquette": 0.08289951504745514,
+            "vertical_plaquette": 0.08308239993930674,
+            "normalization_log_per_layer": 0.03721508927713528
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.2308083599399019,
+            "electric_per_site": 0.012435368077962639,
+            "horizontal_plaquette": 0.0843265579598723,
+            "vertical_plaquette": 0.08414339380454458,
+            "normalization_log_per_layer": 0.05079559006628798
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.2584932775090715,
+            "electric_per_site": 0.014269047745580934,
+            "horizontal_plaquette": 0.08505507447862165,
+            "vertical_plaquette": 0.08449620626013803,
+            "normalization_log_per_layer": 0.05766253324940745
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.2723361925990383,
+            "electric_per_site": 0.015186213208788062,
+            "horizontal_plaquette": 0.08541942791570052,
+            "vertical_plaquette": 0.08463761017532592,
+            "normalization_log_per_layer": 0.06109636438000505
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.28617910774998795,
+            "electric_per_site": 0.01610337872871855,
+            "horizontal_plaquette": 0.08578378136692359,
+            "vertical_plaquette": 0.0847613386405404,
+            "normalization_log_per_layer": 0.06453019554807321
+          }
+        ]
+      },
+      {
+        "rho": 0.4,
+        "perron_root": 4.4754865456756985,
+        "subleading_transfer_ratio": 0.3588891201663296,
+        "transfer_correlation_length": 0.9758555806155583,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.5718454143815537,
+            "electric_per_site": 0.15881657433342364,
+            "horizontal_plaquette": 0.3285526136127723,
+            "vertical_plaquette": 0.3289614157943847,
+            "normalization_log_per_layer": 0.7344629249696225
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.7335431402767687,
+            "electric_per_site": 0.227681210664837,
+            "horizontal_plaquette": 0.332581017692913,
+            "vertical_plaquette": 0.33279838982950816,
+            "normalization_log_per_layer": 1.1028865906313496
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.8120646008666947,
+            "electric_per_site": 0.2615265519449951,
+            "horizontal_plaquette": 0.33266613610407453,
+            "vertical_plaquette": 0.3333805374510768,
+            "normalization_log_per_layer": 1.3005016763698412
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.851262105927847,
+            "electric_per_site": 0.27837836521886705,
+            "horizontal_plaquette": 0.33264642862088645,
+            "vertical_plaquette": 0.3335819027268149,
+            "normalization_log_per_layer": 1.3995582031977634
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.8904594773800372,
+            "electric_per_site": 0.2952299438950978,
+            "horizontal_plaquette": 0.33262657850073496,
+            "vertical_plaquette": 0.333758006811264,
+            "normalization_log_per_layer": 1.4986150711073116
+          }
+        ]
+      },
+      {
+        "rho": 0.6,
+        "perron_root": 81.61944243128806,
+        "subleading_transfer_ratio": 0.3907043808494761,
+        "transfer_correlation_length": 1.0640515806786657,
+        "variational_electric_probe": {
+          "curl_lambda": 1.9999999999999996,
+          "variance": 0.8099273713043899,
+          "gaussian_variance": 0.9999999999999999,
+          "variance_over_gaussian": 0.80992737130439
+        },
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.6426700425123256,
+            "electric_per_site": 0.348419871715006,
+            "horizontal_plaquette": 0.4455277997492061,
+            "vertical_plaquette": 0.4462989025043613,
+            "normalization_log_per_layer": 2.6145091682491697
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.7893396046747141,
+            "electric_per_site": 0.4191052282457292,
+            "horizontal_plaquette": 0.41708418531741015,
+            "vertical_plaquette": 0.4188516674302616,
+            "normalization_log_per_layer": 3.504248604547443
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.8629260890769825,
+            "electric_per_site": 0.4539822206976624,
+            "horizontal_plaquette": 0.4039284187643565,
+            "vertical_plaquette": 0.41051178275509304,
+            "normalization_log_per_layer": 3.9531226719508044
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.8997262134931486,
+            "electric_per_site": 0.4714172287834185,
+            "horizontal_plaquette": 0.3973672299224835,
+            "vertical_plaquette": 0.40717125071596605,
+            "normalization_log_per_layer": 4.17759507805228
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.9365263444969766,
+            "electric_per_site": 0.4888522353879758,
+            "horizontal_plaquette": 0.39080605374716265,
+            "vertical_plaquette": 0.40424828287446957,
+            "normalization_log_per_layer": 4.402067498678758
+          }
+        ]
+      },
+      {
+        "rho": 0.8,
+        "perron_root": 1374.7164047359847,
+        "subleading_transfer_ratio": 0.3967277071509522,
+        "transfer_correlation_length": 1.0816597868299875,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.5410831306333744,
+            "electric_per_site": 0.4456455365074718,
+            "horizontal_plaquette": 0.44392433602024384,
+            "vertical_plaquette": 0.44409694300880553,
+            "normalization_log_per_layer": 4.682359260355291
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.6597077202003746,
+            "electric_per_site": 0.5225534651928307,
+            "horizontal_plaquette": 0.40734985152570974,
+            "vertical_plaquette": 0.4100862142407318,
+            "normalization_log_per_layer": 5.950414042707205
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.7200580420739526,
+            "electric_per_site": 0.5612665578935796,
+            "horizontal_plaquette": 0.39087096182043213,
+            "vertical_plaquette": 0.4002358907211588,
+            "normalization_log_per_layer": 6.588176950947484
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.7502422549752357,
+            "electric_per_site": 0.5806243023625621,
+            "horizontal_plaquette": 0.38265480065123914,
+            "vertical_plaquette": 0.3962915827035674,
+            "normalization_log_per_layer": 6.907089837651395
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.7804264756900721,
+            "electric_per_site": 0.5999820474867091,
+            "horizontal_plaquette": 0.3744386566746813,
+            "vertical_plaquette": 0.39284031063306585,
+            "normalization_log_per_layer": 7.226002737726886
+          }
+        ]
+      },
+      {
+        "rho": 1.0,
+        "perron_root": 18010.499998686468,
+        "subleading_transfer_ratio": 0.4009882537347534,
+        "transfer_correlation_length": 1.0943036472413499,
+        "variational_electric_probe": {},
+        "values": [
+          {
+            "length": 2,
+            "energy_per_site": -0.4088549771972034,
+            "electric_per_site": 0.5057203200736882,
+            "horizontal_plaquette": 0.41226188457144347,
+            "vertical_plaquette": 0.41109021657220635,
+            "normalization_log_per_layer": 6.596464039792294
+          },
+          {
+            "length": 4,
+            "energy_per_site": -0.4921356585821432,
+            "electric_per_site": 0.5915485569889132,
+            "horizontal_plaquette": 0.37300000977393283,
+            "vertical_plaquette": 0.37606432566378023,
+            "normalization_log_per_layer": 8.190898675415221
+          },
+          {
+            "length": 8,
+            "energy_per_site": -0.5335129142926189,
+            "electric_per_site": 0.6359729914597809,
+            "horizontal_plaquette": 0.3556112185487619,
+            "vertical_plaquette": 0.3657373049229287,
+            "normalization_log_per_layer": 8.994757518514602
+          },
+          {
+            "length": 16,
+            "energy_per_site": -0.5542067931383995,
+            "electric_per_site": 0.6581937421155735,
+            "horizontal_plaquette": 0.34694883241835395,
+            "vertical_plaquette": 0.3616006292417299,
+            "normalization_log_per_layer": 9.396733849231953
+          },
+          {
+            "length": null,
+            "energy_per_site": -0.5749006810988224,
+            "electric_per_site": 0.6804144960873739,
+            "horizontal_plaquette": 0.3382864721635139,
+            "vertical_plaquette": 0.3579810340569856,
+            "normalization_log_per_layer": 9.798710200065951
+          }
+        ]
+      }
+    ]
+  },
+  "brute_control": [
+    -0.11706759510614165,
+    -0.38953534435858195,
+    -0.48062415853792484,
+    -0.42040537749244483,
+    -0.34782608695652206
+  ]
+}

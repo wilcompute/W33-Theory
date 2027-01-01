@@ -1,0 +1,740 @@
+{
+  "closure": {
+    "triples": [
+      [
+        5,
+        5,
+        10
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "candidates": [
+      {
+        "valences": [
+          5,
+          5,
+          10,
+          10,
+          5,
+          5
+        ],
+        "loops": [
+          {
+            "facets": [
+              0,
+              1
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              0,
+              2
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              0,
+              3
+            ],
+            "valence": 10,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              1,
+              2
+            ],
+            "valence": 10,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              1,
+              3
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              2,
+              3
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          }
+        ]
+      },
+      {
+        "valences": [
+          5,
+          10,
+          5,
+          5,
+          10,
+          5
+        ],
+        "loops": [
+          {
+            "facets": [
+              0,
+              1
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              0,
+              2
+            ],
+            "valence": 10,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              0,
+              3
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              1,
+              2
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              1,
+              3
+            ],
+            "valence": 10,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              2,
+              3
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          }
+        ]
+      },
+      {
+        "valences": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "loops": [
+          {
+            "facets": [
+              0,
+              1
+            ],
+            "valence": 6,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              0,
+              2
+            ],
+            "valence": 6,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              0,
+              3
+            ],
+            "valence": 6,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              1,
+              2
+            ],
+            "valence": 6,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              1,
+              3
+            ],
+            "valence": 6,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              2,
+              3
+            ],
+            "valence": 6,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          }
+        ]
+      },
+      {
+        "valences": [
+          10,
+          5,
+          5,
+          5,
+          5,
+          10
+        ],
+        "loops": [
+          {
+            "facets": [
+              0,
+              1
+            ],
+            "valence": 10,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          },
+          {
+            "facets": [
+              0,
+              2
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              0,
+              3
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              1,
+              2
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              1,
+              3
+            ],
+            "valence": 5,
+            "return_ray_permutation": false,
+            "return_nonzero_entries": 8,
+            "return_trace": "2"
+          },
+          {
+            "facets": [
+              2,
+              3
+            ],
+            "valence": 10,
+            "return_ray_permutation": true,
+            "return_nonzero_entries": 4,
+            "return_trace": "4"
+          }
+        ]
+      }
+    ],
+    "dimension_bounds": [
+      {
+        "d": 5,
+        "all_ones_bound": "7 - 3*sqrt(5)",
+        "bound_numeric": 0.2917960675006309,
+        "excluded": false
+      },
+      {
+        "d": 6,
+        "all_ones_bound": "10 - 5*sqrt(5)",
+        "bound_numeric": -1.1803398874989486,
+        "excluded": true
+      },
+      {
+        "d": 7,
+        "all_ones_bound": "27/2 - 15*sqrt(5)/2",
+        "bound_numeric": -3.2705098312484226,
+        "excluded": true
+      },
+      {
+        "d": 8,
+        "all_ones_bound": "35/2 - 21*sqrt(5)/2",
+        "bound_numeric": -5.978713763747792,
+        "excluded": true
+      },
+      {
+        "d": 9,
+        "all_ones_bound": "22 - 14*sqrt(5)",
+        "bound_numeric": -9.304951684997055,
+        "excluded": true
+      },
+      {
+        "d": 10,
+        "all_ones_bound": "27 - 18*sqrt(5)",
+        "bound_numeric": -13.249223594996215,
+        "excluded": true
+      },
+      {
+        "d": 11,
+        "all_ones_bound": "65/2 - 45*sqrt(5)/2",
+        "bound_numeric": -17.81152949374527,
+        "excluded": true
+      },
+      {
+        "d": 12,
+        "all_ones_bound": "77/2 - 55*sqrt(5)/2",
+        "bound_numeric": -22.991869381244218,
+        "excluded": true
+      },
+      {
+        "d": 13,
+        "all_ones_bound": "45 - 33*sqrt(5)",
+        "bound_numeric": -28.79024325749306,
+        "excluded": true
+      },
+      {
+        "d": 14,
+        "all_ones_bound": "52 - 39*sqrt(5)",
+        "bound_numeric": -35.2066511224918,
+        "excluded": true
+      },
+      {
+        "d": 15,
+        "all_ones_bound": "119/2 - 91*sqrt(5)/2",
+        "bound_numeric": -42.24109297624043,
+        "excluded": true
+      },
+      {
+        "d": 16,
+        "all_ones_bound": "135/2 - 105*sqrt(5)/2",
+        "bound_numeric": -49.893568818738956,
+        "excluded": true
+      }
+    ],
+    "d5_single_six_cosine_excess": 0.04508497187473712,
+    "d5_all_five_min_eigenvalue": 0.07294901687515773
+  },
+  "pachner": {
+    "cells": [
+      {
+        "side": "two",
+        "tet": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gram": [
+          [
+            "0",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "0",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "-1",
+            "0"
+          ]
+        ],
+        "inverse": [
+          [
+            "2/3",
+            "-1/3",
+            "-1/3",
+            "-1/3"
+          ],
+          [
+            "-1/3",
+            "2/3",
+            "-1/3",
+            "-1/3"
+          ],
+          [
+            "-1/3",
+            "-1/3",
+            "2/3",
+            "-1/3"
+          ],
+          [
+            "-1/3",
+            "-1/3",
+            "-1/3",
+            "2/3"
+          ]
+        ],
+        "negative_base_edges": 0,
+        "apex_row_sums": [
+          "-1/3",
+          "-1/3",
+          "-1/3",
+          "-1/3"
+        ],
+        "hinge_cos": "1/2"
+      },
+      {
+        "side": "two",
+        "tet": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "gram": [
+          [
+            "0",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "0",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "-1",
+            "0"
+          ]
+        ],
+        "inverse": [
+          [
+            "2/3",
+            "-1/3",
+            "-1/3",
+            "-1/3"
+          ],
+          [
+            "-1/3",
+            "2/3",
+            "-1/3",
+            "-1/3"
+          ],
+          [
+            "-1/3",
+            "-1/3",
+            "2/3",
+            "-1/3"
+          ],
+          [
+            "-1/3",
+            "-1/3",
+            "-1/3",
+            "2/3"
+          ]
+        ],
+        "negative_base_edges": 0,
+        "apex_row_sums": [
+          "-1/3",
+          "-1/3",
+          "-1/3",
+          "-1/3"
+        ],
+        "hinge_cos": "1/2"
+      },
+      {
+        "side": "three",
+        "tet": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gram": [
+          [
+            "0",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "0",
+            "-3"
+          ],
+          [
+            "-1",
+            "-1",
+            "-3",
+            "0"
+          ]
+        ],
+        "inverse": [
+          [
+            "2",
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "2",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "2/3",
+            "1/3"
+          ],
+          [
+            "-1",
+            "-1",
+            "1/3",
+            "2/3"
+          ]
+        ],
+        "negative_base_edges": 2,
+        "apex_row_sums": [
+          "1",
+          "1",
+          "-1",
+          "-1"
+        ],
+        "hinge_cos": "-1/2"
+      },
+      {
+        "side": "three",
+        "tet": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gram": [
+          [
+            "0",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "0",
+            "-3"
+          ],
+          [
+            "-1",
+            "-1",
+            "-3",
+            "0"
+          ]
+        ],
+        "inverse": [
+          [
+            "2",
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "2",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "2/3",
+            "1/3"
+          ],
+          [
+            "-1",
+            "-1",
+            "1/3",
+            "2/3"
+          ]
+        ],
+        "negative_base_edges": 2,
+        "apex_row_sums": [
+          "1",
+          "1",
+          "-1",
+          "-1"
+        ],
+        "hinge_cos": "-1/2"
+      },
+      {
+        "side": "three",
+        "tet": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gram": [
+          [
+            "0",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "0",
+            "-3"
+          ],
+          [
+            "-1",
+            "-1",
+            "-3",
+            "0"
+          ]
+        ],
+        "inverse": [
+          [
+            "2",
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "2",
+            "-1",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "2/3",
+            "1/3"
+          ],
+          [
+            "-1",
+            "-1",
+            "1/3",
+            "2/3"
+          ]
+        ],
+        "negative_base_edges": 2,
+        "apex_row_sums": [
+          "1",
+          "1",
+          "-1",
+          "-1"
+        ],
+        "hinge_cos": "-1/2"
+      }
+    ],
+    "raw_radial_determinant_sums": [
+      "2",
+      "3"
+    ],
+    "common_slice_volume_sums": [
+      "3/2",
+      "3/2"
+    ],
+    "centroid_norm": "-3/4"
+  }
+}

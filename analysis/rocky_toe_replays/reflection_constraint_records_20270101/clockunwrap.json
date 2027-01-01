@@ -1,0 +1,237 @@
+{
+  "status": "PASS",
+  "frames": 677,
+  "invariant_cases": 4739,
+  "max_proper_interval_residual": 1.3656631381309126e-11,
+  "record_cases": [
+    {
+      "counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tau_squared": 16.0,
+      "global_tick_max": 55,
+      "minimum_singlet_probability": 0.001322314049586673
+    },
+    {
+      "counts": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "tau_squared": 2.6666666666666665,
+      "global_tick_max": 41,
+      "minimum_singlet_probability": 0.0003965893317468827
+    },
+    {
+      "counts": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "tau_squared": 10.666666666666666,
+      "global_tick_max": 82,
+      "minimum_singlet_probability": 0.0003965893317468827
+    },
+    {
+      "counts": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "tau_squared": 5.333333333333333,
+      "global_tick_max": 67,
+      "minimum_singlet_probability": 0.0002970223509317915
+    },
+    {
+      "counts": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "tau_squared": 29.333333333333332,
+      "global_tick_max": 117,
+      "minimum_singlet_probability": 0.0005357099374192487
+    },
+    {
+      "counts": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "tau_squared": 93.33333333333333,
+      "global_tick_max": 172,
+      "minimum_singlet_probability": 0.0007887146205154959
+    },
+    {
+      "counts": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "tau_squared": -0.0,
+      "global_tick_max": 130,
+      "minimum_singlet_probability": -1.1102230246251565e-16
+    }
+  ],
+  "full_clock_rows": [
+    {
+      "time": 4,
+      "singlet_probability": 0.24999999999999994,
+      "proper_time": 4.0,
+      "grover_phase": 1.0471975511965976,
+      "clock_gap": 0.9999999999999999
+    },
+    {
+      "time": 2,
+      "singlet_probability": 0.1666666666666666,
+      "proper_time": 1.632993161855452,
+      "grover_phase": 0.8410686705679301,
+      "clock_gap": 0.8164965809277259
+    },
+    {
+      "time": 4,
+      "singlet_probability": 0.1666666666666666,
+      "proper_time": 3.265986323710904,
+      "grover_phase": 0.8410686705679301,
+      "clock_gap": 0.8164965809277259
+    },
+    {
+      "time": 3,
+      "singlet_probability": 0.14814814814814808,
+      "proper_time": 2.309401076758503,
+      "grover_phase": 0.7901993345727788,
+      "clock_gap": 0.7698003589195008
+    },
+    {
+      "time": 5,
+      "singlet_probability": 0.15999999999999992,
+      "proper_time": 4.0,
+      "grover_phase": 0.8230336921349758,
+      "clock_gap": 0.7999999999999998
+    },
+    {
+      "time": 3,
+      "singlet_probability": 0.07407407407407399,
+      "proper_time": 1.632993161855452,
+      "grover_phase": 0.5512855984325304,
+      "clock_gap": 0.544331053951817
+    },
+    {
+      "time": 6,
+      "singlet_probability": 0.07407407407407399,
+      "proper_time": 3.265986323710904,
+      "grover_phase": 0.5512855984325304,
+      "clock_gap": 0.544331053951817
+    },
+    {
+      "time": 5,
+      "singlet_probability": 0.053333333333333274,
+      "proper_time": 2.309401076758503,
+      "grover_phase": 0.4660875979788317,
+      "clock_gap": 0.4618802153517004
+    },
+    {
+      "time": 11,
+      "singlet_probability": 0.03305785123966937,
+      "proper_time": 4.0,
+      "grover_phase": 0.36567027398581714,
+      "clock_gap": 0.3636363636363633
+    },
+    {
+      "time": 5,
+      "singlet_probability": 0.02666666666666653,
+      "proper_time": 1.632993161855452,
+      "grover_phase": 0.32806788204594955,
+      "clock_gap": 0.32659863237108955
+    },
+    {
+      "time": 10,
+      "singlet_probability": 0.02666666666666653,
+      "proper_time": 3.265986323710904,
+      "grover_phase": 0.32806788204594955,
+      "clock_gap": 0.32659863237108955
+    },
+    {
+      "time": 7,
+      "singlet_probability": 0.027210884353741402,
+      "proper_time": 2.309401076758503,
+      "grover_phase": 0.331429273444597,
+      "clock_gap": 0.32991443953692845
+    },
+    {
+      "time": 31,
+      "singlet_probability": 0.004162330905306932,
+      "proper_time": 4.0,
+      "grover_phase": 0.1291219386349534,
+      "clock_gap": 0.12903225806451551
+    },
+    {
+      "time": 14,
+      "singlet_probability": 0.003401360544217635,
+      "proper_time": 1.632993161855452,
+      "grover_phase": 0.11670859391101465,
+      "clock_gap": 0.11664236870395997
+    },
+    {
+      "time": 28,
+      "singlet_probability": 0.003401360544217635,
+      "proper_time": 3.265986323710904,
+      "grover_phase": 0.11670859391101465,
+      "clock_gap": 0.11664236870395997
+    },
+    {
+      "time": 15,
+      "singlet_probability": 0.0059259259259258346,
+      "proper_time": 2.309401076758503,
+      "grover_phase": 0.15411253804170189,
+      "clock_gap": 0.153960071783899
+    }
+  ],
+  "max_reciprocal_ramsey_residual": 3.9391019569373904e-14,
+  "reciprocal_ramsey_cases": 48,
+  "minimum_reverse_triangle_gap": 0.001214948898670798,
+  "max_collinear_residual": 7.105427357601002e-15,
+  "alias_separation": [
+    {
+      "max_alias_index": 10,
+      "min_separation": 0.5182553745189374,
+      "index": 5,
+      "analytic_bound": 0.12444465906707457
+    },
+    {
+      "max_alias_index": 100,
+      "min_separation": 0.052354424541927895,
+      "index": 49,
+      "analytic_bound": 0.012786348265463758
+    },
+    {
+      "max_alias_index": 1000,
+      "min_separation": 0.0052888709002020225,
+      "index": 485,
+      "analytic_bound": 0.0012821572512824078
+    },
+    {
+      "max_alias_index": 10000,
+      "min_separation": 0.0005342844608066458,
+      "index": 4801,
+      "analytic_bound": 0.0001282510561456048
+    },
+    {
+      "max_alias_index": 100000,
+      "min_separation": 5.397372250790217e-05,
+      "index": 47525,
+      "analytic_bound": 1.2825459031830711e-05
+    }
+  ],
+  "branch_trials": 120,
+  "guaranteed_noise_margin": 0.0002971616524398887
+}
