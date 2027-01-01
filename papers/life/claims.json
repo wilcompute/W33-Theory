@@ -16231,5 +16231,229 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13186_slow.py",
   "kill": "a flat direction in this model that survives corrections"
+ },
+ {
+  "id": "L2320",
+  "claim": "Actual reflected nine-cell null patch has 135 reachable geometric triangulations, 255 reversible moves, invariant outer boundary and affine determinant volume",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/volpachner.py",
+  "kill": "a failed circuit orientation, boundary or volume identity"
+ },
+ {
+  "id": "L2321",
+  "claim": "Of 121 independent move cycles, square boundaries span rank119 over binary field; shortest nontrivial mod-square cycle has length16 and supplied transport order7",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/volpachner.py",
+  "kill": "a shorter cycle or differing homology and holonomy census"
+ },
+ {
+  "id": "L2322",
+  "claim": "All 150 square holonomies of supplied deleted-face cyclic transport are nontrivial and root-based products generate A11, excluding any protected invariant singlet with spectator",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/volpachner.py",
+  "kill": "a different generated permutation group or invariant singlet"
+ },
+ {
+  "id": "L2323",
+  "claim": "Actual geometric square virtual excursion induces fourth-order Wilson energy and opposite orientation flux locking without absolute sign selection",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/volpachner.py",
+  "kill": "a failed Feshbach coefficient or broken conjugation degeneracy"
+ },
+ {
+  "id": "L2324",
+  "claim": "Chiral linearized constraint ports give relative geometric clock gap between square root of one minus c squared over d and one uniformly as interval tends to zero",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/scalableclock.py",
+  "kill": "a failed Feshbach projection bound"
+ },
+ {
+  "id": "L2325",
+  "claim": "Flat weighted four-type compressed clock has exact endpoint-only central cubic spectrum and removes chronological dependence at finite coupling",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/scalableclock.py",
+  "kill": "a different lowest squared eigenvalue for equal endpoint"
+ },
+ {
+  "id": "L2326",
+  "claim": "Chiral path and weighted compression improve sufficient inverse-gap exposures from fourth to second and first power of count respectively",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/scalableclock.py",
+  "kill": "a failed sufficient rate precision bound"
+ },
+ {
+  "id": "L2327",
+  "claim": "Actual reciprocal 480-dimensional central-band matter clock transfers coherence and favors balanced geometry only within prepared central band, not full ground",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/scalableclock.py",
+  "kill": "a different exact spectral branch or reciprocity"
+ },
+ {
+  "id": "L2328",
+  "claim": "Ordered bounded-rate bounded-radius history Laplacian gap is at most inverse squared count; exact erasure protection forbids first-order clock splitting from correctable support",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/scalableclock.py",
+  "kill": "a failed Rayleigh or Knill-Laflamme bound"
+ },
+ {
+  "id": "L2329",
+  "claim": "Actual conjugate 351prime and 27 singlet invariant superpotential admits full-rank F/D-flat sterile sector for arbitrary positive real couplings",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/compensatinghiggs.py",
+  "kill": "a failed stationary solution or generic rank two branch"
+ },
+ {
+  "id": "L2330",
+  "claim": "Full-rank F/D-flat SM-singlet branch for positive real coefficients is one unitary-equivalent real orbit with no spontaneous CP selection",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/compensatinghiggs.py",
+  "kill": "a gauge-inequivalent complex full-rank flat vacuum under assumptions"
+ },
+ {
+  "id": "L2331",
+  "claim": "All 78-generator gauge metrics of six full-rank vacua leave twelve null and 66 massive directions; singlet complex F Hessian rank10",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/compensatinghiggs.py",
+  "kill": "a different exact or converged rank"
+ },
+ {
+  "id": "L2332",
+  "claim": "Symmetric coupling family with sterile ratio epsilon gives eight exact gauge Gram eigenvalues epsilon squared over two and physical mass squared g squared epsilon squared",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/compensatinghiggs.py",
+  "kill": "a failed integer root eigenvector certificate"
+ },
+ {
+  "id": "L2333",
+  "claim": "Exact rational integer graph and first-order complex residual certificate bounds wavelength-scaled susceptibility on 536557 Gauss states",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/photonlimit.py",
+  "kill": "a failed exact posterior response enclosure"
+ },
+ {
+  "id": "L2334",
+  "claim": "Scaled two-frequency spectral moment certificate gives positive band residue and strictly nonzero transformed variance on largest compact probe",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/photonlimit.py",
+  "kill": "a spectral measure violating the rigorous band-mass bound"
+ },
+ {
+  "id": "L2335",
+  "claim": "Disjoint plaquette variational exchange and periodic cubic symmetry force uniform positive first Ward moment per curl eigenvalue at fixed positive coupling",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/photonlimit.py",
+  "kill": "a violation of stated all-volume energy or Ward inequality"
+ },
+ {
+  "id": "L2336",
+  "claim": "Local commutator third-moment bound gives nonzero uniform normalized imaginary susceptibility; two-frequency concentration criterion with positive Ward coefficient suffices for scaled pole",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/photonlimit.py",
+  "kill": "a failed commutator bound or counterexample to stated concentration criterion"
+ },
+ {
+  "id": "L2337",
+  "claim": "Anisotropic rational Lorentz lattice with form x squared plus y squared plus z squared minus seven t squared has compact invariant orbit; Haar plus uniform coset gives actual positive stationary point process",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/realvac.py",
+  "kill": "a nonzero rational null vector or failed invariance"
+ },
+ {
+  "id": "L2338",
+  "claim": "Reciprocal vectors have exact invariant spectral hole at four pi squared over seven; Gaussian count variance exponentially suppressed and sharp four-ball variance grows at most surface area",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/realvac.py",
+  "kill": "a failed integer dual bound or uniform packing estimate"
+ },
+ {
+  "id": "L2339",
+  "claim": "Meyer rational isotropy excludes this null-free rational-integral Lorentz lattice spectral-hole mechanism for spacetime dimension at least five",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/realvac.py",
+  "kill": "an anisotropic indefinite rational form in dimension five or higher"
+ },
+ {
+  "id": "L2340",
+  "claim": "No exactly null lattice pairs or intrinsic nonempty finite-valency Lorentz-equivariant neighbor selection exists for this process with infinite arithmetic stabilizer",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/realvac.py",
+  "kill": "a finite nonempty invariant lattice neighbor orbit"
+ },
+ {
+  "id": "L2341",
+  "claim": "Recursive four-spin singlet code has exact coherent distance 2 to power depth, first orientation leakage support 2 to power depth plus one minus one, and perfect sign read support 3 to power depth",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/extraexchange.py",
+  "kill": "a smaller support compression or failed access span recursion"
+ },
+ {
+  "id": "L2342",
+  "claim": "All 65536 depth-two erasure subsets have minimum first sign leakage at seven and perfect read at nine leaves, matched by full encoded-vector controls",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/extraexchange.py",
+  "kill": "a different exact support count or reduced trace distance"
+ },
+ {
+  "id": "L2343",
+  "claim": "Exact independent erasure span recursion has critical loss one minus (one plus sqrt13)/6; oriented sign access vanishes at critical rate despite partial coherent leakage",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/extraexchange.py",
+  "kill": "a failed fixed point or critical contraction"
+ },
+ {
+  "id": "L2344",
+  "claim": "Direct projected sign-selecting term needs orientation leakage support and two-block orientation alignment needs twice that support",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/extraexchange.py",
+  "kill": "a nonzero logical orientation coefficient below support bound"
+ },
+ {
+  "id": "L2345",
+  "claim": "All 729 simply connected E6 order-dividing-three cocharacter records split into centralizer dimension 78,36,30,24 counts 3,216,270,240",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/toruscensus.py",
+  "kill": "a missing faithful phase record or different exact root census"
+ },
+ {
+  "id": "L2346",
+  "claim": "Within order-three trinification orbit the supplied positive two-height brane interaction strictly selects exactly twenty aligned turns for all positive strengths and cubic ratio above one half",
+  "status": "conditional theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/toruscensus.py",
+  "kill": "a competing cost histogram beating strict subadditivity bound"
+ },
+ {
+  "id": "L2347",
+  "claim": "All aligned order-three turns have vanishing projected linear brane push at ratio 3/4 and first-order light mass magnitude ratio two from actual weight moments",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/toruscensus.py",
+  "kill": "a different exact light projection or mass pairing"
+ },
+ {
+  "id": "L2348",
+  "claim": "Selected connected gauge image has root components A2 and A1 and primitive hypercharge with central kernel cyclic six, not merely twelve-dimensional Lie algebra",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/toruscensus.py",
+  "kill": "a different faithful fundamental central kernel"
+ },
+ {
+  "id": "L2349",
+  "claim": "Exact all-N family ladder minimizes three arithmetic marginal lists, including all ties, with explicit finite thresholds converging to 2/3 and 2",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/ladderphase.py",
+  "kill": "a failed direct exact partition minimum"
+ },
+ {
+  "id": "L2350",
+  "claim": "Selected interior two-row family ladder extensive excitation gap still upper bounded by 4 eta/(N-1) using two admissible adjacent occupations",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/ladderphase.py",
+  "kill": "a missing attainable neighboring family shape or failed energy difference"
+ },
+ {
+  "id": "L2351",
+  "claim": "Exact code-preserving logical orientation Y or two-block parity requires perfect-read support 3 to power depth or twice that, unlike direct projected coefficient",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/extraexchange.py",
+  "kill": "a smaller support exact code-preserving unitary orientation or parity"
  }
 ]
