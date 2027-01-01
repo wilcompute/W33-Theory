@@ -14341,5 +14341,159 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13177_split.py",
   "kill": "a lower state in that range"
+ },
+ {
+  "id": "L2050",
+  "claim": "All 1024 K5 binary sign assignments minimize the uniform quantum tree overlap at exactly 50 Lorentzian sign configurations, signed tree count -27",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/signature.py",
+  "kill": "a smaller signed tree value or non-Lorentz minimizing signature"
+ },
+ {
+  "id": "L2051",
+  "claim": "Tree parent plus positive signed parity has only Lorentzian ground sign sectors for 0<g<12/149 by a gap bound",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/signature.py",
+  "kill": "a competing ground sign sector inside the certified interval"
+ },
+ {
+  "id": "L2052",
+  "claim": "Projected transverse-sign dynamics has unique symmetric ground concentrated on Lorentzian minima at small flip rate, 0.999586 weight at relative rate .001",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/signature.py",
+  "kill": "failure to replay the projected spin selector"
+ },
+ {
+  "id": "L2053",
+  "claim": "Cut sign selection favors one minority for every n at least 3, while unrestricted complex phases admit trivial uniform -1 overlap",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/signature.py",
+  "kill": "a differing complete graph signed determinant or uniform phase overlap"
+ },
+ {
+  "id": "L2054",
+  "claim": "The selected metric on two-forms has split inertia 3,3 and metric Hodge square minus identity, unlike the Euclidean and split-signature branches",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/signature.py",
+  "kill": "an inconsistent metric Hodge square"
+ },
+ {
+  "id": "L2055",
+  "claim": "Two-fermion comparison-square mediator induces positive parity coupling by strict convexity of the filled-orbital energy at all positive Delta and t",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/fermionsign.py",
+  "kill": "opposite ordering of the two mediator energies"
+ },
+ {
+  "id": "L2056",
+  "claim": "Controlled tree-mediator compression with explicit norm and gap bounds certifies Lorentzian sign selection at supplied separated scales",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/fermionsign.py",
+  "kill": "a full-model energy outside the norm bound or failed certified gap"
+ },
+ {
+  "id": "L2057",
+  "claim": "Whitened tetrahedral two-form frame sums to identity, so expected occupied pair sectional curvature is half scalar curvature",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/ordercurv.py",
+  "kill": "a curvature operator contraction differing from half the scalar"
+ },
+ {
+  "id": "L2058",
+  "claim": "Equal four-loop exchange slots yield different continuum curvature coefficients and signs by choosing inverse loops, despite identical kinetic bus phase",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/ordercurv.py",
+  "kill": "the tested order phase failing its continuum comparator limit"
+ },
+ {
+  "id": "L2059",
+  "claim": "Global forest coherent-manifold preserving Hermitian generators are only global and six number phases: all metric weights frozen",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/metricclock.py",
+  "kill": "a nonzero difference-weight generator satisfying the exact certified linear conditions"
+ },
+ {
+  "id": "L2060",
+  "claim": "Native reference-edge incidence hopping generates exact isotropic z(t)=tan squared(4t)/16 and binomial mean activity 3 sin squared(4t)",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/metricclock.py",
+  "kill": "a finite time with different transferred coherent state"
+ },
+ {
+  "id": "L2061",
+  "claim": "Isotropic conserved-energy trajectory is periodic with turning points for nonzero energy and generic anisotropic states leave forest manifold",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/metricclock.py",
+  "kill": "a trajectory violating the energy-shell relation or tangent obstruction"
+ },
+ {
+  "id": "L2062",
+  "claim": "Literal partial overlap of protected cut-cotree cells is incompatible even with arbitrary entangled exterior; shared subset number has strictly positive leakage",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/projected.py",
+  "kill": "a nonzero common state of the two partial overlap constraints"
+ },
+ {
+  "id": "L2063",
+  "claim": "Uniform subset-number variance at least 1/4 gives overlap norm bound sqrt(35/36), with exact sector spectra for 23 shared cases",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/projected.py",
+  "kill": "a subset or overlap exceeding the certified bounds"
+ },
+ {
+  "id": "L2064",
+  "claim": "Separate matched-edge cells give virtual second-order Ising energy and sixth-order exchange (45/2)t^6/Delta^5",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/projected.py",
+  "kill": "an inconsistent perturbative coefficient or endpoint simulation"
+ },
+ {
+  "id": "L2065",
+  "claim": "Physical reciprocal 3-fermion hopping in a 220-state integer Gauss sector generates third-order charge-three transport with noncommuting internal rotations",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/gaugetree.py",
+  "kill": "a Gauss violation or inconsistent third-order compressed matrix"
+ },
+ {
+  "id": "L2066",
+  "claim": "Dressed Kramers source payload retains flagged-mode KL; sampled full transfer polar recovery worst fidelity .99999999999914",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/gaugetree.py",
+  "kill": "a nonzero symmetry or flagged-loss residual beyond tolerance"
+ },
+ {
+  "id": "L2067",
+  "claim": "Deterministic six-ray tree overlap coefficients fail simultaneous quark mixing and CP, with orientation phase reversing under reversed exchange order",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/overlapflavor.py",
+  "kill": "a qualifying six-ray candidate in the finite census"
+ },
+ {
+  "id": "L2068",
+  "claim": "Adding three coordinate rays yields four candidates within factor three for nine quark targets at fixed q=1/16 and second height1/8",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/overlapflavor.py",
+  "kill": "a different identifiable candidate census"
+ },
+ {
+  "id": "L2069",
+  "claim": "Extending these four candidates to deterministic lepton and neutrino tables yields no simultaneous sixteen-target match",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/overlapflavor.py",
+  "kill": "a full match in the stated finite scan"
+ },
+ {
+  "id": "L2070",
+  "claim": "Symmetric four-replica determinant-square witness scores 7/9 above the exact product-state optimum 1/4",
+  "status": "theorem",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/replicavac.py",
+  "kill": "a different exact expectation for the explicit witness"
+ },
+ {
+  "id": "L2071",
+  "claim": "Unrestricted symmetric four-replica operator has observed eigenvalue 11/12 in dimension 27405; all-to-all large-replica de Finetti limit restores Hartree score",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/quantum_tree_fields_20261231/replicavac.py",
+  "kill": "a failed eigenvalue residual or incompatible limiting fixed-order score"
  }
 ]
