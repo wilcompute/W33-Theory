@@ -4,6 +4,21 @@ import sys,shutil,tempfile,subprocess,json,os,math
 ROOT=Path(__file__).resolve().parent
 cases=[('clockforce', 'clockforce.py', 'clockforce.json', False), ('clockforce', 'fourth.py', 'fourth.json', False), ('clockforce', 'energy_exchange.py', 'energy_exchange.json', False), ('clockforce', 'dynamic.py', 'dynamic.json', False), ('clockforce', 'budget.py', 'budget.json', False), ('clockforce', 'ratio_no_go.py', 'ratio_no_go.json', False), ('clockforce', 'fcc_green.py', 'fcc_green.json', False), ('clockforce', 'fermi_gate.py', 'fermi_gate.json', False), ('mass', 'spin_lift.py', 'spin_lift.json', False), ('mass', 'joint_vacuum.py', 'joint_vacuum.json', False), ('mass', 'reciprocal.py', 'reciprocal.json', False), ('mass', 'fcc_green.py', 'fcc_green.json', False), ('eligibility', 'rank_selector.py', 'rank_selector.json', False), ('eligibility', 'flag_parent.py', 'flag_parent.json', False), ('eligibility', 'bounded_ports.py', 'bounded_ports.json', False), ('eligibility', 'entropy_limits.py', 'entropy_limits.json', False), ('gauge', 'paired_cone.py', 'paired_cone.json', False), ('gauge', 'paired_quantum_link.py', 'paired_quantum_link.json', False), ('gauge', 'paired_path_gauge.py', 'paired_path_gauge.json', False), ('gauge', 'spin_oscillator.py', 'spin_oscillator.json', False), ('gravity', 'clock_mass.py', 'clock_mass.json', False), ('gravity', 'schur_clock.py', 'schur_clock.json', False), ('gravity', 'subdivision.py', 'subdivision.json', False), ('gravity', 'transported_clock.py', 'transported_clock.json', False), ('outside', 'eligibility.py', 'eligibility.json', False), ('flavor', 'fs_comparator.py', 'fs_comparator.json', True), ('flavor', 'hidden_rg.py', 'hidden_rg.json', True), ('flavor', 'tensor_support.py', 'tensor_support.json', True), ('flavor', 'audit_scan.py', 'audit_scan.json', True)]
 def compare(a,b,path=''):
+ if path.startswith('/clockforce.py/exact_full_quantum/') and '/response/' in path and path.endswith('/third'):
+  # Odd finite difference divides small eigenvalue cancellation by 2 eps^3.
+  # Exact cubic coefficient and full spectral Ward assertions are compared separately.
+  return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=2e-6,abs_tol=5e-7) else [f'{path}: {a} vs {b}']
+ if path.startswith('/reciprocal.py/static_phase_local_optimizations/') and path.endswith('/scan'):
+  # Symmetry-equivalent flux sectors have identical energies; sorting by
+  # floating eigenvalue reverses their order across platforms. Compare each sign tuple.
+  if not isinstance(b,list) or len(a)!=len(b):return [path+' length']
+  A={tuple(r['signs']):r for r in a};B={tuple(r['signs']):r for r in b}
+  if A.keys()!=B.keys():return [path+' sign keys']
+  return sum((compare(A[k],B[k],path+'/'+str(k)) for k in sorted(A)),[])
+ if path.startswith('/reciprocal.py/static_phase_local_optimizations/') and path.endswith('/gradient'):
+  # Independent BFGS stopping tolerances; the underlying script verifies
+  # the small gradient component, and each optimum energy/density is compared.
+  return [] if 0<=a<3e-5 and 0<=b<3e-5 else [path+' optimization residual']
  if path.endswith('/independent_fd_residual'):
   return [] if 0<=a<1e-5 and 0<=b<1e-5 else [path+' finite difference threshold']
  if path.endswith('/optimization_iterations') or path.endswith('/optimization_status'):
