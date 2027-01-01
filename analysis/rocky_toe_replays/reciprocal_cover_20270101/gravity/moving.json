@@ -1,0 +1,946 @@
+{
+  "dimensions": [
+    {
+      "M": 1,
+      "physical_canonical_pairs": 3,
+      "embedding_gauge_pairs": 4,
+      "extended_phase_dimension": 14,
+      "reduced_phase_dimension_before_global_Gowdy_constraint": 6,
+      "rows": [
+        {
+          "global_momentum_invariance": 6.938893903907228e-18,
+          "global_momentum_constraint_bracket": 1.1102230246251565e-16,
+          "derivative_fd_control": 4.811018072870346e-12,
+          "embedding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complete_flux_residual": 7.771561172376096e-16,
+          "raw_projected_symplectic_defect": 1.5543122344752192e-15,
+          "corrected_symplectic_residual": 6.661338147750939e-16,
+          "reference_generator_residual": 3.3306690738754696e-16,
+          "quadratic_generator_symmetry": 5.551115123125783e-17,
+          "max_stress_only_bracket": 0.9800665778412411,
+          "max_connection_curvature_residual": 5.551115123125783e-17,
+          "max_first_class_matrix_residual": 5.551115123125783e-17,
+          "max_first_class_state_residual": 2.8300400779370503e-19,
+          "exact_rectangle_residual": 1.734716527133575e-18,
+          "frozen_generator_rectangle_defect": 5.805337925286669e-05,
+          "field_readout_residual": 0.0,
+          "same_slice_field_bracket": 1.9055768446134899e-31,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 0.3377624548878323,
+              "derivative_compensation": 0.3377624548878323,
+              "constraint_bracket": 6.510119963093324e-32,
+              "constraint_on_state": 1.2717177263615779e-33
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 0.9800665778412411,
+              "derivative_compensation": 0.9800665778412411,
+              "constraint_bracket": 1.5217591796254043e-17,
+              "constraint_on_state": 2.8300400779370503e-19
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 0.35178709628847643,
+              "derivative_compensation": 0.35178709628847643,
+              "constraint_bracket": 6.938893903907228e-18,
+              "constraint_on_state": 1.0013548697646526e-20
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 0.3102722902818723,
+              "derivative_compensation": 0.3102722902818723,
+              "constraint_bracket": 9.860761315262648e-32,
+              "constraint_on_state": 2.889913026133624e-33
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 0.49003328892062115,
+              "derivative_compensation": 0.49003328892062115,
+              "constraint_bracket": 4.930380657631324e-32,
+              "constraint_on_state": 6.311527894971357e-35
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 0.3377624548878322,
+              "derivative_compensation": 0.3377624548878322,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 8.817623042050821e-20
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 2.7755575615628914e-17,
+          "global_momentum_constraint_bracket": 1.4257258568184383e-16,
+          "derivative_fd_control": 2.412153810027462e-12,
+          "embedding": [
+            0.06375,
+            -0.04,
+            0.025,
+            0.01375
+          ],
+          "complete_flux_residual": 1.1102230246251565e-15,
+          "raw_projected_symplectic_defect": 0.003726821507489597,
+          "corrected_symplectic_residual": 1.1102230246251565e-15,
+          "reference_generator_residual": 3.3306690738754696e-16,
+          "quadratic_generator_symmetry": 1.1102230246251565e-16,
+          "max_stress_only_bracket": 0.9971733796746598,
+          "max_connection_curvature_residual": 5.551115123125783e-17,
+          "max_first_class_matrix_residual": 5.551115123125783e-17,
+          "max_first_class_state_residual": 1.7864794473832566e-18,
+          "exact_rectangle_residual": 2.220446049250313e-16,
+          "frozen_generator_rectangle_defect": 5.827934954460051e-05,
+          "field_readout_residual": 5.551115123125783e-17,
+          "same_slice_field_bracket": 0.2679478547665706,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 0.3390212349846581,
+              "derivative_compensation": 0.339021234984658,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 1.412613143790372e-20
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 0.9971733796746598,
+              "derivative_compensation": 0.9971733796746598,
+              "constraint_bracket": 2.6834003769016235e-17,
+              "constraint_on_state": 1.787636826014148e-19
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 0.3560732077211581,
+              "derivative_compensation": 0.3560732077211581,
+              "constraint_bracket": 4.336808689942018e-19,
+              "constraint_on_state": 2.55738136590443e-20
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 0.315435242359396,
+              "derivative_compensation": 0.315435242359396,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 7.131880027039447e-20
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 0.4945222754510394,
+              "derivative_compensation": 0.4945222754510394,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 1.7864794473832566e-18
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 0.33752099040390415,
+              "derivative_compensation": 0.33752099040390415,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 1.0507183701839318e-19
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 1.3877787807814457e-17,
+          "global_momentum_constraint_bracket": 3.3306690738754696e-16,
+          "derivative_fd_control": 2.7874941938010878e-12,
+          "embedding": [
+            -0.0275,
+            0.0625,
+            -0.02375,
+            0.0225
+          ],
+          "complete_flux_residual": 1.1102230246251565e-15,
+          "raw_projected_symplectic_defect": 0.003995570607595922,
+          "corrected_symplectic_residual": 1.5543122344752192e-15,
+          "reference_generator_residual": 3.3306690738754696e-16,
+          "quadratic_generator_symmetry": 2.7755575615628914e-16,
+          "max_stress_only_bracket": 0.9696375960250642,
+          "max_connection_curvature_residual": 5.551115123125783e-17,
+          "max_first_class_matrix_residual": 5.551115123125783e-17,
+          "max_first_class_state_residual": 8.741493909098482e-19,
+          "exact_rectangle_residual": 2.220446049250313e-16,
+          "frozen_generator_rectangle_defect": 5.8426105294715065e-05,
+          "field_readout_residual": 5.551115123125783e-17,
+          "same_slice_field_bracket": 0.263017188258478,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 0.3399814942991988,
+              "derivative_compensation": 0.3399814942991988,
+              "constraint_bracket": 3.2742905609062234e-17,
+              "constraint_on_state": 1.243598012661544e-19
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 0.9696375960250642,
+              "derivative_compensation": 0.9696375960250642,
+              "constraint_bracket": 2.1304572689340162e-17,
+              "constraint_on_state": 8.741493909098482e-19
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 0.3513715626286609,
+              "derivative_compensation": 0.3513715626286609,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 5.853432469991905e-21
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 0.3087124011678527,
+              "derivative_compensation": 0.3087124011678527,
+              "constraint_bracket": 1.734723475976807e-18,
+              "constraint_on_state": 8.223277103216975e-20
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 0.49638725651876714,
+              "derivative_compensation": 0.49638725651876714,
+              "constraint_bracket": 1.3877787807814457e-17,
+              "constraint_on_state": 2.1734428017439277e-19
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 0.33774502371417353,
+              "derivative_compensation": 0.33774502371417353,
+              "constraint_bracket": 5.551115123125783e-17,
+              "constraint_on_state": 1.385333910322033e-19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "physical_canonical_pairs": 5,
+      "embedding_gauge_pairs": 4,
+      "extended_phase_dimension": 18,
+      "reduced_phase_dimension_before_global_Gowdy_constraint": 10,
+      "rows": [
+        {
+          "global_momentum_invariance": 2.7755575615628914e-17,
+          "global_momentum_constraint_bracket": 4.440892098500626e-16,
+          "derivative_fd_control": 4.741678203973867e-12,
+          "embedding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complete_flux_residual": 8.881784197001252e-16,
+          "raw_projected_symplectic_defect": 1.7763568394002505e-15,
+          "corrected_symplectic_residual": 1.3322676295501878e-15,
+          "reference_generator_residual": 3.219646771412954e-15,
+          "quadratic_generator_symmetry": 2.220446049250313e-16,
+          "max_stress_only_bracket": 1.9601331556824855,
+          "max_connection_curvature_residual": 2.220446049250313e-16,
+          "max_first_class_matrix_residual": 2.220446049250313e-16,
+          "max_first_class_state_residual": 3.001064076430035e-18,
+          "exact_rectangle_residual": 2.220446049250313e-16,
+          "frozen_generator_rectangle_defect": 0.00011725026720274373,
+          "field_readout_residual": 2.7755575615628914e-17,
+          "same_slice_field_bracket": 4.977983599917619e-30,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 1.0132873646634974,
+              "derivative_compensation": 1.0132873646634974,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 6.990053204463785e-19
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 1.9601331556824855,
+              "derivative_compensation": 1.9601331556824855,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 1.4659038969826336e-18
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 1.055361288865429,
+              "derivative_compensation": 1.0553612888654291,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 3.001064076430035e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 0.9308168708456183,
+              "derivative_compensation": 0.9308168708456181,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 1.5517691339217307e-19
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 1.960133155682482,
+              "derivative_compensation": 1.960133155682482,
+              "constraint_bracket": 9.095594696584743e-17,
+              "constraint_on_state": 8.787982616687101e-19
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 1.0132873646634966,
+              "derivative_compensation": 1.0132873646634963,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 1.0862386402804954e-18
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 2.7755575615628914e-17,
+          "global_momentum_constraint_bracket": 6.132247487578013e-16,
+          "derivative_fd_control": 2.9395860745573543e-12,
+          "embedding": [
+            0.052307692307692305,
+            -0.03282051282051282,
+            0.020512820512820513,
+            0.011282051282051281
+          ],
+          "complete_flux_residual": 1.3322676295501878e-15,
+          "raw_projected_symplectic_defect": 0.0071622975623223395,
+          "corrected_symplectic_residual": 1.887379141862766e-15,
+          "reference_generator_residual": 3.219646771412954e-15,
+          "quadratic_generator_symmetry": 3.0617869350990645e-16,
+          "max_stress_only_bracket": 1.9730723129835734,
+          "max_connection_curvature_residual": 2.220446049250313e-16,
+          "max_first_class_matrix_residual": 2.220446049250313e-16,
+          "max_first_class_state_residual": 4.968157255953616e-18,
+          "exact_rectangle_residual": 6.661338147750939e-16,
+          "frozen_generator_rectangle_defect": 0.00011756120793463341,
+          "field_readout_residual": 5.551115123125783e-17,
+          "same_slice_field_bracket": 0.22367011983455762,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 1.0156086061599408,
+              "derivative_compensation": 1.0156086061599408,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 2.445202561441973e-18
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 1.9474224218297502,
+              "derivative_compensation": 1.9474224218297502,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 9.361624191802944e-19
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 1.0639263647163955,
+              "derivative_compensation": 1.0639263647163952,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 4.968157255953616e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 0.9437106289517583,
+              "derivative_compensation": 0.9437106289517581,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 2.1995504348233896e-18
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 1.9730723129835734,
+              "derivative_compensation": 1.9730723129835734,
+              "constraint_bracket": 1.491862189340054e-16,
+              "constraint_on_state": 1.3733288340721947e-18
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 1.0142368478200838,
+              "derivative_compensation": 1.0142368478200838,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 3.315321637787629e-20
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 1.3877787807814457e-17,
+          "global_momentum_constraint_bracket": 7.91033905045424e-16,
+          "derivative_fd_control": 2.6545432518787493e-12,
+          "embedding": [
+            -0.022564102564102562,
+            0.05128205128205128,
+            -0.019487179487179488,
+            0.01846153846153846
+          ],
+          "complete_flux_residual": 1.4432899320127035e-15,
+          "raw_projected_symplectic_defect": 0.007239795833192231,
+          "corrected_symplectic_residual": 2.220446049250313e-15,
+          "reference_generator_residual": 3.219646771412954e-15,
+          "quadratic_generator_symmetry": 3.8163916471489756e-16,
+          "max_stress_only_bracket": 1.987215409705163,
+          "max_connection_curvature_residual": 1.6653345369377348e-16,
+          "max_first_class_matrix_residual": 2.220446049250313e-16,
+          "max_first_class_state_residual": 2.8330986412848725e-18,
+          "exact_rectangle_residual": 5.551115123125783e-16,
+          "frozen_generator_rectangle_defect": 0.00011741868851619513,
+          "field_readout_residual": 2.7755575615628914e-17,
+          "same_slice_field_bracket": 0.22824054543441286,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 1.0152507597267193,
+              "derivative_compensation": 1.0152507597267193,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 7.112007455524411e-19
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 1.987215409705163,
+              "derivative_compensation": 1.987215409705163,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 2.3188208689242214e-18
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 1.0593758979813426,
+              "derivative_compensation": 1.0593758979813428,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 2.8330986412848725e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 0.9397766239348073,
+              "derivative_compensation": 0.9397766239348074,
+              "constraint_bracket": 1.6653345369377348e-16,
+              "constraint_on_state": 1.4492664483679276e-19
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 1.9751411443000908,
+              "derivative_compensation": 1.9751411443000908,
+              "constraint_bracket": 1.214306433183765e-16,
+              "constraint_on_state": 6.916082141461466e-19
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 1.0126592608439606,
+              "derivative_compensation": 1.0126592608439609,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 1.7989302162083466e-19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "M": 4,
+      "physical_canonical_pairs": 9,
+      "embedding_gauge_pairs": 4,
+      "extended_phase_dimension": 26,
+      "reduced_phase_dimension_before_global_Gowdy_constraint": 18,
+      "rows": [
+        {
+          "global_momentum_invariance": 6.938893903907228e-18,
+          "global_momentum_constraint_bracket": 3.552713678800501e-15,
+          "derivative_fd_control": 1.2398003020383082e-11,
+          "embedding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complete_flux_residual": 8.881784197001252e-16,
+          "raw_projected_symplectic_defect": 1.7763568394002505e-15,
+          "corrected_symplectic_residual": 1.1102230246251565e-15,
+          "reference_generator_residual": 1.0658141036401503e-14,
+          "quadratic_generator_symmetry": 8.881784197001252e-16,
+          "max_stress_only_bracket": 23.52159786818983,
+          "max_connection_curvature_residual": 8.881784197001252e-16,
+          "max_first_class_matrix_residual": 8.881784197001252e-16,
+          "max_first_class_state_residual": 2.1726112622597753e-18,
+          "exact_rectangle_residual": 2.220446049250313e-16,
+          "frozen_generator_rectangle_defect": 0.00013466891438214574,
+          "field_readout_residual": 2.7755575615628914e-17,
+          "same_slice_field_bracket": 1.3427463712633048e-29,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 2.149507100532618,
+              "derivative_compensation": 2.149507100532618,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 2.1726112622597753e-18
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 23.52159786818983,
+              "derivative_compensation": 23.52159786818983,
+              "constraint_bracket": 2.7755575615628914e-17,
+              "constraint_on_state": 1.2485973732966129e-20
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 5.970024991668153,
+              "derivative_compensation": 5.970024991668154,
+              "constraint_bracket": 8.881784197001252e-16,
+              "constraint_on_state": 1.6899364419025273e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 5.2654953713422366,
+              "derivative_compensation": 5.2654953713422366,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 4.934290115306056e-19
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 15.681065245459868,
+              "derivative_compensation": 15.681065245459868,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 1.0523589188373931e-19
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 2.1495071005326167,
+              "derivative_compensation": 2.1495071005326167,
+              "constraint_bracket": 2.220446049250313e-16,
+              "constraint_on_state": 2.9184266533483037e-19
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 6.938893903907228e-18,
+          "global_momentum_constraint_bracket": 9.270362255620057e-15,
+          "derivative_fd_control": 2.115718364392727e-11,
+          "embedding": [
+            0.038490566037735846,
+            -0.024150943396226414,
+            0.01509433962264151,
+            0.00830188679245283
+          ],
+          "complete_flux_residual": 2.6645352591003757e-15,
+          "raw_projected_symplectic_defect": 0.012474792024798176,
+          "corrected_symplectic_residual": 3.774758283725532e-15,
+          "reference_generator_residual": 1.0658141036401503e-14,
+          "quadratic_generator_symmetry": 2.3037127760972e-15,
+          "max_stress_only_bracket": 23.355455477621994,
+          "max_connection_curvature_residual": 8.881784197001252e-16,
+          "max_first_class_matrix_residual": 1.7763568394002505e-15,
+          "max_first_class_state_residual": 5.398083620096029e-18,
+          "exact_rectangle_residual": 6.661338147750939e-16,
+          "frozen_generator_rectangle_defect": 0.00013559065054417842,
+          "field_readout_residual": 2.7755575615628914e-17,
+          "same_slice_field_bracket": 0.16012983337942688,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 2.1643040251029206,
+              "derivative_compensation": 2.1643040251029206,
+              "constraint_bracket": 6.661338147750939e-16,
+              "constraint_on_state": 1.9064979904669372e-18
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 23.355455477621994,
+              "derivative_compensation": 23.355455477621994,
+              "constraint_bracket": 8.881784197001252e-16,
+              "constraint_on_state": 5.398083620096029e-18
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 5.903051203014206,
+              "derivative_compensation": 5.903051203014205,
+              "constraint_bracket": 1.7763568394002505e-15,
+              "constraint_on_state": 2.9521630364872724e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 5.296090762060515,
+              "derivative_compensation": 5.296090762060515,
+              "constraint_bracket": 1.7763568394002505e-15,
+              "constraint_on_state": 4.734993908014383e-18
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 15.7152218147327,
+              "derivative_compensation": 15.7152218147327,
+              "constraint_bracket": 8.881784197001252e-16,
+              "constraint_on_state": 1.3692493669107868e-18
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 2.156927361156617,
+              "derivative_compensation": 2.1569273611566175,
+              "constraint_bracket": 4.440892098500626e-16,
+              "constraint_on_state": 7.377655384306843e-19
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 1.3877787807814457e-17,
+          "global_momentum_constraint_bracket": 7.105427357601002e-15,
+          "derivative_fd_control": 2.3566209747527544e-11,
+          "embedding": [
+            -0.01660377358490566,
+            0.03773584905660377,
+            -0.014339622641509434,
+            0.013584905660377358
+          ],
+          "complete_flux_residual": 1.6653345369377348e-15,
+          "raw_projected_symplectic_defect": 0.011924951582670595,
+          "corrected_symplectic_residual": 1.5543122344752192e-15,
+          "reference_generator_residual": 1.0658141036401503e-14,
+          "quadratic_generator_symmetry": 1.7763568394002505e-15,
+          "max_stress_only_bracket": 23.68944155724201,
+          "max_connection_curvature_residual": 4.440892098500626e-16,
+          "max_first_class_matrix_residual": 2.220446049250313e-15,
+          "max_first_class_state_residual": 6.6016632564141155e-18,
+          "exact_rectangle_residual": 8.881784197001252e-16,
+          "frozen_generator_rectangle_defect": 0.00013581671504152548,
+          "field_readout_residual": 2.7755575615628914e-17,
+          "same_slice_field_bracket": 0.16834571995948727,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 2.167143601186884,
+              "derivative_compensation": 2.167143601186884,
+              "constraint_bracket": 1.1102230246251565e-15,
+              "constraint_on_state": 7.867942363921338e-19
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 23.68944155724201,
+              "derivative_compensation": 23.68944155724201,
+              "constraint_bracket": 1.7763568394002505e-15,
+              "constraint_on_state": 2.598165279667371e-18
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 5.993332575896537,
+              "derivative_compensation": 5.993332575896537,
+              "constraint_bracket": 1.3322676295501878e-15,
+              "constraint_on_state": 6.6016632564141155e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 5.297441815022063,
+              "derivative_compensation": 5.297441815022063,
+              "constraint_bracket": 2.220446049250313e-15,
+              "constraint_on_state": 1.9385782321271895e-18
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 15.72258070816473,
+              "derivative_compensation": 15.72258070816473,
+              "constraint_bracket": 1.7763568394002505e-15,
+              "constraint_on_state": 6.353894089491387e-18
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 2.1574189062258906,
+              "derivative_compensation": 2.1574189062258906,
+              "constraint_bracket": 8.881784197001252e-16,
+              "constraint_on_state": 1.7796877742425115e-18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "M": 7,
+      "physical_canonical_pairs": 15,
+      "embedding_gauge_pairs": 4,
+      "extended_phase_dimension": 38,
+      "reduced_phase_dimension_before_global_Gowdy_constraint": 30,
+      "rows": [
+        {
+          "global_momentum_invariance": 1.734723475976807e-18,
+          "global_momentum_constraint_bracket": 2.842170943040401e-14,
+          "derivative_fd_control": 1.221245718577914e-10,
+          "embedding": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "complete_flux_residual": 8.881784197001252e-16,
+          "raw_projected_symplectic_defect": 1.7763568394002505e-15,
+          "corrected_symplectic_residual": 1.2212453270876722e-15,
+          "reference_generator_residual": 3.019806626980426e-14,
+          "quadratic_generator_symmetry": 3.552713678800501e-15,
+          "max_stress_only_bracket": 144.06978694266257,
+          "max_connection_curvature_residual": 7.105427357601002e-15,
+          "max_first_class_matrix_residual": 7.105427357601002e-15,
+          "max_first_class_state_residual": 4.5172380311325074e-18,
+          "exact_rectangle_residual": 4.440892098500626e-16,
+          "frozen_generator_rectangle_defect": 0.00026861815817045106,
+          "field_readout_residual": 1.3877787807814457e-17,
+          "same_slice_field_bracket": 3.405732514024803e-24,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 8.359194279849062,
+              "derivative_compensation": 8.359194279849063,
+              "constraint_bracket": 1.7763568394002505e-15,
+              "constraint_on_state": 1.1177186479624658e-18
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 144.06978694266257,
+              "derivative_compensation": 144.06978694266257,
+              "constraint_bracket": 1.1102230246251565e-16,
+              "constraint_on_state": 9.237901308758659e-20
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 52.23771867709641,
+              "derivative_compensation": 52.23771867709641,
+              "constraint_bracket": 7.105427357601002e-15,
+              "constraint_on_state": 4.5172380311325074e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 46.07308449924462,
+              "derivative_compensation": 46.07308449924462,
+              "constraint_bracket": 4.440892098500626e-16,
+              "constraint_on_state": 1.2488984452467935e-19
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 120.05815578555229,
+              "derivative_compensation": 120.05815578555229,
+              "constraint_bracket": 8.881784197001252e-16,
+              "constraint_on_state": 1.2297291199895892e-18
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 8.359194279849065,
+              "derivative_compensation": 8.359194279849065,
+              "constraint_bracket": 8.881784197001252e-16,
+              "constraint_on_state": 1.0530968393465289e-18
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 6.938893903907228e-18,
+          "global_momentum_constraint_bracket": 1.8474111129762605e-13,
+          "derivative_fd_control": 1.4602369313720942e-10,
+          "embedding": [
+            0.02756756756756757,
+            -0.017297297297297298,
+            0.010810810810810811,
+            0.005945945945945946
+          ],
+          "complete_flux_residual": 1.5543122344752192e-15,
+          "raw_projected_symplectic_defect": 0.020178658100178236,
+          "corrected_symplectic_residual": 2.4424906541753444e-15,
+          "reference_generator_residual": 3.019806626980426e-14,
+          "quadratic_generator_symmetry": 2.1316282072803006e-14,
+          "max_stress_only_bracket": 143.1125311223135,
+          "max_connection_curvature_residual": 7.105427357601002e-15,
+          "max_first_class_matrix_residual": 2.1316282072803006e-14,
+          "max_first_class_state_residual": 1.167607538528716e-17,
+          "exact_rectangle_residual": 1.1102230246251565e-15,
+          "frozen_generator_rectangle_defect": 0.00026784185312820014,
+          "field_readout_residual": 2.0816681711721685e-17,
+          "same_slice_field_bracket": 0.11526296873235502,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 8.335650075537883,
+              "derivative_compensation": 8.335650075537883,
+              "constraint_bracket": 3.552713678800501e-15,
+              "constraint_on_state": 3.1586961173401115e-18
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 143.1125311223135,
+              "derivative_compensation": 143.1125311223135,
+              "constraint_bracket": 1.4210854715202004e-14,
+              "constraint_on_state": 2.866218711525924e-18
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 51.56239007024791,
+              "derivative_compensation": 51.56239007024791,
+              "constraint_bracket": 1.4210854715202004e-14,
+              "constraint_on_state": 1.167607538528716e-17
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 46.049109508798935,
+              "derivative_compensation": 46.049109508798935,
+              "constraint_bracket": 2.1316282072803006e-14,
+              "constraint_on_state": 2.1974570500658734e-18
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 120.29854731004959,
+              "derivative_compensation": 120.29854731004957,
+              "constraint_bracket": 1.4210854715202004e-14,
+              "constraint_on_state": 8.972440339244276e-18
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 8.387476248137732,
+              "derivative_compensation": 8.38747624813773,
+              "constraint_bracket": 3.552713678800501e-15,
+              "constraint_on_state": 2.647888131013686e-18
+            }
+          ]
+        },
+        {
+          "global_momentum_invariance": 1.734723475976807e-18,
+          "global_momentum_constraint_bracket": 9.947598300641403e-14,
+          "derivative_fd_control": 1.347684464025889e-10,
+          "embedding": [
+            -0.011891891891891892,
+            0.02702702702702703,
+            -0.010270270270270271,
+            0.00972972972972973
+          ],
+          "complete_flux_residual": 1.7763568394002505e-15,
+          "raw_projected_symplectic_defect": 0.029686942625898202,
+          "corrected_symplectic_residual": 2.220446049250313e-15,
+          "reference_generator_residual": 3.019806626980426e-14,
+          "quadratic_generator_symmetry": 1.4210854715202004e-14,
+          "max_stress_only_bracket": 144.4154990779106,
+          "max_connection_curvature_residual": 1.7763568394002505e-15,
+          "max_first_class_matrix_residual": 2.842170943040401e-14,
+          "max_first_class_state_residual": 1.6091789940593308e-17,
+          "exact_rectangle_residual": 8.881784197001252e-16,
+          "frozen_generator_rectangle_defect": 0.00026807572190217774,
+          "field_readout_residual": 2.7755575615628914e-17,
+          "same_slice_field_bracket": 0.12060454764790172,
+          "brackets": [
+            {
+              "i": 0,
+              "j": 1,
+              "stress_only_bracket": 8.33607054115002,
+              "derivative_compensation": 8.336070541150022,
+              "constraint_bracket": 7.105427357601002e-15,
+              "constraint_on_state": 3.748052380747612e-19
+            },
+            {
+              "i": 0,
+              "j": 2,
+              "stress_only_bracket": 144.4154990779106,
+              "derivative_compensation": 144.41549907791062,
+              "constraint_bracket": 2.842170943040401e-14,
+              "constraint_on_state": 9.497702574637815e-19
+            },
+            {
+              "i": 0,
+              "j": 3,
+              "stress_only_bracket": 52.19189744046128,
+              "derivative_compensation": 52.19189744046129,
+              "constraint_bracket": 1.7763568394002505e-14,
+              "constraint_on_state": 7.226827692586742e-18
+            },
+            {
+              "i": 1,
+              "j": 2,
+              "stress_only_bracket": 46.30562874870486,
+              "derivative_compensation": 46.30562874870485,
+              "constraint_bracket": 2.842170943040401e-14,
+              "constraint_on_state": 6.848347833950575e-18
+            },
+            {
+              "i": 1,
+              "j": 3,
+              "stress_only_bracket": 120.15674009065609,
+              "derivative_compensation": 120.15674009065609,
+              "constraint_bracket": 1.4210854715202004e-14,
+              "constraint_on_state": 1.6091789940593308e-17
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "stress_only_bracket": 8.329036116030718,
+              "derivative_compensation": 8.329036116030718,
+              "constraint_bracket": 4.440892098500626e-15,
+              "constraint_on_state": 5.0885390032151934e-18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "maxima": {
+    "global_momentum_invariance": 2.7755575615628914e-17,
+    "global_momentum_constraint_bracket": 1.8474111129762605e-13,
+    "derivative_fd_control": 1.4602369313720942e-10,
+    "complete_flux_residual": 2.6645352591003757e-15,
+    "raw_projected_symplectic_defect": 0.029686942625898202,
+    "corrected_symplectic_residual": 3.774758283725532e-15,
+    "reference_generator_residual": 3.019806626980426e-14,
+    "quadratic_generator_symmetry": 2.1316282072803006e-14,
+    "max_stress_only_bracket": 144.4154990779106,
+    "max_connection_curvature_residual": 7.105427357601002e-15,
+    "max_first_class_matrix_residual": 2.842170943040401e-14,
+    "max_first_class_state_residual": 1.6091789940593308e-17,
+    "exact_rectangle_residual": 1.1102230246251565e-15,
+    "frozen_generator_rectangle_defect": 0.00026861815817045106,
+    "field_readout_residual": 5.551115123125783e-17,
+    "same_slice_field_bracket": 0.2679478547665706
+  }
+}

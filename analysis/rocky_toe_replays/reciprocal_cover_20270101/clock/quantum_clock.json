@@ -1,0 +1,93 @@
+{
+  "walk": [
+    {
+      "depth": 12,
+      "q": 0.2,
+      "physical_ports": 16382,
+      "amplitude_comparisons": 8190,
+      "inverse_residual": 3.576224061345498e-18,
+      "norm_residual": 4.440892098500626e-16,
+      "leakage": 0.0,
+      "full_support_amplitude_residual": 2.7755575615628914e-17,
+      "random_unitarity_residual": 8.881784197001252e-16,
+      "first_hit_cells": 65
+    },
+    {
+      "depth": 12,
+      "q": 0.3333333333333333,
+      "physical_ports": 16382,
+      "amplitude_comparisons": 8190,
+      "inverse_residual": 3.878959614448864e-18,
+      "norm_residual": 3.3306690738754696e-16,
+      "leakage": 0.0,
+      "full_support_amplitude_residual": 5.551115123125783e-17,
+      "random_unitarity_residual": 3.3306690738754696e-16,
+      "first_hit_cells": 65
+    },
+    {
+      "depth": 12,
+      "q": 0.5,
+      "physical_ports": 16382,
+      "amplitude_comparisons": 8190,
+      "inverse_residual": 3.878959614448864e-18,
+      "norm_residual": 2.220446049250313e-16,
+      "leakage": 0.0,
+      "full_support_amplitude_residual": 5.551115123125783e-17,
+      "random_unitarity_residual": 5.551115123125783e-16,
+      "first_hit_cells": 65
+    },
+    {
+      "depth": 12,
+      "q": 0.8,
+      "physical_ports": 16382,
+      "amplitude_comparisons": 8190,
+      "inverse_residual": 7.152448122690996e-18,
+      "norm_residual": 8.881784197001252e-16,
+      "leakage": 0.0,
+      "full_support_amplitude_residual": 5.551115123125783e-17,
+      "random_unitarity_residual": 7.771561172376096e-16,
+      "first_hit_cells": 65
+    }
+  ],
+  "histories": {
+    "depth": 16,
+    "first_hit_cells": 136,
+    "rational_comparisons": 680
+  },
+  "reference": {
+    "branch_comparisons": 900,
+    "branch_probability_residual": 3.3306690738754696e-16,
+    "orientation_interference_residual": 8.326672684688674e-17,
+    "norm_residual": 6.661338147750939e-16,
+    "controls": [
+      {
+        "name": "aligned",
+        "fail": 0.25,
+        "plus": 0.4999999999999999,
+        "minus": 0.0,
+        "yy": 0.9999999999999996
+      },
+      {
+        "name": "opposite",
+        "fail": 0.25,
+        "plus": 0.0,
+        "minus": 0.4999999999999999,
+        "yy": -0.9999999999999996
+      },
+      {
+        "name": "bell_plus",
+        "fail": 0.25,
+        "plus": 0.0,
+        "minus": 0.5000000000000001,
+        "yy": -0.9999999999999998
+      },
+      {
+        "name": "bell_minus",
+        "fail": 0.25,
+        "plus": 0.5000000000000001,
+        "minus": 0.0,
+        "yy": 0.9999999999999998
+      }
+    ]
+  }
+}

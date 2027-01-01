@@ -1,0 +1,228 @@
+{
+  "theorem": [
+    {
+      "beta": 4,
+      "C": 0.3315511783242623,
+      "K_coexact": 3.638483517757993,
+      "monopole_precision_lower": 8.977598235038844,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0,
+      "mean_density_upper": 0.06109403988081258
+    },
+    {
+      "beta": 4,
+      "C": 0.3315511783242623,
+      "K_coexact": 3.638483517757993,
+      "monopole_precision_lower": 9.477598235038844,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0.5,
+      "mean_density_upper": 0.04757426321896269
+    },
+    {
+      "beta": 4,
+      "C": 0.3315511783242623,
+      "K_coexact": 3.638483517757993,
+      "monopole_precision_lower": 12.977598235038844,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 4,
+      "mean_density_upper": 0.008265655474779471
+    },
+    {
+      "beta": 8,
+      "C": 0.3315511783242623,
+      "K_coexact": 7.654113955993712,
+      "monopole_precision_lower": 18.885769196628754,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0,
+      "mean_density_upper": 0.0004308556674354963
+    },
+    {
+      "beta": 8,
+      "C": 0.3315511783242623,
+      "K_coexact": 7.654113955993712,
+      "monopole_precision_lower": 19.385769196628754,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0.5,
+      "mean_density_upper": 0.00033555072914706716
+    },
+    {
+      "beta": 8,
+      "C": 0.3315511783242623,
+      "K_coexact": 7.654113955993712,
+      "monopole_precision_lower": 22.885769196628754,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 4,
+      "mean_density_upper": 5.8309972900965316e-05
+    },
+    {
+      "beta": 12,
+      "C": 0.3315511783242623,
+      "K_coexact": 11.659028016431769,
+      "monopole_precision_lower": 28.76749855584978,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0,
+      "mean_density_upper": 3.0799349006210665e-06
+    },
+    {
+      "beta": 12,
+      "C": 0.3315511783242623,
+      "K_coexact": 11.659028016431769,
+      "monopole_precision_lower": 29.26749855584978,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0.5,
+      "mean_density_upper": 2.39865571241189e-06
+    },
+    {
+      "beta": 12,
+      "C": 0.3315511783242623,
+      "K_coexact": 11.659028016431769,
+      "monopole_precision_lower": 32.767498555849784,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 4,
+      "mean_density_upper": 4.1682386212555636e-07
+    },
+    {
+      "beta": 16,
+      "C": 0.3315511783242623,
+      "K_coexact": 15.661433054824833,
+      "monopole_precision_lower": 38.64303715131638,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0,
+      "mean_density_upper": 2.208490717251597e-08
+    },
+    {
+      "beta": 16,
+      "C": 0.3315511783242623,
+      "K_coexact": 15.661433054824833,
+      "monopole_precision_lower": 39.14303715131638,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 0.5,
+      "mean_density_upper": 1.7199743000014723e-08
+    },
+    {
+      "beta": 16,
+      "C": 0.3315511783242623,
+      "K_coexact": 15.661433054824833,
+      "monopole_precision_lower": 42.64303715131638,
+      "mgf_b": 2.0,
+      "D": 4,
+      "d2_operator_norm_squared_upper": 16,
+      "penalty": 4,
+      "mean_density_upper": 2.988867167446748e-09
+    }
+  ],
+  "cube_controls": [
+    {
+      "nodes_per_dimension": 4,
+      "number_nodes": 1024,
+      "parameters": {
+        "beta": 4,
+        "C": 0.3315511783242623,
+        "K_coexact": 3.638483517757993,
+        "monopole_precision_lower": 23.940261960103584,
+        "mgf_b": 2.0,
+        "D": 3,
+        "d2_operator_norm_squared_upper": 6,
+        "penalty": 0,
+        "mean_density_upper": 3.441617848341366e-05
+      },
+      "relative_logZ_matter": [
+        0.0,
+        -0.09715421877520125,
+        -0.29527671614364426
+      ],
+      "effective_monopole_cost": [
+        0.0,
+        13.256626753561015,
+        52.93316685528689
+      ],
+      "truncated_density": 3.497426763021754e-06,
+      "density_interval_from_tail": [
+        3.497426763021754e-06,
+        3.497426763021754e-06
+      ]
+    },
+    {
+      "nodes_per_dimension": 6,
+      "number_nodes": 7776,
+      "parameters": {
+        "beta": 4,
+        "C": 0.3315511783242623,
+        "K_coexact": 3.638483517757993,
+        "monopole_precision_lower": 23.940261960103584,
+        "mgf_b": 2.0,
+        "D": 3,
+        "d2_operator_norm_squared_upper": 6,
+        "penalty": 0,
+        "mean_density_upper": 3.441617848341366e-05
+      },
+      "relative_logZ_matter": [
+        0.0,
+        -0.0971542685163711,
+        -0.2952768868547717
+      ],
+      "effective_monopole_cost": [
+        0.0,
+        13.256626803302183,
+        52.93316702599802
+      ],
+      "truncated_density": 3.497426589056276e-06,
+      "density_interval_from_tail": [
+        3.497426589056276e-06,
+        3.497426589056276e-06
+      ]
+    },
+    {
+      "nodes_per_dimension": 8,
+      "number_nodes": 32768,
+      "parameters": {
+        "beta": 4,
+        "C": 0.3315511783242623,
+        "K_coexact": 3.638483517757993,
+        "monopole_precision_lower": 23.940261960103584,
+        "mgf_b": 2.0,
+        "D": 3,
+        "d2_operator_norm_squared_upper": 6,
+        "penalty": 0,
+        "mean_density_upper": 3.441617848341366e-05
+      },
+      "relative_logZ_matter": [
+        0.0,
+        -0.09715426852182407,
+        -0.2952768868725131
+      ],
+      "effective_monopole_cost": [
+        0.0,
+        13.256626803307636,
+        52.93316702601576
+      ],
+      "truncated_density": 3.497426589037203e-06,
+      "density_interval_from_tail": [
+        3.497426589037203e-06,
+        3.497426589037203e-06
+      ]
+    }
+  ]
+}

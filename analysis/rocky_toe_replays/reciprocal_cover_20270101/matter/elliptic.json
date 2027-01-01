@@ -1,0 +1,88 @@
+{
+  "hidden_max_zero_hankel": "all five quartic coefficients zero",
+  "linear_section_pluecker_ideal": [
+    "-a*d",
+    "a**2*h + b*c",
+    "a*e - b**2",
+    "-b*d",
+    "a*b*h + c*e - d**2"
+  ],
+  "scheme_union_checked": true,
+  "components": {
+    "twisted_cubic": [
+      "r**2*s",
+      "r*s**2",
+      "-h*r**3",
+      "0",
+      "s**3"
+    ],
+    "conic": [
+      "0",
+      "0",
+      "r**2",
+      "r*s",
+      "s**2"
+    ]
+  },
+  "intersection_nodes": [
+    {
+      "point": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "projective_tangent_dimension": 2
+    },
+    {
+      "point": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "projective_tangent_dimension": 2
+    }
+  ],
+  "hilbert_function": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "hilbert_polynomial": "5 n",
+  "degree": 5,
+  "arithmetic_genus": 1,
+  "cubic_quintic_restriction": "-5*h*psi*r**4*s**4*y**3*z**2 + y**5*(h**5*r**10 + r**5*s**5 + s**10) + z**5*(q*s**5 + r**5)",
+  "conic_quintic_restriction": "y**5*(r**5 + s**5) + z**5*(q*s**5 + r**5)",
+  "q1_contains_exact_hidden_max_lines": 5,
+  "qneq1_contains_hidden_max_lines": 0,
+  "hidden_negative_twist_h0": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "hidden_special_splitting": [
+    -7,
+    0,
+    0,
+    7
+  ],
+  "continued_det": "(A-B)^7 = zeta^(2 mu)*(R-1)^7",
+  "R_expansion": "1 + 27*t**3/20 + t**4/30 + O(t**6)",
+  "continued_det_order": 21,
+  "leading_coeff_phasefree": "10460353203/1280000000",
+  "visible_on_all_max_zero_lines_blocked": true
+}

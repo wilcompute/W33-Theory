@@ -1,0 +1,428 @@
+{
+  "geometry": {
+    "chart_masks": [
+      127,
+      6714,
+      7384,
+      5910,
+      3357,
+      4563,
+      2955,
+      1742
+    ],
+    "orbits": [
+      {
+        "representative": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "size": 42,
+        "alternating_support_possible": false
+      },
+      {
+        "representative": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "size": 14,
+        "alternating_support_possible": true
+      },
+      {
+        "representative": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "size": 14,
+        "alternating_support_possible": true
+      }
+    ],
+    "smith_torsion_rows": 28,
+    "smith_free_rows": 42,
+    "signed_Cayley_forms": [
+      {
+        "binary_chart_labels": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5,
+          7,
+          6
+        ],
+        "standard_Cayley_axis_signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "number_axis_sign_solutions": 16,
+        "hodge": -1,
+        "two_form_spectrum": {
+          "3": 7,
+          "-1": 21
+        },
+        "tetrads": [
+          [
+            0,
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            1
+          ],
+          [
+            0,
+            1,
+            6,
+            7,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            7,
+            -1
+          ],
+          [
+            0,
+            2,
+            5,
+            6,
+            -1
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            1
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            6,
+            -1
+          ],
+          [
+            1,
+            2,
+            5,
+            7,
+            1
+          ],
+          [
+            1,
+            3,
+            4,
+            7,
+            -1
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            -1
+          ],
+          [
+            2,
+            4,
+            6,
+            7,
+            1
+          ],
+          [
+            3,
+            5,
+            6,
+            7,
+            1
+          ]
+        ]
+      },
+      {
+        "binary_chart_labels": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7,
+          6,
+          3
+        ],
+        "standard_Cayley_axis_signs": [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "number_axis_sign_solutions": 16,
+        "hodge": 1,
+        "two_form_spectrum": {
+          "3": 7,
+          "-1": 21
+        },
+        "tetrads": [
+          [
+            0,
+            1,
+            2,
+            7,
+            -1
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            -1
+          ],
+          [
+            0,
+            1,
+            5,
+            6,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            6,
+            1
+          ],
+          [
+            0,
+            2,
+            4,
+            5,
+            -1
+          ],
+          [
+            0,
+            3,
+            5,
+            7,
+            -1
+          ],
+          [
+            0,
+            4,
+            6,
+            7,
+            -1
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            6,
+            1
+          ],
+          [
+            1,
+            3,
+            6,
+            7,
+            1
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            -1
+          ],
+          [
+            2,
+            3,
+            4,
+            7,
+            1
+          ],
+          [
+            2,
+            5,
+            6,
+            7,
+            -1
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            -1
+          ]
+        ]
+      }
+    ],
+    "complete_permutation_audit": {
+      "count": 40320,
+      "each_fixed": 168,
+      "swaps": 168
+    },
+    "lie_constraint_ranks": [
+      7,
+      7,
+      14
+    ],
+    "connected_stabilizer_dimensions": [
+      21,
+      21,
+      14
+    ],
+    "common_lie_generators_fix_uniform_axis": 14,
+    "reflection_coefficients_checked": 70,
+    "cross_product_polynomial_coefficients": 784
+  },
+  "fermion": {
+    "matched_channel": {
+      "physical_bilinears": 8,
+      "zero_mode_commutes_exactly": true,
+      "orthogonal_virtual_gap": 32,
+      "second_order_coefficient": "-7/32",
+      "third_order_logical_coefficient": "21/512",
+      "octonionic_triple_norm_squared": 7,
+      "compressed_first_second_third_powers_exact": true,
+      "exact_krylov_dimension": 4,
+      "each_zero_mode_sector_dimension": 2,
+      "lower_eigenvalue_formula": "-12+4*e*t-sqrt((16+3*e*t)^2+7*t^2)",
+      "radical_max_residual": 1.4210854715202004e-14,
+      "finite_curves": [
+        {
+          "t": 0.01,
+          "ground_minus": -28.010021916077648,
+          "ground_plus": -27.990021834046267,
+          "second_scaled": -0.21875061957388198,
+          "third_scaled": 0.04101569018623296
+        },
+        {
+          "t": 0.025,
+          "ground_minus": -28.02513736204495,
+          "ground_plus": -27.975136080294938,
+          "second_scaled": -0.21875387191130352,
+          "third_scaled": 0.04101600043204811
+        },
+        {
+          "t": 0.05,
+          "ground_minus": -28.050552040859657,
+          "ground_plus": -27.950541786577947,
+          "second_scaled": -0.21876548752004504,
+          "third_scaled": 0.0410171268384607
+        },
+        {
+          "t": 0.1,
+          "ground_minus": -28.10222914111243,
+          "ground_plus": -27.90214709785186,
+          "second_scaled": -0.2188119482145367,
+          "third_scaled": 0.041021630286047765
+        },
+        {
+          "t": 0.2,
+          "ground_minus": -28.209088227406582,
+          "ground_plus": -27.80843159362137,
+          "second_scaled": -0.21899776284941547,
+          "third_scaled": 0.04103961157566476
+        },
+        {
+          "t": 0.4,
+          "ground_minus": -28.43778959279312,
+          "ground_plus": -27.63252738283042,
+          "second_scaled": -0.21974054882356592,
+          "third_scaled": 0.04111101533358328
+        }
+      ]
+    },
+    "exact_CAR_pairs": 64,
+    "individual_spectrum": {
+      "-14": 1,
+      "0": 8,
+      "2": 7
+    },
+    "individual_ground_parities": [
+      -1,
+      1
+    ],
+    "joint_spectrum": {
+      "-14": 2,
+      "2": 14
+    },
+    "joint_gap": 16,
+    "strong_zero_mode": "sum gamma_i / sqrt(8)",
+    "correlator_degrees": {
+      "0": {
+        "monomials": 1,
+        "distinguish": 0
+      },
+      "1": {
+        "monomials": 8,
+        "distinguish": 0
+      },
+      "2": {
+        "monomials": 28,
+        "distinguish": 0
+      },
+      "3": {
+        "monomials": 56,
+        "distinguish": 0
+      },
+      "4": {
+        "monomials": 70,
+        "distinguish": 28
+      }
+    },
+    "exact_projected_single_majoranas": 8,
+    "exact_within_block_KL_pairs": 64,
+    "two_block_total_parity": "+1",
+    "any_cross_block_bilinear_logical": "-Y/8",
+    "cross_block_error_pairs": 64,
+    "flagged_block_single_majorana_correctable": true,
+    "unflagged_block_single_majorana_correctable": false
+  }
+}

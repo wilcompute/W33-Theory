@@ -1,0 +1,571 @@
+{
+  "exact": {
+    "gaussian_comparisons": 455,
+    "weighted_coefficient_comparisons": 1036,
+    "capped_product_comparisons": 63,
+    "euler_distinct_odd_comparisons": 81,
+    "ordinary_partition_coefficients_through20_forM12": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      7,
+      11,
+      15,
+      22,
+      30,
+      42,
+      56,
+      77,
+      100,
+      133,
+      172,
+      224,
+      285,
+      366,
+      460,
+      582
+    ],
+    "distinct_coefficients_through20": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      15,
+      18,
+      22,
+      27,
+      32,
+      38,
+      46,
+      54,
+      64
+    ]
+  },
+  "asymptotics": {
+    "basel_limit": 1.6449340668482264,
+    "variance_entropy_limit": 3.289868133696453,
+    "rows": [
+      {
+        "epsilon": 0.5,
+        "terms": 90,
+        "scaled_logZ": 1.0017613384392372,
+        "scaled_meanW": 1.4053507335148936,
+        "scaled_varW": 3.0398681336964537,
+        "scaled_entropy": 2.407112071954131,
+        "meanH": 2.787252017813458,
+        "scaled_meanH_over_log": 2.010577331903616,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.6595969049507937,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.3421644334884435,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 0.8428029723966003,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.1589583660426369,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 0.9552543727154504,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.046506965723786764,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 0.996113355414689,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.005647983024548164,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.2,
+        "terms": 225,
+        "scaled_logZ": 1.2985359022972158,
+        "scaled_meanW": 1.546600733514895,
+        "scaled_varW": 3.1898681336964496,
+        "scaled_entropy": 2.8451366358121106,
+        "meanH": 11.181878905154644,
+        "scaled_meanH_over_log": 1.3895383995575532,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.7548189820347861,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.5437169202624297,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 0.990094815698674,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.30844108659854186,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.1616701289018385,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.1368657733953773,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.2557744905162256,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.042761411780990424,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.1,
+        "terms": 450,
+        "scaled_logZ": 1.4374942922113902,
+        "scaled_meanW": 1.5953507335148935,
+        "scaled_varW": 3.2398681336964485,
+        "scaled_entropy": 3.032845025726284,
+        "meanH": 29.04731312293592,
+        "scaled_meanH_over_log": 1.2615087803406981,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.7882263410627828,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.6492679511486075,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 1.042525430132079,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.3949688620793113,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.237142024523543,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.20035226768784736,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.3556357194427238,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.08185857276866654,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.05,
+        "terms": 900,
+        "scaled_logZ": 1.5239896666824744,
+        "scaled_meanW": 1.6200382335148924,
+        "scaled_varW": 3.2648681336964547,
+        "scaled_entropy": 3.1440279001973668,
+        "meanH": 71.7086115454415,
+        "scaled_meanH_over_log": 1.1968461297172244,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.8052425205767794,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.718747146105695,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 1.0693657373487795,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.4546239293336948,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.2761279723343932,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.24786169434808106,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.4080663338761272,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.1159233328063472,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.02,
+        "terms": 2250,
+        "scaled_logZ": 1.5874183994631832,
+        "scaled_meanW": 1.6349507335148852,
+        "scaled_varW": 3.2798681336964344,
+        "scaled_entropy": 3.2223691329780686,
+        "meanH": 224.711794627502,
+        "scaled_meanH_over_log": 1.1488265499241803,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.8155522282851788,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.7718661711780044,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 1.0856699216788017,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.5017484777843817,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.2999195410209052,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.28749885844227807,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.4403247025361707,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.14709369692701244,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.01,
+        "terms": 4500,
+        "scaled_logZ": 1.6127146639195675,
+        "scaled_meanW": 1.6399382335148887,
+        "scaled_varW": 3.284868133696433,
+        "scaled_entropy": 3.252652897434456,
+        "meanH": 518.4885156445027,
+        "scaled_meanH_over_log": 1.1258835063730768,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.8190054641879752,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.7937091997315924,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 1.0911379831221388,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.5215766807974288,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.3079167305830723,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.30479793333649524,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.4512108254228486,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.16150383849671898,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.005,
+        "terms": 9000,
+        "scaled_logZ": 1.6270925390991366,
+        "scaled_meanW": 1.642435108514866,
+        "scaled_varW": 3.2873681336963996,
+        "scaled_entropy": 3.2695276476140025,
+        "meanH": 1175.3565715676773,
+        "scaled_meanH_over_log": 1.1091790942804984,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.8207352071393502,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.8063573319597863,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 1.0938782638437843,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.5332142752553523,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.3119278253641329,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.31516471373500365,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.4566788868661644,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.1704136522329722,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      },
+      {
+        "epsilon": 0.002,
+        "terms": 22500,
+        "scaled_logZ": 1.6368814150166968,
+        "scaled_meanW": 1.6439342335148428,
+        "scaled_varW": 3.2888681336963685,
+        "scaled_entropy": 3.2808156485315396,
+        "meanH": 3396.1618677728993,
+        "scaled_meanH_over_log": 1.092960912091992,
+        "caps": [
+          {
+            "cap": 1,
+            "scaled_logZ": 0.8217740529101886,
+            "predicted_limit": 0.8224670334241132,
+            "scaled_log_overflow_free": -0.8151073621065082,
+            "predicted_log_overflow_free_limit": -0.8224670334241132
+          },
+          {
+            "cap": 2,
+            "scaled_logZ": 1.095524432276785,
+            "predicted_limit": 1.096622711232151,
+            "scaled_log_overflow_free": -0.541356982739912,
+            "predicted_log_overflow_free_limit": -0.5483113556160755
+          },
+          {
+            "cap": 4,
+            "scaled_logZ": 1.3143384822327824,
+            "predicted_limit": 1.3159472534785812,
+            "scaled_log_overflow_free": -0.3225429327839145,
+            "predicted_log_overflow_free_limit": -0.3289868133696453
+          },
+          {
+            "cap": 8,
+            "scaled_logZ": 1.459967723732167,
+            "predicted_limit": 1.4621636149762012,
+            "scaled_log_overflow_free": -0.17691369128452972,
+            "predicted_log_overflow_free_limit": -0.18277045187202515
+          }
+        ]
+      }
+    ]
+  },
+  "overflow": [
+    {
+      "q": 0.2,
+      "M": 4,
+      "cap": 1,
+      "overflow": 0.04159979520680527,
+      "union_bound": 0.04166656000000001
+    },
+    {
+      "q": 0.2,
+      "M": 4,
+      "cap": 3,
+      "overflow": 0.0016025599999790288,
+      "union_bound": 0.0016025641025536003
+    },
+    {
+      "q": 0.2,
+      "M": 4,
+      "cap": 8,
+      "overflow": 5.120002621440003e-07,
+      "union_bound": 5.120002621441344e-07
+    },
+    {
+      "q": 0.2,
+      "M": 10,
+      "cap": 1,
+      "overflow": 0.041599897436159605,
+      "union_bound": 0.04166666666666624
+    },
+    {
+      "q": 0.2,
+      "M": 10,
+      "cap": 3,
+      "overflow": 0.0016025599999895147,
+      "union_bound": 0.001602564102564103
+    },
+    {
+      "q": 0.2,
+      "M": 10,
+      "cap": 8,
+      "overflow": 5.120002621440003e-07,
+      "union_bound": 5.120002621441344e-07
+    },
+    {
+      "q": 0.2,
+      "M": 50,
+      "cap": 1,
+      "overflow": 0.04159989743616003,
+      "union_bound": 0.04166666666666668
+    },
+    {
+      "q": 0.2,
+      "M": 50,
+      "cap": 3,
+      "overflow": 0.0016025599999895147,
+      "union_bound": 0.001602564102564103
+    },
+    {
+      "q": 0.2,
+      "M": 50,
+      "cap": 8,
+      "overflow": 5.120002621440003e-07,
+      "union_bound": 5.120002621441344e-07
+    },
+    {
+      "q": 0.5,
+      "M": 4,
+      "cap": 1,
+      "overflow": 0.3105649948120117,
+      "union_bound": 0.33203125
+    },
+    {
+      "q": 0.5,
+      "M": 4,
+      "cap": 3,
+      "overflow": 0.06640434289784025,
+      "union_bound": 0.0666656494140625
+    },
+    {
+      "q": 0.5,
+      "M": 4,
+      "cap": 8,
+      "overflow": 0.0019569396972087816,
+      "union_bound": 0.001956947162398137
+    },
+    {
+      "q": 0.5,
+      "M": 10,
+      "cap": 1,
+      "overflow": 0.31146224399941624,
+      "union_bound": 0.33333301544189453
+    },
+    {
+      "q": 0.5,
+      "M": 10,
+      "cap": 3,
+      "overflow": 0.06640529260034025,
+      "union_bound": 0.06666666666660603
+    },
+    {
+      "q": 0.5,
+      "M": 10,
+      "cap": 8,
+      "overflow": 0.0019569396972372033,
+      "union_bound": 0.0019569471624266144
+    },
+    {
+      "q": 0.5,
+      "M": 50,
+      "cap": 1,
+      "overflow": 0.3114624628796603,
+      "union_bound": 0.3333333333333333
+    },
+    {
+      "q": 0.5,
+      "M": 50,
+      "cap": 3,
+      "overflow": 0.06640529260039686,
+      "union_bound": 0.06666666666666667
+    },
+    {
+      "q": 0.5,
+      "M": 50,
+      "cap": 8,
+      "overflow": 0.0019569396972372033,
+      "union_bound": 0.0019569471624266144
+    },
+    {
+      "q": 0.8,
+      "M": 4,
+      "cap": 1,
+      "overflow": 0.8694843163344792,
+      "union_bound": 1.4795161600000006
+    },
+    {
+      "q": 0.8,
+      "M": 4,
+      "cap": 3,
+      "overflow": 0.5552976072870858,
+      "union_bound": 0.6742391344070658
+    },
+    {
+      "q": 0.8,
+      "M": 4,
+      "cap": 8,
+      "overflow": 0.15214513177348088,
+      "union_bound": 0.15497449670236974
+    },
+    {
+      "q": 0.8,
+      "M": 10,
+      "cap": 1,
+      "overflow": 0.9021527220469876,
+      "union_bound": 1.757281395473657
+    },
+    {
+      "q": 0.8,
+      "M": 10,
+      "cap": 3,
+      "overflow": 0.5638922781740101,
+      "union_bound": 0.6936747202257669
+    },
+    {
+      "q": 0.8,
+      "M": 10,
+      "cap": 8,
+      "overflow": 0.15218778551371323,
+      "union_bound": 0.15502480483380768
+    },
+    {
+      "q": 0.8,
+      "M": 50,
+      "cap": 1,
+      "overflow": 0.904142261492086,
+      "union_bound": 1.7777777774156391
+    },
+    {
+      "q": 0.8,
+      "M": 50,
+      "cap": 3,
+      "overflow": 0.5639324938356006,
+      "union_bound": 0.6937669376693769
+    },
+    {
+      "q": 0.8,
+      "M": 50,
+      "cap": 8,
+      "overflow": 0.15218778576305766,
+      "union_bound": 0.15502480512791106
+    }
+  ]
+}

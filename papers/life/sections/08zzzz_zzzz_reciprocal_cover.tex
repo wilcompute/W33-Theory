@@ -1,0 +1,91 @@
+\section{Reciprocal incidence covers, quantum clocks and the Cayley torsion pair}
+\label{sec:reciprocalcover}
+The following results attack the assembly of selected vacuum cells, their clocks and curvature, and the interaction of particles with physical links. They also connect the two torsion Steiner systems of the actual Heawood winding calculation to opposite-Hodge Cayley forms. All comparisons concern explicitly supplied microscopic models.
+
+\subsection{A common metric from apartment flux and propagation}
+The earlier all-$q$ apartment frame theorem (Passes 5396--5401) gives
+\[
+ \sum_c c c^{\mathsf T}=|E|P_{\rm cyc},
+\]
+with $c$ an oriented shortest-apartment edge vector and $P_{\rm cyc}$ the orthogonal cycle projector. The projective-plane case follows from irreducibility of the Steinberg module; the chamber count fixes the scalar. We independently checked the complete integer projector relation in five incidence buildings, including 28 Heawood hexagons and 1620 W33 octagons. Let $Z$ give the integer voltage of each edge in a graph cover. The magnetic graph Laplacian near the zero Bloch mode has its lowest eigenvalue
+\[
+ \lambda_{\rm min}(p)=\frac{p^{\mathsf T}Z^{\mathsf T}P_{\rm cyc}Zp}{|V|}+O(|p|^4).
+\]
+This follows by minimizing the quadratic energy of a uniform Bloch mode with a freely relaxed vertex phase, $\min_\phi\|Zp+D^{\mathsf T}\phi\|^2$, where $D$ is the incidence boundary. Therefore the full shortest-apartment Wilson quadratic form has exactly the same metric, scaled by $|E||V|$. \C{L2739}
+
+Moreover, the microscopic fermion vacuum on a projective plane fixes a positive magnetic Hessian proportional to this projector. Write $f(x)=\sqrt{m^2+h^2x}$, $a=d-1$, $b=d^2$ and $n=b-a$. For normalized harmonic edge angle the filled-band curvature is
+\[
+ k=2d\left[\frac{f'(b)-f'(a)}{n}-f''(a)\right]>0.
+\]
+In the trace Hessian of $X=BB^\dagger$, the first derivative annihilates the uniform vector, its squared trace is $2d$, the second derivative has zero trace and uniform matrix element $-2d/n$. The strict positivity follows from $f'''>0$. For the generalized quadrangle, the preceding competing boson/fermion Hermite bound also holds under twists (its low trace moments are phase independent). The negative fourth derivative supplies a positive response once the top singular value drops. Numerical harmonic directions verify the common metric; all independent chord voltage ranks are allowed. This is not a derivation of a preferred rank or universal coupling. \C{L2740}
+
+\subsection{Quantum exchange assembles cells, and the full rank obstruction}
+Two copies of the Heawood graph admit 256 binary voltage classes after fixing the spanning tree. Only the identity class is disconnected. Every graph operation crosses the two edges at one chord, preserving degree. Quantize these switches while retaining the full half-filled fermion Hamiltonian. Its projection onto canonical massive ground Slater states has hopping $-g\det(V_s^\dagger V_t)$; all 1024 switch overlaps lie between .928218 and .931016. At mass one, hopping one half and $g=.01$, the projected connected probability is .962258. The full-space Schur complement gives a lower bound .861514 and a matter excitation weight upper bound .000241. In detail the unperturbed particle-hole gap is at least two, the switching norm is at most $8g$, and the compression off-diagonal norm is at most $c=8g\sqrt{1-s_{\rm min}^2}$. The projected ground energy error is at most $c^2/(2-8g)$; the projected gap and the resolvent bound control occupancy. The numerical constants use finite matrix diagnostics, not interval-certified overlaps. The fixed cover family and graph kinetic term remain supplied. \C{L2741}
+
+For a deck group $\mathbb F_2^r$, the cost per sheet is the mean of the 256 character costs over an $r$-dimensional character subspace. All 417199 subspaces were enumerated, with seven exact characteristic polynomial types and rational interval isolation of their roots. Every nonminimizing subspace is strictly separated by integer interval sums at the chosen couplings. The optimal ranks one through five correspond to the spans of edge, star, two adjoining stars, three-star path and four-star path. Their counts are $21,14,21,42,84$. At rank six the 28 minimizers annihilate the three hexagons of a native theta network (one for each nonincident point-line pair); rank seven annihilates one of the 28 hexagons. Thus the optical three-path structure independently reappears as an optimal energetic winding constraint. \C{L2742}
+
+For any positive nontrivial character costs, the optimal mean per sheet strictly increases in rank: in an $(r+1)$-space the average of normalized nonzero means of its $r$-subspaces is the normalized nonzero mean of the parent. Some subspace has no greater mean, and the factor $1-2^{-r}$ is strictly smaller. The static vacuum therefore cannot select rank three. The coherent two-sheet result supplies an escape from immediate fragmentation but not extended physical dimension. \C{L2743}
+
+\subsection{A quantum clock, its partition function, and cooldown recoupling}
+A fixed real three-port scatterer at each internal vertex of a binary history tree sends its parent port to two child ports with amplitudes $\sqrt q,\sqrt{1-q}$. With the fixed edge flip, the same time-homogeneous operation gives exactly the product Bernoulli transcript amplitudes. Parsing into blocks of size $m$ and advancing whenever the block is nonzero recovers the previous $q$-Pascal waiting law. No stage-dependent coin or intermediate measurement is needed. The tree and parser are supplied, and finite history storage eventually reflects. \C{L2744}
+
+Counting elementary probe exchanges rather than failed blocks yields $W=\sum_m m F_m$, $H=\sum_m F_m$, where $F_m$ is geometric with failure probability $q^m$. The joint law is
+\[
+ \Pr(H=h,W=w)=(q;q)_M q^w p_{\leq M,h}(w),
+\]
+the bounded-part partition multiplicity. The normalization of the uncapped infinite weight is $\prod_{m\geq1}(1-q^m)^{-1}$. With $q=e^{-\epsilon}$, $\epsilon\log Z\to\pi^2/6$. Capping each occupation at $r$ changes the partition function by the exact numerator $\prod_m(1-q^{(r+1)m})$; fixed cap postselection becomes exponentially rare at small $\epsilon$. This partition identity concerns stored histories rather than physical bosons or fermions. Moreover a scalar OR clock cannot witness a global orientation: local couplings to tags give the same timing on arbitrary entangled reference states, whereas coherent two-tag tests depend on $\langle Y_iY_j\rangle$. \C{L2745}
+
+A supplied cooldown condition $F_m\in\{0,1\}$ with no adjacent occupations gives
+\[
+ Z_M=Z_{M-1}+q^M Z_{M-2}
+ =\sum_k q^{k^2}{M-k+1\brack k}_q .
+\]
+At $q=1$ this is Fibonacci counting. The first Rogers--Ramanujan identity gives the infinite normalizer $\prod_{j\equiv1,4\ (\mathrm{mod}\ 5)}(1-q^j)^{-1}$ and $\epsilon\log Z\to\pi^2/15$. This connects the three constant-related structures in our Pascal work by a single history constraint; it is not a derivation of physical constants. \C{L2746}
+
+The legal paths are those of adjacency $\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$, with positive Perron vector $(\phi,1)$. The standard path recoupling $e_i$ satisfies $e_i^2=\phi e_i$ and $e_i e_{i+1}e_i=e_i$. Thus $P_i=e_i/\phi$ and the adjacent overlap equals $\phi^{-2}>1/4$. The unitary gates $I+(e^{\pm3\pi i/5}-1)P_i$ obey braid relations (unlike the earlier rank-one exceptional vacuum ansatz). The weighted history count does not commute with these gates. This is supplied path-space recoupling, not dynamical anyon braiding generated by the coin. \C{L2747}
+
+\subsection{Finite relational constraints and nonlinear canonical transport}
+The finite projected embedding map $B_e$ need not be symplectic. In a local nonsingular chart, write $K=-J B_e^{\mathsf T}JB_e$ and $S=B_eK^{-1/2}$ on its analytic principal branch. Then $S$ is symplectic. Its moving quadratic generators from $(\partial_aS)S^{-1}$ define constraints with independent embedding momenta, whose bracket defects cancel by the Maurer--Cartan identity. Twelve numerical charts and 72 bracket pairs give corrected residual $2.84\times10^{-14}$ while preserving the stored physical oscillators. This repairs finite embedding covariance, not local microcausality. \C{L2748}
+
+A general obstruction makes the distinction sharp. Smooth finite-dimensional field readouts that commute at all spacelike-separated points have vanishing distinct-point equal-time field-momentum brackets by differentiating within the spacelike open set. Continuity then forces the coincidence bracket to vanish too. A nonzero canonical delta bracket cannot be a smooth finite-rank kernel. \C{L2749}
+
+The nonlinear Gowdy-to-Ernst map also has a canonical formulation on arbitrary admissible spacelike embeddings $(T(\sigma),X(\sigma))$. For vanishing charge and periodic fields the momentum transformation is
+\[
+ \widetilde P=-P'-\ln T,\quad
+ \widetilde\Pi_P=-\Pi_P-X_{,\sigma},\quad
+ \widetilde Q_{,\sigma}=-\Pi_Q,\quad
+ \widetilde\Pi_Q=-Q'_{,\sigma}.
+\]
+It preserves fixed-embedding symplectic flux by integration by parts; the difference of on-shell actions is the endpoint functional
+$F_\Sigma=\int[X_{,\sigma}(P'+\tfrac12\ln T)-Q'\Pi_Q]d\sigma$.
+Sixteen nonlinear metrics yield symplectic residual below $1.8\times10^{-15}$. The actual nonlinear metric supplies the smooth normal/tangent hypersurface-deformation structure functions (computed residual below $4.5\times 10^{-13}$). Off shell, quadratic constraint terms remain, so the standard bracket holds modulo constraints, not as strong intrinsic ADM closure. A finite embedding-band projection also loses generic omitted harmonics. \C{L2750}\C{L2751}
+
+\subsection{Reciprocal heavy charged matter and a physical acoustic observable}
+A freely propagating massive complex scalar and a heavy vectorlike Wilson fermion can both be integrated out in a contractible modified Villain lattice. Their convergent log determinants expand in closed hopping paths. Each path has an integer plaquette filling of at most quadratic area in its length. Uniform summation bounds the Hessian of the matter correction by $C$ in absolute operator norm, independent of spacetime volume. This extends the earlier neutral polarization argument to reciprocal propagating charged matter (at heavy hopping parameters). It is not a light chiral determinant. \C{L2752}
+
+The Gaussian coercivity $\beta-C>0$ and positive transfer spectral measure yield an acoustic band for a bounded physical observable, not just the lifted angle. Brascamp--Lieb bounds the difference between the smeared sine plaquette and the linear plaquette by $5\|f\|^2/[4(\beta-C)^3]$ in variance. At the supplied fixed couplings $\beta=12$, scalar hopping .04, Wilson hopping .01, neutral polarization mass 8, the conservative $C=.331551$ yields at open spatial size 1024 a transverse sine-band energy interval .001435--.047820 and lower spectral weight $5.64\times10^{-5}$. No isolated pole is proved. \C{L2753}
+
+For ordinary Villain sectors, retaining monopoles, integration over the exact field gives an effective coexact potential with Hessian lower bound $\beta-C-C^2/(\beta-C)>0$ when $\beta>2C$. A lattice-current theta bound controls the monopole density exponentially uniformly in volume in this regime. At the specified stiffness 12, the resulting volume-uniform upper bound on mean squared monopole-current density is $3.080\times10^{-6}$. This does not prove the acoustic lower weight survives at nonzero monopole density. \C{L2754}
+
+\subsection{A residue obstruction and hidden degeneracy}
+The prior visible and rank-four hidden bundles yield line-restriction determinant polynomials on the Grassmannian. The visible polynomial is a cubic Pluecker section; the hidden polynomial is a degree-seven reversed pentadiagonal Toeplitz determinant with quartic entries built from the Pluecker coordinates. \C{L2755}
+Their product has degree ten, exactly the bundle degree for $K_{\mathrm{Gr}}\otimes\det(\operatorname{Sym}^5 S^*)$. The global residue trace of this algebraic numerator divided by the line normal Jacobian therefore vanishes for a transverse generic quintic. On the 375 Dwork lines the explicit normal Jacobians yield deck-character cancellation independently in all 75 orbits. Neither result establishes that this algebraic comparator equals the physical normalized E8 worldsheet amplitude; it warns against treating individual eligible lines as a nonzero mass. \C{L2756}
+
+A further divisor calculation upgrades the free orthogonal-vector comparator. The visible cubic is reduced irreducible on the locally free line family; the hidden degree-seven determinant is squarefree. The exterior-square orthogonal vector determinants have line-bundle degrees six and fourteen and the same vanishing supports. On the jumping line, the corresponding positive-weight representation has even kernel dimension, hence the orthogonal determinant sections equal the squares of the fundamental sections up to overall constants. This identifies the free-vector Pfaffian numerators up to normalization, but not the physical E8 path-integral measure or relative coefficients across line classes. \C{L2762}
+
+The hidden maximum-zero locus is an exact reduced degree-five genus-one linear section, a twisted cubic and conic meeting at two endpoints. Five specified conic lines at the original parameter have splitting $(-7,0,0,7)$. Under the continued deformation the hidden determinant along them is proportional to $(\rho-1)^7$ with $\rho-1=O(t^3)$ and nonzero leading coefficient; the first order is 21. These lines remain visible-blocked. \C{L2757}
+
+\subsection{From the toroidal torsion pair to Majorana transport}
+The 28 index-seven torsion four-sets of the eight toroidal charts split into two Steiner quadruple systems. Reconstructing signs from the actual PSL action gives opposite-Hodge Cayley forms on the real eight-chart permutation space. The 42 free harmonic four-sets instead have an odd stabilizer and do not admit such an invariant alternating sign. Exhausting all 40320 permutations gives stabilizer 168 for each signed form and 336 for the unordered pair. Their pair operators on $\Lambda^2\mathbb R^8$ have Cayley spectra $3^{(7)},-1^{(21)}$ in appropriate sign conventions. \C{L2758}
+
+The two Lie stabilizers have dimension 21 and their common dimension is 14, the common $G_2$ fixing the normalized constant chart vector $n$. Contracting the forms with $n$ gives the octonionic three-form. The corresponding signed fourteen-term Majorana quartics each isolate one spinor in opposite fermion parity. \C{L2759}
+Their combined Hamiltonian is $2I-16(P_A+P_B)$, with two ground states at $-14$ and fourteen excited states at $2$. The uniform Majorana $\gamma(n)$ is an exact strong zero mode commuting with the Hamiltonian. A pair of blocks in fixed total parity corrects a single Majorana when the affected block is flagged; cross-block unflagged products retain logical matrix elements of magnitude $1/8$. This is a specific protected algebra, not a universal code threshold. \C{L2760}
+
+Couple two blocks through the eight chart-matched bilinears, separating the exact common zero-mode coupling $V_0$ and seven transverse contributions $W$. In the total-even ground doublet, $W^2P=7P+6WV_0P$ and $H_0WP=4WP$. This yields an exact invariant four-dimensional Krylov space and two matrices
+\[
+ H_e=etI+\begin{pmatrix}-28&\sqrt7t\\\sqrt7t&4+6et\end{pmatrix},
+ \quad E_e=-12+4et-\sqrt{(16+3et)^2+7t^2},\quad e=\pm1.
+\]
+The cubic correction to the zero-mode transport is $e\,21t^3/512$, coming from the common octonionic three-form. Full finite diagonalization verifies this branch at the tested couplings. The Majorana interactions and matched-channel couplings are supplied; this is not a physical Standard Model mass or free-space particle propagation result. \C{L2761}
+
+On any supplied graph of these blocks the matched bilinear splits into the uniform Majorana coupling and seven transverse channels. Every transverse channel and local quartic commutes with the uniform Majorana at every site; hence its Heisenberg evolution is exactly the one-Majorana-per-cell hopping graph independently of the interacting remaining degrees. For arbitrary real $8\times8$ link coupling $T$, this invariant channel exists precisely when all row and column sums equal the same scalar. The leakage norm is determined by the perpendicular parts of $Tn$ and $T^{\mathsf T}n$. Exact Clifford algebra checks cover graphs up to 88 Majoranas. A dimerized odd chain has zero-mode amplitude $3^{-r}$ on even sites and limiting endpoint weight $8/9$; the uniform ring has signed dispersion $4t\sin k$, including a second node at $\pi$. The correlated energy splitting above is distinct from the exact strong-mode operator frequency. No chiral doubling solution is implied. \C{L2763}

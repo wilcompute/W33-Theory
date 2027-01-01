@@ -1,0 +1,439 @@
+{
+  "visible_degree": 3,
+  "hidden_degree": 7,
+  "visible_pluecker_cubic": "-p01**2*p04*t**2 + 5*p01**2*p04*t - p01**2*p13*t**2 - 3*p01**2*p13*t/2 + 2*p01*p02*p03 - 3*p01*p02*p12 - 2*p01*p03*p34 - p01*p04*p24 + 3*p02**3 + 2*p02**2*p34 + 2*p02*p03*p24 - 2*p02*p04*p14 + 3*p02*p04*p23 + 4*p03**2*p14*t/3 + 3*p03**2*p14 - p03**2*p23 - 2*p03*p04**2 - p03*p04*p13 - 2*p04**2*p12*t - 3*p04**2*p12",
+  "hidden_quartic_coefficients": [
+    "p03",
+    "p04 + p13",
+    "p14 + p23",
+    "-h*p01 + p24",
+    "-h*p02"
+  ],
+  "hidden_toeplitz": true,
+  "frame_checks": 48,
+  "hidden_coordinate_determinant_identities": 25,
+  "deck_characters": [
+    1,
+    0,
+    1
+  ],
+  "normal_degree": 10,
+  "number_generic_lines": 2875,
+  "generic_global_residue_trace": "zero by Koszul/duality for transverse quintic section",
+  "jacobian_at_actual_pairlines": "15625*psi**2",
+  "isolated_line_count": 375,
+  "exact_orbit_trace_count": 75,
+  "base_joint": {
+    "(False, True)": 10,
+    "(False, False)": 11,
+    "(True, True)": 49,
+    "(True, False)": 5
+  },
+  "generic_joint": {
+    "(False, True)": 10,
+    "(False, False)": 5,
+    "(True, True)": 50,
+    "(True, False)": 10
+  },
+  "newly_open_joint": [
+    [
+      2,
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      0,
+      0
+    ],
+    [
+      2,
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      1,
+      1
+    ],
+    [
+      2,
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      2,
+      2
+    ],
+    [
+      2,
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      3,
+      3
+    ],
+    [
+      2,
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      4,
+      4
+    ]
+  ],
+  "phase_families": [
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "0",
+      "hidden": "-(A + B)*(A**2 + B**2)*(A**4 + B**4)",
+      "base_joint": {
+        "(False, True)": 5
+      },
+      "generic_joint": {
+        "(False, True)": 5
+      }
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "0",
+      "hidden": "(A - B)**7",
+      "base_joint": {
+        "(False, False)": 1,
+        "(False, True)": 4
+      },
+      "generic_joint": {
+        "(False, True)": 5
+      }
+    },
+    {
+      "missing": 0,
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "0",
+      "hidden": "0",
+      "base_joint": {
+        "(False, False)": 5
+      },
+      "generic_joint": {
+        "(False, False)": 5
+      }
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "-A - 2*B**2",
+      "hidden": "-A**4*(A - B**2)*(A**2 + B**4)",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "-A*B + 3",
+      "hidden": "A*(A**6 + 5*A**3*B**2*h + 3*B**4*h**2)",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 1,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "-4*A*B + 3",
+      "hidden": "-3*A**2*B**3*h**2",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "2*B*(2*A*t + 3*A - 3*B)/3",
+      "hidden": "-A**7*B**7",
+      "base_joint": {
+        "(False, True)": 1,
+        "(True, True)": 4
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "t*(2*A*t + 3*A - 2*B*t + 10*B)/2",
+      "hidden": "0",
+      "base_joint": {
+        "(False, False)": 5
+      },
+      "generic_joint": {
+        "(True, False)": 5
+      }
+    },
+    {
+      "missing": 2,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "-A*B**2*(4*t + 3)/3",
+      "hidden": "A*(A**6 - 5*A**3*B*h**2 + 3*B**2*h**4)",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "-2*A*B**2*t - 5*A*B**2 + 3",
+      "hidden": "-A*B**5*(A**6*B**2 - 5*A**3*B*h + 3*h**2)",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "-B*(-2*A*B*t - 2*A*B + t**2 - 5*t)",
+      "hidden": "0",
+      "base_joint": {
+        "(True, False)": 5
+      },
+      "generic_joint": {
+        "(True, False)": 5
+      }
+    },
+    {
+      "missing": 3,
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2*q**2",
+      "visible": "3*B**3",
+      "hidden": "A**7",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2",
+      "visible": "3",
+      "hidden": "3*A**2*B**4*h**3",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2",
+      "visible": "-A*B**3",
+      "hidden": "-A*B**3*(A**6*B**4 + 5*A**3*B**2*h**2 + 3*h**4)",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    },
+    {
+      "missing": 4,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "jacobian": "15625*A**10*B**10*psi**2",
+      "visible": "(2*A*t**2 + 3*A*t + 6*B**3)/2",
+      "hidden": "-A**4*B*(-A*B**2 + h)*(A**2*B**4 + h**2)",
+      "base_joint": {
+        "(True, True)": 5
+      },
+      "generic_joint": {
+        "(True, True)": 5
+      }
+    }
+  ]
+}

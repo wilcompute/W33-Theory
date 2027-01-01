@@ -1,0 +1,179 @@
+{
+  "classes": 256,
+  "connected_classes": 255,
+  "chord_switches": 1024,
+  "filled_band_gap_min": 2.0,
+  "unperturbed_vacuum_band_separation": 1.9574939075829345,
+  "static_defect_min": 0.017915571175132428,
+  "static_defect_max": 0.04250609241706549,
+  "minimum_overlap": 0.928218392342221,
+  "maximum_overlap": 0.931015641228589,
+  "histogram": {
+    "0": {
+      "count": 1,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "8": {
+      "count": 21,
+      "minimum": 0.017915571175132428,
+      "maximum": 0.017915571175134204
+    },
+    "12": {
+      "count": 42,
+      "minimum": 0.026461593704876663,
+      "maximum": 0.02646159370487844
+    },
+    "14": {
+      "count": 108,
+      "minimum": 0.030636439767432577,
+      "maximum": 0.031909880706731286
+    },
+    "16": {
+      "count": 56,
+      "minimum": 0.035879608572832566,
+      "maximum": 0.03587960857283612
+    },
+    "18": {
+      "count": 28,
+      "minimum": 0.04250609241706371,
+      "maximum": 0.04250609241706549
+    }
+  },
+  "coherent_ground_states": [
+    {
+      "graph_hopping": 0.0001,
+      "bare": {
+        "connected_probability": 0.0002492763898190864,
+        "energy": -4.465678273719439e-06,
+        "gap": 0.017713549493554456,
+        "mean_frustrated_apartments": 0.001994356259598662,
+        "inverse_participation": 0.9995015171226816
+      },
+      "dressed": {
+        "connected_probability": 0.00021606650860805932,
+        "energy": -3.870770414927772e-06,
+        "gap": 0.01772792243974661,
+        "mean_frustrated_apartments": 0.001728640987982241,
+        "inverse_participation": 0.9995679195006827
+      },
+      "full_ground_energy_lower_offset_from_projected": -4.430912080596162e-08,
+      "full_ground_connected_probability_lower": 0.0,
+      "full_matter_excited_weight_upper": 2.2163425773290124e-08
+    },
+    {
+      "graph_hopping": 0.001,
+      "bare": {
+        "connected_probability": 0.025226352427579868,
+        "energy": -0.00044946027774552346,
+        "gap": 0.01569762822954284,
+        "mean_frustrated_apartments": 0.2033298284859092,
+        "inverse_participation": 0.9502594163606786
+      },
+      "dressed": {
+        "connected_probability": 0.0218277473330859,
+        "energy": -0.00038922639169810657,
+        "gap": 0.01586971990533833,
+        "mean_frustrated_apartments": 0.17575464102351265,
+        "inverse_participation": 0.9568780526499522
+      },
+      "full_ground_energy_lower_offset_from_projected": -4.446927425465786e-06,
+      "full_ground_connected_probability_lower": 0.0,
+      "full_matter_excited_weight_upper": 2.2323932858763993e-06
+    },
+    {
+      "graph_hopping": 0.01,
+      "bare": {
+        "connected_probability": 0.9686063207322723,
+        "energy": -0.04984460072655904,
+        "gap": 0.016087650648142077,
+        "mean_frustrated_apartments": 12.494264378013805,
+        "inverse_participation": 0.005847476881668586
+      },
+      "dressed": {
+        "connected_probability": 0.9622584711428439,
+        "energy": -0.04440101207908247,
+        "gap": 0.014636725694227144,
+        "mean_frustrated_apartments": 12.288541911930407,
+        "inverse_participation": 0.006534005436595291
+      },
+      "full_ground_energy_lower_offset_from_projected": -0.0004613687203920754,
+      "full_ground_connected_probability_lower": 0.8615139048334587,
+      "full_matter_excited_weight_upper": 0.00024029620853753927
+    },
+    {
+      "graph_hopping": 0.05,
+      "bare": {
+        "connected_probability": 0.9943091517413107,
+        "energy": -0.3685894413057568,
+        "gap": 0.09656660006228024,
+        "mean_frustrated_apartments": 13.795495252867363,
+        "inverse_participation": 0.003935797941317648
+      },
+      "dressed": {
+        "connected_probability": 0.9941095672826811,
+        "energy": -0.34055678368917475,
+        "gap": 0.08949195080953698,
+        "mean_frustrated_apartments": 13.775813284762778,
+        "inverse_participation": 0.0039417360390644925
+      },
+      "full_ground_energy_lower_offset_from_projected": -0.01384106161176226,
+      "full_ground_connected_probability_lower": 0.7704297176799388,
+      "full_matter_excited_weight_upper": 0.008650663507351414
+    },
+    {
+      "graph_hopping": 0.1,
+      "bare": {
+        "connected_probability": 0.9952953641765698,
+        "energy": -0.7684667075337952,
+        "gap": 0.19661497805567507,
+        "mean_frustrated_apartments": 13.901062587051936,
+        "inverse_participation": 0.003913148282223932
+      },
+      "dressed": {
+        "connected_probability": 0.9952023890390183,
+        "energy": -0.7123653195058327,
+        "gap": 0.18247584221730506,
+        "mean_frustrated_apartments": 13.890417521591344,
+        "inverse_participation": 0.003914689226832034
+      },
+      "full_ground_energy_lower_offset_from_projected": -0.07381899526273207,
+      "full_ground_connected_probability_lower": 0.44103563148927505,
+      "full_matter_excited_weight_upper": 0.06151582938561005
+    },
+    {
+      "graph_hopping": 0.5,
+      "bare": {
+        "connected_probability": 0.9959470817900368,
+        "energy": -3.9683719100355277,
+        "gap": 0.9966515288981079,
+        "mean_frustrated_apartments": 13.980693672642065,
+        "inverse_participation": 0.003906512609751663
+      },
+      "dressed": {
+        "connected_probability": 0.9959138906057139,
+        "energy": -3.687793685418121,
+        "gap": 0.9259679071119664,
+        "mean_frustrated_apartments": 13.97643013065015,
+        "inverse_participation": 0.003906636507180062
+      }
+    },
+    {
+      "graph_hopping": 2,
+      "bare": {
+        "connected_probability": 0.9960576488735406,
+        "energy": -15.96835444488847,
+        "gap": 3.996658179085262,
+        "mean_frustrated_apartments": 13.99519486437769,
+        "inverse_participation": 0.003906266269390035
+      },
+      "dressed": {
+        "connected_probability": 0.9960336726954208,
+        "energy": -14.846014721698813,
+        "gap": 3.713922725723828,
+        "mean_frustrated_apartments": 13.992056478211842,
+        "inverse_participation": 0.003906293244606838
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "visible_finite_coefficient_zeros": [
+    {
+      "chart": 1,
+      "groebner": [
+        "x2 + 10535824*x4**12/235467 - 725740*x4**7/26163 + 2*x4**2/3",
+        "x3**2 - 733455440*x4**13/706401 + 60460*x4**8/26163 + 2*x4**3",
+        "x3*x4 - 4457464*x4**10/26163 - 33100*x4**5/2907",
+        "x4**14 + 14661*x4**9/202612 + 2187*x4**4/810448"
+      ]
+    },
+    {
+      "chart": 2,
+      "groebner": [
+        "x1 + 1369*x4**7/423 + 433*x4**2/141",
+        "x3 + 15059*x4**8/3384 + 126*x4**3/47",
+        "x4**11 + 1188*x4**6/1369 + 432*x4/1369"
+      ]
+    },
+    {
+      "chart": 3,
+      "groebner": [
+        "x1 + 185*x4**8/11 + 7*x4**3/11",
+        "x2 + 333*x4**9/44 + 47*x4**4/22",
+        "x4**10 - 6*x4**5/37 + 4/111"
+      ]
+    },
+    {
+      "chart": 4,
+      "groebner": [
+        "x1 + 2*x3**13/99 - 7*x3**8/33 + x3**3/2",
+        "x2 - 4*x3**12/165 - 2*x3**7/165 - 2*x3**2/5",
+        "x3**14 - 9*x3**9/2 + 111*x3**4/4"
+      ]
+    }
+  ],
+  "visible_reduced_irreducible": true,
+  "hidden_chart_polynomial_degree": 14,
+  "hidden_chart_polynomial_terms": 464,
+  "hidden_gcd": "1",
+  "hidden_complement_witness": [
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "hidden_squarefree": true,
+  "section_degrees": {
+    "visible": {
+      "fundamental": 3,
+      "exterior2": 6,
+      "exterior2_K_class": "z**6 - z**5 - 5*z**3 + 6*z**2 - z + 10 - 5/z + z**(-2)"
+    },
+    "hidden": {
+      "fundamental": 7,
+      "exterior2": 14,
+      "exterior2_K_class": "28*z**2 - 126*z + 201 - 126/z + 28/z**2"
+    }
+  },
+  "visible_splitting_checks": 126,
+  "hidden_splitting_checks": 36,
+  "examples": {
+    "(-1, -1, 0, 2)": {
+      "fundamental_h0": 2,
+      "wedge_h0": 4
+    },
+    "(-1, 0, 0, 1)": {
+      "fundamental_h0": 1,
+      "wedge_h0": 2
+    },
+    "hidden(-7,0,0,7)": {
+      "fundamental_h0": 7,
+      "wedge_h0": 14
+    }
+  },
+  "conclusion": "on locally-free line family, algebraic determinants of orthogonal vector reps equal fundamental sections squared up to nonzero overall factors"
+}
