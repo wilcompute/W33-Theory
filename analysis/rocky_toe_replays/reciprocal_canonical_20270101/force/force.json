@@ -1,0 +1,873 @@
+{
+  "actual_C_pair_eigenvalues": [
+    -5,
+    -2,
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    15,
+    17,
+    19,
+    20,
+    22,
+    23,
+    25,
+    28,
+    33,
+    35,
+    44,
+    55
+  ],
+  "actual_spectrum_numeric_residual": 6.394884621840902e-14,
+  "individual_mean": "4/11",
+  "individual_variance": "105/121",
+  "exact_cross_sign_threshold": "80/11",
+  "all_static_response": [
+    {
+      "lam": -5,
+      "joint_probabilities": [
+        "1/22",
+        "3/11",
+        "3/11",
+        "9/22"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-27/121",
+      "normalized_cross_overlap": "-9/35",
+      "mixed_force_hessian": 0.04016528925619835,
+      "differential_hessian": -0.3927272727272727,
+      "fd_hessian_residual": 3.0690362581853314e-07,
+      "qgt_residual": 2.719853509081105e-11,
+      "energy_at_differential_x_point7": -0.0957992317394698,
+      "force_at_differential_x_point7": 0.2724267537518406
+    },
+    {
+      "lam": -2,
+      "joint_probabilities": [
+        "13/220",
+        "57/220",
+        "57/220",
+        "93/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-102/605",
+      "normalized_cross_overlap": "-34/175",
+      "mixed_force_hessian": 0.030347107438016552,
+      "differential_hessian": -0.3730909090909091,
+      "fd_hessian_residual": 2.2918801401150546e-07,
+      "qgt_residual": 2.7295866955601156e-11,
+      "energy_at_differential_x_point7": -0.09122199290495292,
+      "force_at_differential_x_point7": 0.2600002083852164
+    },
+    {
+      "lam": 0,
+      "joint_probabilities": [
+        "3/44",
+        "1/4",
+        "1/4",
+        "19/44"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-16/121",
+      "normalized_cross_overlap": "-16/105",
+      "mixed_force_hessian": 0.02380165289256199,
+      "differential_hessian": -0.36,
+      "fd_hessian_residual": 3.624147770220354e-07,
+      "qgt_residual": 2.7279071362906748e-11,
+      "energy_at_differential_x_point7": -0.08815898467178762,
+      "force_at_differential_x_point7": 0.2516537027670732
+    },
+    {
+      "lam": 1,
+      "joint_probabilities": [
+        "4/55",
+        "27/110",
+        "27/110",
+        "24/55"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-69/605",
+      "normalized_cross_overlap": "-23/175",
+      "mixed_force_hessian": 0.02052892561983473,
+      "differential_hessian": -0.35345454545454547,
+      "fd_hessian_residual": 3.402103165017767e-07,
+      "qgt_residual": 2.7193275409231887e-11,
+      "energy_at_differential_x_point7": -0.08662399829728429,
+      "force_at_differential_x_point7": 0.24746158429260812
+    },
+    {
+      "lam": 2,
+      "joint_probabilities": [
+        "17/220",
+        "53/220",
+        "53/220",
+        "97/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-58/605",
+      "normalized_cross_overlap": "-58/525",
+      "mixed_force_hessian": 0.017256198347107437,
+      "differential_hessian": -0.3469090909090909,
+      "fd_hessian_residual": 2.624947048057713e-07,
+      "qgt_residual": 2.7219018705615383e-11,
+      "energy_at_differential_x_point7": -0.08508667803079639,
+      "force_at_differential_x_point7": 0.24325678805949905
+    },
+    {
+      "lam": 4,
+      "joint_probabilities": [
+        "19/220",
+        "51/220",
+        "51/220",
+        "9/20"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-36/605",
+      "normalized_cross_overlap": "-12/175",
+      "mixed_force_hessian": 0.010710743801652873,
+      "differential_hessian": -0.3338181818181818,
+      "fd_hessian_residual": 2.7359693505202287e-07,
+      "qgt_residual": 2.7214994147151117e-11,
+      "energy_at_differential_x_point7": -0.08200499829557106,
+      "force_at_differential_x_point7": 0.2348088563999809
+    },
+    {
+      "lam": 5,
+      "joint_probabilities": [
+        "1/11",
+        "5/22",
+        "5/22",
+        "5/11"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-5/121",
+      "normalized_cross_overlap": "-1/21",
+      "mixed_force_hessian": 0.007438016528925634,
+      "differential_hessian": -0.32727272727272727,
+      "fd_hessian_residual": 2.5139247455951974e-07,
+      "qgt_residual": 2.7193487045495957e-11,
+      "energy_at_differential_x_point7": -0.08046061990916353,
+      "force_at_differential_x_point7": 0.2305655663332126
+    },
+    {
+      "lam": 7,
+      "joint_probabilities": [
+        "1/10",
+        "12/55",
+        "12/55",
+        "51/110"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "-3/605",
+      "normalized_cross_overlap": "-1/175",
+      "mixed_force_hessian": 0.0008925619834710758,
+      "differential_hessian": -0.3141818181818182,
+      "fd_hessian_residual": 2.958013955722816e-07,
+      "qgt_residual": 2.729649492549946e-11,
+      "energy_at_differential_x_point7": -0.07736473833503066,
+      "force_at_differential_x_point7": 0.22203994599830548
+    },
+    {
+      "lam": 8,
+      "joint_probabilities": [
+        "23/220",
+        "47/220",
+        "47/220",
+        "103/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "8/605",
+      "normalized_cross_overlap": "8/525",
+      "mixed_force_hessian": -0.0023801652892561937,
+      "differential_hessian": -0.3076363636363636,
+      "fd_hessian_residual": 2.5139247455951974e-07,
+      "qgt_residual": 2.7225947191178435e-11,
+      "energy_at_differential_x_point7": -0.07581321585156164,
+      "force_at_differential_x_point7": 0.21775745695545176
+    },
+    {
+      "lam": 9,
+      "joint_probabilities": [
+        "6/55",
+        "23/110",
+        "23/110",
+        "26/55"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "19/605",
+      "normalized_cross_overlap": "19/525",
+      "mixed_force_hessian": -0.005652892561983474,
+      "differential_hessian": -0.3010909090909091,
+      "fd_hessian_residual": 3.0690362579077757e-07,
+      "qgt_residual": 2.7248467371343565e-11,
+      "energy_at_differential_x_point7": -0.07425929259959485,
+      "force_at_differential_x_point7": 0.21346174163607837
+    },
+    {
+      "lam": 10,
+      "joint_probabilities": [
+        "5/44",
+        "9/44",
+        "9/44",
+        "21/44"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "6/121",
+      "normalized_cross_overlap": "2/35",
+      "mixed_force_hessian": -0.008925619834710742,
+      "differential_hessian": -0.2945454545454545,
+      "fd_hessian_residual": 2.95801395544526e-07,
+      "qgt_residual": 2.718578487326262e-11,
+      "energy_at_differential_x_point7": -0.07270295876976629,
+      "force_at_differential_x_point7": 0.20915271887585193
+    },
+    {
+      "lam": 12,
+      "joint_probabilities": [
+        "27/220",
+        "43/220",
+        "43/220",
+        "107/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "52/605",
+      "normalized_cross_overlap": "52/525",
+      "mixed_force_hessian": -0.015471074380165302,
+      "differential_hessian": -0.28145454545454546,
+      "fd_hessian_residual": 3.4021031652953226e-07,
+      "qgt_residual": 2.720595970728823e-11,
+      "energy_at_differential_x_point7": -0.06958301981004311,
+      "force_at_differential_x_point7": 0.2004944227383884
+    },
+    {
+      "lam": 13,
+      "joint_probabilities": [
+        "7/55",
+        "21/110",
+        "21/110",
+        "27/55"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "63/605",
+      "normalized_cross_overlap": "3/25",
+      "mixed_force_hessian": -0.018743801652892543,
+      "differential_hessian": -0.27490909090909094,
+      "fd_hessian_residual": 3.624147770220354e-07,
+      "qgt_residual": 2.7154313519961448e-11,
+      "energy_at_differential_x_point7": -0.06801939473055718,
+      "force_at_differential_x_point7": 0.19614498336978997
+    },
+    {
+      "lam": 15,
+      "joint_probabilities": [
+        "3/22",
+        "2/11",
+        "2/11",
+        "1/2"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "17/121",
+      "normalized_cross_overlap": "17/105",
+      "mixed_force_hessian": -0.025289256198347092,
+      "differential_hessian": -0.26181818181818184,
+      "fd_hessian_residual": 4.4013038874579635e-07,
+      "qgt_residual": 2.713194252601525e-11,
+      "energy_at_differential_x_point7": -0.06488478299270373,
+      "force_at_differential_x_point7": 0.18740510143080535
+    },
+    {
+      "lam": 17,
+      "joint_probabilities": [
+        "8/55",
+        "19/110",
+        "19/110",
+        "28/55"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "107/605",
+      "normalized_cross_overlap": "107/525",
+      "mixed_force_hessian": -0.031834710743801634,
+      "differential_hessian": -0.2487272727272727,
+      "fd_hessian_residual": 2.291880140670166e-07,
+      "qgt_residual": 2.7227102517013435e-11,
+      "energy_at_differential_x_point7": -0.06174028784506724,
+      "force_at_differential_x_point7": 0.17860997883970772
+    },
+    {
+      "lam": 19,
+      "joint_probabilities": [
+        "17/110",
+        "9/55",
+        "9/55",
+        "57/110"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "129/605",
+      "normalized_cross_overlap": "43/175",
+      "mixed_force_hessian": -0.03838016528925619,
+      "differential_hessian": -0.23563636363636362,
+      "fd_hessian_residual": 2.624947048057713e-07,
+      "qgt_residual": 2.7331029800459206e-11,
+      "energy_at_differential_x_point7": -0.05858582674761248,
+      "force_at_differential_x_point7": 0.16975892101119694
+    },
+    {
+      "lam": 20,
+      "joint_probabilities": [
+        "7/44",
+        "7/44",
+        "7/44",
+        "23/44"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "28/121",
+      "normalized_cross_overlap": "4/15",
+      "mixed_force_hessian": -0.041652892561983484,
+      "differential_hessian": -0.22909090909090907,
+      "fd_hessian_residual": 3.0690362579077757e-07,
+      "qgt_residual": 2.7074266439885974e-11,
+      "energy_at_differential_x_point7": -0.05700483286476299,
+      "force_at_differential_x_point7": 0.16531219584551174
+    },
+    {
+      "lam": 22,
+      "joint_probabilities": [
+        "37/220",
+        "3/20",
+        "3/20",
+        "117/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "162/605",
+      "normalized_cross_overlap": "54/175",
+      "mixed_force_hessian": -0.04819834710743802,
+      "differential_hessian": -0.216,
+      "fd_hessian_residual": 1.8477909305425477e-07,
+      "qgt_residual": 2.7274592306891776e-11,
+      "energy_at_differential_x_point7": -0.0538352655959331,
+      "force_at_differential_x_point7": 0.15637590482709704
+    },
+    {
+      "lam": 23,
+      "joint_probabilities": [
+        "19/110",
+        "8/55",
+        "8/55",
+        "59/110"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "173/605",
+      "normalized_cross_overlap": "173/525",
+      "mixed_force_hessian": -0.051471074380165294,
+      "differential_hessian": -0.20945454545454545,
+      "fd_hessian_residual": 3.0690362579077757e-07,
+      "qgt_residual": 2.727337453101164e-11,
+      "energy_at_differential_x_point7": -0.052246670857017286,
+      "force_at_differential_x_point7": 0.15188615721622534
+    },
+    {
+      "lam": 25,
+      "joint_probabilities": [
+        "2/11",
+        "3/22",
+        "3/22",
+        "6/11"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "39/121",
+      "normalized_cross_overlap": "13/35",
+      "mixed_force_hessian": -0.05801652892561984,
+      "differential_hessian": -0.19636363636363635,
+      "fd_hessian_residual": 3.5131254677578383e-07,
+      "qgt_residual": 2.7160787507973794e-11,
+      "energy_at_differential_x_point7": -0.04906180523195314,
+      "force_at_differential_x_point7": 0.1428629970642893
+    },
+    {
+      "lam": 28,
+      "joint_probabilities": [
+        "43/220",
+        "27/220",
+        "27/220",
+        "123/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "228/605",
+      "normalized_cross_overlap": "76/175",
+      "mixed_force_hessian": -0.06783471074380165,
+      "differential_hessian": -0.17672727272727273,
+      "fd_hessian_residual": 2.402902443132682e-07,
+      "qgt_residual": 2.7334245977783667e-11,
+      "energy_at_differential_x_point7": -0.044265152349038495,
+      "force_at_differential_x_point7": 0.12921768644788828
+    },
+    {
+      "lam": 33,
+      "joint_probabilities": [
+        "12/55",
+        "1/10",
+        "1/10",
+        "32/55"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "283/605",
+      "normalized_cross_overlap": "283/525",
+      "mixed_force_hessian": -0.084198347107438,
+      "differential_hessian": -0.144,
+      "fd_hessian_residual": 2.2918801409477219e-07,
+      "qgt_residual": 2.7234669380815646e-11,
+      "energy_at_differential_x_point7": -0.03621837561067043,
+      "force_at_differential_x_point7": 0.10617422640378488
+    },
+    {
+      "lam": 35,
+      "joint_probabilities": [
+        "5/22",
+        "1/11",
+        "1/11",
+        "13/22"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "61/121",
+      "normalized_cross_overlap": "61/105",
+      "mixed_force_hessian": -0.09074380165289257,
+      "differential_hessian": -0.13090909090909092,
+      "fd_hessian_residual": 2.402902442855126e-07,
+      "qgt_residual": 2.7142017799963725e-11,
+      "energy_at_differential_x_point7": -0.032981074823754675,
+      "force_at_differential_x_point7": 0.09684908408660653
+    },
+    {
+      "lam": 44,
+      "joint_probabilities": [
+        "59/220",
+        "1/20",
+        "1/20",
+        "139/220"
+      ],
+      "syndrome_dimension": 4,
+      "cross_syndrome": "404/605",
+      "normalized_cross_overlap": "404/525",
+      "mixed_force_hessian": -0.12019834710743801,
+      "differential_hessian": -0.07199999999999998,
+      "fd_hessian_residual": 1.1816571160450096e-07,
+      "qgt_residual": 2.7502972121951075e-11,
+      "energy_at_differential_x_point7": -0.018278652310198318,
+      "force_at_differential_x_point7": 0.054096567566582744
+    },
+    {
+      "lam": 55,
+      "joint_probabilities": [
+        "7/22",
+        "0",
+        "0",
+        "15/22"
+      ],
+      "syndrome_dimension": 2,
+      "cross_syndrome": "105/121",
+      "normalized_cross_overlap": "1",
+      "mixed_force_hessian": -0.15619834710743802,
+      "differential_hessian": -0.0,
+      "fd_hessian_residual": 1.5922940188595192e-09,
+      "qgt_residual": 2.7187346124391e-11,
+      "energy_at_differential_x_point7": -1.1102230246251565e-16,
+      "force_at_differential_x_point7": -0.0
+    }
+  ],
+  "reciprocal_two_oscillators": [
+    {
+      "lam": -5,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9717331832884016,
+      "gap": 0.9530528766828875,
+      "actual_xy_covariance": -0.004689749030945699,
+      "quadratic_predicted_covariance": -0.004972545439948122,
+      "geometry_negativity": 0.0009274182796051258,
+      "cutoff_edge_probability": 5.891739436532516e-22,
+      "mean_xy": [
+        0.0022611046557936194,
+        0.002261104655793657
+      ]
+    },
+    {
+      "lam": 0,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9717289137489463,
+      "gap": 0.9569080387610064,
+      "actual_xy_covariance": -0.0027776262526895573,
+      "quadratic_predicted_covariance": -0.002946253799838155,
+      "geometry_negativity": 2.0757803647459938e-05,
+      "cutoff_edge_probability": 5.913425372658399e-22,
+      "mean_xy": [
+        0.0025936607913118466,
+        0.0025936607913116913
+      ]
+    },
+    {
+      "lam": 5,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9717182959890135,
+      "gap": 0.9607736541634132,
+      "actual_xy_covariance": -0.0008650021166829776,
+      "quadratic_predicted_covariance": -0.0009206372114785917,
+      "geometry_negativity": 1.9621375052403052e-05,
+      "cutoff_edge_probability": 5.968227575130247e-22,
+      "mean_xy": [
+        0.00293170269400631,
+        0.002931702694006319
+      ]
+    },
+    {
+      "lam": 7,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9717122703806221,
+      "gap": 0.9623228230240372,
+      "actual_xy_covariance": -9.979940059212825e-05,
+      "quadratic_predicted_covariance": -0.00011047560657220958,
+      "geometry_negativity": 1.9824949062309232e-05,
+      "cutoff_edge_probability": 5.999613836977894e-22,
+      "mean_xy": [
+        0.0030684699354276744,
+        0.003068469935427621
+      ]
+    },
+    {
+      "lam": 8,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9717088763242082,
+      "gap": 0.9619312918759014,
+      "actual_xy_covariance": 0.0002828365674537441,
+      "quadratic_predicted_covariance": 0.00029460182200162835,
+      "geometry_negativity": 2.0062127319695055e-05,
+      "cutoff_edge_probability": 6.017356866443961e-22,
+      "mean_xy": [
+        0.003137187884285251,
+        0.003137187884285348
+      ]
+    },
+    {
+      "lam": 15,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.97167799783394,
+      "gap": 0.9563731367618049,
+      "actual_xy_covariance": 0.0029619766360884396,
+      "quadratic_predicted_covariance": 0.0031304272576488795,
+      "geometry_negativity": 2.4437517694201276e-05,
+      "cutoff_edge_probability": 6.181091350612098e-22,
+      "mean_xy": [
+        0.003624503336430626,
+        0.0036245033364305955
+      ]
+    },
+    {
+      "lam": 28,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9715875610829044,
+      "gap": 0.9461001653208329,
+      "actual_xy_covariance": 0.00794112958738544,
+      "quadratic_predicted_covariance": 0.0084016576888136,
+      "geometry_negativity": 0.0035185932661754922,
+      "cutoff_edge_probability": 6.679951503284839e-22,
+      "mean_xy": [
+        0.0045592048663059765,
+        0.004559204866305764
+      ]
+    },
+    {
+      "lam": 44,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.9714170955868414,
+      "gap": 0.9335457932874108,
+      "actual_xy_covariance": 0.014077011620966064,
+      "quadratic_predicted_covariance": 0.014908102823112529,
+      "geometry_negativity": 0.008448481954709614,
+      "cutoff_edge_probability": 7.689227240674591e-22,
+      "mean_xy": [
+        0.00576410134832459,
+        0.005764101348325122
+      ]
+    },
+    {
+      "lam": 55,
+      "oscillator_truncation": 12,
+      "ground_energy": 0.97126195812948,
+      "gap": 0.9249726732867342,
+      "actual_xy_covariance": 0.01830124608623887,
+      "quadratic_predicted_covariance": 0.01940077103056297,
+      "geometry_negativity": 0.011844485521953605,
+      "cutoff_edge_probability": 8.682457250275011e-22,
+      "mean_xy": [
+        0.006628455935893861,
+        0.006628455935894093
+      ]
+    }
+  ],
+  "cutoff_two_oscillators": [
+    {
+      "lam": -5,
+      "oscillator_truncation": 16,
+      "ground_energy": 0.9717331832883965,
+      "gap": 0.9530528766829077,
+      "actual_xy_covariance": -0.004689749030946402,
+      "quadratic_predicted_covariance": -0.004972545439948122,
+      "geometry_negativity": 0.0009274182796059029,
+      "cutoff_edge_probability": 2.4318604180297652e-30,
+      "mean_xy": [
+        0.0022611046557939733,
+        0.0022611046557948857
+      ]
+    },
+    {
+      "lam": 7,
+      "oscillator_truncation": 16,
+      "ground_energy": 0.9717122703806242,
+      "gap": 0.9623228230240368,
+      "actual_xy_covariance": -9.979940059105737e-05,
+      "quadratic_predicted_covariance": -0.00011047560657220958,
+      "geometry_negativity": 1.9824949062187175e-05,
+      "cutoff_edge_probability": 2.301409435151676e-30,
+      "mean_xy": [
+        0.0030684699354291164,
+        0.003068469935429189
+      ]
+    },
+    {
+      "lam": 8,
+      "oscillator_truncation": 16,
+      "ground_energy": 0.9717088763242161,
+      "gap": 0.961931291875898,
+      "actual_xy_covariance": 0.0002828365674547311,
+      "quadratic_predicted_covariance": 0.00029460182200162835,
+      "geometry_negativity": 2.006212731986182e-05,
+      "cutoff_edge_probability": 2.509192941645128e-30,
+      "mean_xy": [
+        0.00313718788428135,
+        0.0031371878842812537
+      ]
+    },
+    {
+      "lam": 55,
+      "oscillator_truncation": 16,
+      "ground_energy": 0.971261958129478,
+      "gap": 0.9249726732867415,
+      "actual_xy_covariance": 0.018301246086237843,
+      "quadratic_predicted_covariance": 0.01940077103056297,
+      "geometry_negativity": 0.011844485521953527,
+      "cutoff_edge_probability": 3.663812910579766e-30,
+      "mean_xy": [
+        0.006628455935893446,
+        0.006628455935893996
+      ]
+    }
+  ],
+  "reciprocal_differential_quench": [
+    {
+      "lam": -5,
+      "n": 40,
+      "g": 0.8,
+      "records": [
+        {
+          "time": 0.5,
+          "oscillator_distance_from_vacuum": 0.13800196972040396,
+          "syndrome_nonzero_probability": 0.08395313767284229,
+          "oscillator_x_squared": 0.5384946734120415,
+          "cutoff_edge_probability": 4.19981425447221e-67
+        },
+        {
+          "time": 1.0,
+          "oscillator_distance_from_vacuum": 0.23217076029444275,
+          "syndrome_nonzero_probability": 0.0478025163898792,
+          "oscillator_x_squared": 0.7985311977455342,
+          "cutoff_edge_probability": 4.0471509626471027e-45
+        },
+        {
+          "time": 2.0,
+          "oscillator_distance_from_vacuum": 0.31044985427968497,
+          "syndrome_nonzero_probability": 0.10752290329817549,
+          "oscillator_x_squared": 1.3696157013388262,
+          "cutoff_edge_probability": 2.353651312746469e-27
+        },
+        {
+          "time": 4.0,
+          "oscillator_distance_from_vacuum": 0.2426401434615137,
+          "syndrome_nonzero_probability": 0.06290992844133436,
+          "oscillator_x_squared": 0.8411022538909537,
+          "cutoff_edge_probability": 4.672972155850485e-25
+        }
+      ]
+    },
+    {
+      "lam": 7,
+      "n": 40,
+      "g": 0.8,
+      "records": [
+        {
+          "time": 0.5,
+          "oscillator_distance_from_vacuum": 0.11098841544639945,
+          "syndrome_nonzero_probability": 0.0696686917732372,
+          "oscillator_x_squared": 0.5309958326068083,
+          "cutoff_edge_probability": 3.3641962413182356e-67
+        },
+        {
+          "time": 1.0,
+          "oscillator_distance_from_vacuum": 0.19824550593468737,
+          "syndrome_nonzero_probability": 0.04898310402343564,
+          "oscillator_x_squared": 0.7456234408487279,
+          "cutoff_edge_probability": 3.2548627296603385e-45
+        },
+        {
+          "time": 2.0,
+          "oscillator_distance_from_vacuum": 0.26131459311961475,
+          "syndrome_nonzero_probability": 0.08332679174091107,
+          "oscillator_x_squared": 1.1900265943679031,
+          "cutoff_edge_probability": 1.9175825150369054e-27
+        },
+        {
+          "time": 4.0,
+          "oscillator_distance_from_vacuum": 0.17844411078255784,
+          "syndrome_nonzero_probability": 0.03719781393976329,
+          "oscillator_x_squared": 0.6604019026319498,
+          "cutoff_edge_probability": 3.8182817961485585e-25
+        }
+      ]
+    },
+    {
+      "lam": 28,
+      "n": 40,
+      "g": 0.8,
+      "records": [
+        {
+          "time": 0.5,
+          "oscillator_distance_from_vacuum": 0.06302936281676147,
+          "syndrome_nonzero_probability": 0.04169445251537818,
+          "oscillator_x_squared": 0.5176332734905409,
+          "cutoff_edge_probability": 1.9040682655047752e-67
+        },
+        {
+          "time": 1.0,
+          "oscillator_distance_from_vacuum": 0.12575865078287538,
+          "syndrome_nonzero_probability": 0.04093514759427319,
+          "oscillator_x_squared": 0.6453450282927623,
+          "cutoff_edge_probability": 1.8766067195473954e-45
+        },
+        {
+          "time": 2.0,
+          "oscillator_distance_from_vacuum": 0.1829050563700776,
+          "syndrome_nonzero_probability": 0.02991149391882142,
+          "oscillator_x_squared": 0.894689053237524,
+          "cutoff_edge_probability": 1.1751567763219358e-27
+        },
+        {
+          "time": 4.0,
+          "oscillator_distance_from_vacuum": 0.07348077365212956,
+          "syndrome_nonzero_probability": 0.01624493174519326,
+          "oscillator_x_squared": 0.5088617886082429,
+          "cutoff_edge_probability": 2.370529454680652e-25
+        }
+      ]
+    },
+    {
+      "lam": 55,
+      "n": 40,
+      "g": 0.8,
+      "records": [
+        {
+          "time": 0.5,
+          "oscillator_distance_from_vacuum": 6.938893903907228e-15,
+          "syndrome_nonzero_probability": 1.3766765505351941e-14,
+          "oscillator_x_squared": 0.49999999999999295,
+          "cutoff_edge_probability": 0.0
+        },
+        {
+          "time": 1.0,
+          "oscillator_distance_from_vacuum": 2.3425705819590803e-14,
+          "syndrome_nonzero_probability": -4.6629367034256575e-14,
+          "oscillator_x_squared": 0.5000000000000233,
+          "cutoff_edge_probability": 0.0
+        },
+        {
+          "time": 2.0,
+          "oscillator_distance_from_vacuum": 3.50941498084012e-13,
+          "syndrome_nonzero_probability": -7.02105040772949e-13,
+          "oscillator_x_squared": 0.5000000000003508,
+          "cutoff_edge_probability": 0.0
+        },
+        {
+          "time": 4.0,
+          "oscillator_distance_from_vacuum": 1.1688428003253648e-12,
+          "syndrome_nonzero_probability": -2.3376856006507296e-12,
+          "oscillator_x_squared": 0.5000000000011687,
+          "cutoff_edge_probability": 0.0
+        }
+      ]
+    }
+  ],
+  "cutoff_differential_quench": {
+    "lam": -5,
+    "n": 56,
+    "g": 0.8,
+    "records": [
+      {
+        "time": 0.5,
+        "oscillator_distance_from_vacuum": 0.13800196972039935,
+        "syndrome_nonzero_probability": 0.08395313767281531,
+        "oscillator_x_squared": 0.5384946734120558,
+        "cutoff_edge_probability": 5.897921526072801e-102
+      },
+      {
+        "time": 1.0,
+        "oscillator_distance_from_vacuum": 0.23217076029444478,
+        "syndrome_nonzero_probability": 0.04780251638980404,
+        "oscillator_x_squared": 0.798531197745583,
+        "cutoff_edge_probability": 9.19459286444738e-71
+      },
+      {
+        "time": 2.0,
+        "oscillator_distance_from_vacuum": 0.3104498542796711,
+        "syndrome_nonzero_probability": 0.10752290329830472,
+        "oscillator_x_squared": 1.3696157013386612,
+        "cutoff_edge_probability": 4.119719449410951e-45
+      },
+      {
+        "time": 4.0,
+        "oscillator_distance_from_vacuum": 0.24264014346149282,
+        "syndrome_nonzero_probability": 0.06290992844187282,
+        "oscillator_x_squared": 0.8411022538904839,
+        "cutoff_edge_probability": 1.0021877641480906e-41
+      }
+    ]
+  },
+  "energy_transparency_counterexample": [
+    {
+      "gap": 1.0,
+      "static_ground_energy": -0.20710678118654754,
+      "force": 0.7071067811865476,
+      "weak_susceptibility": -2.0,
+      "syndrome_spectral_gram_at_gap": 1
+    },
+    {
+      "gap": 2.0,
+      "static_ground_energy": -0.11803398874989485,
+      "force": 0.44721359549995787,
+      "weak_susceptibility": -1.0,
+      "syndrome_spectral_gram_at_gap": 1
+    },
+    {
+      "gap": 4.0,
+      "static_ground_energy": -0.061552812808830265,
+      "force": 0.242535625036333,
+      "weak_susceptibility": -0.5,
+      "syndrome_spectral_gram_at_gap": 1
+    }
+  ]
+}

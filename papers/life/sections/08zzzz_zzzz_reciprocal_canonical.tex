@@ -1,0 +1,88 @@
+\section{Reciprocal canonical geometry and spectrally resolved exchange recovery}
+\label{sec:reciprocal-canonical-geometry}
+The preceding three-spin calculation derives the local dual DeWitt cone, not its symplectic coordinates or field dynamics. We now separate those problems, derive a canonical reciprocal reduction, perform a nonlinear restricted constraint test, and retain the limits of the supplied continuum ansatz. The accompanying replay packet is \texttt{analysis/rocky\_toe\_replays/reciprocal\_canonical\_20270101/}. The results below are mathematical controls rather than a claim of experimentally verified unification.
+
+\subsection{A reciprocal pair supplies conjugate shape records}
+A single pure spinor ray lies in $\mathbb{CP}^3$, and the second Hopf momentum descends to $S^4$ with $\mathbb{CP}^1$ fibers. The bilinear Poisson bracket depends on the bivector expectation, not just the momentum, and $H^2(S^4)=0$ precludes a nondegenerate symplectic form on $S^4$. Two states can have identical five-component momentum and opposite expectation of a Clifford bivector. Thus the cone's coordinates alone cannot be a canonical phase space.
+
+Instead take two unprojectivized complex amplitudes $\xi_+,\xi_-$ with opposite symplectic orientation. Under $z=(\xi_++\xi_-)/\sqrt2$, $\pi=\sqrt2 i(\xi_+-\xi_-)$ the one-form becomes
+\[
+\operatorname{Im}(\xi_+^\dagger d\xi_+-\xi_-^\dagger d\xi_-)
+=\operatorname{Re}(\pi^\dagger dz)-\tfrac12d\operatorname{Re}(z^\dagger\pi).
+\]
+The relative amplitude and phase reference are needed; separately normalized and projectivized input/output states do not supply this cotangent space. \C{L2513}
+
+As real quaternions $z=(u,v)$, the Hopf map is $p=(2u\bar v,|u|^2-|v|^2)$ with $|p|=R=|z|^2$. The Jacobian $J$ and the three right-quaternion vertical generators $T$ satisfy
+\[
+JJ^T=4R I_5,\quad JT=0,\quad T^TT=R I_3,\quad J^TJ/4+TT^T=R I_8.
+\]
+At the first-class moment map $T^T\pi=0$, quotienting by right unit quaternions gives $x=J\pi/(4R)$ and $\pi^T dz=x^Tdp$. Thus $q=-x$ and $p$ form five exact canonical pairs. The reduced phase space is $T^*(\mathbb R^5\setminus\{0\})$, the correct local dimension for the volume-clock reduction of the DeWitt cone $|p|^2-P_\alpha^2/6=0$. Nonzero moment map instead generates a Yang-monopole symplectic contribution; the zero-charge sector is an assumption. The canonical reconstruction is relative to the supplied log-volume clock, not a derivation of its state selection. \C{L2514}
+
+For a non-diagonal positive metric $g=\exp(\alpha I+S)$ with traceless symmetric $S$, its normalized differential involves the positive moving coframe
+\[
+g^{-1/2}dg g^{-1/2}=d\alpha I+\mathcal E_S(dS),\qquad
+\mathcal E_S=\frac{\sinh(\operatorname{ad}_S/2)}{\operatorname{ad}_S/2}.
+\]
+Canonical $p_S$ and frame momentum are related by $p_S=\mathcal E_S^T\pi_f$. The coframe has nonzero curl, so globally identifying the two momenta would be incorrect. The local form is therefore $\|\mathcal E_S^{-T}p_S\|^2-P_\alpha^2/6$. Fifty full non-diagonal differential and trace-pairing controls supplement the exact Clifford and Hopf identities. \C{L2515}
+
+\subsection{Nonlinear curvature coefficient selected by closure}
+For the diagonal metric $g=\operatorname{diag}(e^{2a},e^{2b},e^{2c})$ with arbitrary fields of one spatial coordinate $x$, the canonical kinetic and momentum densities are
+\[
+H_K=e^{-a-b-c}\left[\tfrac14\sum P_i^2-\tfrac18(\sum P_i)^2\right],
+\quad D=P_a a'+P_b b'+P_c c'-P_a'.
+\]
+Start with the entire nine-parameter parity-even two-derivative potential
+\[
+ V=e^{-a+b+c}(A b''+B c''+C b'^2+D_c c'^2+E b'c'
+ +F a'b'+G a'c'+H a''+I a'^2).
+\]
+For $W=NM'-MN'$, exact functional differentiation gives the integrand of $\{H[N],H[M]\}$ as $W\sum_i(v_i V_{q_i'}-v_i\partial_x V_{q_i''}+v_i'V_{q_i''})$, where $v_i=\partial H_K/\partial P_i$. Equating all independent jet coefficients to $k e^{-2a}WD$ yields the unique family $A=B=C=D_c=E=2k$, $F=G=-2k$, $H=I=0$. An independent Ricci contraction confirms
+\[
+ V=-k\sqrt g R
+ =2k e^{-a+b+c}(b''+c''+b'^2+c'^2+b'c'-a'(b'+c')).
+\]
+The other spatial diffeomorphism brackets close by the density action. An arbitrary cosmological term is allowed; neither $k$, the absolute gravitational normalization, nor a microscopic curvature operator is selected. This exact nonlinear result is restricted to the continuum diagonal one-coordinate sector, a finite ansatz, and a supplied spatial diffeomorphism generator. \C{L2516}
+
+Adding a canonical scalar with gradient coefficient $v^2$ and two transverse Maxwell components with electric/magnetic coefficients $U,K$ produces matter momentum brackets with factors $v^2,UK$ respectively; metric cross terms cancel under antisymmetric smearing. Closure with a common momentum constraint forces $v^2=UK=k$. Periodic nonlinear numerical controls at $32,64,128$ samples check the independent functional derivatives at residuals down to $2.22\times10^{-16}$. No unrestricted finite-resolution Hamiltonian constraint closure is claimed. \C{L2517}
+
+\subsection{Tetrahedral comparison transport without a discarded syndrome}
+The six actual tetrahedral directions $u$ supply normalized quadrupoles $n(u)=\sqrt{3/2}(uu^T-I/3)$ with Gram spectrum $0,(3/4)^2,(3/2)^3$; adjacent edge pairs have dot $-1/8$ and opposite pairs $-1/2$. Their spin-3/2 operators are $Q_n=J_u^2-5I/4$. On the clean rank-two support $P_n=(I+Q_n)/2$, comparing with $P_m$ has state-independent success $p=(1+n\cdot m)/2$. Both outcomes realize the same normalized isometry if the minus outcome is followed by the tangent Clifford
+\[
+T=(Q_n-(n\cdot m)Q_m)/\sqrt{1-(n\cdot m)^2}.
+\]
+Indeed $T(1-P_m)P_n=\sqrt{(1-p)/p}P_mP_n$. Thirty ordered native pairs pass. Coherent feedback leaves the state-independent flag factored, so a geometry-conditioned rotation can reset it without discarding it. This ideal protocol needs the supplied tangent control and coherent measurement, not an external irreversible bath. \C{L2518}
+
+Two triangles constructed from the six fixed axes have half trace $10\sqrt7/49$, uncorrected success $343/4096$, and commutator half trace $5143/16807$. Each has infinite order since $(2\cos\theta)^2=400/343$ is not an algebraic integer. The two distinct axes generate dense $SU(2)$ through their one-parameter closures. This is a finite native ideal single-qubit gate alphabet. The uniformly averaged twenty oriented triangle conjugations have exact Pauli-channel eigenvalues $-8/343,-256/1715,-283/1715$, an absolute first-moment gap $1432/1715$. It is not a many-body scrambling theorem. \C{L2519}
+
+For five distinct comparison tensors, the trace expansion of the cyclic holonomy contains the signed Clifford five-volume without an extra chirality observable. In the actual spinor representation the normalized half-trace contrast between a native loop and its reflected shear coordinates is $-36/49$ for one cycle, with identical success $2401/262144$ and unnormalized interference contrast $-9/128$. Ordinary spatial reflection $X\mapsto RXR^T$ is orientation-preserving on traceless symmetric tensors even when $R$ is improper: $-R$ induces precisely the same action. Therefore this witness does not prove matter parity violation. Smooth axial heavy-doublet transport on $\mathbb{RP}^2$ is restricted to an Abelian connection with a director-swap monodromy; the finite chord holonomies escape that restricted path family. \C{L2520}
+
+\subsection{Arithmetic triplication: matching labels is not matching rational operators}
+The actual genus-six integral homology transfer has index64, with pullback $2$ times the three genus-two symplectic forms. Its 2-primary gluing is a six-bit maximal isotropic space. With two qubits in each sector the gluing stabilizer consists of three Bell pairs, one per sector edge and no GHZ component. The common $Sp(4,2)$ stabilizer has six elements $S_3$; each sector permutation admits six compatible transformations. An explicit integral symplectic involution inverts the native three-cycle while preserving the lattice polarization, so orientation-preserving homology transport need not preserve the combinatorial family's handedness. \C{L2521}
+
+The monad's cubic residue algebra is a totally real, nonsplit cubic number field with Galois group $S_3$ in its splitting field, and no nonidentity rational field automorphism. The native three-sector label algebra is split $\mathbb Q^3$. Therefore there is no rational algebra isomorphism between them; at good primes below 2000 the monad has irreducible, mixed, and split factorizations, unlike the always split source. Nevertheless an explicit integral $S_3$ action on the geometric polarization enables a conditional descent twist by the splitting field action. The descended sector space has the two trace-form components over the cubic field; a $12\times12$ scaling explicitly matches the doubled monadic residue trace pairing. This requires supplying the Galois twist and is not equality of native structures, an isomorphism of physical Hodge metrics, or a chirality derivation. \C{L2522}
+
+The natural signed-permutation $A_4$ triplet has sole invariant cubic $x_1x_2x_3$, singular as a projective cubic; the actual monad cubic is a smooth weighted sum of cubes. No linear change of variables identifies these invariant cubics, and the rational projective cubic stabilizer of the nonsplit monad is trivial. Label arithmetic therefore does not by itself generate tetrahedral Yukawa symmetry. \C{L2523}
+
+\subsection{A compact magnetic pole with reciprocal mobile matter}
+For finite charges allowed to move within a bounded contractible trap, a soft transverse Gaussian Fourier mode can be dipole-dressed by a position-controlled gauge transformation. It removes the leading constant soft vector potential in the trap. The remaining vector coupling is $O(kD/\sqrt{L^3})$, and the electric term gains the conjugate dipole shift. For fixed charge and hopping the soft ladder commutator has bounded remainder $O(D/L^2)$ while frequency is $O(1/L)$. Ground-state pull-through and the first two spectral moments hence retain a nonzero magnetic sine pole, with relative width tending to zero for bounded trap diameter $D$. The compact finite-record transfer uses a conservative joint polynomial scaling $S=L^{32},\ R=L^{76}$, a small plaquette chart and local energy/commutator comparisons. The proof concerns fixed matter coupling and weak compactness, not a fixed compact bare coupling, a thermodynamic charged medium or relativistic bulk matter. \C{L2524}
+
+Twelve interacting Gaussian controls and six compact mobile controls explicitly allow motion and backreaction rather than a prescribed external link. A strong Gaussian control at $L=128$ has residue ratio .999999615 and relative RMS width .00566647 with nonzero hard mode occupation. An actual finite compact sector test with mobile charges retains magnetic relative residue .950984 and mean frequency 1.996442 versus harmonic 2. These are finite-model numerical controls; the analytic scaling law has a separate scope. \C{L2525}
+
+\subsection{Metric and mass are not just holomorphic orbit data}
+On the actual Fermat-quintic monad, smooth projected Dolbeault representatives are explicitly constructed and their norms minimized over global exact forms on independent quadratures. The induced Fubini--Study raw idempotent correlation near .989 falls to about .884 after Galerkin harmonic-trial subtraction, and the approximate condition number falls from241 to20.6. The finite symmetric $\mathcal O(2)$ geometry and determinant-normalized Bergman bundle approximations at levels3 and4 use 57 and141 sections; their finite T-operator residuals fall to approximately $5.4\times10^{-5}$ and $1.55\times10^{-4}$. The heldout idempotent correlations remain about .855 at maximum, with normalized condition numbers 15.18 and15.06; the measured trace-free HYM residuals remain nonzero. This is an actual numerical metric comparator, not an exact Ricci-flat/Hermitian--Yang--Mills solution or exclusion of physical mixing. \C{L2526}
+
+The chosen chiral bundle only has $27$ matter, with no conjugates. Both Standard Model-neutral components of a $27$ have positive $U(1)_\psi$ charges 1 and4. The conventional normalization gives $V_D\ge g^2(\sum|N|^2+4\sum|S|^2)^2/48$. Thus no nonzero supersymmetric Standard Model-preserving height configuration in those chiral fields alone is D-flat, even though the cubic F-flat branch has exotic mass directions. The parallel Pass13193 independently confirms the D-flat issue and the remaining light color triplet. It explicitly withdraws Pass13192's exact zero loop-mass assertion: the mirror allows a three-form mass; the tested circle-world loop and flux numerical couplings still fail. We preserve the withdrawal rather than using that earlier no-go. \C{L2527}
+
+\subsection{Local history tape: exact clock, but a genuine extra resource}
+For a legal extension of a finite poset, store the event tokens on a line with a cut marker. Adjacent incomparable tokens swap under a local Laplacian; no swap crosses the marker. Its uniform ground sector at ideal $I$ has dimension of support $a(I)b(I)$, where $a,b$ count past/future extensions. Local marker hopping with the rank-ladder bond coefficient projects to the exact count-weighted transition from the preceding packet, without injecting $a,b$ in each microscopic coupling. From the uniform initial extension tape, the rank subspace is exactly invariant for every Laplacian penalty, and a local discrete R/L head with identical bond swaps advances one event per layer and reflects at a boundary; a checkerboard layer clock and initial direction remain supplied. The largest explicit E6 tape contains 1326 states. The unweighted adjacent-swap penalty gap has a uniform lower bound $8/R^2$ for $R$ events, following the weighted linear-extension path-coupling estimate; the displayed E6 gap is .3771. \C{L2528}
+
+A same-poset bounded-degree counterexample shows an instantaneous mark-only fixed-radius rule cannot determine the desired count weight: remote chains yield asymptotic squared ratio2 at identical observed local neighborhood. The tape is a real extra information resource. Local ground preparation can use a supplied external ramp, demonstrated high finite fidelity; the 56-event 232-ideal case has $34,331,977,926,000$ extension tapes and was counted, not simulated. No irreversible cosmic arrow follows. \C{L2529}
+
+\subsection{Forces depend on spectral syndromes, not just error correction}
+Let $S_a=Q E_aP$ be the leakage maps from a protected code to its complement. The static second-order force kernel contains $S_a^\dagger H_Q^{-1}S_b$, whereas ordinary Knill--Laflamme tests use $S_a^\dagger S_b$. Frequency-resolved force and information geometry thus probe all spectral Grams $S_a^\dagger\Pi_E S_b$. They are scalar precisely when the cyclic syndrome subspace factors into logical and syndrome spaces with the penalty acting trivially on logical information there. This follows by building the isometry from the scalar Gram at each spectral value. For a flat penalty the ordinary cross Gram gives the mixed force Hessian, and a random two-error environment has exactly calculable logical distinguishability. \C{L2530}
+
+More strongly the actual native $A_{11}$ three-cycle penalty has rational gaps $3/10,6/11$ on the relevant one-transposition syndrome. The complete two-error code contains two-dimensional jointly-correctable subcodes with identical unweighted cross Gram $7/55$ but different spectral Grams. The mixed-force response values are $82/1815$ and $16/1815$, a ratio5.125 in one such subcode. The normalized differential error is an isometry, yet measuring its correction energy yields probabilities $7/216$ and $1/54$ in the gap-$3/10$ branch. The correction-energy register therefore has total variation $1/72$ and the corresponding maximum return-amplitude contrast $1/36$. This gives a concrete *additional* requirement for universal exchange forces: syndrome-energy transparency beyond error correction. \C{L2531}
+
+The incoming parallel exchange-parent packet (commit d6f4053) independently identifies a signed E6 orbit of 10,368 optimal clock-compatible assignments, an exact order-five torus census with 1,000 passing placements under its supplied height/index conditions, and a local growth-parent gap. Its boundary-mass variant remains a conditional fit, not a derived physical clock; our event-token tape addresses another model of reversible scheduling.
+
+The combined work now derives a local reciprocal canonicalization, restricted nonlinear curvature selection, and a precise force-versus-recoverability condition. It leaves open the microscopic selection of the common field constraint, unprojectivized amplitude reference, fixed-coupling bulk photons and realistic chiral spectrum.

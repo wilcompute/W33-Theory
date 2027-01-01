@@ -1,0 +1,682 @@
+{
+  "gaussian_interacting_controls": [
+    {
+      "L": 4,
+      "h": 0.8,
+      "q": 1,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 1.414213562373095,
+      "normalized_frequency": 5.65685424949238,
+      "soft_commutator_bound": 0.35066915084432965,
+      "bare_norm_bound": 0.12863061070446732,
+      "bound_ratio_to_omega": 0.24796053451495384,
+      "bare_ratio_to_omega": 0.09095557709729576,
+      "soft_ground_population": 0.002941139039576469,
+      "ground_annihilator_residual": 0.13577690561795513,
+      "created_excitation_residual": 0.0807989091666125,
+      "finite_probe_norm_ratio": 0.9985305214636041,
+      "magnetic_rms_deviation": 0.039393344342181225,
+      "magnetic_relative_rms": 0.02785530091797306,
+      "scaled_residue": 2.8242708117946154,
+      "ground_soft_boundary_probability": 1.148901139193567e-28,
+      "ground_hard_boundary_probability": 4.419982233206186e-23,
+      "matter_position_probabilities": [
+        0.29387396301898777,
+        0.2431560066079383,
+        0.2433406619136414,
+        0.21962936845943185
+      ],
+      "ground_hard_occupation": 0.001455084292844209,
+      "ground_soft_occupation_bound": 0.061484426676941616,
+      "scaled_window_weight_lower": 0.9006825229784536
+    },
+    {
+      "L": 4,
+      "h": 1.5,
+      "q": 3,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 1.414213562373095,
+      "normalized_frequency": 5.65685424949238,
+      "soft_commutator_bound": 1.6740659861488525,
+      "bare_norm_bound": 0.7235471852126287,
+      "bound_ratio_to_omega": 1.1837434109595986,
+      "bare_ratio_to_omega": 0.5116251211722886,
+      "soft_ground_population": 0.006574937548631639,
+      "ground_annihilator_residual": 0.37394404822365845,
+      "created_excitation_residual": 0.2953834556458452,
+      "finite_probe_norm_ratio": 0.9949091154216938,
+      "magnetic_rms_deviation": 0.17074123980984698,
+      "magnetic_relative_rms": 0.12073228849774131,
+      "scaled_residue": 2.8140279287159564,
+      "ground_soft_boundary_probability": 2.2793657927508474e-18,
+      "ground_hard_boundary_probability": 1.2968284906109583e-09,
+      "matter_position_probabilities": [
+        0.6393987327748023,
+        0.15724694201665218,
+        0.16109091281358495,
+        0.04226341239496036
+      ],
+      "ground_hard_occupation": 0.096677764102945,
+      "ground_soft_occupation_bound": 1.401248462990265,
+      "scaled_window_weight_lower": 0.0
+    },
+    {
+      "L": 8,
+      "h": 0.8,
+      "q": 1,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.7653668647301796,
+      "normalized_frequency": 6.1229349178414365,
+      "soft_commutator_bound": 0.084496400047438,
+      "bare_norm_bound": 0.061819004744408546,
+      "bound_ratio_to_omega": 0.11039986696736098,
+      "bare_ratio_to_omega": 0.08077042212456122,
+      "soft_ground_population": 0.0004757302066686897,
+      "ground_annihilator_residual": 0.033431567820361524,
+      "created_excitation_residual": 0.019902738075955672,
+      "finite_probe_norm_ratio": 0.9998092400787997,
+      "magnetic_rms_deviation": 0.012793080937436373,
+      "magnetic_relative_rms": 0.016714965759520323,
+      "scaled_residue": 3.060883453629497,
+      "ground_soft_boundary_probability": 2.6331663938542402e-39,
+      "ground_hard_boundary_probability": 3.328718016367431e-24,
+      "matter_position_probabilities": [
+        0.29193989221135225,
+        0.24328623471337796,
+        0.24335768352398723,
+        0.221416189551283
+      ],
+      "ground_hard_occupation": 0.0014323455367704992,
+      "ground_soft_occupation_bound": 0.012188130626411003,
+      "scaled_window_weight_lower": 0.9162045850256395
+    },
+    {
+      "L": 8,
+      "h": 1.5,
+      "q": 3,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.7653668647301796,
+      "normalized_frequency": 6.1229349178414365,
+      "soft_commutator_bound": 0.39766736161985994,
+      "bare_norm_bound": 0.34773190168729806,
+      "bound_ratio_to_omega": 0.5195774470326103,
+      "bare_ratio_to_omega": 0.45433362445065684,
+      "soft_ground_population": 0.00099277433862958,
+      "ground_annihilator_residual": 0.09132391955199591,
+      "created_excitation_residual": 0.07050713807815753,
+      "finite_probe_norm_ratio": 0.9991817967154919,
+      "magnetic_rms_deviation": 0.05021330552165917,
+      "magnetic_relative_rms": 0.06560684533862232,
+      "scaled_residue": 3.058962556190415,
+      "ground_soft_boundary_probability": 4.6568815156483374e-30,
+      "ground_hard_boundary_probability": 1.2606456564449808e-10,
+      "matter_position_probabilities": [
+        0.6275963441612215,
+        0.16248722131290141,
+        0.16320734132597478,
+        0.046709093199901984
+      ],
+      "ground_hard_occupation": 0.09686934708766429,
+      "ground_soft_occupation_bound": 0.269960723464925,
+      "scaled_window_weight_lower": 0.0
+    },
+    {
+      "L": 16,
+      "h": 0.8,
+      "q": 1,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.3901806440322565,
+      "normalized_frequency": 6.242890304516104,
+      "soft_commutator_bound": 0.019661915054661503,
+      "bare_norm_bound": 0.03061110329545996,
+      "bound_ratio_to_omega": 0.05039182582577325,
+      "bare_ratio_to_omega": 0.07845366950834526,
+      "soft_ground_population": 9.151062986673536e-05,
+      "ground_annihilator_residual": 0.007964292933559252,
+      "created_excitation_residual": 0.004792414200405331,
+      "finite_probe_norm_ratio": 0.9999676864943836,
+      "magnetic_rms_deviation": 0.00485830740690287,
+      "magnetic_relative_rms": 0.012451431103028347,
+      "scaled_residue": 3.1213442874225934,
+      "ground_soft_boundary_probability": 3.698357450607534e-48,
+      "ground_hard_boundary_probability": 2.743450388414322e-25,
+      "matter_position_probabilities": [
+        0.29174720176936464,
+        0.24333032448977093,
+        0.24333812300476876,
+        0.22158435073609514
+      ],
+      "ground_hard_occupation": 0.001430217278273946,
+      "ground_soft_occupation_bound": 0.002539336110055068,
+      "scaled_window_weight_lower": 0.903321494077574
+    },
+    {
+      "L": 16,
+      "h": 1.5,
+      "q": 3,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.3901806440322565,
+      "normalized_frequency": 6.242890304516104,
+      "soft_commutator_bound": 0.09100287687266076,
+      "bare_norm_bound": 0.17218745603696228,
+      "bound_ratio_to_omega": 0.23323267892586053,
+      "bare_ratio_to_omega": 0.44130189098444217,
+      "soft_ground_population": 0.0001773001382111592,
+      "ground_annihilator_residual": 0.02116937177300162,
+      "created_excitation_residual": 0.016073996217545527,
+      "finite_probe_norm_ratio": 0.9998648252223937,
+      "magnetic_rms_deviation": 0.014814156268471015,
+      "magnetic_relative_rms": 0.03796742994572103,
+      "scaled_residue": 3.1210232116037853,
+      "ground_soft_boundary_probability": 2.28531729094548e-40,
+      "ground_hard_boundary_probability": 3.4573426105761016e-11,
+      "matter_position_probabilities": [
+        0.6262416652831785,
+        0.16324236398592498,
+        0.16334156170090838,
+        0.0471744090299885
+      ],
+      "ground_hard_occupation": 0.09690293515808207,
+      "ground_soft_occupation_bound": 0.054397482518933546,
+      "scaled_window_weight_lower": 0.10109501052240266
+    },
+    {
+      "L": 32,
+      "h": 0.8,
+      "q": 1,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.1960342806591212,
+      "normalized_frequency": 6.273096981091879,
+      "soft_commutator_bound": 0.004673101584006375,
+      "bare_norm_bound": 0.015268656972338987,
+      "bound_ratio_to_omega": 0.023838185690248263,
+      "bare_ratio_to_omega": 0.0778876884236857,
+      "soft_ground_population": 2.0582897099527612e-05,
+      "ground_annihilator_residual": 0.0019248131001112477,
+      "created_excitation_residual": 0.001172611906074652,
+      "finite_probe_norm_ratio": 0.9999947975439499,
+      "magnetic_rms_deviation": 0.001509673167112271,
+      "magnetic_relative_rms": 0.007701067191086857,
+      "scaled_residue": 3.136532172790268,
+      "ground_soft_boundary_probability": 3.3786286681740393e-56,
+      "ground_hard_boundary_probability": 9.132179639727209e-26,
+      "matter_position_probabilities": [
+        0.2917224393143199,
+        0.24333549384813632,
+        0.243336228421435,
+        0.22160583841610865
+      ],
+      "ground_hard_occupation": 0.0014300236377575988,
+      "ground_soft_occupation_bound": 0.0005682590970027571,
+      "scaled_window_weight_lower": 0.9253180228731275
+    },
+    {
+      "L": 32,
+      "h": 1.5,
+      "q": 3,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.1960342806591212,
+      "normalized_frequency": 6.273096981091879,
+      "soft_commutator_bound": 0.021375510167045992,
+      "bare_norm_bound": 0.0858861954694068,
+      "bound_ratio_to_omega": 0.10903965416240284,
+      "bare_ratio_to_omega": 0.438118247383232,
+      "soft_ground_population": 3.859808062824152e-05,
+      "ground_annihilator_residual": 0.005018164294299503,
+      "created_excitation_residual": 0.0037746676035892747,
+      "finite_probe_norm_ratio": 0.9999793796573644,
+      "magnetic_rms_deviation": 0.004097304130993612,
+      "magnetic_relative_rms": 0.02090095730816747,
+      "scaled_residue": 3.136483813841371,
+      "ground_soft_boundary_probability": 1.5943097650363782e-49,
+      "ground_hard_boundary_probability": 2.9473871331742453e-11,
+      "matter_position_probabilities": [
+        0.6260590999975286,
+        0.16334469525875267,
+        0.16335764268757258,
+        0.04723856205614623
+      ],
+      "ground_hard_occupation": 0.09690683045613721,
+      "ground_soft_occupation_bound": 0.011889646179856415,
+      "scaled_window_weight_lower": 0.4498940553836194
+    },
+    {
+      "L": 64,
+      "h": 0.8,
+      "q": 1,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.09813534865483603,
+      "normalized_frequency": 6.280662313909506,
+      "soft_commutator_bound": 0.0011346060717299543,
+      "bare_norm_bound": 0.007629729159226635,
+      "bound_ratio_to_omega": 0.011561645087955184,
+      "bare_ratio_to_omega": 0.0777470021129909,
+      "soft_ground_population": 4.976361541824823e-06,
+      "ground_annihilator_residual": 0.0004720154192072233,
+      "created_excitation_residual": 0.00029009131660500846,
+      "finite_probe_norm_ratio": 0.9999992462078072,
+      "magnetic_rms_deviation": 0.00042005801180910806,
+      "magnetic_relative_rms": 0.004280394552696257,
+      "scaled_residue": 3.140328789797644,
+      "ground_soft_boundary_probability": 4.606052892313857e-64,
+      "ground_hard_boundary_probability": 8.05129770785838e-26,
+      "matter_position_probabilities": [
+        0.2917191610072227,
+        0.2433360356835099,
+        0.243336108010909,
+        0.22160869529835847
+      ],
+      "ground_hard_occupation": 0.001430005819407212,
+      "ground_soft_occupation_bound": 0.00013367163713983823,
+      "scaled_window_weight_lower": 0.9537450232617315
+    },
+    {
+      "L": 64,
+      "h": 1.5,
+      "q": 3,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.09813534865483603,
+      "normalized_frequency": 6.280662313909506,
+      "soft_commutator_bound": 0.005153747532009416,
+      "bare_norm_bound": 0.04291722652064982,
+      "bound_ratio_to_omega": 0.052516729217891696,
+      "bare_ratio_to_omega": 0.43732688688557375,
+      "soft_ground_population": 9.229863811791205e-06,
+      "ground_annihilator_residual": 0.0012168804101493698,
+      "created_excitation_residual": 0.000911095373460644,
+      "finite_probe_norm_ratio": 0.9999971053768961,
+      "magnetic_rms_deviation": 0.0010815862153750997,
+      "magnetic_relative_rms": 0.011021372320989865,
+      "scaled_residue": 3.1403220668796323,
+      "ground_soft_boundary_probability": 1.7608712761404128e-58,
+      "ground_hard_boundary_probability": 2.9184716709134764e-11,
+      "matter_position_probabilities": [
+        0.626034448647509,
+        0.16335817762047058,
+        0.163359840099085,
+        0.0472475336329355
+      ],
+      "ground_hard_occupation": 0.09690720750438439,
+      "ground_soft_occupation_bound": 0.0027580068477453595,
+      "scaled_window_weight_lower": 0.6933364144434232
+    },
+    {
+      "L": 128,
+      "h": 0.8,
+      "q": 1,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.049082457045824576,
+      "normalized_frequency": 6.282554501865546,
+      "soft_commutator_bound": 0.00027924498111574604,
+      "bare_norm_bound": 0.003814290053406976,
+      "bound_ratio_to_omega": 0.0056893032240630526,
+      "bare_ratio_to_omega": 0.0777118808425964,
+      "soft_ground_population": 1.2325014214804034e-06,
+      "ground_annihilator_residual": 0.00011680464536983411,
+      "created_excitation_residual": 7.215766652492193e-05,
+      "finite_probe_norm_ratio": 0.9999998980931515,
+      "magnetic_rms_deviation": 0.00011073293027625007,
+      "magnetic_relative_rms": 0.002256059230548852,
+      "scaled_residue": 3.141276930815108,
+      "ground_soft_boundary_probability": 1.0515456698061332e-71,
+      "ground_hard_boundary_probability": 7.986239224229193e-26,
+      "matter_position_probabilities": [
+        0.29171873556233396,
+        0.24333609463421096,
+        0.24333610234441072,
+        0.2216090674590439
+      ],
+      "ground_hard_occupation": 0.0014300041308009086,
+      "ground_soft_occupation_bound": 3.236817117533424e-05,
+      "scaled_window_weight_lower": 0.9742851796748156
+    },
+    {
+      "L": 128,
+      "h": 1.5,
+      "q": 3,
+      "oscillator_cutoffs": [
+        12,
+        18
+      ],
+      "total_dim": 864,
+      "omega": 0.049082457045824576,
+      "normalized_frequency": 6.282554501865546,
+      "soft_commutator_bound": 0.0012636038561323261,
+      "bare_norm_bound": 0.021455381550414238,
+      "bound_ratio_to_omega": 0.02574451101648385,
+      "bare_ratio_to_omega": 0.4371293297396047,
+      "soft_ground_population": 2.2786816935716412e-06,
+      "ground_annihilator_residual": 0.00029932876828717755,
+      "created_excitation_residual": 0.00022361103437893904,
+      "finite_probe_norm_ratio": 0.9999996148835674,
+      "magnetic_rms_deviation": 0.00027812423098423937,
+      "magnetic_relative_rms": 0.005666469197427827,
+      "scaled_residue": 3.141276041175284,
+      "ground_soft_boundary_probability": 4.180836863137767e-67,
+      "ground_hard_boundary_probability": 2.9167361270760264e-11,
+      "matter_position_probabilities": [
+        0.6260312159646988,
+        0.16335991862842122,
+        0.16336012976322167,
+        0.04724873564365821
+      ],
+      "ground_hard_occupation": 0.09690724463807343,
+      "ground_soft_occupation_bound": 0.0006627798474778583,
+      "scaled_window_weight_lower": 0.8377788170870204
+    }
+  ],
+  "compact_mobile_controls": [
+    {
+      "S": 1,
+      "Q": 1,
+      "R": 5,
+      "h": 0.3,
+      "states": 3311,
+      "gauss_hop_count": 3190,
+      "harmonic_soft_gap": 1.9999999999999993,
+      "full_magnetic_weight": 0.4979831301072932,
+      "relative_residue": 0.4979831301072934,
+      "full_probe_mean": 2.237282756037912,
+      "mean_square_error_to_harmonic_gap": 1.9013358439683716,
+      "weight_lower_within_one": 0.0,
+      "matter_position_probabilities": [
+        0.5692419877244972,
+        0.18035529378313891,
+        0.18035529378313883,
+        0.07004742470922515
+      ]
+    },
+    {
+      "S": 1,
+      "Q": 1,
+      "R": 5,
+      "h": 0.8,
+      "states": 3311,
+      "gauss_hop_count": 3190,
+      "harmonic_soft_gap": 1.9999999999999993,
+      "full_magnetic_weight": 0.49726174065575024,
+      "relative_residue": 0.4972617406557504,
+      "full_probe_mean": 2.2509760459738377,
+      "mean_square_error_to_harmonic_gap": 2.041408161585729,
+      "weight_lower_within_one": 0.0,
+      "matter_position_probabilities": [
+        0.3671016744164136,
+        0.23461128598215714,
+        0.2346112859821571,
+        0.16367575361926917
+      ]
+    },
+    {
+      "S": 4,
+      "Q": 2,
+      "R": 9,
+      "h": 0.3,
+      "states": 16802,
+      "gauss_hop_count": 16082,
+      "harmonic_soft_gap": 1.9999999999999993,
+      "full_magnetic_weight": 0.8449675906300033,
+      "relative_residue": 0.8449675906300036,
+      "full_probe_mean": 1.9394663571173274,
+      "mean_square_error_to_harmonic_gap": 0.20211949826447015,
+      "weight_lower_within_one": 0.7978805017355298,
+      "matter_position_probabilities": [
+        0.5225907547502824,
+        0.19466595725974736,
+        0.19466595725974734,
+        0.08807733073022292
+      ]
+    },
+    {
+      "S": 4,
+      "Q": 2,
+      "R": 9,
+      "h": 0.8,
+      "states": 16802,
+      "gauss_hop_count": 16082,
+      "harmonic_soft_gap": 1.9999999999999993,
+      "full_magnetic_weight": 0.8408974056852966,
+      "relative_residue": 0.8408974056852969,
+      "full_probe_mean": 1.951355388645981,
+      "mean_square_error_to_harmonic_gap": 0.22087803991625884,
+      "weight_lower_within_one": 0.7791219600837411,
+      "matter_position_probabilities": [
+        0.3465373199791842,
+        0.23817705662471994,
+        0.23817705662472,
+        0.17710856677137615
+      ]
+    },
+    {
+      "S": 16,
+      "Q": 4,
+      "R": 17,
+      "h": 0.3,
+      "states": 104080,
+      "gauss_hop_count": 99200,
+      "harmonic_soft_gap": 1.9999999999999993,
+      "full_magnetic_weight": 0.9560718714894767,
+      "relative_residue": 0.956071871489477,
+      "full_probe_mean": 1.9851537849821288,
+      "mean_square_error_to_harmonic_gap": 0.023107860883877757,
+      "weight_lower_within_one": 0.9768921391161223,
+      "matter_position_probabilities": [
+        0.5220137902396903,
+        0.1948302367186011,
+        0.1948302367186011,
+        0.08832573632310606
+      ]
+    },
+    {
+      "S": 16,
+      "Q": 4,
+      "R": 17,
+      "h": 0.8,
+      "states": 104080,
+      "gauss_hop_count": 99200,
+      "harmonic_soft_gap": 1.9999999999999993,
+      "full_magnetic_weight": 0.9509844090592274,
+      "relative_residue": 0.9509844090592278,
+      "full_probe_mean": 1.996441870529218,
+      "mean_square_error_to_harmonic_gap": 0.043341566678118504,
+      "weight_lower_within_one": 0.9566584333218815,
+      "matter_position_probabilities": [
+        0.34627727612916503,
+        0.23821307826402033,
+        0.23821307826402027,
+        0.1772965673427925
+      ]
+    }
+  ],
+  "actual_compact_states": 248386,
+  "actual_gauss_preserving_hops": 236944,
+  "collective_dipole_polariton_control": [
+    {
+      "G": 0.0,
+      "L": 8,
+      "Delta": 1.3,
+      "lower": 0.7653668647301797,
+      "upper": 1.3,
+      "lower_to_bare": 1.0000000000000002,
+      "limiting_speed_ratio": 1.0
+    },
+    {
+      "G": 0.0,
+      "L": 32,
+      "Delta": 1.3,
+      "lower": 0.19603428065912118,
+      "upper": 1.3,
+      "lower_to_bare": 0.9999999999999999,
+      "limiting_speed_ratio": 1.0
+    },
+    {
+      "G": 0.0,
+      "L": 128,
+      "Delta": 1.3,
+      "lower": 0.049082457045824576,
+      "upper": 1.3,
+      "lower_to_bare": 1.0,
+      "limiting_speed_ratio": 1.0
+    },
+    {
+      "G": 0.0,
+      "L": 512,
+      "Delta": 1.3,
+      "lower": 0.012271769298308949,
+      "upper": 1.3,
+      "lower_to_bare": 0.9999999999999999,
+      "limiting_speed_ratio": 1.0
+    },
+    {
+      "G": 0.5,
+      "L": 8,
+      "Delta": 1.3,
+      "lower": 0.6965106294614224,
+      "upper": 1.428516496465532,
+      "lower_to_bare": 0.9100349930970273,
+      "limiting_speed_ratio": 0.9333456062030595
+    },
+    {
+      "G": 0.5,
+      "L": 32,
+      "Delta": 1.3,
+      "lower": 0.18273057527595404,
+      "upper": 1.394646541620083,
+      "lower_to_bare": 0.9321358216612092,
+      "limiting_speed_ratio": 0.9333456062030595
+    },
+    {
+      "G": 0.5,
+      "L": 128,
+      "Delta": 1.3,
+      "lower": 0.045807226642058184,
+      "upper": 1.392950388770906,
+      "lower_to_bare": 0.9332708547840513,
+      "limiting_speed_ratio": 0.9333456062030595
+    },
+    {
+      "G": 0.5,
+      "L": 512,
+      "Delta": 1.3,
+      "lower": 0.01145374466255616,
+      "upper": 1.392845794786672,
+      "lower_to_bare": 0.9333409375724236,
+      "limiting_speed_ratio": 0.9333456062030595
+    },
+    {
+      "G": 1.0,
+      "L": 8,
+      "Delta": 1.3,
+      "lower": 0.5803872519891133,
+      "upper": 1.7143328368072026,
+      "lower_to_bare": 0.7583124887353485,
+      "limiting_speed_ratio": 0.7926239891046001
+    },
+    {
+      "G": 1.0,
+      "L": 32,
+      "Delta": 1.3,
+      "lower": 0.15496682311431365,
+      "upper": 1.6445104812458315,
+      "lower_to_bare": 0.790508795672229,
+      "limiting_speed_ratio": 0.7926239891046001
+    },
+    {
+      "G": 1.0,
+      "L": 128,
+      "Delta": 1.3,
+      "lower": 0.0388974548024448,
+      "upper": 1.6403950974078003,
+      "lower_to_bare": 0.7924920051604016,
+      "limiting_speed_ratio": 0.7926239891046001
+    },
+    {
+      "G": 1.0,
+      "L": 512,
+      "Delta": 1.3,
+      "lower": 0.00972679751544391,
+      "upper": 1.6401390141484364,
+      "lower_to_bare": 0.7926157409742264,
+      "limiting_speed_ratio": 0.7926239891046001
+    },
+    {
+      "G": 2.0,
+      "L": 8,
+      "Delta": 1.3,
+      "lower": 0.4023973993944868,
+      "upper": 2.472622650261754,
+      "lower_to_bare": 0.5257575392114041,
+      "limiting_speed_ratio": 0.5449883505954141
+    },
+    {
+      "G": 2.0,
+      "L": 32,
+      "Delta": 1.3,
+      "lower": 0.10658317200750812,
+      "upper": 2.391039411351966,
+      "lower_to_bare": 0.5436966006616096,
+      "limiting_speed_ratio": 0.5449883505954141
+    },
+    {
+      "G": 2.0,
+      "L": 128,
+      "Delta": 1.3,
+      "lower": 0.026745386885617648,
+      "upper": 2.3857270950110774,
+      "lower_to_bare": 0.5449072539430433,
+      "limiting_speed_ratio": 0.5449883505954141
+    },
+    {
+      "G": 2.0,
+      "L": 512,
+      "Delta": 1.3,
+      "lower": 0.006687909091412406,
+      "upper": 2.385394279399885,
+      "lower_to_bare": 0.5449832806369657,
+      "limiting_speed_ratio": 0.5449883505954141
+    }
+  ]
+}

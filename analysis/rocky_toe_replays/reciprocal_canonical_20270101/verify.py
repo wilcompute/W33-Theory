@@ -1,0 +1,35 @@
+"""Replay each standalone module in disposable temporary copies; compare frozen JSON."""
+from pathlib import Path
+import sys,shutil,tempfile,subprocess,json,os,math
+ROOT=Path(__file__).resolve().parent
+cases=[('gravity','gravity.py','gravity.json',False),('holonomy','holonomy.py','holonomy.json',False),('triplication','triplication.py','results.json',False),('photon','softmatter.py','softmatter.json',True),('history','history.py','history.json',True),('matter','metric.py','metric.json',False),('matter','balanced.py','balanced.json',False),('matter','height.py','height.json',False),('force','force.py','force.json',False),('force','tradeoff.py','tradeoff.json',False),('force','native_penalty.py','native_penalty.json',False),('force','native_contrast.py','native_contrast.json',False)]
+def compare(a,b,path=''):
+ if isinstance(a,dict):
+  if not isinstance(b,dict) or a.keys()!=b.keys():return [path+' keys']
+  return sum((compare(a[k],b[k],path+'/'+k) for k in a),[])
+ if isinstance(a,list):
+  if not isinstance(b,list) or len(a)!=len(b):return [path+' length']
+  return sum((compare(x,y,path+'/'+str(i))for i,(x,y) in enumerate(zip(a,b))),[])
+ if isinstance(a,float):
+  return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=2e-6,abs_tol=2e-8) else [f'{path}: {a} vs {b}']
+ return [] if a==b else [f'{path}: {a} vs {b}']
+def main():
+ env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1')
+ with tempfile.TemporaryDirectory() as temp:
+  base=Path(temp)
+  for d in {a[0]for a in cases}:shutil.copytree(ROOT/d,base/d)
+  fail=[]
+  for d,s,j,stdout in cases:
+   if len(sys.argv)>1 and d not in sys.argv[1:]:continue
+   run=subprocess.run([sys.executable,s],cwd=base/d,env=env,capture_output=True,text=True,encoding='utf-8',errors='replace')
+   if run.returncode:
+    print(d,s,'FAILED',run.stderr[-1500:],flush=True);fail.append(s);continue
+   try:
+    a=json.loads((ROOT/d/j).read_text(encoding='utf-8'));b=json.loads(run.stdout if stdout else (base/d/j).read_text(encoding='utf-8'))
+    dif=compare(a,b)
+    if dif:fail.append(s);print(d,s,'FROZEN DIFFERENCES',len(dif),dif[:5],flush=True)
+    else:print(d,s,'PASS exact JSON' if a==b else 'PASS numerical comparison',flush=True)
+   except Exception as e:fail.append(s);print(d,s,'PARSE ERROR',repr(e),flush=True)
+  print('FAILED',fail,flush=True)
+  return int(bool(fail))
+if __name__=='__main__':raise SystemExit(main())

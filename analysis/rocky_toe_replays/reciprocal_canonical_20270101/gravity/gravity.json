@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "hopf_exact": {
+    "hopf_polynomial": [
+      "2*z0*z4 + 2*z1*z5 + 2*z2*z6 + 2*z3*z7",
+      "-2*z0*z5 + 2*z1*z4 - 2*z2*z7 + 2*z3*z6",
+      "-2*z0*z6 + 2*z1*z7 + 2*z2*z4 - 2*z3*z5",
+      "-2*z0*z7 - 2*z1*z6 + 2*z2*z5 + 2*z3*z4",
+      "z0**2 + z1**2 + z2**2 + z3**2 - z4**2 - z5**2 - z6**2 - z7**2"
+    ],
+    "JJt": "4 norm(z)^2 I5",
+    "moment_map_bracket": "-2 eps_abc mu_c",
+    "vertical_poisson_brackets": 10,
+    "north_nonzero_curvature_mu_coefficients": {
+      "0,1": [
+        "-1/2",
+        "0",
+        "0"
+      ],
+      "0,2": [
+        "0",
+        "-1/2",
+        "0"
+      ],
+      "0,3": [
+        "0",
+        "0",
+        "-1/2"
+      ],
+      "0,4": [
+        "0",
+        "0",
+        "0"
+      ],
+      "1,2": [
+        "0",
+        "0",
+        "-1/2"
+      ],
+      "1,3": [
+        "0",
+        "1/2",
+        "0"
+      ],
+      "1,4": [
+        "0",
+        "0",
+        "0"
+      ],
+      "2,3": [
+        "-1/2",
+        "0",
+        "0"
+      ],
+      "2,4": [
+        "0",
+        "0",
+        "0"
+      ],
+      "3,4": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "single_CP3_same_r": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "single_CP3_bracket_values": [
+      "2",
+      "-2"
+    ],
+    "opposite_pair_oneform": "theta_plus-theta_minus=pi.dz-d(z.pi)/2"
+  },
+  "hopf_numeric": {
+    "samples": 200,
+    "max_residuals": {
+      "base_invariance": 5.850569862466858e-15,
+      "cotangent_recovery": 1.6504651808933464e-15,
+      "horizontal_constraint": 7.32410687763558e-15,
+      "theta": 0.0,
+      "momentum_polar": 1.1368683772161603e-13
+    },
+    "normalized_pair_gauge_counterexample": [
+      1.3840218111043017,
+      0.6159781888956979
+    ]
+  },
+  "metric": {
+    "metric_tests": 50,
+    "max_frechet_residual": 8.439520814317986e-15,
+    "max_cotangent_pairing_residual": 1.3322676295501878e-15,
+    "moving_frame_curl_leading": [
+      [
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "1/2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "canonical_shape_correction": "frame momentum=E_S^(-T) canonical p"
+  },
+  "closure": {
+    "coefficient_equations": 12,
+    "unique_solution": {
+      "A": "2*k",
+      "B": "2*k",
+      "C": "2*k",
+      "D": "2*k",
+      "E": "2*k",
+      "F": "-2*k",
+      "G": "-2*k",
+      "H": "0",
+      "I": "0"
+    },
+    "bracket_form": "a*k*p + b*k*q + c*k*r - k*p1",
+    "curvature_expression": "2*exp(-2*a(x))*Derivative(a(x), x)*Derivative(b(x), x) + 2*exp(-2*a(x))*Derivative(a(x), x)*Derivative(c(x), x) - 2*exp(-2*a(x))*Derivative(b(x), x)**2 - 2*exp(-2*a(x))*Derivative(b(x), x)*Derivative(c(x), x) - 2*exp(-2*a(x))*Derivative(b(x), (x, 2)) - 2*exp(-2*a(x))*Derivative(c(x), x)**2 - 2*exp(-2*a(x))*Derivative(c(x), (x, 2))",
+    "diffeo_covariance": true,
+    "matter_scalar": "gxx*p*qprime*v2",
+    "matter_Maxwell": "K*U*gxx*p*qprime",
+    "common_cone": "v\u00b2=UK=k",
+    "local_cosmological_potential": "unfixed"
+  },
+  "numerics": [
+    {
+      "grid": 32,
+      "total_bracket": 0.4366582356480654,
+      "target": 0.4366582356414264,
+      "total_residual": 6.638967153804742e-12,
+      "gravity_residual": 1.8842427618182e-12,
+      "cross_cancellation": 0.0,
+      "matter_residual": 4.7548631698646204e-12
+    },
+    {
+      "grid": 64,
+      "total_bracket": 0.436658235641428,
+      "target": 0.43665823564142714,
+      "total_residual": 8.881784197001252e-16,
+      "gravity_residual": 4.163336342344337e-16,
+      "cross_cancellation": 8.326672684688674e-17,
+      "matter_residual": 4.440892098500626e-16
+    },
+    {
+      "grid": 128,
+      "total_bracket": 0.4366582356414278,
+      "target": 0.4366582356414276,
+      "total_residual": 2.220446049250313e-16,
+      "gravity_residual": 8.326672684688674e-17,
+      "cross_cancellation": 0.0,
+      "matter_residual": 1.1102230246251565e-16
+    }
+  ]
+}

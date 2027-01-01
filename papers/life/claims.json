@@ -17582,5 +17582,138 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13193_third.py",
   "kill": "other particles below the top scale"
+ },
+ {
+  "id": "L2513",
+  "claim": "A single CP3 spinor fails to give a symplectic momentum sphere; opposite unprojectivized reciprocal amplitudes give an exact cotangent one-form",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/gravity/gravity.py",
+  "kill": "bracket descending to S4 or failure of the reciprocal one-form"
+ },
+ {
+  "id": "L2514",
+  "claim": "Zero right-quaternion moment map reduction of the reciprocal pair yields five canonical DeWitt shape/momentum pairs",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/gravity/gravity.py",
+  "kill": "failure of exact Hopf Jacobian, moment brackets or trace pairing"
+ },
+ {
+  "id": "L2515",
+  "claim": "Nonlinear log-metric canonical momentum requires moving coframe E_S; coframe has nonzero curl",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/gravity/gravity.py",
+  "kill": "different exponential differential or vanishing coframe curl"
+ },
+ {
+  "id": "L2516",
+  "claim": "Nonlinear diagonal one-coordinate continuum Hamiltonian closure uniquely gives minus k sqrt(g) R within nine-coefficient ansatz",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/gravity/gravity.py",
+  "kill": "another coefficient family or Ricci/bracket disagreement"
+ },
+ {
+  "id": "L2517",
+  "claim": "Combined scalar and transverse Maxwell diagonal-sector constraint closure forces v squared = UK = k",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/gravity/gravity.py",
+  "kill": "independent coefficients closing on one total momentum constraint"
+ },
+ {
+  "id": "L2518",
+  "claim": "Actual tetrahedral spin3/2 edge-quadrupoles span five shear directions; endpoint tangent correction aligns both projective comparison branches exactly",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/holonomy/holonomy.py",
+  "kill": "different Gram spectrum or normalized branch isometry"
+ },
+ {
+  "id": "L2519",
+  "claim": "Two fixed tetrahedral comparison triangles generate dense SU2; twenty-loop averaged adjoint spectrum has absolute gap 1432/1715",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/holonomy/holonomy.py",
+  "kill": "finite-order eigenangle, commuting axes or incorrect exact channel polynomial"
+ },
+ {
+  "id": "L2520",
+  "claim": "Five-record spinor loop half trace detects signed shear volume without extra chirality tag; physical O3 reflections preserve orientation in shear space",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/holonomy/holonomy.py",
+  "kill": "different Clifford trace or odd physical shear determinant"
+ },
+ {
+  "id": "L2521",
+  "claim": "Genus-six polarized integral transfer lattice has Bell-triangle kernel and integral symplectic S3 reversal of family cycle",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/triplication/triplication.py",
+  "kill": "incompatible gluing or nonintegral reversing involution"
+ },
+ {
+  "id": "L2522",
+  "claim": "Native rational split sector algebra differs from nonsplit monad cubic; supplied Galois descent twist yields explicit weighted trace symplectic isometry",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/triplication/triplication.py",
+  "kill": "split cubic, incompatible integral S3 or failed trace isometry"
+ },
+ {
+  "id": "L2523",
+  "claim": "Natural signed A4 triplet invariant cubic singular, monad cubic smooth with trivial rational projective stabilizer",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/triplication/triplication.py",
+  "kill": "nonsingular invariant or nontrivial rational symmetry"
+ },
+ {
+  "id": "L2524",
+  "claim": "Localized mobile charge dipole dressing yields soft ladder remainder O(D/L squared) and genuine compact magnetic pole under polynomial weak-compactness scaling",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/photon/softmatter.py",
+  "kill": "failed commutator/compact localization bounds or spectral residue"
+ },
+ {
+  "id": "L2525",
+  "claim": "Reciprocal Gaussian and compact finite mobile controls retain magnetic residue, bulk collective dipole comparator shifts cone",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/photon/softmatter.py",
+  "kill": "failed mobile Gauss, frequency/residue or polariton computation"
+ },
+ {
+  "id": "L2526",
+  "claim": "Finite determinant-normalized deck-equivariant Fermat monad Bergman metrics and exact-form trial minimization substantially reduce residue-basis condition numbers",
+  "status": "computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/matter/balanced.py",
+  "kill": "failure of section kernel, heldout Gram or HYM comparator"
+ },
+ {
+  "id": "L2527",
+  "claim": "SM-neutral 27-only chiral matter has positive psi moment, excluding nonzero supersymmetric D-flat heights within supplied field content",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/matter/height.py",
+  "kill": "oppositely charged neutral field or failed E6 moment normalization"
+ },
+ {
+  "id": "L2528",
+  "claim": "Local legal-extension tape projected marker hopping realizes count-law amplitudes with exact initialized rank trajectory; discrete reversible head gates advance token locally",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/history/history.py",
+  "kill": "incorrect local swap sector, overlap, rank trajectory or inverse check"
+ },
+ {
+  "id": "L2529",
+  "claim": "Fixed-radius degree-three mark-only same-poset rule cannot determine global history weights; enlarged tape swap penalty has polynomial gap bound",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/history/history.py",
+  "kill": "local indistinguishability failure or invalid comparison gap"
+ },
+ {
+  "id": "L2530",
+  "claim": "Frequency-resolved syndrome Grams scalar iff accessible syndrome energy factors from logical state; flat penalty force probes cross Knill-Laflamme Gram",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/force/force.py",
+  "kill": "nonfactorable scalar spectral Gram or different perturbative kernel"
+ },
+ {
+  "id": "L2531",
+  "claim": "Actual native A11 penalty distinguishes energy-resolved forces in jointly correctable C7 subcode despite identical unweighted KL overlap",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_canonical_20270101/force/native_penalty.py",
+  "kill": "incorrect joint eigenspaces, spectral Grams or native force contrast"
  }
 ]

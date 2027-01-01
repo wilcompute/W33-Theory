@@ -1,0 +1,268 @@
+{
+  "native_3cycle_gaps": [
+    "3/10",
+    "6/11"
+  ],
+  "single_error_mean": "4/11",
+  "single_error_spectral_gram": [
+    "7/363",
+    "28/33"
+  ],
+  "native_single_error_susceptibility": "-392/121",
+  "certificates": [
+    {
+      "prime": 1000003,
+      "all_27_joint_eigenpairs_certified": true
+    },
+    {
+      "prime": 1000033,
+      "all_27_joint_eigenpairs_certified": true
+    }
+  ],
+  "actual_shared_operator_nnz": 756531,
+  "channels": [
+    {
+      "C": -5,
+      "shared": 153,
+      "G10": "-3/605",
+      "G44": "-12/55",
+      "native_cross_susceptibility": "504/605",
+      "native_cross_QGT": "-477/605",
+      "native_cross_inertia": "-1849/605"
+    },
+    {
+      "C": -2,
+      "shared": 150,
+      "G10": "2/1815",
+      "G44": "-28/165",
+      "native_cross_susceptibility": "372/605",
+      "native_cross_QGT": "-1013/1815",
+      "native_cross_inertia": "-10943/5445"
+    },
+    {
+      "C": 0,
+      "shared": 148,
+      "G10": "28/5445",
+      "G44": "-68/495",
+      "native_cross_susceptibility": "284/605",
+      "native_cross_QGT": "-2203/5445",
+      "native_cross_inertia": "-21433/16335"
+    },
+    {
+      "C": 1,
+      "shared": 147,
+      "G10": "13/1815",
+      "G44": "-4/33",
+      "native_cross_susceptibility": "48/121",
+      "native_cross_QGT": "-119/363",
+      "native_cross_inertia": "-1049/1089"
+    },
+    {
+      "C": 2,
+      "shared": 138,
+      "G10": "-38/5445",
+      "G44": "-4/45",
+      "native_cross_susceptibility": "676/1815",
+      "native_cross_QGT": "-683/1815",
+      "native_cross_inertia": "-26339/16335"
+    },
+    {
+      "C": 4,
+      "shared": 136,
+      "G10": "-16/5445",
+      "G44": "-28/495",
+      "native_cross_susceptibility": "412/1815",
+      "native_cross_QGT": "-1213/5445",
+      "native_cross_inertia": "-4981/5445"
+    },
+    {
+      "C": 5,
+      "shared": 135,
+      "G10": "-1/1089",
+      "G44": "-4/99",
+      "native_cross_susceptibility": "56/363",
+      "native_cross_QGT": "-53/363",
+      "native_cross_inertia": "-1849/3267"
+    },
+    {
+      "C": 7,
+      "shared": 127,
+      "G10": "-49/5445",
+      "G44": "2/495",
+      "native_cross_susceptibility": "82/1815",
+      "native_cross_QGT": "-941/10890",
+      "native_cross_inertia": "-2239/3630"
+    },
+    {
+      "C": 7,
+      "shared": 133,
+      "G10": "17/5445",
+      "G44": "-4/495",
+      "native_cross_susceptibility": "16/1815",
+      "native_cross_QGT": "41/5445",
+      "native_cross_inertia": "239/1815"
+    },
+    {
+      "C": 8,
+      "shared": 126,
+      "G10": "-38/5445",
+      "G44": "2/99",
+      "native_cross_susceptibility": "-10/363",
+      "native_cross_QGT": "-7/726",
+      "native_cross_inertia": "-1751/6534"
+    },
+    {
+      "C": 9,
+      "shared": 131,
+      "G10": "13/1815",
+      "G44": "4/165",
+      "native_cross_susceptibility": "-248/1815",
+      "native_cross_QGT": "877/5445",
+      "native_cross_inertia": "13547/16335"
+    },
+    {
+      "C": 10,
+      "shared": 130,
+      "G10": "10/1089",
+      "G44": "4/99",
+      "native_cross_susceptibility": "-76/363",
+      "native_cross_QGT": "259/1089",
+      "native_cross_inertia": "1283/1089"
+    },
+    {
+      "C": 12,
+      "shared": 122,
+      "G10": "2/1815",
+      "G44": "14/165",
+      "native_cross_susceptibility": "-578/1815",
+      "native_cross_QGT": "3239/10890",
+      "native_cross_inertia": "36829/32670"
+    },
+    {
+      "C": 13,
+      "shared": 115,
+      "G10": "-49/5445",
+      "G44": "56/495",
+      "native_cross_susceptibility": "-644/1815",
+      "native_cross_QGT": "1526/5445",
+      "native_cross_inertia": "3962/5445"
+    },
+    {
+      "C": 15,
+      "shared": 113,
+      "G10": "-3/605",
+      "G44": "8/55",
+      "native_cross_susceptibility": "-908/1815",
+      "native_cross_QGT": "2362/5445",
+      "native_cross_inertia": "23282/16335"
+    },
+    {
+      "C": 15,
+      "shared": 115,
+      "G10": "-1/1089",
+      "G44": "14/99",
+      "native_cross_susceptibility": "-62/121",
+      "native_cross_QGT": "1013/2178",
+      "native_cross_inertia": "10943/6534"
+    },
+    {
+      "C": 17,
+      "shared": 117,
+      "G10": "61/5445",
+      "G44": "82/495",
+      "native_cross_susceptibility": "-1238/1815",
+      "native_cross_QGT": "2473/3630",
+      "native_cross_inertia": "93809/32670"
+    },
+    {
+      "C": 19,
+      "shared": 103,
+      "G10": "-49/5445",
+      "G44": "2/9",
+      "native_cross_susceptibility": "-274/363",
+      "native_cross_QGT": "1409/2178",
+      "native_cross_inertia": "4513/2178"
+    },
+    {
+      "C": 20,
+      "shared": 108,
+      "G10": "28/5445",
+      "G44": "112/495",
+      "native_cross_susceptibility": "-1568/1815",
+      "native_cross_QGT": "1484/1815",
+      "native_cross_inertia": "51772/16335"
+    },
+    {
+      "C": 22,
+      "shared": 108,
+      "G10": "8/605",
+      "G44": "14/55",
+      "native_cross_susceptibility": "-618/605",
+      "native_cross_QGT": "1213/1210",
+      "native_cross_inertia": "4981/1210"
+    },
+    {
+      "C": 23,
+      "shared": 105,
+      "G10": "61/5445",
+      "G44": "136/495",
+      "native_cross_susceptibility": "-1964/1815",
+      "native_cross_QGT": "634/605",
+      "native_cross_inertia": "68866/16335"
+    },
+    {
+      "C": 25,
+      "shared": 93,
+      "G10": "-3/605",
+      "G44": "18/55",
+      "native_cross_susceptibility": "-706/605",
+      "native_cross_QGT": "3793/3630",
+      "native_cross_inertia": "39923/10890"
+    },
+    {
+      "C": 28,
+      "shared": 90,
+      "G10": "2/1815",
+      "G44": "62/165",
+      "native_cross_susceptibility": "-838/605",
+      "native_cross_QGT": "1543/1210",
+      "native_cross_inertia": "51319/10890"
+    },
+    {
+      "C": 33,
+      "shared": 75,
+      "G10": "-49/5445",
+      "G44": "236/495",
+      "native_cross_susceptibility": "-3064/1815",
+      "native_cross_QGT": "909/605",
+      "native_cross_inertia": "85091/16335"
+    },
+    {
+      "C": 35,
+      "shared": 83,
+      "G10": "83/5445",
+      "G44": "22/45",
+      "native_cross_susceptibility": "-1146/605",
+      "native_cross_QGT": "19739/10890",
+      "native_cross_inertia": "233729/32670"
+    },
+    {
+      "C": 44,
+      "shared": 56,
+      "G10": "-16/5445",
+      "G44": "332/495",
+      "native_cross_susceptibility": "-1476/605",
+      "native_cross_QGT": "12097/5445",
+      "native_cross_inertia": "131467/16335"
+    },
+    {
+      "C": 55,
+      "shared": 45,
+      "G10": "7/363",
+      "G44": "28/33",
+      "native_cross_susceptibility": "-392/121",
+      "native_cross_QGT": "371/121",
+      "native_cross_inertia": "12943/1089"
+    }
+  ]
+}
