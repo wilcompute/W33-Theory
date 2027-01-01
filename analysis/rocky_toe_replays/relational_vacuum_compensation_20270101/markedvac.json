@@ -1,0 +1,272 @@
+{
+  "arithmetic": {
+    "lie_rank": 6,
+    "associative_rank": 16,
+    "pell_block_inverse_checks": 36,
+    "finite_rational_orbit_recoveries": 96,
+    "max_period": 14,
+    "near_isotropic": [
+      {
+        "m": 1,
+        "q": "8",
+        "p": "3",
+        "density": 1.0079052613579391,
+        "primal_gap": "1/64",
+        "dual_gap_without_2pi": "1/63",
+        "dual_gap_angular": 0.6266415492755147,
+        "dual_spacing": 0.7916069411491505,
+        "rest_boost_rapidity": 2.7686593833135738,
+        "conditional_variance_lower_at_R2": 0.16568437439426253,
+        "conditional_variance_lower_at_Rsqrt_p": 0.31004770374341245
+      },
+      {
+        "m": 2,
+        "q": "127",
+        "p": "48",
+        "density": 1.0000310015035803,
+        "primal_gap": "1/16129",
+        "dual_gap_without_2pi": "1/16128",
+        "dual_gap_angular": 0.0024478185518574795,
+        "dual_spacing": 0.04947543382182191,
+        "rest_boost_rapidity": 5.5373187666271475,
+        "conditional_variance_lower_at_R2": 1.9806358081724722,
+        "conditional_variance_lower_at_Rsqrt_p": 1.7783996593457763
+      },
+      {
+        "m": 3,
+        "q": "2024",
+        "p": "765",
+        "density": 1.0000001220531711,
+        "primal_gap": "1/4096576",
+        "dual_gap_without_2pi": "1/4096575",
+        "dual_gap_angular": 9.636932707043671e-06,
+        "dual_spacing": 0.0031043409456829435,
+        "rest_boost_rapidity": 8.30597814994072,
+        "conditional_variance_lower_at_R2": 1.9999233942181471,
+        "conditional_variance_lower_at_Rsqrt_p": 1.98531019439176
+      },
+      {
+        "m": 4,
+        "q": "32257",
+        "p": "12192",
+        "density": 1.0000000004805316,
+        "primal_gap": "1/1040514049",
+        "dual_gap_without_2pi": "1/1040514048",
+        "dual_gap_angular": 3.7941263436317805e-08,
+        "dual_spacing": 0.00019478517252685793,
+        "rest_boost_rapidity": 11.074637533254295,
+        "conditional_variance_lower_at_R2": 1.9999996983920418,
+        "conditional_variance_lower_at_Rsqrt_p": 1.9990750561007649
+      },
+      {
+        "m": 5,
+        "q": "514088",
+        "p": "194307",
+        "density": 1.0000000000018918,
+        "primal_gap": "1/264286471744",
+        "dual_gap_without_2pi": "1/264286471743",
+        "dual_gap_angular": 1.4937736821711939e-10,
+        "dual_spacing": 1.2222003445307949e-05,
+        "rest_boost_rapidity": 13.84329691656787,
+        "conditional_variance_lower_at_R2": 1.9999999988125483,
+        "conditional_variance_lower_at_Rsqrt_p": 1.9999419507134413
+      },
+      {
+        "m": 6,
+        "q": "8193151",
+        "p": "3096720",
+        "density": 1.0000000000000073,
+        "primal_gap": "1/67127723308801",
+        "dual_gap_without_2pi": "1/67127723308800",
+        "dual_gap_angular": 5.881089907183262e-13,
+        "dual_spacing": 7.668826446845216e-07,
+        "rest_boost_rapidity": 16.61195629988144,
+        "conditional_variance_lower_at_R2": 1.9999999999953244,
+        "conditional_variance_lower_at_Rsqrt_p": 1.9999963575855986
+      },
+      {
+        "m": 7,
+        "q": "130576328",
+        "p": "49353213",
+        "density": 1.0,
+        "primal_gap": "1/17050177433963584",
+        "dual_gap_without_2pi": "1/17050177433963583",
+        "dual_gap_angular": 2.3154256169626294e-15,
+        "dual_spacing": 4.81188696559118e-08,
+        "rest_boost_rapidity": 19.380615683195018,
+        "conditional_variance_lower_at_R2": 1.9999999999999816,
+        "conditional_variance_lower_at_Rsqrt_p": 1.9999997714526256
+      },
+      {
+        "m": 8,
+        "q": "2081028097",
+        "p": "786554688",
+        "density": 1.0,
+        "primal_gap": "1/4330677940503441409",
+        "dual_gap_without_2pi": "1/4330677940503441408",
+        "dual_gap_angular": 9.115990186000316e-18,
+        "dual_spacing": 3.01926981007003e-09,
+        "rest_boost_rapidity": 22.14927506650859,
+        "conditional_variance_lower_at_R2": 2.0,
+        "conditional_variance_lower_at_Rsqrt_p": 1.9999999856595505
+      }
+    ]
+  },
+  "isotropic_null_cone": {
+    "primitive_height_checks": 160,
+    "counts": [
+      {
+        "t": 1,
+        "primitive_at_height": 6,
+        "total_at_height": 6,
+        "cumulative": 6,
+        "empirical_residue": 12.0
+      },
+      {
+        "t": 2,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 6,
+        "empirical_residue": 3.0
+      },
+      {
+        "t": 4,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 30,
+        "empirical_residue": 3.75
+      },
+      {
+        "t": 8,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 102,
+        "empirical_residue": 3.1875
+      },
+      {
+        "t": 16,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 414,
+        "empirical_residue": 3.234375
+      },
+      {
+        "t": 32,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 1662,
+        "empirical_residue": 3.24609375
+      },
+      {
+        "t": 64,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 6822,
+        "empirical_residue": 3.3310546875
+      },
+      {
+        "t": 128,
+        "primitive_at_height": 0,
+        "total_at_height": 6,
+        "cumulative": 26646,
+        "empirical_residue": 3.252685546875
+      },
+      {
+        "t": 160,
+        "primitive_at_height": 0,
+        "total_at_height": 30,
+        "cumulative": 41910,
+        "empirical_residue": 3.27421875
+      }
+    ],
+    "catalan": 0.915965594164719,
+    "catalan_error_bound": 2.4999750001874988e-11,
+    "primitive_residue": 3.2752321911564146,
+    "lightcone_coefficient": 0.06823400398242531,
+    "variance_rows": [
+      {
+        "R": 0.5,
+        "lightcone_variance": 0.27293601592970124,
+        "poisson_variance": 0.10132118364233778,
+        "ratio_lower": 2.6937705040355744
+      },
+      {
+        "R": 1,
+        "lightcone_variance": 0.06823400398242531,
+        "poisson_variance": 0.006332573977646111,
+        "ratio_lower": 10.775082016142298
+      },
+      {
+        "R": 2,
+        "lightcone_variance": 0.017058500995606327,
+        "poisson_variance": 0.00039578587360288194,
+        "ratio_lower": 43.10032806456919
+      },
+      {
+        "R": 4,
+        "lightcone_variance": 0.004264625248901582,
+        "poisson_variance": 2.473661710018012e-05,
+        "ratio_lower": 172.40131225827676
+      },
+      {
+        "R": 8,
+        "lightcone_variance": 0.0010661563122253955,
+        "poisson_variance": 1.5460385687612576e-06,
+        "ratio_lower": 689.605249033107
+      },
+      {
+        "R": 16,
+        "lightcone_variance": 0.00026653907805634886,
+        "poisson_variance": 9.66274105475786e-08,
+        "ratio_lower": 2758.420996132428
+      },
+      {
+        "R": 32,
+        "lightcone_variance": 6.663476951408722e-05,
+        "poisson_variance": 6.039213159223662e-09,
+        "ratio_lower": 11033.683984529713
+      }
+    ]
+  },
+  "relational_relay": {
+    "tetra_relay_checks": 128,
+    "causal_prefix_suffix_checks": 768,
+    "orientation_counts": [
+      59,
+      69
+    ],
+    "max_null_residual": 1.5450612800519654e-14,
+    "max_closure_residual": 1.7763568394002505e-15,
+    "max_gram_residual": 1.5450612800519654e-14,
+    "max_relative_volume_residual": 5.773159728050814e-15,
+    "max_wigner_residual": 1.865174681370263e-14,
+    "max_covariance_residual": 2.5646151868841116e-14,
+    "random_nonoptimal_relays": 160,
+    "random_direction_tries": 1222,
+    "max_random_volume_ratio": 0.8985485903979967,
+    "min_random_volume_ratio": 0.00021862619696142444,
+    "finite_diamonds": [
+      {
+        "integer_time_span": 2,
+        "records": 83,
+        "strict_ordered_timelike_pairs": 163
+      },
+      {
+        "integer_time_span": 3,
+        "records": 164,
+        "strict_ordered_timelike_pairs": 3488
+      },
+      {
+        "integer_time_span": 4,
+        "records": 783,
+        "strict_ordered_timelike_pairs": 21246
+      },
+      {
+        "integer_time_span": 5,
+        "records": 1402,
+        "strict_ordered_timelike_pairs": 131027
+      }
+    ]
+  },
+  "assumptions": "Haar orbit existence analytical; finite numerical boosts are controls not Haar samples; pair marks not counted bulk points"
+}

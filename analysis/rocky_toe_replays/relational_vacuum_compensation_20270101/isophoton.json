@@ -1,0 +1,665 @@
+{
+  "loop_trials": {
+    "path_counts": {
+      "2": 4,
+      "4": 16,
+      "6": 128
+    },
+    "individual_shift_acceptance": {
+      "2": [
+        0.6571818767793488,
+        0.6571818767793488
+      ],
+      "4": [
+        0.4990710106840212,
+        0.4990710106840212
+      ],
+      "6": [
+        0.3336896492985339,
+        0.36645771208659617
+      ]
+    },
+    "rows": [
+      {
+        "max_length": 2,
+        "coefficients": [
+          100000
+        ],
+        "trial_energy_upper": -27.867686719075426,
+        "gap_upper": 2.2132383553022743,
+        "trial_excess_upper": 0.38250751400766986,
+        "normalized_ritz": -27.867686719075422
+      },
+      {
+        "max_length": 4,
+        "coefficients": [
+          -100000,
+          -28487
+        ],
+        "trial_energy_upper": -28.040900194601832,
+        "gap_upper": 2.0400248797758684,
+        "trial_excess_upper": 0.20929403848126432,
+        "normalized_ritz": -28.04090019460484
+      },
+      {
+        "max_length": 6,
+        "coefficients": [
+          -100000,
+          -21767,
+          -3521
+        ],
+        "trial_energy_upper": -28.088529785103006,
+        "gap_upper": 1.9923952892746957,
+        "trial_excess_upper": 0.1616644479800914,
+        "normalized_ritz": -28.08852978545079
+      }
+    ],
+    "exact_gram": [
+      [
+        "577842041720751489912",
+        "1527647983420957114816",
+        "7330568451705187589760"
+      ],
+      [
+        "1527647983420957114816",
+        "4310598076585109982896",
+        "20229607761755603493376"
+      ],
+      [
+        "7330568451705187589760",
+        "20229607761755603493376",
+        "101626281636207756074912"
+      ]
+    ],
+    "exact_H": [
+      [
+        "-16103120991784814951408",
+        "-43187980566175566083136",
+        "-207807146880386081285376"
+      ],
+      [
+        "-43187980566175566083136",
+        "-119639650954299899766144",
+        "-569201766761241629267712"
+      ],
+      [
+        "-207807146880386081285376",
+        "-569201766761241629267712",
+        "-2794430771996232851432000"
+      ]
+    ]
+  },
+  "maxwell": {
+    "Ueff_M": [
+      7.322923356894455,
+      7.322923375163207
+    ],
+    "Keff_M": [
+      1.59102074455,
+      1.591065248222
+    ],
+    "speed_from_twists_M": [
+      3.4133448363106824,
+      3.4133925788890345
+    ],
+    "speed_single_pole_surrogate_from_probe_M": [
+      3.2811815790139924,
+      3.281181697730737
+    ],
+    "note": "finite-box harmonic-sector and transverse-probe consistency diagnostic only"
+  },
+  "status": "PASS",
+  "scaled_H": "M=2H,U=1,K in 1,2,4",
+  "net_flow_count": 767,
+  "neutral_count": 5756661,
+  "winding_sector_count": 729,
+  "sectors": [
+    {
+      "winding": [
+        0,
+        0,
+        0
+      ],
+      "dimension": 146343,
+      "components": 17,
+      "largest": 146327,
+      "rows": [
+        {
+          "K": 1,
+          "E_lower": -10.768302934313212,
+          "E_upper": -10.768302932756143,
+          "dominant_component": 146327,
+          "ground_vector_error": 9.271936437673202e-10,
+          "second_lower": -10.757229528045222
+        },
+        {
+          "K": 2,
+          "E_lower": -30.0809250743777,
+          "E_upper": -30.08092507230671,
+          "dominant_component": 146327,
+          "ground_vector_error": 8.730871887635446e-10,
+          "second_lower": -30.07148172555424,
+          "spectral": {
+            "curl_eigs": {
+              "0": 10,
+              "4": 6,
+              "8": 6,
+              "12": 2
+            },
+            "chi": [
+              {
+                "nu": 2.0,
+                "estimate": 0.14002341149419906,
+                "lower": 0.140023407452,
+                "upper": 0.140023415536,
+                "width": 8.084e-09,
+                "direct": 0.14002341149416134
+              },
+              {
+                "nu": 4.0,
+                "estimate": 0.1109220888661107,
+                "lower": 0.110922086974,
+                "upper": 0.110922090759,
+                "width": 3.785e-09,
+                "direct": 0.11092208886608355
+              }
+            ],
+            "scaled_test": {
+              "mean_Z": [
+                0.08498954345179932,
+                0.08498954907914077
+              ],
+              "variance_Z": [
+                0.00020811876867701703,
+                0.0008324886232908611
+              ],
+              "jensen_deficit": [
+                0.0003964302278935839,
+                0.00039643666915395665
+              ],
+              "guaranteed_weight": 0.8406699452013279,
+              "Z_window": [
+                0.042494773132735024,
+                0.12748431939820506
+              ],
+              "dimensionless_frequency_window": [
+                2.616123460898,
+                4.746820608364
+              ],
+              "scaled_residue_lower": 0.145890780707,
+              "m1_over_scale": [
+                0.8237684341966132,
+                0.8237684411813107
+              ]
+            }
+          },
+          "magnetic_twist": {
+            "lower": 0.795510372275,
+            "upper": 0.795532624111,
+            "estimate": 0.7955214981928899,
+            "diamagnetic": 0.8237684376889619,
+            "paramagnetic": 0.02824693949607204,
+            "response_error": 1.1125917270327749e-05,
+            "checks": [
+              {
+                "phi": 0.02,
+                "twisted_energy": -30.08076596877525,
+                "second_difference": 0.7955176572949085
+              },
+              {
+                "phi": 0.01,
+                "twisted_energy": -30.080885296279828,
+                "second_difference": 0.7955205376219965
+              }
+            ]
+          },
+          "magnetic_sheet_certificate": {
+            "cycles": 8,
+            "edge_disjoint": 32,
+            "cycle_curvature_lower": [
+              0.0014202081616952683,
+              0.0009314346887008752,
+              0.0014202081616952683,
+              0.0009314346887008752,
+              0.0014202081616952683,
+              0.0009314346887008752,
+              0.0014202081616952683,
+              0.0009314346887008752
+            ],
+            "stiffness_lower": 0.009406571401584574,
+            "phase_quarter_unit_rephase": [
+              "0",
+              "0",
+              "1",
+              "1",
+              "-2",
+              "0",
+              "1",
+              "1",
+              "-2",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "winding_phase_per_cycle": "phi"
+          }
+        },
+        {
+          "K": 4,
+          "E_lower": -70.01071775246264,
+          "E_upper": -70.01071775064172,
+          "dominant_component": 146327,
+          "ground_vector_error": 9.087550815560906e-10,
+          "second_lower": -70.00103812569492
+        }
+      ]
+    },
+    {
+      "winding": [
+        1,
+        0,
+        0
+      ],
+      "dimension": 111264,
+      "components": 1,
+      "largest": 111264,
+      "rows": [
+        {
+          "K": 1,
+          "E_lower": -9.624020269850815,
+          "E_upper": -9.624020247747056,
+          "dominant_component": 111264,
+          "ground_vector_error": 3.7049892024980067e-09,
+          "second_lower": -9.62295147324915
+        },
+        {
+          "K": 2,
+          "E_lower": -28.250194233083096,
+          "E_upper": -28.2501942305869,
+          "dominant_component": 111264,
+          "ground_vector_error": 1.8889219131805406e-09,
+          "second_lower": -28.24822518059966
+        },
+        {
+          "K": 4,
+          "E_lower": -66.55418304635865,
+          "E_upper": -66.55418304597028,
+          "dominant_component": 111264,
+          "ground_vector_error": 1.512880240219155e-09,
+          "second_lower": -66.55078043865862
+        }
+      ]
+    },
+    {
+      "winding": [
+        2,
+        0,
+        0
+      ],
+      "dimension": 50130,
+      "components": 1,
+      "largest": 50130,
+      "rows": [
+        {
+          "K": 1,
+          "E_lower": -6.56980864012872,
+          "E_upper": -6.569808627347626,
+          "dominant_component": 50130,
+          "ground_vector_error": 8.163162220935129e-10,
+          "second_lower": -6.566395733370424
+        },
+        {
+          "K": 2,
+          "E_lower": -22.946030483523465,
+          "E_upper": -22.946030479746234,
+          "dominant_component": 50130,
+          "ground_vector_error": 6.588912789924482e-10,
+          "second_lower": -22.94169484580013
+        },
+        {
+          "K": 4,
+          "E_lower": -56.65697571762648,
+          "E_upper": -56.65697571334552,
+          "dominant_component": 50130,
+          "ground_vector_error": 6.261219561996682e-10,
+          "second_lower": -56.650922432016486
+        }
+      ]
+    },
+    {
+      "winding": [
+        1,
+        1,
+        0
+      ],
+      "dimension": 84912,
+      "components": 1,
+      "largest": 84912,
+      "rows": [
+        {
+          "K": 1,
+          "E_lower": -8.544325298175396,
+          "E_upper": -8.544325297423935,
+          "dominant_component": 84912,
+          "ground_vector_error": 1.5598360632021395e-09,
+          "second_lower": -8.542920001653828
+        },
+        {
+          "K": 2,
+          "E_lower": -26.4935173036178,
+          "E_upper": -26.49351730192908,
+          "dominant_component": 84912,
+          "ground_vector_error": 1.244503481474437e-09,
+          "second_lower": -26.49155138580323
+        },
+        {
+          "K": 4,
+          "E_lower": -63.25513985461202,
+          "E_upper": -63.255139854292125,
+          "dominant_component": 84912,
+          "ground_vector_error": 1.4120568105332633e-09,
+          "second_lower": -63.25259597473882
+        }
+      ]
+    },
+    {
+      "winding": [
+        1,
+        1,
+        1
+      ],
+      "dimension": 65088,
+      "components": 1,
+      "largest": 65088,
+      "rows": [
+        {
+          "K": 1,
+          "E_lower": -7.508722373365036,
+          "E_upper": -7.508722372986629,
+          "dominant_component": 65088,
+          "ground_vector_error": 1.404819493690009e-08,
+          "second_lower": -7.508635797902135
+        },
+        {
+          "K": 2,
+          "E_lower": -24.797747879258434,
+          "E_upper": -24.797747879085666,
+          "dominant_component": 65088,
+          "ground_vector_error": 3.956839059614563e-09,
+          "second_lower": -24.79735830226443
+        },
+        {
+          "K": 4,
+          "E_lower": -60.09447343960409,
+          "E_upper": -60.09447343949079,
+          "dominant_component": 65088,
+          "ground_vector_error": 2.3081004522008787e-09,
+          "second_lower": -60.09338280232262
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "K": 1,
+      "gaps": [
+        {
+          "winding": [
+            1,
+            0,
+            0
+          ],
+          "gap_lower": 1.144282662905327,
+          "gap_upper": 1.1442826865661557
+        },
+        {
+          "winding": [
+            2,
+            0,
+            0
+          ],
+          "gap_lower": 4.198494292627424,
+          "gap_upper": 4.198494306965586
+        },
+        {
+          "winding": [
+            1,
+            1,
+            0
+          ],
+          "gap_lower": 2.2239776345807467,
+          "gap_upper": 2.223977636889276
+        },
+        {
+          "winding": [
+            1,
+            1,
+            1
+          ],
+          "gap_lower": 3.259580559391107,
+          "gap_upper": 3.2595805613265827
+        }
+      ],
+      "ratios": [
+        {
+          "winding": [
+            1,
+            0,
+            0
+          ],
+          "ratio_to_axis1_lower": 0.999999979322567,
+          "ratio_to_axis1_upper": 1.0000000206774335,
+          "quadratic_norm": 1
+        },
+        {
+          "winding": [
+            2,
+            0,
+            0
+          ],
+          "ratio_to_axis1_lower": 3.6691058441394073,
+          "ratio_to_axis1_upper": 3.6691059325373616,
+          "quadratic_norm": 4
+        },
+        {
+          "winding": [
+            1,
+            1,
+            0
+          ],
+          "ratio_to_axis1_lower": 1.9435561340656267,
+          "ratio_to_axis1_upper": 1.943556176270826,
+          "quadratic_norm": 2
+        },
+        {
+          "winding": [
+            1,
+            1,
+            1
+          ],
+          "ratio_to_axis1_lower": 2.848579811316281,
+          "ratio_to_axis1_upper": 2.848579871909032,
+          "quadratic_norm": 3
+        }
+      ]
+    },
+    {
+      "K": 2,
+      "gaps": [
+        {
+          "winding": [
+            1,
+            0,
+            0
+          ],
+          "gap_lower": 1.8307308392236137,
+          "gap_upper": 1.8307308437908016
+        },
+        {
+          "winding": [
+            2,
+            0,
+            0
+          ],
+          "gap_lower": 7.134894588783245,
+          "gap_upper": 7.134894594631465
+        },
+        {
+          "winding": [
+            1,
+            1,
+            0
+          ],
+          "gap_lower": 3.587407768688912,
+          "gap_upper": 3.5874077724486213
+        },
+        {
+          "winding": [
+            1,
+            1,
+            1
+          ],
+          "gap_lower": 5.283177193048276,
+          "gap_upper": 5.283177195292034
+        }
+      ],
+      "ratios": [
+        {
+          "winding": [
+            1,
+            0,
+            0
+          ],
+          "ratio_to_axis1_lower": 0.9999999975052651,
+          "ratio_to_axis1_upper": 1.0000000024947349,
+          "quadratic_norm": 1
+        },
+        {
+          "winding": [
+            2,
+            0,
+            0
+          ],
+          "ratio_to_axis1_lower": 3.8972930471905856,
+          "ratio_to_axis1_upper": 3.897293060107771,
+          "quadratic_norm": 4
+        },
+        {
+          "winding": [
+            1,
+            1,
+            0
+          ],
+          "ratio_to_axis1_lower": 1.9595495322844119,
+          "ratio_to_axis1_upper": 1.959549539226634,
+          "quadratic_norm": 2
+        },
+        {
+          "winding": [
+            1,
+            1,
+            1
+          ],
+          "ratio_to_axis1_lower": 2.885829564169394,
+          "ratio_to_axis1_upper": 2.8858295725943814,
+          "quadratic_norm": 3
+        }
+      ]
+    },
+    {
+      "K": 4,
+      "gaps": [
+        {
+          "winding": [
+            1,
+            0,
+            0
+          ],
+          "gap_lower": 3.4565347042830656,
+          "gap_upper": 3.4565347064923646
+        },
+        {
+          "winding": [
+            2,
+            0,
+            0
+          ],
+          "gap_lower": 13.353742033015228,
+          "gap_upper": 13.35374203911712
+        },
+        {
+          "winding": [
+            1,
+            1,
+            0
+          ],
+          "gap_lower": 6.755577896029692,
+          "gap_upper": 6.755577898170514
+        },
+        {
+          "winding": [
+            1,
+            1,
+            1
+          ],
+          "gap_lower": 9.916244311037625,
+          "gap_upper": 9.916244312971852
+        }
+      ],
+      "ratios": [
+        {
+          "winding": [
+            1,
+            0,
+            0
+          ],
+          "ratio_to_axis1_lower": 0.9999999993608342,
+          "ratio_to_axis1_upper": 1.0000000006391658,
+          "quadratic_norm": 1
+        },
+        {
+          "winding": [
+            2,
+            0,
+            0
+          ],
+          "ratio_to_axis1_lower": 3.8633322581523823,
+          "ratio_to_axis1_upper": 3.8633322623870128,
+          "quadratic_norm": 4
+        },
+        {
+          "winding": [
+            1,
+            1,
+            0
+          ],
+          "ratio_to_axis1_lower": 1.9544365874124674,
+          "ratio_to_axis1_upper": 1.9544365892810316,
+          "quadratic_norm": 2
+        },
+        {
+          "winding": [
+            1,
+            1,
+            1
+          ],
+          "ratio_to_axis1_lower": 2.8688397927589357,
+          "ratio_to_axis1_upper": 2.868839795152186,
+          "quadratic_norm": 3
+        }
+      ]
+    }
+  ]
+}

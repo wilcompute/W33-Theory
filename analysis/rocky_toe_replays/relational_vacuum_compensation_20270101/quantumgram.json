@@ -1,0 +1,340 @@
+{
+  "symmetrized_terms": 216,
+  "negative_gram_spectrum": [
+    [
+      -240,
+      2
+    ],
+    [
+      10.666666666666666,
+      9
+    ],
+    [
+      0,
+      5
+    ]
+  ],
+  "operator_identity": true,
+  "one_copy_affine_obstruction": [
+    4.0,
+    8.000000000000002
+  ],
+  "positive_finite_copy_no_go_spanning": [
+    {
+      "copies": 1,
+      "dimension": 2,
+      "vandermonde_det": "1"
+    },
+    {
+      "copies": 2,
+      "dimension": 3,
+      "vandermonde_det": "2"
+    },
+    {
+      "copies": 3,
+      "dimension": 4,
+      "vandermonde_det": "12"
+    },
+    {
+      "copies": 4,
+      "dimension": 5,
+      "vandermonde_det": "288"
+    },
+    {
+      "copies": 5,
+      "dimension": 6,
+      "vandermonde_det": "34560"
+    },
+    {
+      "copies": 6,
+      "dimension": 7,
+      "vandermonde_det": "24883200"
+    },
+    {
+      "copies": 7,
+      "dimension": 8,
+      "vandermonde_det": "125411328000"
+    },
+    {
+      "copies": 8,
+      "dimension": 9,
+      "vandermonde_det": "5056584744960000"
+    },
+    {
+      "copies": 9,
+      "dimension": 10,
+      "vandermonde_det": "1834933472251084800000"
+    },
+    {
+      "copies": 10,
+      "dimension": 11,
+      "vandermonde_det": "6658606584104736522240000000"
+    },
+    {
+      "copies": 11,
+      "dimension": 12,
+      "vandermonde_det": "265790267296391946810949632000000000"
+    },
+    {
+      "copies": 12,
+      "dimension": 13,
+      "vandermonde_det": "127313963299399416749559771247411200000000000"
+    }
+  ],
+  "tetra": {
+    "singlet_probability": 0.22222222222222232,
+    "volume": -3.079201435678005,
+    "volume_square_operator": 42.666666666666686,
+    "signed_double_copy_mean": 9.481481481481488
+  },
+  "coplanar": {
+    "singlet_probability": 0.3333333333333333,
+    "volume": 0.0,
+    "volume_square_operator": 64.0,
+    "signed_double_copy_mean": 0.0
+  },
+  "coplanar_negative_signed_outcome_probability": 0.05555555555555555,
+  "mobius_controls": [
+    {
+      "singlet_probability": 0.11029905426095485,
+      "volume": -1.5283485280541622,
+      "volume_square_operator": 21.177418418103333,
+      "signed_double_copy_mean": 2.335849223205324
+    },
+    {
+      "singlet_probability": 0.18106038378765552,
+      "volume": -2.5088462716651168,
+      "volume_square_operator": 34.76359368722986,
+      "signed_double_copy_mean": 6.294309614847957
+    },
+    {
+      "singlet_probability": 0.17103628955025785,
+      "volume": -2.3699483475128673,
+      "volume_square_operator": 32.838967593649514,
+      "signed_double_copy_mean": 5.61665516987897
+    },
+    {
+      "singlet_probability": 0.1447162836810355,
+      "volume": -2.0052476481448345,
+      "volume_square_operator": 27.78552646675882,
+      "signed_double_copy_mean": 4.02101813039039
+    },
+    {
+      "singlet_probability": 0.12954634969555873,
+      "volume": -1.7950468768623415,
+      "volume_square_operator": 24.872899141547283,
+      "signed_double_copy_mean": 3.222193290133246
+    },
+    {
+      "singlet_probability": 0.10501560203021545,
+      "volume": -1.4551388664301323,
+      "volume_square_operator": 20.16299558980137,
+      "signed_double_copy_mean": 2.1174291205955704
+    },
+    {
+      "singlet_probability": 0.10755408582634081,
+      "volume": -1.4903131297027676,
+      "volume_square_operator": 20.650384478657443,
+      "signed_double_copy_mean": 2.2210332245644584
+    },
+    {
+      "singlet_probability": 0.06993051787151981,
+      "volume": -0.9689856796246057,
+      "volume_square_operator": 13.426659431331803,
+      "signed_double_copy_mean": 0.938933247317559
+    },
+    {
+      "singlet_probability": 0.07343738467068123,
+      "volume": -1.017578251396798,
+      "volume_square_operator": 14.0999778567708,
+      "signed_double_copy_mean": 1.035465497715765
+    },
+    {
+      "singlet_probability": 0.1595864248705142,
+      "volume": -2.211294368592033,
+      "volume_square_operator": 30.64059357513873,
+      "signed_double_copy_mean": 4.889822784566838
+    },
+    {
+      "singlet_probability": 0.051408125243422184,
+      "volume": -0.7123318787477708,
+      "volume_square_operator": 9.870360046737058,
+      "signed_double_copy_mean": 0.5074167054803289
+    },
+    {
+      "singlet_probability": 0.16840131908489078,
+      "volume": -2.3334371257331945,
+      "volume_square_operator": 32.33305326429903,
+      "signed_double_copy_mean": 5.444928819749992
+    },
+    {
+      "singlet_probability": 0.14902119436947509,
+      "volume": -2.0648982404202236,
+      "volume_square_operator": 28.612069318939216,
+      "signed_double_copy_mean": 4.263804743290535
+    },
+    {
+      "singlet_probability": 0.13703734319762667,
+      "volume": -1.8988451276203417,
+      "volume_square_operator": 26.311169893944324,
+      "signed_double_copy_mean": 3.605612818687512
+    },
+    {
+      "singlet_probability": 0.03779318822346343,
+      "volume": -0.5236777774644195,
+      "volume_square_operator": 7.25629213890498,
+      "signed_double_copy_mean": 0.27423841461007403
+    },
+    {
+      "singlet_probability": 0.14178503679966087,
+      "volume": -1.9646310999202852,
+      "volume_square_operator": 27.222727065534894,
+      "signed_double_copy_mean": 3.8597753587739896
+    },
+    {
+      "singlet_probability": 0.09722363310364993,
+      "volume": -1.3471701778556568,
+      "volume_square_operator": 18.666937555900788,
+      "signed_double_copy_mean": 1.8148674881036422
+    },
+    {
+      "singlet_probability": 0.18784147469013387,
+      "volume": -2.6028078234558016,
+      "volume_square_operator": 36.06556314050571,
+      "signed_double_copy_mean": 6.774608565842727
+    },
+    {
+      "singlet_probability": 0.08178689972622452,
+      "volume": -1.133272525754896,
+      "volume_square_operator": 15.70308474743511,
+      "signed_double_copy_mean": 1.2843066176308813
+    },
+    {
+      "singlet_probability": 0.2157787449113582,
+      "volume": -2.9899179950393338,
+      "volume_square_operator": 41.42951902298077,
+      "signed_double_copy_mean": 8.939609617060029
+    },
+    {
+      "singlet_probability": 0.09566577953892322,
+      "volume": -1.3255839256567854,
+      "volume_square_operator": 18.36782967147326,
+      "signed_double_copy_mean": 1.757172743959654
+    },
+    {
+      "singlet_probability": 0.13683223283650842,
+      "volume": -1.8960030350874162,
+      "volume_square_operator": 26.271788704609612,
+      "signed_double_copy_mean": 3.594827509060694
+    },
+    {
+      "singlet_probability": 0.11243829245142065,
+      "volume": -1.5579906819371898,
+      "volume_square_operator": 21.588152150672762,
+      "signed_double_copy_mean": 2.42733496500311
+    },
+    {
+      "singlet_probability": 0.13978832011291598,
+      "volume": -1.9369637819221832,
+      "volume_square_operator": 26.83935746167987,
+      "signed_double_copy_mean": 3.751828692478287
+    },
+    {
+      "singlet_probability": 0.10251473779775691,
+      "volume": -1.4204858751225329,
+      "volume_square_operator": 19.68282965716933,
+      "signed_double_copy_mean": 2.017780121422628
+    },
+    {
+      "singlet_probability": 0.21405410836022348,
+      "volume": -2.9660207299900883,
+      "volume_square_operator": 41.09838880516291,
+      "signed_double_copy_mean": 8.797278970730936
+    },
+    {
+      "singlet_probability": 0.12866948557453883,
+      "volume": -1.7828966911908157,
+      "volume_square_operator": 24.704541230311452,
+      "signed_double_copy_mean": 3.178720611459159
+    },
+    {
+      "singlet_probability": 0.053927997794204485,
+      "volume": -0.747248257040196,
+      "volume_square_operator": 10.354175576487261,
+      "signed_double_copy_mean": 0.5583799576496109
+    },
+    {
+      "singlet_probability": 0.051825111403864615,
+      "volume": -0.7181098084752858,
+      "volume_square_operator": 9.950421389542004,
+      "signed_double_copy_mean": 0.5156816970284117
+    },
+    {
+      "singlet_probability": 0.10970480054676066,
+      "volume": -1.5201143070495955,
+      "volume_square_operator": 21.06332170497805,
+      "signed_double_copy_mean": 2.3107475064968717
+    },
+    {
+      "singlet_probability": 0.176536417790988,
+      "volume": -2.4461603600015795,
+      "volume_square_operator": 33.8949922158697,
+      "signed_double_copy_mean": 5.983700506843057
+    },
+    {
+      "singlet_probability": 0.13848407959001444,
+      "volume": -1.9188916951145378,
+      "volume_square_operator": 26.588943281282774,
+      "signed_double_copy_mean": 3.6821453375795445
+    },
+    {
+      "singlet_probability": 0.1670595008319432,
+      "volume": -2.3148443466241666,
+      "volume_square_operator": 32.0754241597331,
+      "signed_double_copy_mean": 5.358504349097865
+    },
+    {
+      "singlet_probability": 0.18795628366468897,
+      "volume": -2.6043986632725558,
+      "volume_square_operator": 36.087606463620276,
+      "signed_double_copy_mean": 6.782892397255876
+    },
+    {
+      "singlet_probability": 0.13524865439387565,
+      "volume": -1.8740603285241308,
+      "volume_square_operator": 25.96774164362413,
+      "signed_double_copy_mean": 3.5121021149479734
+    },
+    {
+      "singlet_probability": 0.09455029314542734,
+      "volume": -1.310127292787292,
+      "volume_square_operator": 18.153656283922054,
+      "signed_double_copy_mean": 1.7164335233061587
+    },
+    {
+      "singlet_probability": 0.10595022606408538,
+      "volume": -1.468089396931234,
+      "volume_square_operator": 20.342443404304397,
+      "signed_double_copy_mean": 2.1552864773819147
+    },
+    {
+      "singlet_probability": 0.1821914620449734,
+      "volume": -2.524518951737205,
+      "volume_square_operator": 34.9807607126349,
+      "signed_double_copy_mean": 6.3731959376803164
+    },
+    {
+      "singlet_probability": 0.09220195565816197,
+      "volume": -1.2775877740571944,
+      "volume_square_operator": 17.702775486367102,
+      "signed_double_copy_mean": 1.6322305204204168
+    },
+    {
+      "singlet_probability": 0.1310533525981985,
+      "volume": -1.8159285216185483,
+      "volume_square_operator": 25.16224369885412,
+      "signed_double_copy_mean": 3.2975963956277266
+    }
+  ],
+  "maximum_heralding_probability": 0.2222222222222222
+}

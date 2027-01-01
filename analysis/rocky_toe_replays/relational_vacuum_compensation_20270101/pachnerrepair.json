@@ -1,0 +1,311 @@
+{
+  "geometry": {
+    "states": 135,
+    "moves": 255,
+    "squares": 150,
+    "square_group_order": 19958400,
+    "edge_generators": 121,
+    "initial_square_relators": 150,
+    "Tietze_eliminations": 119,
+    "remaining_generators": [
+      114,
+      118
+    ],
+    "remaining_relators": 0,
+    "map_word_lengths": {
+      "0": 113,
+      "1": 8
+    },
+    "copy_link_nonidentity": 8,
+    "square_identity_checks": 150,
+    "root_holonomy_order": 6,
+    "root_loop_lengths": {
+      "(0, 1, 2)": 0,
+      "(0, 2, 1)": 20,
+      "(1, 0, 2)": 20,
+      "(1, 2, 0)": 28,
+      "(2, 0, 1)": 28,
+      "(2, 1, 0)": 36
+    },
+    "root_shortest_paths": {
+      "(0, 1, 2)": [
+        0
+      ],
+      "(0, 2, 1)": [
+        0,
+        1,
+        11,
+        37,
+        63,
+        85,
+        94,
+        99,
+        107,
+        119,
+        130,
+        124,
+        111,
+        101,
+        95,
+        87,
+        67,
+        40,
+        13,
+        1,
+        0
+      ],
+      "(1, 0, 2)": [
+        0,
+        1,
+        11,
+        37,
+        63,
+        85,
+        94,
+        98,
+        105,
+        117,
+        127,
+        121,
+        109,
+        100,
+        95,
+        87,
+        67,
+        40,
+        13,
+        1,
+        0
+      ],
+      "(1, 2, 0)": [
+        0,
+        1,
+        11,
+        37,
+        63,
+        85,
+        94,
+        99,
+        107,
+        119,
+        130,
+        124,
+        111,
+        101,
+        95,
+        100,
+        109,
+        121,
+        127,
+        117,
+        105,
+        98,
+        94,
+        85,
+        63,
+        37,
+        11,
+        1,
+        0
+      ],
+      "(2, 0, 1)": [
+        0,
+        1,
+        11,
+        37,
+        63,
+        85,
+        94,
+        98,
+        105,
+        117,
+        127,
+        121,
+        109,
+        100,
+        95,
+        101,
+        111,
+        123,
+        131,
+        119,
+        107,
+        99,
+        94,
+        85,
+        63,
+        37,
+        11,
+        1,
+        0
+      ],
+      "(2, 1, 0)": [
+        0,
+        1,
+        11,
+        37,
+        63,
+        85,
+        94,
+        98,
+        105,
+        117,
+        127,
+        121,
+        109,
+        100,
+        95,
+        101,
+        111,
+        123,
+        131,
+        119,
+        107,
+        99,
+        94,
+        98,
+        105,
+        117,
+        127,
+        121,
+        109,
+        100,
+        95,
+        87,
+        67,
+        40,
+        13,
+        1,
+        0
+      ]
+    }
+  },
+  "representation": {
+    "rep_dimension": 132,
+    "A11_cycle_types": 29,
+    "A11_character_norm": 1,
+    "replica_invariant_dims": [
+      0,
+      1,
+      1,
+      32
+    ],
+    "parity_invariant_dims": [
+      [
+        0,
+        1,
+        1,
+        27
+      ],
+      [
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "replica_copy_S4": {
+      "A11": {
+        "copy_S4_characters": {
+          "(1, 1, 1, 1)": 32,
+          "(1, 1, 2)": 6,
+          "(1, 3)": -1,
+          "(2, 2)": 28,
+          "(4,)": 4
+        },
+        "copy_S3_multiplicities": [
+          8,
+          2,
+          11
+        ]
+      },
+      "S11_even": {
+        "copy_S4_characters": {
+          "(1, 1, 1, 1)": 27,
+          "(1, 1, 2)": 5,
+          "(1, 3)": 0,
+          "(2, 2)": 27,
+          "(4,)": 5
+        },
+        "copy_S3_multiplicities": [
+          7,
+          2,
+          9
+        ]
+      },
+      "S11_odd": {
+        "copy_S4_characters": {
+          "(1, 1, 1, 1)": 5,
+          "(1, 1, 2)": 1,
+          "(1, 3)": -1,
+          "(2, 2)": 1,
+          "(4,)": -1
+        },
+        "copy_S3_multiplicities": [
+          1,
+          0,
+          2
+        ]
+      }
+    },
+    "central_3cycle_terms": 330,
+    "maximum_nontrivial_character_ratio": "7/10",
+    "standard_irrep_multiplicity": 223,
+    "exact_repair_gap": "3/10",
+    "whole_replica_erasure_KL": true,
+    "code_dimension": 32,
+    "full_parity_gauge_dimension": 27
+  },
+  "virtual": {
+    "max_degree": 9,
+    "first_return_nontrivial": {
+      "(0, 2, 1)": [
+        20,
+        7168
+      ],
+      "(1, 0, 2)": [
+        20,
+        7168
+      ],
+      "(1, 2, 0)": [
+        28,
+        100352
+      ],
+      "(2, 0, 1)": [
+        28,
+        100352
+      ],
+      "(2, 1, 0)": [
+        36,
+        2809856
+      ]
+    },
+    "leading_logical_interaction_coefficient": 7168,
+    "leading_gap_coefficient": 14336,
+    "leading_order": 20,
+    "truncation_order": 120,
+    "values": [
+      {
+        "t": ".01",
+        "gap": "1.418075266104209e-36",
+        "ratio_to_14336_t20": "0.98917080503921",
+        "analytic_tail_iteration_bound_excluding_roundoff": "1.009878e-78",
+        "path_series_tail": "3.1937598e-127"
+      },
+      {
+        "t": ".02",
+        "gap": "1.439129690190784e-30",
+        "ratio_to_14336_t20": "0.95735283448147",
+        "analytic_tail_iteration_bound_excluding_roundoff": "1.050625e-78",
+        "path_series_tail": "9.4223507e-91"
+      },
+      {
+        "t": ".04",
+        "gap": "1.323467251669638e-24",
+        "ratio_to_14336_t20": "0.83962503722343",
+        "analytic_tail_iteration_bound_excluding_roundoff": "9.3897608e-54",
+        "path_series_tail": "3.2093909e-54"
+      }
+    ]
+  }
+}

@@ -1,0 +1,957 @@
+{
+  "volume": {
+    "volume_eigenvalues": [
+      -1.0,
+      1.0
+    ],
+    "conditional_block_error": 3.1401849173675503e-16,
+    "code_leakage_residual": 1.7772239894833365e-16
+  },
+  "adiabatic": {
+    "single_band_wind": -1,
+    "conjugate_error": 0.0,
+    "minimum_link_overlap": 0.999995294343631,
+    "max_k_phase_step": 0.04215563874291308,
+    "rows": [
+      {
+        "L": 1,
+        "wind": -1.0000000000000004,
+        "max_phase_translation_error": 0.8740377072665839,
+        "rms_phase_translation_error": 0.6195025386555292,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 0.1572616783221104,
+            "sign_trace_distance": 0.9875569677397417,
+            "probability_target_shift": 0.5626247422379348
+          },
+          {
+            "q": 5,
+            "coherence": 0.0328115886015225,
+            "sign_trace_distance": 0.9994615548651407,
+            "probability_target_shift": 0.638109256445173
+          },
+          {
+            "q": 9,
+            "coherence": 0.20304798111082878,
+            "sign_trace_distance": 0.9791687890077055,
+            "probability_target_shift": 0.6526938632764636
+          },
+          {
+            "q": 180,
+            "coherence": 0.21312738940723924,
+            "sign_trace_distance": 0.9770244192876937,
+            "probability_target_shift": 0.6530390282456668
+          }
+        ]
+      },
+      {
+        "L": 2,
+        "wind": -0.9999999999999999,
+        "max_phase_translation_error": 0.3343994503611443,
+        "rms_phase_translation_error": 0.2365387357994971,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 0.34320114534123136,
+            "sign_trace_distance": 0.939261930366853,
+            "probability_target_shift": 0.9525549647970123
+          },
+          {
+            "q": 5,
+            "coherence": 0.047332638790000936,
+            "sign_trace_distance": 0.9988791825366946,
+            "probability_target_shift": 0.9450028273978818
+          },
+          {
+            "q": 9,
+            "coherence": 0.031703757900344465,
+            "sign_trace_distance": 0.9994973095186381,
+            "probability_target_shift": 0.9448321256868879
+          },
+          {
+            "q": 180,
+            "coherence": 0.0316868577207311,
+            "sign_trace_distance": 0.9994978454442942,
+            "probability_target_shift": 0.9448320431360613
+          }
+        ]
+      },
+      {
+        "L": 3,
+        "wind": -1.0,
+        "max_phase_translation_error": 0.12714373234930768,
+        "rms_phase_translation_error": 0.08991783869640527,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 0.1210708746457137,
+            "sign_trace_distance": 0.9926438652973794,
+            "probability_target_shift": 0.9914877310956272
+          },
+          {
+            "q": 5,
+            "coherence": 0.0036585200429180564,
+            "sign_trace_distance": 0.9999933075931536,
+            "probability_target_shift": 0.991929687489195
+          },
+          {
+            "q": 9,
+            "coherence": 0.004569790550479458,
+            "sign_trace_distance": 0.9999895584526494,
+            "probability_target_shift": 0.9919311249557717
+          },
+          {
+            "q": 180,
+            "coherence": 0.00456981124865663,
+            "sign_trace_distance": 0.9999895583580619,
+            "probability_target_shift": 0.9919311249705453
+          }
+        ]
+      },
+      {
+        "L": 4,
+        "wind": -1.0000000000000009,
+        "max_phase_translation_error": 0.048388308596237654,
+        "rms_phase_translation_error": 0.03421916742806334,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 0.048973664450119525,
+            "sign_trace_distance": 0.9988000701793763,
+            "probability_target_shift": 0.998854110845263
+          },
+          {
+            "q": 5,
+            "coherence": 0.0007103764928302336,
+            "sign_trace_distance": 0.9999997476825874,
+            "probability_target_shift": 0.9988294030459548
+          },
+          {
+            "q": 9,
+            "coherence": 0.0006595736060917567,
+            "sign_trace_distance": 0.9999997824813054,
+            "probability_target_shift": 0.9988293913623394
+          },
+          {
+            "q": 180,
+            "coherence": 0.0006595735816346537,
+            "sign_trace_distance": 0.9999997824813215,
+            "probability_target_shift": 0.998829391362337
+          }
+        ]
+      },
+      {
+        "L": 6,
+        "wind": -0.9999999999999996,
+        "max_phase_translation_error": 0.007028159226488682,
+        "rms_phase_translation_error": 0.004969683388281919,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 0.00704179107095998,
+            "sign_trace_distance": 0.9999752062818923,
+            "probability_target_shift": 0.999975378678735
+          },
+          {
+            "q": 5,
+            "coherence": 1.400073766100185e-05,
+            "sign_trace_distance": 0.9999999999019896,
+            "probability_target_shift": 0.9999753024002825
+          },
+          {
+            "q": 9,
+            "coherence": 1.3844175476451781e-05,
+            "sign_trace_distance": 0.9999999999041693,
+            "probability_target_shift": 0.9999753023995145
+          },
+          {
+            "q": 180,
+            "coherence": 1.3844175476618314e-05,
+            "sign_trace_distance": 0.9999999999041693,
+            "probability_target_shift": 0.9999753023995152
+          }
+        ]
+      },
+      {
+        "L": 8,
+        "wind": -1.0000000000000002,
+        "max_phase_translation_error": 0.0010227034089498148,
+        "rms_phase_translation_error": 0.0007231605910780997,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 0.0010229950343592642,
+            "sign_trace_distance": 0.9999994767404429,
+            "probability_target_shift": 0.9999994772747448
+          },
+          {
+            "q": 5,
+            "coherence": 2.927655049500544e-07,
+            "sign_trace_distance": 0.9999999999999571,
+            "probability_target_shift": 0.9999994770388279
+          },
+          {
+            "q": 9,
+            "coherence": 2.922817349260143e-07,
+            "sign_trace_distance": 0.9999999999999573,
+            "probability_target_shift": 0.9999994770388279
+          },
+          {
+            "q": 180,
+            "coherence": 2.922817394779287e-07,
+            "sign_trace_distance": 0.9999999999999573,
+            "probability_target_shift": 0.9999994770388281
+          }
+        ]
+      },
+      {
+        "L": 12,
+        "wind": -0.9999999999999997,
+        "max_phase_translation_error": 2.1707133410402758e-05,
+        "rms_phase_translation_error": 1.5349261233645452e-05,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 2.1707264643344715e-05,
+            "sign_trace_distance": 0.9999999997643974,
+            "probability_target_shift": 0.9999999997644029
+          },
+          {
+            "q": 5,
+            "coherence": 1.3125028841614205e-10,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999997644
+          },
+          {
+            "q": 9,
+            "coherence": 1.3124284992164287e-10,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999997643996
+          },
+          {
+            "q": 180,
+            "coherence": 1.3124346054388682e-10,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999997644005
+          }
+        ]
+      },
+      {
+        "L": 16,
+        "wind": -0.9999999999999997,
+        "max_phase_translation_error": 4.6135899583583454e-07,
+        "rms_phase_translation_error": 3.262300715595163e-07,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 4.613590569024773e-07,
+            "sign_trace_distance": 0.9999999999998935,
+            "probability_target_shift": 0.9999999999998941
+          },
+          {
+            "q": 5,
+            "coherence": 5.846254635644995e-14,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999999998932
+          },
+          {
+            "q": 9,
+            "coherence": 5.86216162795019e-14,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999999998934
+          },
+          {
+            "q": 180,
+            "coherence": 5.817572409383257e-14,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999999998936
+          }
+        ]
+      },
+      {
+        "L": 24,
+        "wind": -1.0,
+        "max_phase_translation_error": 2.0871432976821003e-10,
+        "rms_phase_translation_error": 1.4758195036810845e-10,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 2.087158224244324e-10,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 5,
+            "coherence": 9.196802457463237e-16,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 9,
+            "coherence": 3.664489445053563e-15,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 180,
+            "coherence": 5.103502676771607e-16,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          }
+        ]
+      },
+      {
+        "L": 32,
+        "wind": -1.0000000000000004,
+        "max_phase_translation_error": 1.0825537463123886e-13,
+        "rms_phase_translation_error": 6.736736523644031e-14,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 8.711240643982276e-14,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0000000000000004
+          },
+          {
+            "q": 5,
+            "coherence": 3.859340458398461e-15,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 9,
+            "coherence": 2.7641956243222843e-15,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 180,
+            "coherence": 5.183306738473684e-16,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          }
+        ]
+      },
+      {
+        "L": 64,
+        "wind": -0.9999999999999999,
+        "max_phase_translation_error": 3.821493620703479e-14,
+        "rms_phase_translation_error": 1.159262679672075e-14,
+        "flux": [
+          {
+            "q": 1,
+            "coherence": 1.0,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 2,
+            "coherence": 0.9999999999999998,
+            "sign_trace_distance": 0.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 3,
+            "coherence": 2.541629013058068e-14,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0000000000000004
+          },
+          {
+            "q": 5,
+            "coherence": 4.014448579555995e-15,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 0.9999999999999996
+          },
+          {
+            "q": 9,
+            "coherence": 1.328864840360636e-14,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          },
+          {
+            "q": 180,
+            "coherence": 1.7792167981468955e-15,
+            "sign_trace_distance": 1.0,
+            "probability_target_shift": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "analytic": {
+    "strip": 0.25,
+    "min_complex_gap_squared": 0.4319491666245172,
+    "curvature_bound": 95.70511455081488,
+    "phase_derivative_bound": 601.3329695676193,
+    "rows": [
+      {
+        "L": 8,
+        "translation_error_bound": 349.7676257415077
+      },
+      {
+        "L": 16,
+        "translation_error_bound": 44.46363453437875
+      },
+      {
+        "L": 32,
+        "translation_error_bound": 0.8070343253596776
+      },
+      {
+        "L": 64,
+        "translation_error_bound": 0.00027068445840973355
+      },
+      {
+        "L": 128,
+        "translation_error_bound": 3.046152110693116e-11
+      }
+    ]
+  },
+  "exact_dynamics": [
+    {
+      "L": 4,
+      "q": 1,
+      "T": 8.0,
+      "steps": 320,
+      "coherence": 0.19921929179205816,
+      "adiabatic_coherence": 0.9999999999999998,
+      "return_overlap": 0.5907697658389474,
+      "residual_matter_overlap_bound": 0.40923023416105275,
+      "actual_flux_trace_distance": 4.440892098500626e-16,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.5907697658389476,
+        0.5907697658389469
+      ],
+      "orientation_environment_distinguishability": 0.9799549345647843
+    },
+    {
+      "L": 4,
+      "q": 1,
+      "T": 24.0,
+      "steps": 960,
+      "coherence": 0.9921370025574439,
+      "adiabatic_coherence": 0.9999999999999998,
+      "return_overlap": 0.9954716757148642,
+      "residual_matter_overlap_bound": 0.004528324285135943,
+      "actual_flux_trace_distance": 1.1102230246251565e-15,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.9954716757148651,
+        0.9954716757148631
+      ],
+      "orientation_environment_distinguishability": 0.12515657456294754
+    },
+    {
+      "L": 4,
+      "q": 1,
+      "T": 80.0,
+      "steps": 3200,
+      "coherence": 0.9997669942564439,
+      "adiabatic_coherence": 0.9999999999999998,
+      "return_overlap": 0.9998369457131322,
+      "residual_matter_overlap_bound": 0.00016305428686747003,
+      "actual_flux_trace_distance": 2.3314683517128287e-15,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.9998369457131303,
+        0.9998369457131348
+      ],
+      "orientation_environment_distinguishability": 0.021586041680580068
+    },
+    {
+      "L": 4,
+      "q": 1,
+      "T": 240.0,
+      "steps": 9600,
+      "coherence": 0.999981063919311,
+      "adiabatic_coherence": 0.9999999999999998,
+      "return_overlap": 0.9999853258522047,
+      "residual_matter_overlap_bound": 1.4674147795434855e-05,
+      "actual_flux_trace_distance": 3.3306690738754696e-16,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.9999853258522048,
+        0.9999853258522043
+      ],
+      "orientation_environment_distinguishability": 0.006154007052555462
+    },
+    {
+      "L": 4,
+      "q": 2,
+      "T": 8.0,
+      "steps": 320,
+      "coherence": 0.5740749926113614,
+      "adiabatic_coherence": 1.0,
+      "return_overlap": 0.7441594299425593,
+      "residual_matter_overlap_bound": 0.2558405700574406,
+      "actual_flux_trace_distance": 0.11248904274771775,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.7441594299425587,
+        0.7441594299425601
+      ],
+      "orientation_environment_distinguishability": 0.8188027252386654
+    },
+    {
+      "L": 4,
+      "q": 2,
+      "T": 24.0,
+      "steps": 960,
+      "coherence": 0.9940330809529724,
+      "adiabatic_coherence": 1.0,
+      "return_overlap": 0.9966318204911327,
+      "residual_matter_overlap_bound": 0.003368179508867364,
+      "actual_flux_trace_distance": 0.0008765899398660312,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.9966318204911322,
+        0.9966318204911331
+      ],
+      "orientation_environment_distinguishability": 0.10907902626601242
+    },
+    {
+      "L": 4,
+      "q": 2,
+      "T": 80.0,
+      "steps": 3200,
+      "coherence": 0.9996266883942984,
+      "adiabatic_coherence": 1.0,
+      "return_overlap": 0.9997818336519018,
+      "residual_matter_overlap_bound": 0.0002181663480980145,
+      "actual_flux_trace_distance": 3.467651700578407e-05,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.9997818336519027,
+        0.9997818336519013
+      ],
+      "orientation_environment_distinguishability": 0.02732185663252633
+    },
+    {
+      "L": 4,
+      "q": 2,
+      "T": 240.0,
+      "steps": 9600,
+      "coherence": 0.9999585875333431,
+      "adiabatic_coherence": 1.0,
+      "return_overlap": 0.9999758340967205,
+      "residual_matter_overlap_bound": 2.4165903279527168e-05,
+      "actual_flux_trace_distance": 5.719111846395862e-07,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.999975834096722,
+        0.999975834096719
+      ],
+      "orientation_environment_distinguishability": 0.00910072625241668
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "T": 8.0,
+      "steps": 320,
+      "coherence": 0.08401033961144042,
+      "adiabatic_coherence": 0.04897366445011967,
+      "return_overlap": 0.006587081169875016,
+      "residual_matter_overlap_bound": 0.25127068464013885,
+      "actual_flux_trace_distance": 0.8816078234285387,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.7487293153598618,
+        0.7487293153598605
+      ],
+      "orientation_environment_distinguishability": 0.9964648828927041
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "T": 24.0,
+      "steps": 960,
+      "coherence": 0.045214625854805804,
+      "adiabatic_coherence": 0.04897366445011967,
+      "return_overlap": 0.04645460232527452,
+      "residual_matter_overlap_bound": 0.0031976771583419605,
+      "actual_flux_trace_distance": 0.9962638104787276,
+      "flux_trace_distance_lower": 0.8858174456449637,
+      "return_probabilities": [
+        0.9968023228416576,
+        0.9968023228416585
+      ],
+      "orientation_environment_distinguishability": 0.998977295842508
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "T": 80.0,
+      "steps": 3200,
+      "coherence": 0.04878952575468026,
+      "adiabatic_coherence": 0.04897366445011967,
+      "return_overlap": 0.048805559121309273,
+      "residual_matter_overlap_bound": 0.0001406440478961546,
+      "actual_flux_trace_distance": 0.9987241049358203,
+      "flux_trace_distance_lower": 0.9750892744846138,
+      "return_probabilities": [
+        0.9998593559521046,
+        0.9998593559521031
+      ],
+      "orientation_environment_distinguishability": 0.9988090819454103
+    },
+    {
+      "L": 4,
+      "q": 3,
+      "T": 240.0,
+      "steps": 9600,
+      "coherence": 0.0489607823372582,
+      "adiabatic_coherence": 0.04897366445011967,
+      "return_overlap": 0.048958850098404116,
+      "residual_matter_overlap_bound": 1.9861501345030952e-05,
+      "actual_flux_trace_distance": 0.9987892695697738,
+      "flux_trace_distance_lower": 0.9898874999201207,
+      "return_probabilities": [
+        0.9999801384986572,
+        0.9999801384986527
+      ],
+      "orientation_environment_distinguishability": 0.9988007017383015
+    },
+    {
+      "L": 8,
+      "q": 3,
+      "T": 8.0,
+      "steps": 320,
+      "coherence": 0.005057632211212512,
+      "adiabatic_coherence": 0.0010229950343594492,
+      "return_overlap": 0.00026352422219079924,
+      "residual_matter_overlap_bound": 0.45202820898145507,
+      "actual_flux_trace_distance": 0.88353583984249,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.5479717910185449,
+        0.547971791018545
+      ],
+      "orientation_environment_distinguishability": 0.9999872100964172
+    },
+    {
+      "L": 8,
+      "q": 3,
+      "T": 24.0,
+      "steps": 960,
+      "coherence": 0.0003852369923153705,
+      "adiabatic_coherence": 0.0010229950343594492,
+      "return_overlap": 0.000412810811634412,
+      "residual_matter_overlap_bound": 0.006300441799552803,
+      "actual_flux_trace_distance": 0.99622719081059,
+      "flux_trace_distance_lower": 0.8412492689922382,
+      "return_probabilities": [
+        0.9936995582004459,
+        0.9936995582004485
+      ],
+      "orientation_environment_distinguishability": 0.9999999257962271
+    },
+    {
+      "L": 8,
+      "q": 3,
+      "T": 80.0,
+      "steps": 3200,
+      "coherence": 0.0009097157802311721,
+      "adiabatic_coherence": 0.0010229950343594492,
+      "return_overlap": 0.0009599961265050101,
+      "residual_matter_overlap_bound": 0.00036693778710472635,
+      "actual_flux_trace_distance": 0.9998401621660495,
+      "flux_trace_distance_lower": 0.9616882983682596,
+      "return_probabilities": [
+        0.9996330622128955,
+        0.999633062212895
+      ],
+      "orientation_environment_distinguishability": 0.9999995862085139
+    },
+    {
+      "L": 8,
+      "q": 3,
+      "T": 240.0,
+      "steps": 9600,
+      "coherence": 0.0010097757196720902,
+      "adiabatic_coherence": 0.0010229950343594492,
+      "return_overlap": 0.0010156632879598966,
+      "residual_matter_overlap_bound": 4.610074422817245e-05,
+      "actual_flux_trace_distance": 0.9999779484568403,
+      "flux_trace_distance_lower": 0.9864199783979988,
+      "return_probabilities": [
+        0.9999538992557749,
+        0.9999538992557687
+      ],
+      "orientation_environment_distinguishability": 0.999999490176368
+    },
+    {
+      "L": 16,
+      "q": 3,
+      "T": 8.0,
+      "steps": 320,
+      "coherence": 1.0890205295617978e-05,
+      "adiabatic_coherence": 4.6135905675444755e-07,
+      "return_overlap": 3.533004590735207e-08,
+      "residual_matter_overlap_bound": 0.6998841127980264,
+      "actual_flux_trace_distance": 0.9166921090298885,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.3001158872019731,
+        0.300115887201974
+      ],
+      "orientation_environment_distinguishability": 0.9999999999407017
+    },
+    {
+      "L": 16,
+      "q": 3,
+      "T": 24.0,
+      "steps": 960,
+      "coherence": 0.00020933992540713337,
+      "adiabatic_coherence": 4.6135905675444755e-07,
+      "return_overlap": 0.00011675346863508165,
+      "residual_matter_overlap_bound": 0.012561167475063417,
+      "actual_flux_trace_distance": 0.9952552954651135,
+      "flux_trace_distance_lower": 0.7758467643909585,
+      "return_probabilities": [
+        0.9874388325249348,
+        0.9874388325249384
+      ],
+      "orientation_environment_distinguishability": 0.9999999780883976
+    },
+    {
+      "L": 16,
+      "q": 3,
+      "T": 80.0,
+      "steps": 3200,
+      "coherence": 2.214760492186274e-05,
+      "adiabatic_coherence": 4.6135905675444755e-07,
+      "return_overlap": 1.1611594517957347e-05,
+      "residual_matter_overlap_bound": 0.000810513708118743,
+      "actual_flux_trace_distance": 0.9996676818346472,
+      "flux_trace_distance_lower": 0.9430609550469586,
+      "return_probabilities": [
+        0.9991894862918808,
+        0.9991894862918818
+      ],
+      "orientation_environment_distinguishability": 0.9999999997547417
+    },
+    {
+      "L": 16,
+      "q": 3,
+      "T": 240.0,
+      "steps": 9600,
+      "coherence": 2.7445632094928264e-05,
+      "adiabatic_coherence": 4.6135905675444755e-07,
+      "return_overlap": 1.343313189500206e-05,
+      "residual_matter_overlap_bound": 9.051430201534316e-05,
+      "actual_flux_trace_distance": 0.9999592920573307,
+      "flux_trace_distance_lower": 0.980972198984235,
+      "return_probabilities": [
+        0.9999094856979877,
+        0.9999094856979817
+      ],
+      "orientation_environment_distinguishability": 0.9999999996233686
+    },
+    {
+      "L": 8,
+      "q": 5,
+      "T": 8.0,
+      "steps": 320,
+      "coherence": 0.004973362787764069,
+      "adiabatic_coherence": 2.927655050166678e-07,
+      "return_overlap": 0.00015096267878670356,
+      "residual_matter_overlap_bound": 0.4520282139753419,
+      "actual_flux_trace_distance": 0.9518325638341548,
+      "flux_trace_distance_lower": 0.0,
+      "return_probabilities": [
+        0.5479717860246577,
+        0.5479717860246586
+      ],
+      "orientation_environment_distinguishability": 0.9999876327548163
+    },
+    {
+      "L": 8,
+      "q": 5,
+      "T": 24.0,
+      "steps": 960,
+      "coherence": 0.0009209228955891602,
+      "adiabatic_coherence": 2.927655050166678e-07,
+      "return_overlap": 0.00042220594267852187,
+      "residual_matter_overlap_bound": 0.006299844600319016,
+      "actual_flux_trace_distance": 0.9973496206624803,
+      "flux_trace_distance_lower": 0.8412567889375173,
+      "return_probabilities": [
+        0.993700155399679,
+        0.9937001553996829
+      ],
+      "orientation_environment_distinguishability": 0.9999995759504203
+    },
+    {
+      "L": 8,
+      "q": 5,
+      "T": 80.0,
+      "steps": 3200,
+      "coherence": 4.590532718189433e-05,
+      "adiabatic_coherence": 2.927655050166678e-07,
+      "return_overlap": 2.238460335712844e-05,
+      "residual_matter_overlap_bound": 0.00044601618563272494,
+      "actual_flux_trace_distance": 0.9998634883968698,
+      "flux_trace_distance_lower": 0.9577618091803863,
+      "return_probabilities": [
+        0.9995539838143678,
+        0.9995539838143668
+      ],
+      "orientation_environment_distinguishability": 0.9999999989463504
+    },
+    {
+      "L": 8,
+      "q": 5,
+      "T": 240.0,
+      "steps": 9600,
+      "coherence": 2.002468339368237e-07,
+      "adiabatic_coherence": 2.927655050166678e-07,
+      "return_overlap": 1.2271393792229217e-07,
+      "residual_matter_overlap_bound": 4.0150684905815304e-05,
+      "actual_flux_trace_distance": 0.9999829752146957,
+      "flux_trace_distance_lower": 0.987327086379863,
+      "return_probabilities": [
+        0.999959849315095,
+        0.9999598493150934
+      ],
+      "orientation_environment_distinguishability": 0.9999999999999799
+    }
+  ],
+  "half_step_control": {
+    "L": 16,
+    "q": 3,
+    "T": 240.0,
+    "steps": 19200,
+    "coherence": 2.748036216302744e-05,
+    "adiabatic_coherence": 4.6135905675444755e-07,
+    "return_overlap": 1.3450441284090786e-05,
+    "residual_matter_overlap_bound": 9.06275867399442e-05,
+    "actual_flux_trace_distance": 0.9999592410943895,
+    "flux_trace_distance_lower": 0.9809602954223297,
+    "return_probabilities": [
+      0.9999093724132425,
+      0.9999093724132776
+    ],
+    "orientation_environment_distinguishability": 0.9999999996224148
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "grade_plus_bracket_entries_checked": 53865,
+  "grade_plus_bracket_rank": 81,
+  "grade_plus_bracket_diagonal_checks": 6561,
+  "grade_plus_full_distinct_plane_cost_eigenvalues": {
+    "sym": [
+      -4,
+      -1,
+      1
+    ],
+    "antisym": [
+      0,
+      15
+    ]
+  },
+  "grade_plus_bracket_zero_on_symmetric": true,
+  "parent_indices": {
+    "3875": "750",
+    "27000": "6750",
+    "30380": "7350"
+  },
+  "one_loop_coefficients": {
+    "pure_gauge": -110,
+    "real_27000": 1125,
+    "Weyl_30380": 4900
+  },
+  "pure_gauge_plus_both": 5915,
+  "root_checks": 59520,
+  "all_nonopposite_commutators": 28560,
+  "nonopposite_nonzero_commutators": 6720,
+  "center": {
+    "E6_roots": 72,
+    "A2_roots": 6,
+    "root_grade_counts": {
+      "1": 81,
+      "2": 81,
+      "0": 78
+    },
+    "E6_center_cosets": {
+      "1": [
+        "2/3",
+        "1/3",
+        "0",
+        "0",
+        "2/3",
+        "1/3"
+      ],
+      "2": [
+        "1/3",
+        "2/3",
+        "0",
+        "0",
+        "1/3",
+        "2/3"
+      ],
+      "0": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "full_pair_weight_blocks": 9361,
+  "weyl_orbits": [
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "norm": 0,
+      "orbit_size": 1,
+      "block_dim": 304,
+      "symmetric": {
+        "-60": 1,
+        "-12": 35,
+        "2": 120
+      },
+      "antisymmetric": {
+        "-30": 8,
+        "0": 140
+      }
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "norm": 4,
+      "orbit_size": 2160,
+      "block_dim": 14,
+      "symmetric": {
+        "-60": 0,
+        "-12": 1,
+        "2": 6
+      },
+      "antisymmetric": {
+        "-30": 0,
+        "0": 7
+      }
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "norm": 2,
+      "orbit_size": 240,
+      "block_dim": 72,
+      "symmetric": {
+        "-60": 0,
+        "-12": 7,
+        "2": 29
+      },
+      "antisymmetric": {
+        "-30": 1,
+        "0": 35
+      }
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4
+      ],
+      "norm": 8,
+      "orbit_size": 240,
+      "block_dim": 1,
+      "symmetric": {
+        "-60": 0,
+        "-12": 0,
+        "2": 1
+      },
+      "antisymmetric": {
+        "-30": 0,
+        "0": 0
+      }
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        4
+      ],
+      "norm": 6,
+      "orbit_size": 6720,
+      "block_dim": 2,
+      "symmetric": {
+        "-60": 0,
+        "-12": 0,
+        "2": 1
+      },
+      "antisymmetric": {
+        "-30": 0,
+        "0": 1
+      }
+    }
+  ],
+  "full_sym_multiplicities": {
+    "-60": 1,
+    "-12": 3875,
+    "2": 27000
+  },
+  "full_antisym_multiplicities": {
+    "-30": 248,
+    "0": 30380
+  },
+  "grade_plus_blocks": 1620,
+  "grade_plus_matrix_entries": 53865,
+  "compressed_sym": {
+    "-8": 162,
+    "2": 2106,
+    "-2": 1053
+  },
+  "compressed_antisym": {
+    "-10": 81,
+    "0": 3159
+  },
+  "grade_plus_sym_channels": [
+    [
+      "bar27 x 6",
+      "-4",
+      "5/7",
+      "2/7"
+    ],
+    [
+      "bar351prime x 6",
+      "1",
+      "0",
+      "1"
+    ],
+    [
+      "bar351 x bar3",
+      "-1",
+      "2/7",
+      "5/7"
+    ]
+  ],
+  "grade_plus_antisym_channels": [
+    [
+      "bar27 x bar3",
+      "-5",
+      "1/3",
+      "2/3"
+    ],
+    [
+      "bar351prime x bar3",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "bar351 x 6",
+      "0",
+      "0",
+      "1"
+    ]
+  ]
+}
