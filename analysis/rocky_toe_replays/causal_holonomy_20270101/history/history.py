@@ -157,7 +157,10 @@ def gauge(L,q,epsilon):
     M=np.diag(e)@S-S@np.diag(e)
     c_norm=float(np.linalg.norm(M,2));dmax=max(abs(e[np.argmax(S[:,j])]-e[j]) for j in range(N))
     assert abs(c_norm-dmax)<1e-12
-    i=int(np.argmax(abs(deficit)))
+    # Several inequivalent eigenstates can attain the same worst defect.
+    # Fix a deterministic quasiphase tie-break rather than a floating argmax.
+    max_deficit=np.max(abs(deficit)); tied=np.flatnonzero(abs(deficit)>=max_deficit-1e-10)
+    i=int(tied[np.argmin(np.angle(val[tied]))])
     return dict(sites=L,clock_order=q,gauss_field_dimension=N,full_dimension=2*N,electric_kick=epsilon,
                 min_eigenvalue_separation=float(min_gap),clock_velocity_identity_max_deficit=float(max(abs(deficit))),
                 mean_identity_deficit=float(np.mean(deficit)),projected_operator_identity_residual=opres,velocity_pre_post_operator_residual=avg_err,entropy_defect_identity_residual=eqerr,assisted_recovery=assisted(W[:,i],V,U),

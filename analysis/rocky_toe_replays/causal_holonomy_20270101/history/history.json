@@ -2587,10 +2587,10 @@
       "eigenphase_clock_derivative_residual": 7.118993936017226e-10,
       "electric_shift_commutator_norm": 0.5,
       "worst_branch": {
-        "v": -0.8595720621757255,
-        "c1": 0.5084616053931166,
-        "c2": -0.05101632844515976,
-        "deficit": -9.992007221626409e-16
+        "v": 0.6436853866955536,
+        "c1": 0.761466957929229,
+        "c2": -0.07640153752773472,
+        "deficit": 4.440892098500626e-16
       }
     },
     {
@@ -2737,10 +2737,10 @@
       "eigenphase_clock_derivative_residual": 1.0741512124212704e-09,
       "electric_shift_commutator_norm": 0.5,
       "worst_branch": {
-        "v": 0.9392970496258732,
-        "c1": 0.3413909208594479,
-        "c2": -0.034253346097382516,
-        "deficit": -9.992007221626409e-16
+        "v": -0.10082244547096895,
+        "c1": 0.9899340567318586,
+        "c2": -0.09932470896841125,
+        "deficit": 8.881784197001252e-16
       }
     },
     {
@@ -2887,10 +2887,10 @@
       "eigenphase_clock_derivative_residual": 8.168540288622239e-10,
       "electric_shift_commutator_norm": 1.5,
       "worst_branch": {
-        "v": -0.10082244547097013,
-        "c1": -0.9899340567318589,
-        "c2": 0.09932470896841086,
-        "deficit": 1.5543122344752192e-15
+        "v": 0.4254074283805741,
+        "c1": 0.9004807045435377,
+        "c2": -0.09034943620965113,
+        "deficit": 1.1102230246251565e-15
       }
     },
     {
@@ -3037,10 +3037,10 @@
       "eigenphase_clock_derivative_residual": 1.100989743818559e-09,
       "electric_shift_commutator_norm": 1.5,
       "worst_branch": {
-        "v": 0.9320476795815403,
-        "c1": -0.36052548060215406,
-        "c2": 0.03617320587466667,
-        "deficit": -1.1102230246251565e-15
+        "v": 0.23574040279745012,
+        "c1": 0.9669610316871872,
+        "c2": -0.09701971803374226,
+        "deficit": 2.220446049250313e-16
       }
     },
     {
@@ -3187,10 +3187,10 @@
       "eigenphase_clock_derivative_residual": 1.2262364249004953e-09,
       "electric_shift_commutator_norm": 2.5,
       "worst_branch": {
-        "v": 0.9373932302634709,
-        "c1": 0.34653287042028313,
-        "c2": -0.03476926192044944,
-        "deficit": -1.887379141862766e-15
+        "v": -0.10082244547096968,
+        "c1": 0.9899340567318582,
+        "c2": -0.09932470896841016,
+        "deficit": -1.1102230246251565e-16
       }
     },
     {
@@ -3238,22 +3238,22 @@
       "velocity_pre_post_operator_residual": 2.220446049250313e-16,
       "entropy_defect_identity_residual": 1.6653345369377348e-15,
       "assisted_recovery": {
-        "original_clock_norm": 0.1687441286041991,
-        "assisted_max_clock_norm": 0.9917774063929575,
-        "directional_z_error": 5.551115123125783e-17,
-        "purification_basis_residual": 7.77158978097029e-16,
-        "purity_after": 0.9999999999999984,
-        "pre_stationary_step_current": 0.1279749044479367,
-        "post_recovery_step_current": 0.1136876533482464,
-        "current_change": -0.014287251099690285,
-        "nonstationarity_after": 0.47665539055231776
+        "original_clock_norm": 0.1687441286041977,
+        "assisted_max_clock_norm": 0.9917774063929573,
+        "directional_z_error": 4.996003610813204e-16,
+        "purification_basis_residual": 8.88180069891618e-16,
+        "purity_after": 0.9999999999999969,
+        "pre_stationary_step_current": 0.12797490444793835,
+        "post_recovery_step_current": 0.11368765334824701,
+        "current_change": -0.01428725109969134,
+        "nonstationarity_after": 0.47665539055231854
       },
       "eigenphase_clock_derivative_residual": 1.0987010190532942e-09,
       "electric_shift_commutator_norm": 2.5,
       "worst_branch": {
-        "v": 0.1279749044479367,
-        "c1": 0.1679011108273888,
-        "c2": -0.01684630289765001,
+        "v": 0.12797490444793835,
+        "c1": -0.16790111082738773,
+        "c2": 0.01684630289764863,
         "deficit": -0.955147842893151
       }
     },
