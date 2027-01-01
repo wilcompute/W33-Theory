@@ -16084,5 +16084,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13183_start.py",
   "kill": "a derivation of the opposite sign of the weight"
+ },
+ {
+  "id": "L2299",
+  "claim": "Three families at one point of the circle have no E6 anomaly but a family SU(3) anomaly of 27, which 27 neutral antitriplets cancel",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_space.py",
+  "kill": "an error in the anomaly count"
+ },
+ {
+  "id": "L2300",
+  "claim": "For matter with spin on the circle a coupling to one height makes the lepton nine the cheapest light group and leaves quarks and antiquarks tied",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_tie.py",
+  "kill": "a coupling of this form for which another group is cheapest"
+ },
+ {
+  "id": "L2301",
+  "claim": "For spinless matter on the circle the cubic cost with two heights makes the quark nine the cheapest light group in the left state, because the two heights touch three of its members but six of the others",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_scalar.py",
+  "kill": "a strength of the cubic cost at which another group is cheaper"
+ },
+ {
+  "id": "L2302",
+  "claim": "Only if the quark nine stays light can the three strengths meet; with the lepton or the antiquark nine they miss by about 8 units of inverse strength for one to four sets",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_space.py",
+  "kill": "a mass and number of sets for which another nine brings the strengths together"
+ },
+ {
+  "id": "L2303",
+  "claim": "The heavy quarks decay within one second if their coupling to ordinary quarks exceeds about 6e-16, and their axion has coupling ratio 4/3",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_space.py",
+  "kill": "a decay rate for this coupling that is much smaller"
+ },
+ {
+  "id": "L2304",
+  "claim": "With a free volume energy the tension of the family point fixes the radius of the circle at a stable value, if the winding energy is positive, which needs eight or more neutral particles for two full sets and three 78s",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_tension.py",
+  "kill": "a direction in which this balance is unstable"
+ },
+ {
+  "id": "L2305",
+  "claim": "All of 4000 random height fields lie far above the lowest state, and the typical energy difference as heat gives about 2e15 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13184_typical.py",
+  "kill": "a measure on starting states that favours the lowest state"
  }
 ]

@@ -1,0 +1,39 @@
+{
+ "anomaly_families": [
+  0,
+  0,
+  0,
+  27
+ ],
+ "anomaly_with_neutral": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "meets": {
+  "quarks": {
+   "smallest_mismatch": 0.053328795164397036,
+   "sets": 3,
+   "log10_mass": 10.9,
+   "log10_meet": 17.049999999999997
+  },
+  "antiquarks": {
+   "smallest_mismatch": 8.027286182481298,
+   "sets": 1,
+   "log10_mass": 15.9,
+   "log10_meet": 16.0
+  },
+  "leptons": {
+   "smallest_mismatch": 7.968651334570943,
+   "sets": 1,
+   "log10_mass": 14.100000000000001,
+   "log10_meet": 16.0
+  }
+ },
+ "coupling_to_decay_within_1s": 6.351948093098724e-16,
+ "axion": {
+  "E_over_N": 1.3333333333333333,
+  "walls": 6
+ }
+}

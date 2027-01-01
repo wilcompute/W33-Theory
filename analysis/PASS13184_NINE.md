@@ -1,0 +1,5 @@
+# Pass 13184 (Claude track)
+
+Tie of the three nines broken: a bulk scalar 27 with the cubic cost |d(phi,X,.)|^2 at the family point; two heights (2,2),(2,1) touch 3 quark states but 6 lepton and 6 antiquark states, energy lowest for the quark nine Q + D at all strengths tried (mirror state: the conjugate nine). Fermion coupling 27 27 X prefers leptons, so the scalar effect must win (condition). Only the quark nine lets the strengths meet (others miss by 8). Families (27,3) at one point: no E6 anomaly, SU(3)_F anomaly 27 needs 27 neutral antitriplets. Heavy quark mass 8e7 GeV not derived; decay before 1 s needs coupling > 6e-16; axion E/N = 4/3, 6 walls. Circle: V = C/R^4 + 2 pi R rho + T, rho free at given five-volume, T = -5C/R^4 fixes R, stable, size mode 2e15 GeV, needs 8 neutral fields. Real time: no weight for energy, random start gives T about 2e15 GeV; smoothness and monopoles open.
+
+Builds on Passes 13179, 13181 to 13183 and 12603 to 12608 (heavy quarks and axion). Scripts: toe_pass13184_{tie,scalar,space,tension,typical}.py; data/toe_pass13184_*.json; tests/test_toe_pass13184.py.
