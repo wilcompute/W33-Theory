@@ -1,0 +1,52 @@
+{
+  "simplex_checks": 5151,
+  "random_checks": 2000,
+  "largest_random_score": 0.1045039650382906,
+  "exact_target_branches": 12,
+  "unbroken_target": 12,
+  "unbroken_diagonal": 16,
+  "phase_controls": [
+    {
+      "score": 0.08333333333333348,
+      "unbroken": 12
+    },
+    {
+      "score": 5.551115123125783e-17,
+      "unbroken": 12
+    }
+  ],
+  "sea_comparison": [
+    {
+      "y": 0,
+      "SM_min": 0.8525971493761564,
+      "SM_max": 0.8525971493761567,
+      "diagonal": 0.8219589015065778,
+      "record_diagonal_score": -0.7777777777777785,
+      "representative_crossing": 0.029810187116346705
+    },
+    {
+      "y": 0.3,
+      "SM_min": 0.2282934033575055,
+      "SM_max": 0.22829340335750586,
+      "diagonal": 0.17457169495482655,
+      "record_diagonal_score": -0.7777777777777785,
+      "representative_crossing": 0.05226977033774164
+    },
+    {
+      "y": 0.7,
+      "SM_min": -2.005811572978989,
+      "SM_max": -2.0058115729789883,
+      "diagonal": -2.364997037883608,
+      "record_diagonal_score": -0.7777777777777785,
+      "representative_crossing": 0.34947774963692624
+    },
+    {
+      "y": 1.5,
+      "SM_min": -8.511150241676638,
+      "SM_max": -8.511150241676635,
+      "diagonal": -10.882594448345404,
+      "record_diagonal_score": -0.7777777777777785,
+      "representative_crossing": 2.307351120002041
+    }
+  ]
+}

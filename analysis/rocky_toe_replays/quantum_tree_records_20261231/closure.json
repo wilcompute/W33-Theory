@@ -1,0 +1,226 @@
+{
+  "edge_chain": [
+    {
+      "cells": 2,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 3,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 4,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 5,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 6,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 7,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 8,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 9,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 10,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 11,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 12,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 13,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 14,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 15,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 16,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 17,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 18,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 19,
+      "endpoint_matrix_element": 1
+    },
+    {
+      "cells": 20,
+      "endpoint_matrix_element": 1
+    }
+  ],
+  "rows": [
+    {
+      "cells": 2,
+      "edges": 9,
+      "common_dark": 3,
+      "lie_ranks": [
+        5,
+        5
+      ],
+      "depth": {
+        "1": 2,
+        "2": 1,
+        "3": 2
+      },
+      "first_bracket_rank": 3,
+      "nested_rank": 4
+    },
+    {
+      "cells": 3,
+      "edges": 12,
+      "common_dark": 3,
+      "lie_ranks": [
+        26,
+        26
+      ],
+      "depth": {
+        "1": 3,
+        "2": 3,
+        "3": 8,
+        "4": 5,
+        "5": 6,
+        "6": 1
+      },
+      "first_bracket_rank": 4,
+      "nested_rank": 5
+    },
+    {
+      "cells": 4,
+      "edges": 15,
+      "common_dark": 3,
+      "lie_ranks": [
+        102,
+        102
+      ],
+      "depth": {
+        "1": 4,
+        "2": 5,
+        "3": 16,
+        "4": 20,
+        "5": 34,
+        "6": 20,
+        "7": 3
+      },
+      "first_bracket_rank": 5,
+      "nested_rank": 6
+    },
+    {
+      "cells": 5,
+      "edges": 18,
+      "common_dark": 3,
+      "lie_ranks": [
+        171,
+        171
+      ],
+      "depth": {
+        "1": 5,
+        "2": 7,
+        "3": 24,
+        "4": 38,
+        "5": 59,
+        "6": 33,
+        "7": 5
+      },
+      "first_bracket_rank": 6,
+      "nested_rank": 7
+    },
+    {
+      "cells": 6,
+      "edges": 21,
+      "common_dark": 3,
+      "lie_ranks": [
+        258,
+        258
+      ],
+      "depth": {
+        "1": 6,
+        "2": 9,
+        "3": 32,
+        "4": 57,
+        "5": 88,
+        "6": 53,
+        "7": 12,
+        "8": 1
+      },
+      "first_bracket_rank": 7,
+      "nested_rank": 8
+    }
+  ],
+  "pair_principal_squared": {
+    "9/16": 2,
+    "0": 7
+  },
+  "far": [
+    {
+      "cells": 2,
+      "nested_order": 2,
+      "far_nonzero": 9,
+      "max_abs": 2
+    },
+    {
+      "cells": 3,
+      "nested_order": 3,
+      "far_nonzero": 9,
+      "max_abs": 5
+    },
+    {
+      "cells": 4,
+      "nested_order": 4,
+      "far_nonzero": 9,
+      "max_abs": 11
+    },
+    {
+      "cells": 5,
+      "nested_order": 5,
+      "far_nonzero": 9,
+      "max_abs": 11
+    },
+    {
+      "cells": 6,
+      "nested_order": 6,
+      "far_nonzero": 9,
+      "max_abs": 23
+    },
+    {
+      "cells": 7,
+      "nested_order": 7,
+      "far_nonzero": 9,
+      "max_abs": 56
+    },
+    {
+      "cells": 8,
+      "nested_order": 8,
+      "far_nonzero": 9,
+      "max_abs": 73
+    }
+  ]
+}
