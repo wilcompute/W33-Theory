@@ -1944,5 +1944,26 @@
   "status": "open",
   "evidence": "analysis/toe_pass13197_neutrino.py",
   "kill": "a mechanism that breaks it without light exotics"
+ },
+ {
+  "id": "I211",
+  "claim": "In a sample of 2798 versions of this recipe with a zero neutrino table the up quark table always has rank one",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_texture.py",
+  "kill": "a smooth version with zero neutrino table and up rank two or three"
+ },
+ {
+  "id": "I212",
+  "claim": "In one class with two vanishing terms the heavy top and bottom share a doublet and the top coupling is near the gauge coupling with trial metrics",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_sizes.py",
+  "kill": "a calculation with converged metrics that gives another size"
+ },
+ {
+  "id": "I213",
+  "claim": "In a sample of 4866 aligned cases vanishing fourth order proton couplings force a zero up or down table so the aligned class needs scalar partners near 1e7 GeV or a flavour suppression",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_both.py",
+  "kill": "an aligned case with both tables nonzero and both couplings zero"
  }
 ]

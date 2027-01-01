@@ -18429,5 +18429,40 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13197_forces.py",
   "kill": "another two loop coefficient"
+ },
+ {
+  "id": "L2634",
+  "claim": "With one more diagonal symmetry of the slice there are smooth patterns in which a doublet pair is present for generic coefficients",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_sym.py",
+  "kill": "a generic point of such a pattern without the pair"
+ },
+ {
+  "id": "L2635",
+  "claim": "In all 2798 sampled versions with a zero neutrino table the up quark table has rank one",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_texture.py",
+  "kill": "a smooth version with zero neutrino table and up rank two or three"
+ },
+ {
+  "id": "L2636",
+  "claim": "In all 4866 sampled cases with the heavy up and down quark in one doublet the vanishing of both fourth order proton couplings forces the up or the down table to vanish",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_both.py",
+  "kill": "an aligned case with both tables nonzero and both couplings zero"
+ },
+ {
+  "id": "L2637",
+  "claim": "With trial metrics the top coupling of the aligned class has median 1.06 in units of the gauge coupling over twelve random spaces",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_sizes.py",
+  "kill": "a calculation with converged metrics that gives another size"
+ },
+ {
+  "id": "L2638",
+  "claim": "The remaining proton coupling of the aligned class is allowed at order one tenth only if the scalar partners are heavier than about 1e7 GeV with gauginos near 1e3 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13198_light.py",
+  "kill": "a flavour structure that suppresses the coupling"
  }
 ]

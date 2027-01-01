@@ -508,3 +508,12 @@ for tw, cl, n in ((False, "0.55", "first order"), (True, A, "with second order")
 ax[0].axhline(.5, color="0.3", lw=1, ls="--"); ax[0].set_xscale("log"); ax[0].set_ylim(0, 1.15); ax[0].set_xlabel("mass of the partners (GeV)"); ax[0].set_ylabel("miss of the three forces"); ax[0].legend(frameon=False, fontsize=8.5, loc="upper left")
 t27 = np.linspace(0, 6, 100); ax[1].plot(t27, np.exp(-2 * np.pi * t27), color=A, lw=2); ax[1].axhspan(.005, .5, color="0.85", lw=0); ax[1].axhspan(1e-17, 1.1e-11, color="0.93", lw=0); ax[1].text(5.9, .05, "needed for the bottom quark", ha="right", va="center", fontsize=9); ax[1].text(.15, 1e-14, "proton safe", va="center", fontsize=9); ax[1].set_yscale("log"); ax[1].set_ylim(1e-17, 2); ax[1].set_xlim(0, 6); ax[1].set_xlabel("size of the line (string units)"); ax[1].set_ylabel("strength of a wrapped string")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_noleft.pdf")); f.savefig(os.path.join(H, "fig_noleft.png"), dpi=110)
+
+d28 = json.load(open(os.path.join(D8, "toe_pass13198_sizes.json")))["seeds"]; f, ax = plt.subplots(1, 2, figsize=(9.6, 3.4)); ax[0].axhspan(.74, 1.1, color="0.88", lw=0)
+for i, (k, n) in enumerate((("up", "top"), ("down", "bottom"), ("lepton", "tau"))): v28 = np.array([r[k][0] for r in d28]); ax[0].scatter(i + np.linspace(-.18, .18, len(v28)), v28, s=26, color=A, edgecolor="white", lw=.5, zorder=3); ax[0].plot([i - .28, i + .28], [np.median(v28)] * 2, color="0.2", lw=2, zorder=4)
+ax[0].set_xticks(range(3)); ax[0].set_xticklabels(["top", "bottom", "tau"]); ax[0].set_ylim(0, 4); ax[0].set_ylabel("coupling / force strength"); ax[0].text(-.4, 1.95, "line: middle value", fontsize=9)
+import toe_pass13198_light as L28
+m28 = np.logspace(3, 8.5, 80)
+for tb, cl, n in ((5, A, "ratio of Higgs fields 5"), (50, "0.5", "ratio of Higgs fields 50")): ax[1].plot(m28, [L28.kappa(x, 1e3, tb) for x in m28], color=cl, lw=2, label=n)
+ax[1].axhline(1, color="0.3", lw=1, ls="--"); ax[1].set_xscale("log"); ax[1].set_yscale("log"); ax[1].set_ylim(1e-12, 1e3); ax[1].set_xlabel("mass of the scalar partners (GeV)"); ax[1].set_ylabel("largest allowed proton coupling"); ax[1].legend(frameon=False, fontsize=8.5, loc="lower right")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_sizes.pdf")); f.savefig(os.path.join(H, "fig_sizes.png"), dpi=110)
