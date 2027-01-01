@@ -1,0 +1,431 @@
+{
+  "symbolic_polynomial_checks": 23,
+  "real_lattice_checks": [
+    {
+      "n": 3,
+      "minimum_current_energy": {
+        "canonical": 2220487.5,
+        "current_cost": 2220487.4999999995,
+        "relative_error": 2.0971128516046106e-16,
+        "electric": {
+          "divergence_error_relative": 3.4607865364266674e-16,
+          "cost": 3930407.999999999,
+          "inverse_kernel_cost": 3930408.0,
+          "orthogonality_relative": 4.173734967506509e-18,
+          "cost_increment": 3020.3201824626885,
+          "circulation_cost": 3020.3201824625366
+        },
+        "magnetic": {
+          "divergence_error_relative": 3.547171223763371e-16,
+          "cost": 510567.0,
+          "inverse_kernel_cost": 510567.0,
+          "orthogonality_relative": 0.0,
+          "cost_increment": 3295.737848432502,
+          "circulation_cost": 3295.737848432523
+        }
+      },
+      "exact_checks": {
+        "ric_gauge": 0.0,
+        "div_L": 0.0,
+        "div_C_adj": 0.0,
+        "B_C_adj": 0.0,
+        "ric_adjoint": 0.0,
+        "B_adjoint": 0.0,
+        "K_constraint": 0.0,
+        "nonlinear_p_gauge": 0.0,
+        "nonlinear_p_constraint": 0.0,
+        "nonlinear_h_constraint": 0.0,
+        "TT_local_div_h": 0.0,
+        "TT_local_trace_h": 0.0,
+        "TT_local_div_p": 0.0,
+        "TT_local_trace_p": 0.0,
+        "exchange_Edot": 0.0,
+        "exchange_Bdot": 0.0,
+        "Ricci_Bianchi": 0.0
+      },
+      "nonlinear_step_constraint_drift_residual": 1.2101430968414206e-14,
+      "nonlinear_step_momentum_constraint_residual": 1.7763568394002505e-15,
+      "inverse_step_residual": 2.220446049250313e-16,
+      "quartic_gradient_relative_residuals": [
+        1.4835774753399777e-12,
+        3.8906169218083694e-13
+      ]
+    },
+    {
+      "n": 4,
+      "minimum_current_energy": {
+        "canonical": 5731599.0,
+        "current_cost": 5731599.0,
+        "relative_error": 0.0,
+        "electric": {
+          "divergence_error_relative": 1.0200703250032842e-16,
+          "cost": 10072832.0,
+          "inverse_kernel_cost": 10072832.0,
+          "orthogonality_relative": 3.584350919419782e-18,
+          "cost_increment": 6391.866746079177,
+          "circulation_cost": 6391.866746078941
+        },
+        "magnetic": {
+          "divergence_error_relative": 1.2004945905133688e-16,
+          "cost": 1390366.0,
+          "inverse_kernel_cost": 1390366.0,
+          "orthogonality_relative": 3.0631055013988464e-18,
+          "cost_increment": 6192.233728688676,
+          "circulation_cost": 6192.233728688623
+        }
+      },
+      "exact_checks": {
+        "ric_gauge": 0.0,
+        "div_L": 0.0,
+        "div_C_adj": 0.0,
+        "B_C_adj": 0.0,
+        "ric_adjoint": 0.0,
+        "B_adjoint": 0.0,
+        "K_constraint": 0.0,
+        "nonlinear_p_gauge": 0.0,
+        "nonlinear_p_constraint": 0.0,
+        "nonlinear_h_constraint": 0.0,
+        "TT_local_div_h": 0.0,
+        "TT_local_trace_h": 0.0,
+        "TT_local_div_p": 0.0,
+        "TT_local_trace_p": 0.0,
+        "exchange_Edot": 0.0,
+        "exchange_Bdot": 0.0,
+        "Ricci_Bianchi": 0.0
+      },
+      "nonlinear_step_constraint_drift_residual": 9.733316583271368e-15,
+      "nonlinear_step_momentum_constraint_residual": 1.7763568394002505e-15,
+      "inverse_step_residual": 4.440892098500626e-16,
+      "quartic_gradient_relative_residuals": [
+        2.423547855875112e-12,
+        9.595603836766516e-12
+      ]
+    },
+    {
+      "n": 5,
+      "minimum_current_energy": {
+        "canonical": 14832370.0,
+        "current_cost": 14832370.000000007,
+        "relative_error": 5.023189548887891e-16,
+        "electric": {
+          "divergence_error_relative": 5.563144802875304e-16,
+          "cost": 26662759.000000015,
+          "inverse_kernel_cost": 26662759.000000007,
+          "orthogonality_relative": 1.6855338800559068e-18,
+          "cost_increment": 10919.940870456398,
+          "circulation_cost": 10919.940870455997
+        },
+        "magnetic": {
+          "divergence_error_relative": 4.423612362708795e-16,
+          "cost": 3001981.0000000014,
+          "inverse_kernel_cost": 3001981.000000001,
+          "orthogonality_relative": 2.483442757553499e-18,
+          "cost_increment": 11169.252476912457,
+          "circulation_cost": 11169.25247691245
+        }
+      },
+      "exact_checks": {
+        "ric_gauge": 0.0,
+        "div_L": 0.0,
+        "div_C_adj": 0.0,
+        "B_C_adj": 0.0,
+        "ric_adjoint": 0.0,
+        "B_adjoint": 0.0,
+        "K_constraint": 0.0,
+        "nonlinear_p_gauge": 0.0,
+        "nonlinear_p_constraint": 0.0,
+        "nonlinear_h_constraint": 0.0,
+        "TT_local_div_h": 0.0,
+        "TT_local_trace_h": 0.0,
+        "TT_local_div_p": 0.0,
+        "TT_local_trace_p": 0.0,
+        "exchange_Edot": 0.0,
+        "exchange_Bdot": 0.0,
+        "Ricci_Bianchi": 0.0
+      },
+      "nonlinear_step_constraint_drift_residual": 1.0186296250935811e-14,
+      "nonlinear_step_momentum_constraint_residual": 1.7763568394002505e-15,
+      "inverse_step_residual": 4.440892098500626e-16,
+      "quartic_gradient_relative_residuals": [
+        6.240447151879083e-11,
+        5.7002347901627136e-12
+      ]
+    },
+    {
+      "n": 8,
+      "minimum_current_energy": {
+        "canonical": 58514227.5,
+        "current_cost": 58514227.500000015,
+        "relative_error": 2.546587698495662e-16,
+        "electric": {
+          "divergence_error_relative": 5.039682499665284e-16,
+          "cost": 107064724.00000003,
+          "inverse_kernel_cost": 107064724.0,
+          "orthogonality_relative": 5.9832564804176e-19,
+          "cost_increment": 48558.048380970955,
+          "circulation_cost": 48558.048380997876
+        },
+        "magnetic": {
+          "divergence_error_relative": 3.7603143678594057e-16,
+          "cost": 9963731.000000004,
+          "inverse_kernel_cost": 9963731.0,
+          "orthogonality_relative": 2.5764308071421616e-18,
+          "cost_increment": 50026.64488579705,
+          "circulation_cost": 50026.64488579671
+        }
+      },
+      "exact_checks": {
+        "ric_gauge": 0.0,
+        "div_L": 0.0,
+        "div_C_adj": 0.0,
+        "B_C_adj": 0.0,
+        "ric_adjoint": 0.0,
+        "B_adjoint": 0.0,
+        "K_constraint": 0.0,
+        "nonlinear_p_gauge": 0.0,
+        "nonlinear_p_constraint": 0.0,
+        "nonlinear_h_constraint": 0.0,
+        "TT_local_div_h": 0.0,
+        "TT_local_trace_h": 0.0,
+        "TT_local_div_p": 0.0,
+        "TT_local_trace_p": 0.0,
+        "exchange_Edot": 0.0,
+        "exchange_Bdot": 0.0,
+        "Ricci_Bianchi": 0.0
+      },
+      "nonlinear_step_constraint_drift_residual": 1.4557799410397365e-14,
+      "nonlinear_step_momentum_constraint_residual": 3.552713678800501e-15,
+      "inverse_step_residual": 8.881784197001252e-16,
+      "quartic_gradient_relative_residuals": [
+        2.8858935910885035e-11,
+        7.671367658861126e-11
+      ]
+    }
+  ],
+  "mode_checks": [
+    {
+      "n": 2,
+      "nonzero_momenta": 7,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 14,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 4.0,
+      "max_symbol_residual": 6.389550776136766e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 1.1102230246251565e-16,
+      "max_exchange_residual": 3.552713678800501e-15,
+      "max_canonical_record_bracket_residual": 1.5987211554602254e-14,
+      "max_curl_helicity_residual": 4.440892098500626e-16,
+      "max_canonical_energy_weight_inverse_q": 0.25
+    },
+    {
+      "n": 3,
+      "nonzero_momenta": 26,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 52,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 2.9999999999999996,
+      "max_symbol_residual": 5.638573366750362e-15,
+      "max_step_phase_residual": 1.1102230246251565e-16,
+      "max_step_radius_residual": 2.220446049250313e-16,
+      "max_exchange_residual": 2.6645352591003757e-15,
+      "max_canonical_record_bracket_residual": 7.105427357601002e-15,
+      "max_curl_helicity_residual": 4.440892098500626e-16,
+      "max_canonical_energy_weight_inverse_q": 0.33333333333333337
+    },
+    {
+      "n": 4,
+      "nonzero_momenta": 63,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 126,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 1.9999999999999996,
+      "max_symbol_residual": 7.105427357601002e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 2.220446049250313e-16,
+      "max_exchange_residual": 3.552713678800501e-15,
+      "max_canonical_record_bracket_residual": 1.5987211554602254e-14,
+      "max_curl_helicity_residual": 4.440892098500626e-16,
+      "max_canonical_energy_weight_inverse_q": 0.5000000000000001
+    },
+    {
+      "n": 5,
+      "nonzero_momenta": 124,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 248,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 1.381966011250105,
+      "max_symbol_residual": 3.861625866058571e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 2.220446049250313e-16,
+      "max_exchange_residual": 2.6645352591003757e-15,
+      "max_canonical_record_bracket_residual": 8.881784197001252e-15,
+      "max_curl_helicity_residual": 4.440892098500626e-16,
+      "max_canonical_energy_weight_inverse_q": 0.723606797749979
+    },
+    {
+      "n": 6,
+      "nonzero_momenta": 215,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 430,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.9999999999999998,
+      "max_symbol_residual": 6.389550776136766e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 2.220446049250313e-16,
+      "max_exchange_residual": 8.881784197001252e-15,
+      "max_canonical_record_bracket_residual": 1.5987211554602254e-14,
+      "max_curl_helicity_residual": 1.3322676295501878e-15,
+      "max_canonical_energy_weight_inverse_q": 1.0000000000000002
+    },
+    {
+      "n": 7,
+      "nonzero_momenta": 342,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 684,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.7530203962825329,
+      "max_symbol_residual": 1.144012116277562e-14,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 1.1102230246251565e-16,
+      "max_exchange_residual": 8.881784197001252e-15,
+      "max_canonical_record_bracket_residual": 1.4210854715202004e-14,
+      "max_curl_helicity_residual": 1.3322676295501878e-15,
+      "max_canonical_energy_weight_inverse_q": 1.3279852776056817
+    },
+    {
+      "n": 8,
+      "nonzero_momenta": 511,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 1022,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.585786437626905,
+      "max_symbol_residual": 1.0658141036401503e-14,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 3.3306690738754696e-16,
+      "max_exchange_residual": 1.2434497875801753e-14,
+      "max_canonical_record_bracket_residual": 1.5987211554602254e-14,
+      "max_curl_helicity_residual": 1.7763568394002505e-15,
+      "max_canonical_energy_weight_inverse_q": 1.7071067811865475
+    },
+    {
+      "n": 9,
+      "nonzero_momenta": 728,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 1456,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.46791111376204386,
+      "max_symbol_residual": 7.456499824298083e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 2.220446049250313e-16,
+      "max_exchange_residual": 7.105427357601002e-15,
+      "max_canonical_record_bracket_residual": 1.4210854715202004e-14,
+      "max_curl_helicity_residual": 1.3322676295501878e-15,
+      "max_canonical_energy_weight_inverse_q": 2.1371580426032577
+    },
+    {
+      "n": 10,
+      "nonzero_momenta": 999,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 1998,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.3819660112501051,
+      "max_symbol_residual": 6.93361283578534e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 3.3306690738754696e-16,
+      "max_exchange_residual": 7.105427357601002e-15,
+      "max_canonical_record_bracket_residual": 2.1316282072803006e-14,
+      "max_curl_helicity_residual": 1.3322676295501878e-15,
+      "max_canonical_energy_weight_inverse_q": 2.6180339887498953
+    },
+    {
+      "n": 11,
+      "nonzero_momenta": 1330,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 2660,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.3174929343376376,
+      "max_symbol_residual": 8.719211076675383e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 2.220446049250313e-16,
+      "max_exchange_residual": 8.881784197001252e-15,
+      "max_canonical_record_bracket_residual": 1.5987211554602254e-14,
+      "max_curl_helicity_residual": 1.7763568394002505e-15,
+      "max_canonical_energy_weight_inverse_q": 3.1496763922832716
+    },
+    {
+      "n": 12,
+      "nonzero_momenta": 1727,
+      "min_constraint_rank": 4,
+      "exact_physical_configuration_modes": 3454,
+      "zero_momentum_unconstrained_configuration_modes": 6,
+      "minimum_khat_squared": 0.26794919243112264,
+      "max_symbol_residual": 8.837755153896094e-15,
+      "max_step_phase_residual": 2.220446049250313e-16,
+      "max_step_radius_residual": 3.3306690738754696e-16,
+      "max_exchange_residual": 1.4210854715202004e-14,
+      "max_canonical_record_bracket_residual": 1.5987211554602254e-14,
+      "max_curl_helicity_residual": 1.7763568394002505e-15,
+      "max_canonical_energy_weight_inverse_q": 3.732050807568878
+    }
+  ],
+  "nonlinear_interaction": {
+    "n": 17,
+    "seed_modes": [
+      1,
+      2
+    ],
+    "generated_force_mode_absolute": {
+      "1": 0.0002438939315860475,
+      "2": 0.0015197389855832707,
+      "3": 0.0009795953345519458,
+      "4": 0.0005671621891114693,
+      "5": 0.0021530078978246455,
+      "6": 0.0024431248478111152,
+      "7": 4.853593865695691e-17
+    },
+    "divergence_residual": 0.0
+  },
+  "variable_measure_counterexample": [
+    {
+      "n": 4,
+      "alternating_positive_measure": [
+        1,
+        2
+      ],
+      "weighted_momentum_violation": 0.0,
+      "scalar_constraint_drift_naive": 1.0,
+      "scalar_constraint_drift_trivial_canonical_repair": 0.0
+    },
+    {
+      "n": 6,
+      "alternating_positive_measure": [
+        1,
+        2
+      ],
+      "weighted_momentum_violation": 0.0,
+      "scalar_constraint_drift_naive": 1.0,
+      "scalar_constraint_drift_trivial_canonical_repair": 0.0
+    },
+    {
+      "n": 8,
+      "alternating_positive_measure": [
+        1,
+        2
+      ],
+      "weighted_momentum_violation": 0.0,
+      "scalar_constraint_drift_naive": 1.0,
+      "scalar_constraint_drift_trivial_canonical_repair": 0.0
+    },
+    {
+      "n": 12,
+      "alternating_positive_measure": [
+        1,
+        2
+      ],
+      "weighted_momentum_violation": 0.0,
+      "scalar_constraint_drift_naive": 1.0,
+      "scalar_constraint_drift_trivial_canonical_repair": 0.0
+    }
+  ]
+}

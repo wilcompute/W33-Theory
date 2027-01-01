@@ -1,0 +1,275 @@
+{
+  "vertices": 120,
+  "pure_axes": 30,
+  "conjugacy_classes": [
+    1,
+    20,
+    12,
+    12,
+    30,
+    12,
+    12,
+    20,
+    1
+  ],
+  "pair_factor_counts": {
+    "4": 30,
+    "6": 40,
+    "10": 48,
+    "30": 2
+  },
+  "cayley_integer_spectrum": {
+    "-10": 18,
+    "0": 76,
+    "6": 25,
+    "30": 1
+  },
+  "cayley_gap": "24/30",
+  "three_factor_ground_dim": 128,
+  "three_factor_controls": [
+    {
+      "class_size": 1,
+      "class_rep": 0,
+      "word_count": 120,
+      "components": 5,
+      "SVD_nontrivial": 0.5000000000000001,
+      "gap": 0.4999999999999999
+    },
+    {
+      "class_size": 20,
+      "class_rep": 1,
+      "word_count": 216,
+      "components": 1,
+      "SVD_nontrivial": 0.6029229311143558,
+      "gap": 0.3970770688856442
+    },
+    {
+      "class_size": 12,
+      "class_rep": 21,
+      "word_count": 200,
+      "components": 1,
+      "SVD_nontrivial": 0.7267383863008382,
+      "gap": 0.2732616136991618
+    },
+    {
+      "class_size": 12,
+      "class_rep": 33,
+      "word_count": 200,
+      "components": 1,
+      "SVD_nontrivial": 0.7267383863008378,
+      "gap": 0.27326161369916224
+    },
+    {
+      "class_size": 30,
+      "class_rep": 45,
+      "word_count": 284,
+      "components": 1,
+      "SVD_nontrivial": 0.8000000000000003,
+      "gap": 0.19999999999999973
+    },
+    {
+      "class_size": 12,
+      "class_rep": 75,
+      "word_count": 200,
+      "components": 1,
+      "SVD_nontrivial": 0.726738386300838,
+      "gap": 0.273261613699162
+    },
+    {
+      "class_size": 12,
+      "class_rep": 87,
+      "word_count": 200,
+      "components": 1,
+      "SVD_nontrivial": 0.7267383863008376,
+      "gap": 0.27326161369916235
+    },
+    {
+      "class_size": 20,
+      "class_rep": 99,
+      "word_count": 216,
+      "components": 1,
+      "SVD_nontrivial": 0.6029229311143557,
+      "gap": 0.3970770688856443
+    },
+    {
+      "class_size": 1,
+      "class_rep": 119,
+      "word_count": 120,
+      "components": 5,
+      "SVD_nontrivial": 0.5000000000000001,
+      "gap": 0.4999999999999999
+    }
+  ],
+  "four_factor_ground_dim": 120,
+  "four_factor_controls": [
+    {
+      "class_size": 1,
+      "word_count": 8520,
+      "ground_components": 1,
+      "gap": 0.20267937927467855
+    },
+    {
+      "class_size": 20,
+      "word_count": 6696,
+      "ground_components": 1,
+      "gap": 0.3231754537630919
+    },
+    {
+      "class_size": 12,
+      "word_count": 7000,
+      "ground_components": 1,
+      "gap": 0.23170292759123892
+    },
+    {
+      "class_size": 12,
+      "word_count": 7000,
+      "ground_components": 1,
+      "gap": 0.23170292759124003
+    },
+    {
+      "class_size": 30,
+      "word_count": 6304,
+      "ground_components": 1,
+      "gap": 0.24306529093596557
+    },
+    {
+      "class_size": 12,
+      "word_count": 7000,
+      "ground_components": 1,
+      "gap": 0.23170292759123914
+    },
+    {
+      "class_size": 12,
+      "word_count": 7000,
+      "ground_components": 1,
+      "gap": 0.23170292759123967
+    },
+    {
+      "class_size": 20,
+      "word_count": 6696,
+      "ground_components": 1,
+      "gap": 0.32317545376309226
+    },
+    {
+      "class_size": 1,
+      "word_count": 8520,
+      "ground_components": 1,
+      "gap": 0.20267937927467855
+    }
+  ],
+  "arbitrary_length_ground_space_dimension": 120,
+  "block_parent_gap": 1,
+  "block_parent_support": 4,
+  "uniform_distribution_controls": [
+    {
+      "factors": 1,
+      "min_count": 0,
+      "max_count": 1,
+      "TV": 0.75
+    },
+    {
+      "factors": 2,
+      "min_count": 4,
+      "max_count": 30,
+      "TV": 0.18333333333333332
+    },
+    {
+      "factors": 3,
+      "min_count": 120,
+      "max_count": 284,
+      "TV": 0.06555555555555556
+    },
+    {
+      "factors": 4,
+      "min_count": 6304,
+      "max_count": 8520,
+      "TV": 0.01918518518518516
+    },
+    {
+      "factors": 5,
+      "min_count": 189120,
+      "max_count": 207824,
+      "TV": 0.006572839506172843
+    },
+    {
+      "factors": 6,
+      "min_count": 6026944,
+      "max_count": 6234720,
+      "TV": 0.0020842798353909366
+    },
+    {
+      "factors": 7,
+      "min_count": 180808320,
+      "max_count": 182761664,
+      "TV": 0.0007018710562414106
+    },
+    {
+      "factors": 8,
+      "min_count": 5462569984,
+      "max_count": 5482849920,
+      "TV": 0.00022969035208046835
+    }
+  ],
+  "raw_uniform_gap_lower": "1/11817250826203334794572000000000000000000000000000000000000000000000",
+  "block_projector_overlap_upper": "217/970",
+  "block_length": 6,
+  "endpoint_controls": [
+    {
+      "prefix": 2,
+      "suffix": 3,
+      "worst_logical_left_action_norm_error": 0.3624909287022391,
+      "relative_count_error": 3.0,
+      "analytic_upper": null,
+      "one_suffix_TV_witness": 0.17464788732394373
+    },
+    {
+      "prefix": 4,
+      "suffix": 3,
+      "worst_logical_left_action_norm_error": 0.04410564938332901,
+      "relative_count_error": 0.26222222222222213,
+      "analytic_upper": 0.7108433734939755,
+      "one_suffix_TV_witness": 0.020910000769882215
+    },
+    {
+      "prefix": 6,
+      "suffix": 3,
+      "worst_logical_left_action_norm_error": 0.004923136512253979,
+      "relative_count_error": 0.02629135802469129,
+      "analytic_upper": 0.054002515519129976,
+      "one_suffix_TV_witness": 0.002256718345484063
+    },
+    {
+      "prefix": 8,
+      "suffix": 3,
+      "worst_logical_left_action_norm_error": 0.0005455872313147887,
+      "relative_count_error": 0.002807484224965684,
+      "analytic_upper": 0.0056307767668786835,
+      "one_suffix_TV_witness": 0.0002497977235772428
+    }
+  ],
+  "symmetrized_boundary_parent_2I": {
+    "prefix": 100,
+    "raw_gap_lower": "1/11817250826203334794572000000000000000000000000000000000000000000000",
+    "low_band_upper": "113288/66403497218968692334695330508944906707308363132683661510089066238103685504271080022820777205481",
+    "separation_lower": "1/170168411897328021041836800000000000000000000000000000000000000000000000",
+    "exact_group_bimodule": true
+  },
+  "Q8_full_raw_symmetry_comparator": {
+    "group": "Q8",
+    "raw_states": 1296,
+    "lowest_8_energies": [
+      0.013610482047,
+      0.013942040682,
+      0.013942040682,
+      0.013942040682,
+      0.013942040682,
+      0.013942040682,
+      0.013942040682,
+      0.013942040682
+    ],
+    "above_band": 0.6171445253240889,
+    "symmetry_commutator_residual": 1.099e-14,
+    "invariant_low_band_residual": 1.444e-14,
+    "regular_bimodule_character_residual": 2.398e-14
+  }
+}

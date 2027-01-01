@@ -1,0 +1,835 @@
+{
+  "clifford": {
+    "anticommutator_residual": 0.0,
+    "gamma_product_trace": -4.0
+  },
+  "hopf": {
+    "pure_samples": 512,
+    "max_sphere_overlap_residual": 1.1102230246251565e-15,
+    "max_fiber_residual": 9.992007221626409e-16,
+    "max_projector_residual": 3.885780586188048e-16,
+    "max_clock_phase_rotation_residual": 3.3422138886441676e-16,
+    "max_entanglement_velocity_identity_residual": 1.1102230246251565e-15,
+    "mixed_samples": 100,
+    "min_mixed_deficit": 0.25948305966266705,
+    "max_mixed_deficit": 0.9806166329635478,
+    "null_mixture": {
+      "current_and_clock_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_velocity_dilation": 1.0,
+      "clock_norm": 0.0
+    }
+  },
+  "boosts": {
+    "boost_trials": 256,
+    "max_boost_residual": 8.881784197001252e-16,
+    "max_polar_rotation_residual": 1.3327193038905524e-15,
+    "max_two_boost_composition_residual": 2.1094237467877974e-15,
+    "max_success_probability_residual": 5.551115123125783e-16,
+    "max_conformal_metric_relative_error": 1.2525775420399024e-13,
+    "examples": [
+      {
+        "first_eta": 1.3325895940901464,
+        "second_eta": 0.5036021718427475,
+        "wigner_angle": 0.23693168428836603,
+        "success_probability": 0.36321622340364823
+      },
+      {
+        "first_eta": -0.11889998919144107,
+        "second_eta": -0.666978836321675,
+        "wigner_angle": 0.02712586692308378,
+        "success_probability": 0.861514744472647
+      },
+      {
+        "first_eta": 0.242462422244619,
+        "second_eta": 0.7902767077886745,
+        "wigner_angle": 0.05171175788087716,
+        "success_probability": 0.7769157433639953
+      },
+      {
+        "first_eta": 0.12589809429760646,
+        "second_eta": 1.0939731544255478,
+        "wigner_angle": 0.06265169742781303,
+        "success_probability": 0.9368570899492168
+      },
+      {
+        "first_eta": -0.2967980760444122,
+        "second_eta": 0.40142985566804823,
+        "wigner_angle": 0.027713905552061206,
+        "success_probability": 0.9761855514854418
+      },
+      {
+        "first_eta": -0.4465080472733215,
+        "second_eta": 0.12227817192984802,
+        "wigner_angle": 0.02524755570038403,
+        "success_probability": 0.6847690605200596
+      },
+      {
+        "first_eta": -0.5960042136315697,
+        "second_eta": -0.5321819450339947,
+        "wigner_angle": 0.062185548857712346,
+        "success_probability": 0.47577303891365064
+      },
+      {
+        "first_eta": 0.9377273700933402,
+        "second_eta": -0.8677167706917683,
+        "wigner_angle": 0.33628225854487925,
+        "success_probability": 0.8393379781046477
+      }
+    ],
+    "trace_distance_amplification": [
+      {
+        "eta": 0.2,
+        "before": 0.19866933079506122,
+        "after": 0.24033379165625066,
+        "amplification": 0.04166446086118944
+      },
+      {
+        "eta": 0.6,
+        "before": 0.19866933079506122,
+        "after": 0.3464822206211635,
+        "amplification": 0.1478128898261023
+      },
+      {
+        "eta": 1.2,
+        "before": 0.19866933079506122,
+        "after": 0.5583444499042539,
+        "amplification": 0.3596751191091927
+      },
+      {
+        "eta": 2.0,
+        "before": 0.19866933079506122,
+        "after": 0.8316803652575904,
+        "amplification": 0.6330110344625292
+      }
+    ]
+  },
+  "curvature": {
+    "tangent_frames": 64,
+    "chern_density": -3,
+    "volume_S4": 26.318945069571622,
+    "chern_trace_integral": -78.95683520871486,
+    "second_chern_antihermitian_convention": 1,
+    "max_density_residual": 2.6651951770707635e-15,
+    "minimum_curvature_commutator_norm": 0.7071067811865467,
+    "berry_vs_boost": [
+      {
+        "rapidity": 0.2,
+        "gamma": 1.020066755619076,
+        "berry_norm": 0.013910206264930133,
+        "boost_rotation_norm": 0.014189338974659417,
+        "residual": 1.7017637299332478e-15
+      },
+      {
+        "rapidity": 0.6,
+        "gamma": 1.1854652182422676,
+        "berry_norm": 0.11062636969457453,
+        "boost_rotation_norm": 0.13114371349332854,
+        "residual": 1.544597783009749e-14
+      },
+      {
+        "rapidity": 1.2,
+        "gamma": 1.8106555673243747,
+        "berry_norm": 0.3165814963409363,
+        "boost_rotation_norm": 0.5732200488615976,
+        "residual": 6.755707104844078e-14
+      },
+      {
+        "rapidity": 2.0,
+        "gamma": 3.7621956910836314,
+        "berry_norm": 0.5191562227233847,
+        "boost_rotation_norm": 1.9531673041291717,
+        "residual": 2.304822999121825e-13
+      }
+    ]
+  },
+  "continuum": {
+    "samples": 153,
+    "max_projected_clock_velocity_residual": 1.1188630228279524e-16,
+    "max_finite_difference_norm_error": 6.201130720029369e-10,
+    "examples": [
+      {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "m": 0.2,
+        "D": 1.0
+      },
+      {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "m": 0.7,
+        "D": 1.0
+      },
+      {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "m": 1.3,
+        "D": 1.0
+      },
+      {
+        "p": [
+          0.3,
+          -0.5,
+          0.7
+        ],
+        "m": 0.2,
+        "D": 0.21442250696755896
+      },
+      {
+        "p": [
+          0.3,
+          -0.5,
+          0.7
+        ],
+        "m": 0.7,
+        "D": 0.6092717958449424
+      },
+      {
+        "p": [
+          0.3,
+          -0.5,
+          0.7
+        ],
+        "m": 1.3,
+        "D": 0.8189230248533257
+      },
+      {
+        "p": [
+          1.4,
+          0.2,
+          -0.1
+        ],
+        "m": 0.2,
+        "D": 0.13968605915391566
+      },
+      {
+        "p": [
+          1.4,
+          0.2,
+          -0.1
+        ],
+        "m": 0.7,
+        "D": 0.4427188724235731
+      },
+      {
+        "p": [
+          1.4,
+          0.2,
+          -0.1
+        ],
+        "m": 1.3,
+        "D": 0.6758378183830472
+      }
+    ]
+  },
+  "two_references": {
+    "samples": 200,
+    "max_calibrated_quadrature_residual": 1.1379786002407855e-15,
+    "max_uncorrected_second_pointer_error": 0.4136040531222769
+  },
+  "autonomous_clock": {
+    "settings": 27,
+    "max_phase_probability_residual": 2.4241719742690293e-13,
+    "max_spectrum_residual": 1.7763568394002505e-15,
+    "rows": [
+      {
+        "m": 0.2,
+        "p": 0.0,
+        "g": 0.04,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000002,
+        "finite_dressed_rate_deficit": 2.220446049250313e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999978,
+        "phase_probability_spread": 3.3306690738754696e-16,
+        "time": 19.634954084936208
+      },
+      {
+        "m": 0.2,
+        "p": 0.0,
+        "g": 0.01,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999979,
+        "phase_probability_spread": 3.3306690738754696e-16,
+        "time": 78.53981633974483
+      },
+      {
+        "m": 0.2,
+        "p": 0.0,
+        "g": 0.002,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999973,
+        "phase_probability_spread": 3.3306690738754696e-16,
+        "time": 392.6990816987241
+      },
+      {
+        "m": 0.2,
+        "p": 0.5,
+        "g": 0.04,
+        "D": 0.3713906763541038,
+        "exact_dressed_frequency_rate": 0.37681918488474686,
+        "finite_dressed_rate_deficit": 0.005428508530643084,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49219835379535676,
+        "phase_probability_spread": 3.608224830031759e-15,
+        "time": 52.86873186395015
+      },
+      {
+        "m": 0.2,
+        "p": 0.5,
+        "g": 0.01,
+        "D": 0.3713906763541038,
+        "exact_dressed_frequency_rate": 0.3717353161984238,
+        "finite_dressed_rate_deficit": 0.00034463984432003825,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49949270165355825,
+        "phase_probability_spread": 1.1102230246251565e-15,
+        "time": 211.4749274558006
+      },
+      {
+        "m": 0.2,
+        "p": 0.5,
+        "g": 0.002,
+        "D": 0.3713906763541038,
+        "exact_dressed_frequency_rate": 0.37140447595820913,
+        "finite_dressed_rate_deficit": 1.3799604105357854e-05,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999796798921101,
+        "phase_probability_spread": 1.138533711753098e-13,
+        "time": 1057.374637279003
+      },
+      {
+        "m": 0.2,
+        "p": 1.4,
+        "g": 0.04,
+        "D": 0.14142135623730953,
+        "exact_dressed_frequency_rate": 0.14410800682242153,
+        "finite_dressed_rate_deficit": 0.0026866505851119993,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4951135964845027,
+        "phase_probability_spread": 1.4876988529977098e-14,
+        "time": 138.84009181744892
+      },
+      {
+        "m": 0.2,
+        "p": 1.4,
+        "g": 0.01,
+        "D": 0.14142135623730953,
+        "exact_dressed_frequency_rate": 0.14159101417328124,
+        "finite_dressed_rate_deficit": 0.00016965793597170653,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4996934831332683,
+        "phase_probability_spread": 1.559863349598345e-14,
+        "time": 555.3603672697957
+      },
+      {
+        "m": 0.2,
+        "p": 1.4,
+        "g": 0.002,
+        "D": 0.14142135623730953,
+        "exact_dressed_frequency_rate": 0.14142814710116358,
+        "finite_dressed_rate_deficit": 6.790863854050366e-06,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49998773500014837,
+        "phase_probability_spread": 2.4241719742690293e-13,
+        "time": 2776.801836348978
+      },
+      {
+        "m": 0.7,
+        "p": 0.0,
+        "g": 0.04,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999989,
+        "phase_probability_spread": 2.1094237467877974e-15,
+        "time": 19.634954084936208
+      },
+      {
+        "m": 0.7,
+        "p": 0.0,
+        "g": 0.01,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.5000000000000008,
+        "phase_probability_spread": 3.6637359812630166e-15,
+        "time": 78.53981633974483
+      },
+      {
+        "m": 0.7,
+        "p": 0.0,
+        "g": 0.002,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999972,
+        "phase_probability_spread": 2.8754776337791554e-14,
+        "time": 392.6990816987241
+      },
+      {
+        "m": 0.7,
+        "p": 0.5,
+        "g": 0.04,
+        "D": 0.8137334712067349,
+        "exact_dressed_frequency_rate": 0.8138848686323474,
+        "finite_dressed_rate_deficit": 0.00015139742561254277,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4987627662775231,
+        "phase_probability_spread": 2.1094237467877974e-15,
+        "time": 24.12946594886694
+      },
+      {
+        "m": 0.7,
+        "p": 0.5,
+        "g": 0.01,
+        "D": 0.8137334712067349,
+        "exact_dressed_frequency_rate": 0.8137429473256519,
+        "finite_dressed_rate_deficit": 9.476118916995624e-06,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999206072803911,
+        "phase_probability_spread": 1.404432126150823e-14,
+        "time": 96.51786379546776
+      },
+      {
+        "m": 0.7,
+        "p": 0.5,
+        "g": 0.002,
+        "D": 0.8137334712067349,
+        "exact_dressed_frequency_rate": 0.8137338502868241,
+        "finite_dressed_rate_deficit": 3.790800892078394e-07,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.499997826374485,
+        "phase_probability_spread": 2.881028748902281e-14,
+        "time": 482.5893189773388
+      },
+      {
+        "m": 0.7,
+        "p": 1.4,
+        "g": 0.04,
+        "D": 0.4472135954999579,
+        "exact_dressed_frequency_rate": 0.44768015706367903,
+        "finite_dressed_rate_deficit": 0.0004665615637211018,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4992453906465398,
+        "phase_probability_spread": 6.938893903907228e-15,
+        "time": 43.90509206900453
+      },
+      {
+        "m": 0.7,
+        "p": 1.4,
+        "g": 0.01,
+        "D": 0.4472135954999579,
+        "exact_dressed_frequency_rate": 0.44724279842515147,
+        "finite_dressed_rate_deficit": 2.9202925193538842e-05,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.499949482629789,
+        "phase_probability_spread": 3.0309088572266774e-14,
+        "time": 175.62036827601813
+      },
+      {
+        "m": 0.7,
+        "p": 1.4,
+        "g": 0.002,
+        "D": 0.4472135954999579,
+        "exact_dressed_frequency_rate": 0.4472147637267776,
+        "finite_dressed_rate_deficit": 1.168226819669993e-06,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49999797912558747,
+        "phase_probability_spread": 1.1324274851176597e-13,
+        "time": 878.1018413800907
+      },
+      {
+        "m": 1.3,
+        "p": 0.0,
+        "g": 0.04,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.499999999999999,
+        "phase_probability_spread": 1.7763568394002505e-15,
+        "time": 19.634954084936208
+      },
+      {
+        "m": 1.3,
+        "p": 0.0,
+        "g": 0.01,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999972,
+        "phase_probability_spread": 7.438494264988549e-15,
+        "time": 78.53981633974483
+      },
+      {
+        "m": 1.3,
+        "p": 0.0,
+        "g": 0.002,
+        "D": 1.0,
+        "exact_dressed_frequency_rate": 1.0000000000000009,
+        "finite_dressed_rate_deficit": 8.881784197001252e-16,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999999999999972,
+        "phase_probability_spread": 2.220446049250313e-16,
+        "time": 392.6990816987241
+      },
+      {
+        "m": 1.3,
+        "p": 0.5,
+        "g": 0.04,
+        "D": 0.9333456062030595,
+        "exact_dressed_frequency_rate": 0.9333529416793995,
+        "finite_dressed_rate_deficit": 7.335476340020186e-06,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.499752786864174,
+        "phase_probability_spread": 4.440892098500626e-16,
+        "time": 21.037174176897995
+      },
+      {
+        "m": 1.3,
+        "p": 0.5,
+        "g": 0.01,
+        "D": 0.9333456062030595,
+        "exact_dressed_frequency_rate": 0.933346064763374,
+        "finite_dressed_rate_deficit": 4.5856031449797996e-07,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.499985211642899,
+        "phase_probability_spread": 7.438494264988549e-15,
+        "time": 84.14869670759198
+      },
+      {
+        "m": 1.3,
+        "p": 0.5,
+        "g": 0.002,
+        "D": 0.9333456062030595,
+        "exact_dressed_frequency_rate": 0.9333456245457228,
+        "finite_dressed_rate_deficit": 1.8342663277159943e-08,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49999926252906673,
+        "phase_probability_spread": 5.717648576819556e-14,
+        "time": 420.74348353795983
+      },
+      {
+        "m": 1.3,
+        "p": 1.4,
+        "g": 0.04,
+        "D": 0.6804510993672778,
+        "exact_dressed_frequency_rate": 0.6805439302770611,
+        "finite_dressed_rate_deficit": 9.283090978329245e-05,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49965155116638993,
+        "phase_probability_spread": 4.440892098500626e-16,
+        "time": 28.855790082775833
+      },
+      {
+        "m": 1.3,
+        "p": 1.4,
+        "g": 0.01,
+        "D": 0.6804510993672778,
+        "exact_dressed_frequency_rate": 0.680456904230653,
+        "finite_dressed_rate_deficit": 5.804863375202807e-06,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.49998173207861896,
+        "phase_probability_spread": 1.4876988529977098e-14,
+        "time": 115.42316033110333
+      },
+      {
+        "m": 1.3,
+        "p": 1.4,
+        "g": 0.002,
+        "D": 0.6804510993672778,
+        "exact_dressed_frequency_rate": 0.6804513315692984,
+        "finite_dressed_rate_deficit": 2.3220202061136064e-07,
+        "ideal_probability": 0.5,
+        "actual_probability": 0.4999993351632958,
+        "phase_probability_spread": 3.885780586188048e-16,
+        "time": 577.1158016555166
+      }
+    ]
+  },
+  "protected_clock": {
+    "physical_dimension": 108,
+    "logical_dimension": 12,
+    "located_loss_checks": 54,
+    "max_purification_residual": 3.645911913951879e-15
+  },
+  "history_processor": [
+    {
+      "events": 16,
+      "history_dimension": 27,
+      "g": 0.01,
+      "D": 0.5368754921931592,
+      "half_rank_probability_max_error": 1.721346041019811e-05,
+      "completion_probability": 0.9999767698771233,
+      "max_phase_dependence": 3.4861002973229915e-14
+    },
+    {
+      "events": 16,
+      "history_dimension": 27,
+      "g": 0.002,
+      "D": 0.5368754921931592,
+      "half_rank_probability_max_error": 5.101532523921204e-07,
+      "completion_probability": 0.99999909315674,
+      "max_phase_dependence": 4.3598458177029897e-13
+    },
+    {
+      "events": 16,
+      "history_dimension": 27,
+      "g": 0.0005,
+      "D": 0.5368754921931592,
+      "half_rank_probability_max_error": 4.252791044323523e-08,
+      "completion_probability": 0.9999999421593178,
+      "max_phase_dependence": 9.860862126842562e-13
+    },
+    {
+      "events": 56,
+      "history_dimension": 232,
+      "g": 0.01,
+      "D": 0.5368754921931592,
+      "half_rank_probability_max_error": 1.145208489483629e-05,
+      "completion_probability": 0.9999852722998324,
+      "max_phase_dependence": 8.15944534160451e-14
+    },
+    {
+      "events": 56,
+      "history_dimension": 232,
+      "g": 0.002,
+      "D": 0.5368754921931592,
+      "half_rank_probability_max_error": 4.5931459903558736e-07,
+      "completion_probability": 0.9999994106751511,
+      "max_phase_dependence": 2.007213839583244e-13
+    },
+    {
+      "events": 56,
+      "history_dimension": 232,
+      "g": 0.0005,
+      "D": 0.5368754921931592,
+      "half_rank_probability_max_error": 2.8709607760579736e-08,
+      "completion_probability": 0.9999999631665579,
+      "max_phase_dependence": 8.65085780787922e-13
+    }
+  ],
+  "channel": {
+    "negative_chirality_choi_eigenvalues": [
+      -0.4999999999999998,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "cp": false
+  },
+  "finite_copy": [
+    {
+      "copies": 2,
+      "symmetric_dimension": 10,
+      "exact_min": "-1/2",
+      "exact_max": "1/2",
+      "max_numeric_spectrum_or_minimum_residual": 4.440892098500626e-16,
+      "minimum_bias_shift": "1/2",
+      "uniform_sqrt_clock_error_bound": 1.4142135623730951,
+      "null_example_clipped_false_probability": 0.12500000000000006,
+      "null_example_negative_probability": 0.25
+    },
+    {
+      "copies": 3,
+      "symmetric_dimension": 20,
+      "exact_min": "-1/6",
+      "exact_max": "1/3",
+      "max_numeric_spectrum_or_minimum_residual": 1.6653345369377348e-16,
+      "minimum_bias_shift": "1/6",
+      "uniform_sqrt_clock_error_bound": 0.816496580927726,
+      "null_example_clipped_false_probability": 0.08333333333333334,
+      "null_example_negative_probability": 0.4999999999999998
+    },
+    {
+      "copies": 4,
+      "symmetric_dimension": 35,
+      "exact_min": "-1/6",
+      "exact_max": "1/3",
+      "max_numeric_spectrum_or_minimum_residual": 2.636779683484747e-16,
+      "minimum_bias_shift": "1/6",
+      "uniform_sqrt_clock_error_bound": 0.816496580927726,
+      "null_example_clipped_false_probability": 0.05208333333333339,
+      "null_example_negative_probability": 0.49999999999999933
+    },
+    {
+      "copies": 5,
+      "symmetric_dimension": 56,
+      "exact_min": "-1/10",
+      "exact_max": "3/10",
+      "max_numeric_spectrum_or_minimum_residual": 2.220446049250313e-16,
+      "minimum_bias_shift": "1/10",
+      "uniform_sqrt_clock_error_bound": 0.6324555320336759,
+      "null_example_clipped_false_probability": 0.04375000000000007,
+      "null_example_negative_probability": 0.562499999999999
+    },
+    {
+      "copies": 6,
+      "symmetric_dimension": 84,
+      "exact_min": "-1/10",
+      "exact_max": "3/10",
+      "max_numeric_spectrum_or_minimum_residual": 3.3306690738754696e-16,
+      "minimum_bias_shift": "1/10",
+      "uniform_sqrt_clock_error_bound": 0.6324555320336759,
+      "null_example_clipped_false_probability": 0.03645833333333338,
+      "null_example_negative_probability": 0.6562499999999994
+    },
+    {
+      "copies": 7,
+      "symmetric_dimension": 120,
+      "exact_min": "-1/14",
+      "exact_max": "2/7",
+      "max_numeric_spectrum_or_minimum_residual": 5.551115123125783e-16,
+      "minimum_bias_shift": "1/14",
+      "uniform_sqrt_clock_error_bound": 0.5345224838248488,
+      "null_example_clipped_false_probability": 0.028273809523809524,
+      "null_example_negative_probability": 0.53125
+    },
+    {
+      "copies": 8,
+      "symmetric_dimension": 165,
+      "exact_min": "-1/14",
+      "exact_max": "2/7",
+      "max_numeric_spectrum_or_minimum_residual": 5.551115123125783e-16,
+      "minimum_bias_shift": "1/14",
+      "uniform_sqrt_clock_error_bound": 0.5345224838248488,
+      "null_example_clipped_false_probability": 0.0260881696428572,
+      "null_example_negative_probability": 0.59375
+    },
+    {
+      "copies": 9,
+      "symmetric_dimension": 220,
+      "exact_min": "-1/18",
+      "exact_max": "5/18",
+      "max_numeric_spectrum_or_minimum_residual": 7.216449660063518e-16,
+      "minimum_bias_shift": "1/18",
+      "uniform_sqrt_clock_error_bound": 0.4714045207910317,
+      "null_example_clipped_false_probability": 0.022894965277777783,
+      "null_example_negative_probability": 0.6757812499999998
+    },
+    {
+      "copies": 10,
+      "symmetric_dimension": 286,
+      "exact_min": "-1/18",
+      "exact_max": "5/18",
+      "max_numeric_spectrum_or_minimum_residual": 9.71445146547012e-16,
+      "minimum_bias_shift": "1/18",
+      "uniform_sqrt_clock_error_bound": 0.4714045207910317,
+      "null_example_clipped_false_probability": 0.019618055555555545,
+      "null_example_negative_probability": 0.5371093750000002
+    },
+    {
+      "copies": 11,
+      "symmetric_dimension": 364,
+      "exact_min": "-1/22",
+      "exact_max": "3/11",
+      "max_numeric_spectrum_or_minimum_residual": 9.020562075079397e-17,
+      "minimum_bias_shift": "1/22",
+      "uniform_sqrt_clock_error_bound": 0.4264014327112209,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 12,
+      "symmetric_dimension": 455,
+      "exact_min": "-1/22",
+      "exact_max": "3/11",
+      "max_numeric_spectrum_or_minimum_residual": 0.0,
+      "minimum_bias_shift": "1/22",
+      "uniform_sqrt_clock_error_bound": 0.4264014327112209,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 13,
+      "symmetric_dimension": 560,
+      "exact_min": "-1/26",
+      "exact_max": "7/26",
+      "max_numeric_spectrum_or_minimum_residual": 0.0,
+      "minimum_bias_shift": "1/26",
+      "uniform_sqrt_clock_error_bound": 0.3922322702763681,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 14,
+      "symmetric_dimension": 680,
+      "exact_min": "-1/26",
+      "exact_max": "7/26",
+      "max_numeric_spectrum_or_minimum_residual": 2.636779683484747e-16,
+      "minimum_bias_shift": "1/26",
+      "uniform_sqrt_clock_error_bound": 0.3922322702763681,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 15,
+      "symmetric_dimension": 816,
+      "exact_min": "-1/30",
+      "exact_max": "4/15",
+      "max_numeric_spectrum_or_minimum_residual": 6.938893903907228e-18,
+      "minimum_bias_shift": "1/30",
+      "uniform_sqrt_clock_error_bound": 0.3651483716701107,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 16,
+      "symmetric_dimension": 969,
+      "exact_min": "-1/30",
+      "exact_max": "4/15",
+      "max_numeric_spectrum_or_minimum_residual": 2.0816681711721685e-17,
+      "minimum_bias_shift": "1/30",
+      "uniform_sqrt_clock_error_bound": 0.3651483716701107,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 17,
+      "symmetric_dimension": 1140,
+      "exact_min": "-1/34",
+      "exact_max": "9/34",
+      "max_numeric_spectrum_or_minimum_residual": 2.7755575615628914e-17,
+      "minimum_bias_shift": "1/34",
+      "uniform_sqrt_clock_error_bound": 0.3429971702850177,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    },
+    {
+      "copies": 18,
+      "symmetric_dimension": 1330,
+      "exact_min": "-1/34",
+      "exact_max": "9/34",
+      "max_numeric_spectrum_or_minimum_residual": 2.0816681711721685e-17,
+      "minimum_bias_shift": "1/34",
+      "uniform_sqrt_clock_error_bound": 0.3429971702850177,
+      "null_example_clipped_false_probability": null,
+      "null_example_negative_probability": null
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "wilson": {
+    "t": "1/16",
+    "T": "1/8",
+    "kinetic_four_link_signature": [
+      "-1/2",
+      "-1/3",
+      "-1/3",
+      "-1/8",
+      "-7/48",
+      "-5/24"
+    ],
+    "single_orbital_spectator_shift": "1/6",
+    "spectator_count_difference": 9,
+    "kinetic_interface_single_particle_shift": "1/6",
+    "degree": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "relative_onsite": [
+      "3/4",
+      "3/4",
+      "-3/4",
+      "-3/4"
+    ],
+    "primitive_directed_hops_per_axis_per_cell": 8,
+    "contact_6": "1/48",
+    "contact_bar3": "-1/24",
+    "contact_6_over_T": "1/6",
+    "contact_bar3_over_T": "-1/3",
+    "naive_doubled_signature": [
+      "-3/4",
+      "-1/12",
+      "-1/12",
+      "-1/8",
+      "-23/48",
+      "1/24"
+    ],
+    "signed_checkerboard_signature": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "-1/8",
+      "3/16",
+      "3/8"
+    ],
+    "optimal_interface_links": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "optimal_interface_signs": [
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "pair_signature_congruence_census": {
+      "(0, 16, 0, 0)": 144,
+      "(0, 0, 0, 0)": 48,
+      "(0, -16, 0, 0)": 144,
+      "(0, 0, -24, -16)": 96,
+      "(0, 0, -20, -24)": 192,
+      "(-6, 0, -3, 6)": 6
+    },
+    "optimal_contact_abs_numerators": [
+      2,
+      4
+    ],
+    "tables": [
+      {
+        "L": 3,
+        "momenta": 27,
+        "zero_nodes": 1,
+        "min_nonzero_energy": 0.4330127018922193,
+        "square_residual": 4.440892098500626e-16
+      },
+      {
+        "L": 4,
+        "momenta": 64,
+        "zero_nodes": 1,
+        "min_nonzero_energy": 0.35355339059327373,
+        "square_residual": 2.220446049250313e-16
+      },
+      {
+        "L": 8,
+        "momenta": 512,
+        "zero_nodes": 1,
+        "min_nonzero_energy": 0.19134171618254486,
+        "square_residual": 6.661338147750939e-16
+      },
+      {
+        "L": 16,
+        "momenta": 4096,
+        "zero_nodes": 1,
+        "min_nonzero_energy": 0.09754516100806414,
+        "square_residual": 8.881784197001252e-16
+      },
+      {
+        "L": 32,
+        "momenta": 32768,
+        "zero_nodes": 1,
+        "min_nonzero_energy": 0.049008570164780295,
+        "square_residual": 8.881784197001252e-16
+      }
+    ],
+    "real_space_spectral_residual": 4.551914400963142e-15
+  },
+  "statistics": {
+    "ordered_moves": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "states": [
+      6,
+      5,
+      12,
+      9,
+      10,
+      3,
+      6
+    ],
+    "fermionic_signs": [
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "fermionic_loop_product": -1,
+    "bosonic_loop_product": 1,
+    "static_link_connection_loop_product": 1,
+    "fermi_spectrum": [
+      -2.0000000000000004,
+      -1.9999999999999991,
+      -0.5000000000000002,
+      1.815453117016361e-16,
+      1.5,
+      1.5000000000000009
+    ],
+    "boson_spectrum": [
+      -2.2655644370746377,
+      -1.2807764064044151,
+      -1.2807764064044143,
+      0.7807764064044145,
+      0.7807764064044151,
+      1.7655644370746373
+    ],
+    "spectral_max_difference": 0.7807764064044143
+  },
+  "fermionization": [
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "edge_qubits": 3,
+      "loop_checks": false,
+      "even_Fock_dimension": 8,
+      "all_majorana_edge_and_vertex_checks": 10,
+      "max_intertwiner_residual": 0.0,
+      "colored_two_particle_states": 54,
+      "max_colored_hopping_residual": 0.0,
+      "max_colored_current_residual": 0.0
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "edge_qubits": 4,
+      "loop_checks": true,
+      "even_Fock_dimension": 8,
+      "all_majorana_edge_and_vertex_checks": 12,
+      "max_intertwiner_residual": 0.0,
+      "colored_two_particle_states": 54,
+      "max_colored_hopping_residual": 0.0,
+      "max_colored_current_residual": 0.0
+    }
+  ]
+}
