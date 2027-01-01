@@ -1,0 +1,204 @@
+{
+  "status": "PASS",
+  "physical_sector": 220,
+  "checks": 1244,
+  "third_order_cases": [
+    {
+      "theta": 0.0,
+      "link_angle": 0.0,
+      "zrot": 0.0,
+      "coefficient": 0.46296296296296313,
+      "residual": 4.996003610813204e-16
+    },
+    {
+      "theta": 0.0,
+      "link_angle": 0.0,
+      "zrot": 0.19,
+      "coefficient": 0.4629629629629631,
+      "residual": 5.551115123125783e-16
+    },
+    {
+      "theta": 0.0,
+      "link_angle": 0.27,
+      "zrot": 0.0,
+      "coefficient": 0.46296296296296324,
+      "residual": 4.710277376051326e-16
+    },
+    {
+      "theta": 0.0,
+      "link_angle": 0.27,
+      "zrot": 0.19,
+      "coefficient": 0.46296296296296324,
+      "residual": 5.661048867003677e-16
+    },
+    {
+      "theta": 0.23,
+      "link_angle": 0.0,
+      "zrot": 0.0,
+      "coefficient": 0.42737840071563654,
+      "residual": 5.552019092069734e-16
+    },
+    {
+      "theta": 0.23,
+      "link_angle": 0.0,
+      "zrot": 0.19,
+      "coefficient": 0.4273784007156366,
+      "residual": 5.855045090355223e-16
+    },
+    {
+      "theta": 0.23,
+      "link_angle": 0.27,
+      "zrot": 0.0,
+      "coefficient": 0.42737840071563654,
+      "residual": 5.900916318210353e-16
+    },
+    {
+      "theta": 0.23,
+      "link_angle": 0.27,
+      "zrot": 0.19,
+      "coefficient": 0.4273784007156366,
+      "residual": 4.577566798522237e-16
+    },
+    {
+      "theta": 0.7853981633974483,
+      "link_angle": 0.0,
+      "zrot": 0.0,
+      "coefficient": 0.23148148148148154,
+      "residual": 1.942971025912791e-16
+    },
+    {
+      "theta": 0.7853981633974483,
+      "link_angle": 0.0,
+      "zrot": 0.19,
+      "coefficient": 0.23148148148148154,
+      "residual": 2.0014830212433607e-16
+    },
+    {
+      "theta": 0.7853981633974483,
+      "link_angle": 0.27,
+      "zrot": 0.0,
+      "coefficient": 0.23148148148148162,
+      "residual": 1.962615573354719e-16
+    },
+    {
+      "theta": 0.7853981633974483,
+      "link_angle": 0.27,
+      "zrot": 0.19,
+      "coefficient": 0.23148148148148157,
+      "residual": 2.306595211858756e-16
+    },
+    {
+      "theta": 1.1,
+      "link_angle": 0.0,
+      "zrot": 0.0,
+      "coefficient": 0.33054069818193066,
+      "residual": 3.887697907941333e-16
+    },
+    {
+      "theta": 1.1,
+      "link_angle": 0.0,
+      "zrot": 0.19,
+      "coefficient": 0.33054069818193066,
+      "residual": 3.554447978966673e-16
+    },
+    {
+      "theta": 1.1,
+      "link_angle": 0.27,
+      "zrot": 0.0,
+      "coefficient": 0.33054069818193066,
+      "residual": 3.734130795427979e-16
+    },
+    {
+      "theta": 1.1,
+      "link_angle": 0.27,
+      "zrot": 0.19,
+      "coefficient": 0.33054069818193066,
+      "residual": 4.0815798435103034e-16
+    },
+    {
+      "theta": 1.5707963267948966,
+      "link_angle": 0.0,
+      "zrot": 0.0,
+      "coefficient": 0.46296296296296313,
+      "residual": 4.996003610813204e-16
+    },
+    {
+      "theta": 1.5707963267948966,
+      "link_angle": 0.0,
+      "zrot": 0.19,
+      "coefficient": 0.4629629629629631,
+      "residual": 4.847302891456678e-16
+    },
+    {
+      "theta": 1.5707963267948966,
+      "link_angle": 0.27,
+      "zrot": 0.0,
+      "coefficient": 0.46296296296296324,
+      "residual": 5.117875266520903e-16
+    },
+    {
+      "theta": 1.5707963267948966,
+      "link_angle": 0.27,
+      "zrot": 0.19,
+      "coefficient": 0.46296296296296313,
+      "residual": 5.661048867003677e-16
+    }
+  ],
+  "numeric": [
+    {
+      "t": 0.18,
+      "relative_third_order": 0.01266120835011215,
+      "amp": 0.001332907368727349,
+      "pred": 0.0013500000000000005,
+      "lowest_gap": 1.3835512581953795,
+      "dressed_source_loss_defect": 1.1102230246251565e-16,
+      "electric_before": 0.007602545626260558,
+      "electric_after": 2.992397454375102,
+      "pop_right_bare": 0.9924656805039871,
+      "continuity_residual": 1.7355908377147955e-15
+    },
+    {
+      "t": 0.09,
+      "relative_third_order": 0.0031597545471440513,
+      "amp": 0.00016821679142016947,
+      "pred": 0.00016875000000000006,
+      "lowest_gap": 1.3966758141725855,
+      "dressed_source_loss_defect": 1.3456838726346263e-16,
+      "electric_before": 0.001881132963922895,
+      "electric_after": 2.998118867032108,
+      "pop_right_bare": 0.9981229242686414,
+      "continuity_residual": 1.0694570229397016e-15
+    },
+    {
+      "t": 0.045,
+      "relative_third_order": 0.0007896305296463371,
+      "amp": 2.107709373101528e-05,
+      "pred": 2.1093750000000008e-05,
+      "lowest_gap": 1.3992697263136353,
+      "dressed_source_loss_defect": 1.1102230246251565e-16,
+      "electric_before": 0.00046912887192925576,
+      "electric_after": 2.999530871283592,
+      "pop_right_bare": 0.9995311214478562,
+      "continuity_residual": 9.880334397860402e-16
+    },
+    {
+      "t": 0.0225,
+      "relative_third_order": 0.00019738897250237586,
+      "amp": 2.636198290795171e-06,
+      "pred": 2.636718750000001e-06,
+      "lowest_gap": 1.3998300430503186,
+      "dressed_source_loss_defect": 2.078564449135022e-16,
+      "electric_before": 0.00011721110966218766,
+      "electric_after": 2.999882789891889,
+      "pop_right_bare": 0.9998828048139056,
+      "continuity_residual": 1.1575484494541488e-15
+    }
+  ],
+  "ordered_link_commutator_frob": 1.414213562373095,
+  "gauss_residual": 0,
+  "kramers_residual": 1.085373281443296e-14,
+  "kramers_source_residual": 4.263668158381544e-15,
+  "during_transport_loss_defect": 2.246498775185834e-13,
+  "recovery_residual": 3.004475486788468e-13,
+  "worst_recovered_entanglement_fidelity": 0.9999999999991438
+}

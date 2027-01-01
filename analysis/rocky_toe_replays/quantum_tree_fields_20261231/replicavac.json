@@ -1,0 +1,52 @@
+{
+  "pure_left": {
+    "dimension": 495,
+    "product_score": 0.24999999999999992,
+    "highest_observed_eigenvalue": 0.833333333333,
+    "residual_pass": true,
+    "terms": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      -0.111111111111,
+      -0.222222222222
+    ],
+    "one_body_full_rank": [
+      true,
+      true,
+      true
+    ],
+    "casimirs_LR": [
+      9.333333333333,
+      3.333333333333
+    ],
+    "determinant_square_witness": 0.7777777777777777
+  },
+  "unrestricted": {
+    "dimension": 27405,
+    "product_score": 0.24999999999999994,
+    "highest_observed_eigenvalue": 0.916666666667,
+    "residual_pass": true,
+    "terms": [
+      0.333333333333,
+      0.333333333333,
+      -0.0,
+      0.0,
+      0.0,
+      -0.055555555556,
+      -0.194444444444
+    ],
+    "one_body_full_rank": [
+      true,
+      true,
+      true
+    ],
+    "casimirs_LR": [
+      5.333333333333,
+      5.333333333333
+    ],
+    "determinant_square_witness": null
+  }
+}
