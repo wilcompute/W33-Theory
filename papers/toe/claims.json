@@ -1902,5 +1902,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13195_judge.py",
   "kill": "a nonzero product of a ten and a five bar"
+ },
+ {
+  "id": "I205",
+  "claim": "A generic rank five monad on the quintic with a free order five quotient has three families and one doublet pair and no triplet and a rank one up quark table and one vectorlike pair of up type antiquarks",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13196_main.py",
+  "kill": "a triplet or a second doublet pair"
+ },
+ {
+  "id": "I206",
+  "claim": "In this model the cubic couplings of one ten and two five bars and the closed triple products of three tens all vanish so holomorphic proton decay is absent through fourth order at tree level",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13196_massey.py",
+  "kill": "a nonzero closed triple product"
+ },
+ {
+  "id": "I207",
+  "claim": "A stable symplectic rank four bundle in the second E8 cancels the remaining second Chern class exactly and leaves a hidden SO11",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13196_hidden.py",
+  "kill": "a second section of its exterior square"
  }
 ]

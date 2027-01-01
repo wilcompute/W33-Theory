@@ -18198,5 +18198,40 @@
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/icosian_clock_20270101/history/history.py",
   "kill": "mass-phase dependence or incorrect projected/finite reference spectrum"
+ },
+ {
+  "id": "L2601",
+  "claim": "One generic rank five bundle has three families and exactly one doublet pair and no triplet and an up quark table of rank one and one extra pair of up type quarks",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13196_main.py",
+  "kill": "a triplet or a second doublet pair in this case"
+ },
+ {
+  "id": "L2602",
+  "claim": "The triple products that describe exchange of heavy twins between four matter particles all vanish in this case while another kind of space has a nonzero one",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13196_massey.py",
+  "kill": "a nonzero closed triple product in this case"
+ },
+ {
+  "id": "L2603",
+  "claim": "By the charge of the thirteenth carrier bottom and tau masses need no height while the third order proton decay couplings need one",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13196_low.py",
+  "kill": "a neutral coupling that breaks this count"
+ },
+ {
+  "id": "L2604",
+  "claim": "A symplectic rank four bundle with six O(-1) and sixteen O and six O(1) fills the missing six units of curvature and is stable and allows the five step clock",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13196_hidden.py",
+  "kill": "a second section of its exterior square"
+ },
+ {
+  "id": "L2605",
+  "claim": "Condensation in the hidden SO11 without light matter gives a gravitino near 4e4 GeV at equal strength and far less with its light matter",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13196_susy.py",
+  "kill": "another relation between the condensate and the gravitino"
  }
 ]

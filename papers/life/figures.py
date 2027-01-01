@@ -495,3 +495,10 @@ b25 = json.load(open(os.path.join(D8, "toe_pass13195_run.json"))); g25 = b25["g"
 for tb, cl in ((2, "0.55"), (10, A)): ax[1].plot(k25, [R25.top(k * g25, *b25["best"][1:4], tb) for k in k25], color=cl, lw=2, label="ratio of Higgs fields %d" % tb)
 ax[1].axhline(163, color="0.3", lw=1, ls="--"); ax[1].text(1.35, 155, "measured", fontsize=9, va="top"); ax[1].set_xlabel("coupling / strength at the meeting point"); ax[1].set_ylabel("running top mass (GeV)"); ax[1].set_ylim(0, 210); ax[1].legend(frameon=False, fontsize=8.5, loc="lower right")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_fullheight.pdf")); f.savefig(os.path.join(H, "fig_fullheight.png"), dpi=110)
+
+import sys; sys.path.insert(0, os.path.join(D8, "..", "analysis")); import toe_pass13196_susy as S26
+f, ax = plt.subplots(1, 2, figsize=(9.6, 3.4)); ax[0].barh([1], [4], height=.45, color=A, label="our field"); ax[0].barh([1], [5.95], left=[4.05], height=.45, color="0.6", label="second field"); ax[0].barh([0], [10], height=.45, color="0.3", label="needed"); ax[0].set_yticks([0, 1]); ax[0].set_yticklabels(["needed", "supplied"]); ax[0].set_ylim(-.5, 2.1); ax[0].set_xlabel("units of curvature"); ax[0].legend(frameon=False, fontsize=8.5, ncol=3, loc="upper center")
+d26 = np.linspace(20, 35, 40)
+for b, cl, n in ((27, A, "no light hidden matter"), (20, "0.55", "some light hidden matter")): ax[1].plot(d26, [S26.m(2e16, x, 0, b) for x in d26], color=cl, lw=2, label=n)
+ax[1].axhspan(1e3, 1e5, color="0.88", lw=0); ax[1].axvline(25, color="0.3", lw=1, ls="--"); ax[1].text(25.3, 3e-3, "as strong as ours", fontsize=9); ax[1].set_yscale("log"); ax[1].set_ylim(1e-3, 1e8); ax[1].set_xlabel("weakness of the hidden force (inverse strength)"); ax[1].set_ylabel("gravitino mass (GeV)"); ax[1].legend(frameon=False, fontsize=8.5, loc="upper right")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_onehiggs.pdf")); f.savefig(os.path.join(H, "fig_onehiggs.png"), dpi=110)
