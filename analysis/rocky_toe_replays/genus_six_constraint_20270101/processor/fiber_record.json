@@ -1,0 +1,74 @@
+{
+  "linear_map_record_gates": [
+    {
+      "generator": "even",
+      "eta": 0.1,
+      "polar_arctan_residual": 8.309947984835212e-15,
+      "tangent_error": 0.0033134750883791757,
+      "full_record_fidelity": 0.9994990187679313,
+      "max_coherent_error": 0.0223840120027303
+    },
+    {
+      "generator": "even",
+      "eta": 0.5,
+      "polar_arctan_residual": 5.067968710363714e-15,
+      "tangent_error": 0.07270478199838738,
+      "full_record_fidelity": 0.9994991647972065,
+      "max_coherent_error": 0.022380749037426092
+    },
+    {
+      "generator": "even",
+      "eta": 1.0,
+      "polar_arctan_residual": 3.2697139895147804e-15,
+      "tangent_error": 0.21460183660255117,
+      "full_record_fidelity": 0.9994996206727197,
+      "max_coherent_error": 0.02237055962228469
+    },
+    {
+      "generator": "orientation_odd",
+      "eta": 0.1,
+      "polar_arctan_residual": 3.4312269937685953e-15,
+      "tangent_error": 0.003313475088380684,
+      "full_record_fidelity": 0.9994990126818083,
+      "max_coherent_error": 0.022384147984388484
+    },
+    {
+      "generator": "orientation_odd",
+      "eta": 0.5,
+      "polar_arctan_residual": 3.972049929876365e-15,
+      "tangent_error": 0.07270478199838805,
+      "full_record_fidelity": 0.9994990126818096,
+      "max_coherent_error": 0.022384147984388484
+    },
+    {
+      "generator": "orientation_odd",
+      "eta": 1.0,
+      "polar_arctan_residual": 7.386800720057154e-15,
+      "tangent_error": 0.21460183660255192,
+      "full_record_fidelity": 0.9994990126818083,
+      "max_coherent_error": 0.022384147984388505
+    }
+  ],
+  "numerical_finite_angle_Lie_ranks": [
+    [
+      0.01,
+      80
+    ],
+    [
+      0.1,
+      80
+    ],
+    [
+      0.5,
+      80
+    ],
+    [
+      1.0,
+      80
+    ]
+  ],
+  "native_fiber_vs_raw_Fourier_metric_commutator_ratios": [
+    0.13147815190838222,
+    0.26603162855453727
+  ]
+}

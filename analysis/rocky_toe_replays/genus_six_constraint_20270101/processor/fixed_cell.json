@@ -1,0 +1,32 @@
+[
+  {
+    "N": 4,
+    "L": 4,
+    "cells": 16,
+    "local_cell_coefficient": 4,
+    "worst_fidelity": 0.9720754166856722,
+    "worst_coherent_error": 0.16769704601753163,
+    "rigorous_bound": 1.2623486392496561,
+    "max_final_bus": 1.098820056245558e-05
+  },
+  {
+    "N": 8,
+    "L": 8,
+    "cells": 64,
+    "local_cell_coefficient": 4,
+    "worst_fidelity": 0.9996175942737966,
+    "worst_coherent_error": 0.019556131819157645,
+    "rigorous_bound": 0.2980999273811381,
+    "max_final_bus": 5.2424822611542446e-08
+  },
+  {
+    "N": 16,
+    "L": 16,
+    "cells": 256,
+    "local_cell_coefficient": 4,
+    "worst_fidelity": 0.9999942218719929,
+    "worst_coherent_error": 0.0024037754363358836,
+    "rigorous_bound": 0.07121824102101224,
+    "max_final_bus": 1.899753587056369e-10
+  }
+]

@@ -1,0 +1,1041 @@
+{
+  "status": "PASS",
+  "exact": {
+    "gamma": [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "-I",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-I"
+        ],
+        [
+          "I",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "I",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "-I",
+          "0",
+          "0"
+        ],
+        [
+          "I",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "I"
+        ],
+        [
+          "0",
+          "0",
+          "-I",
+          "0"
+        ]
+      ]
+    ],
+    "anticommutator_checks": 25,
+    "determinant": "(-2*t**2 + 3*x0**2 + 3*x1**2 + 3*x2**2 + 3*x3**2 + 3*x4**2)**2/4",
+    "microscopic_pair_basis_checks": 6,
+    "spatial_Lie_checks": 15,
+    "spin5_generators": 10,
+    "spin5_action_checks": 50,
+    "boost_action_checks": 30,
+    "sym_parent_spectrum": {
+      "0": 4,
+      "3/2": 4
+    },
+    "full_extra_sector": "2 tr(X) I_4",
+    "hopf_polynomial_identity": true,
+    "hopf_bilinears": [
+      "2*a0*a2 + 2*a1*a3 + 2*b0*b2 + 2*b1*b3",
+      "-a0**2 + a1**2 + a2**2 - a3**2 - b0**2 + b1**2 + b2**2 - b3**2",
+      "2*a0*b2 + 2*a1*b3 - 2*a2*b0 - 2*a3*b1",
+      "2*a0*a1 - 2*a2*a3 + 2*b0*b1 - 2*b2*b3",
+      "2*a0*b1 - 2*a1*b0 - 2*a2*b3 + 2*a3*b2"
+    ],
+    "examples": [
+      {
+        "X": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "D_eigenvalues": {
+          "2": 2,
+          "0": 2
+        },
+        "velocity_form": "0",
+        "rank": 2
+      },
+      {
+        "X": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "D_eigenvalues": {
+          "3": 2,
+          "1": 2
+        },
+        "velocity_form": "-2",
+        "rank": 4
+      },
+      {
+        "X": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "D_eigenvalues": {
+          "3": 4
+        },
+        "velocity_form": "-6",
+        "rank": 4
+      },
+      {
+        "X": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-1/2"
+          ]
+        ],
+        "D_eigenvalues": {
+          "3": 2,
+          "0": 2
+        },
+        "velocity_form": "0",
+        "rank": 2
+      },
+      {
+        "X": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "D_eigenvalues": {
+          "-sqrt(3)": 2,
+          "sqrt(3)": 2
+        },
+        "velocity_form": "2",
+        "rank": 4
+      }
+    ]
+  },
+  "unique_spin": [
+    {
+      "k": 1,
+      "j": "1/2",
+      "classification": "zero_operator",
+      "branches": []
+    },
+    {
+      "k": 2,
+      "j": "1",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "0",
+          "b_null": "0",
+          "ADM_velocity_form": "-2"
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "j": "3/2",
+      "classification": "exact_ADM",
+      "branches": [
+        {
+          "m": "1/2",
+          "b_null": "-1/2",
+          "ADM_velocity_form": "0"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-1/2",
+          "ADM_velocity_form": "0"
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "j": "2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "1",
+          "b_null": "-1",
+          "ADM_velocity_form": "2"
+        },
+        {
+          "m": "0",
+          "b_null": "-1/2",
+          "ADM_velocity_form": "0"
+        },
+        {
+          "m": "-1",
+          "b_null": "-1",
+          "ADM_velocity_form": "2"
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "j": "5/2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "3/2",
+          "b_null": "-3/2",
+          "ADM_velocity_form": "4"
+        },
+        {
+          "m": "1/2",
+          "b_null": "-2/3",
+          "ADM_velocity_form": "2/3"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-2/3",
+          "ADM_velocity_form": "2/3"
+        },
+        {
+          "m": "-3/2",
+          "b_null": "-3/2",
+          "ADM_velocity_form": "4"
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "j": "3",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "2",
+          "b_null": "-2",
+          "ADM_velocity_form": "6"
+        },
+        {
+          "m": "1",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "0",
+          "b_null": "-2/3",
+          "ADM_velocity_form": "2/3"
+        },
+        {
+          "m": "-1",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "-2",
+          "b_null": "-2",
+          "ADM_velocity_form": "6"
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "j": "7/2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "5/2",
+          "b_null": "-5/2",
+          "ADM_velocity_form": "8"
+        },
+        {
+          "m": "3/2",
+          "b_null": "-11/10",
+          "ADM_velocity_form": "12/5"
+        },
+        {
+          "m": "1/2",
+          "b_null": "-3/4",
+          "ADM_velocity_form": "1"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-3/4",
+          "ADM_velocity_form": "1"
+        },
+        {
+          "m": "-3/2",
+          "b_null": "-11/10",
+          "ADM_velocity_form": "12/5"
+        },
+        {
+          "m": "-5/2",
+          "b_null": "-5/2",
+          "ADM_velocity_form": "8"
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "j": "4",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "3",
+          "b_null": "-3",
+          "ADM_velocity_form": "10"
+        },
+        {
+          "m": "2",
+          "b_null": "-4/3",
+          "ADM_velocity_form": "10/3"
+        },
+        {
+          "m": "1",
+          "b_null": "-13/15",
+          "ADM_velocity_form": "22/15"
+        },
+        {
+          "m": "0",
+          "b_null": "-3/4",
+          "ADM_velocity_form": "1"
+        },
+        {
+          "m": "-1",
+          "b_null": "-13/15",
+          "ADM_velocity_form": "22/15"
+        },
+        {
+          "m": "-2",
+          "b_null": "-4/3",
+          "ADM_velocity_form": "10/3"
+        },
+        {
+          "m": "-3",
+          "b_null": "-3",
+          "ADM_velocity_form": "10"
+        }
+      ]
+    },
+    {
+      "k": 9,
+      "j": "9/2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "7/2",
+          "b_null": "-7/2",
+          "ADM_velocity_form": "12"
+        },
+        {
+          "m": "5/2",
+          "b_null": "-11/7",
+          "ADM_velocity_form": "30/7"
+        },
+        {
+          "m": "3/2",
+          "b_null": "-1",
+          "ADM_velocity_form": "2"
+        },
+        {
+          "m": "1/2",
+          "b_null": "-4/5",
+          "ADM_velocity_form": "6/5"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-4/5",
+          "ADM_velocity_form": "6/5"
+        },
+        {
+          "m": "-3/2",
+          "b_null": "-1",
+          "ADM_velocity_form": "2"
+        },
+        {
+          "m": "-5/2",
+          "b_null": "-11/7",
+          "ADM_velocity_form": "30/7"
+        },
+        {
+          "m": "-7/2",
+          "b_null": "-7/2",
+          "ADM_velocity_form": "12"
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "j": "5",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "4",
+          "b_null": "-4",
+          "ADM_velocity_form": "14"
+        },
+        {
+          "m": "3",
+          "b_null": "-29/16",
+          "ADM_velocity_form": "21/4"
+        },
+        {
+          "m": "2",
+          "b_null": "-8/7",
+          "ADM_velocity_form": "18/7"
+        },
+        {
+          "m": "1",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "0",
+          "b_null": "-4/5",
+          "ADM_velocity_form": "6/5"
+        },
+        {
+          "m": "-1",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "-2",
+          "b_null": "-8/7",
+          "ADM_velocity_form": "18/7"
+        },
+        {
+          "m": "-3",
+          "b_null": "-29/16",
+          "ADM_velocity_form": "21/4"
+        },
+        {
+          "m": "-4",
+          "b_null": "-4",
+          "ADM_velocity_form": "14"
+        }
+      ]
+    },
+    {
+      "k": 11,
+      "j": "11/2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "9/2",
+          "b_null": "-9/2",
+          "ADM_velocity_form": "16"
+        },
+        {
+          "m": "7/2",
+          "b_null": "-37/18",
+          "ADM_velocity_form": "56/9"
+        },
+        {
+          "m": "5/2",
+          "b_null": "-31/24",
+          "ADM_velocity_form": "19/6"
+        },
+        {
+          "m": "3/2",
+          "b_null": "-27/28",
+          "ADM_velocity_form": "13/7"
+        },
+        {
+          "m": "1/2",
+          "b_null": "-5/6",
+          "ADM_velocity_form": "4/3"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-5/6",
+          "ADM_velocity_form": "4/3"
+        },
+        {
+          "m": "-3/2",
+          "b_null": "-27/28",
+          "ADM_velocity_form": "13/7"
+        },
+        {
+          "m": "-5/2",
+          "b_null": "-31/24",
+          "ADM_velocity_form": "19/6"
+        },
+        {
+          "m": "-7/2",
+          "b_null": "-37/18",
+          "ADM_velocity_form": "56/9"
+        },
+        {
+          "m": "-9/2",
+          "b_null": "-9/2",
+          "ADM_velocity_form": "16"
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "j": "6",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "5",
+          "b_null": "-5",
+          "ADM_velocity_form": "18"
+        },
+        {
+          "m": "4",
+          "b_null": "-23/10",
+          "ADM_velocity_form": "36/5"
+        },
+        {
+          "m": "3",
+          "b_null": "-13/9",
+          "ADM_velocity_form": "34/9"
+        },
+        {
+          "m": "2",
+          "b_null": "-17/16",
+          "ADM_velocity_form": "9/4"
+        },
+        {
+          "m": "1",
+          "b_null": "-31/35",
+          "ADM_velocity_form": "54/35"
+        },
+        {
+          "m": "0",
+          "b_null": "-5/6",
+          "ADM_velocity_form": "4/3"
+        },
+        {
+          "m": "-1",
+          "b_null": "-31/35",
+          "ADM_velocity_form": "54/35"
+        },
+        {
+          "m": "-2",
+          "b_null": "-17/16",
+          "ADM_velocity_form": "9/4"
+        },
+        {
+          "m": "-3",
+          "b_null": "-13/9",
+          "ADM_velocity_form": "34/9"
+        },
+        {
+          "m": "-4",
+          "b_null": "-23/10",
+          "ADM_velocity_form": "36/5"
+        },
+        {
+          "m": "-5",
+          "b_null": "-5",
+          "ADM_velocity_form": "18"
+        }
+      ]
+    },
+    {
+      "k": 13,
+      "j": "13/2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "11/2",
+          "b_null": "-11/2",
+          "ADM_velocity_form": "20"
+        },
+        {
+          "m": "9/2",
+          "b_null": "-28/11",
+          "ADM_velocity_form": "90/11"
+        },
+        {
+          "m": "7/2",
+          "b_null": "-8/5",
+          "ADM_velocity_form": "22/5"
+        },
+        {
+          "m": "5/2",
+          "b_null": "-7/6",
+          "ADM_velocity_form": "8/3"
+        },
+        {
+          "m": "3/2",
+          "b_null": "-19/20",
+          "ADM_velocity_form": "9/5"
+        },
+        {
+          "m": "1/2",
+          "b_null": "-6/7",
+          "ADM_velocity_form": "10/7"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-6/7",
+          "ADM_velocity_form": "10/7"
+        },
+        {
+          "m": "-3/2",
+          "b_null": "-19/20",
+          "ADM_velocity_form": "9/5"
+        },
+        {
+          "m": "-5/2",
+          "b_null": "-7/6",
+          "ADM_velocity_form": "8/3"
+        },
+        {
+          "m": "-7/2",
+          "b_null": "-8/5",
+          "ADM_velocity_form": "22/5"
+        },
+        {
+          "m": "-9/2",
+          "b_null": "-28/11",
+          "ADM_velocity_form": "90/11"
+        },
+        {
+          "m": "-11/2",
+          "b_null": "-11/2",
+          "ADM_velocity_form": "20"
+        }
+      ]
+    },
+    {
+      "k": 14,
+      "j": "7",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "6",
+          "b_null": "-6",
+          "ADM_velocity_form": "22"
+        },
+        {
+          "m": "5",
+          "b_null": "-67/24",
+          "ADM_velocity_form": "55/6"
+        },
+        {
+          "m": "4",
+          "b_null": "-58/33",
+          "ADM_velocity_form": "166/33"
+        },
+        {
+          "m": "3",
+          "b_null": "-51/40",
+          "ADM_velocity_form": "31/10"
+        },
+        {
+          "m": "2",
+          "b_null": "-46/45",
+          "ADM_velocity_form": "94/45"
+        },
+        {
+          "m": "1",
+          "b_null": "-43/48",
+          "ADM_velocity_form": "19/12"
+        },
+        {
+          "m": "0",
+          "b_null": "-6/7",
+          "ADM_velocity_form": "10/7"
+        },
+        {
+          "m": "-1",
+          "b_null": "-43/48",
+          "ADM_velocity_form": "19/12"
+        },
+        {
+          "m": "-2",
+          "b_null": "-46/45",
+          "ADM_velocity_form": "94/45"
+        },
+        {
+          "m": "-3",
+          "b_null": "-51/40",
+          "ADM_velocity_form": "31/10"
+        },
+        {
+          "m": "-4",
+          "b_null": "-58/33",
+          "ADM_velocity_form": "166/33"
+        },
+        {
+          "m": "-5",
+          "b_null": "-67/24",
+          "ADM_velocity_form": "55/6"
+        },
+        {
+          "m": "-6",
+          "b_null": "-6",
+          "ADM_velocity_form": "22"
+        }
+      ]
+    },
+    {
+      "k": 15,
+      "j": "15/2",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "13/2",
+          "b_null": "-13/2",
+          "ADM_velocity_form": "24"
+        },
+        {
+          "m": "11/2",
+          "b_null": "-79/26",
+          "ADM_velocity_form": "132/13"
+        },
+        {
+          "m": "9/2",
+          "b_null": "-23/12",
+          "ADM_velocity_form": "17/3"
+        },
+        {
+          "m": "7/2",
+          "b_null": "-61/44",
+          "ADM_velocity_form": "39/11"
+        },
+        {
+          "m": "5/2",
+          "b_null": "-11/10",
+          "ADM_velocity_form": "12/5"
+        },
+        {
+          "m": "3/2",
+          "b_null": "-17/18",
+          "ADM_velocity_form": "16/9"
+        },
+        {
+          "m": "1/2",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "-1/2",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "-3/2",
+          "b_null": "-17/18",
+          "ADM_velocity_form": "16/9"
+        },
+        {
+          "m": "-5/2",
+          "b_null": "-11/10",
+          "ADM_velocity_form": "12/5"
+        },
+        {
+          "m": "-7/2",
+          "b_null": "-61/44",
+          "ADM_velocity_form": "39/11"
+        },
+        {
+          "m": "-9/2",
+          "b_null": "-23/12",
+          "ADM_velocity_form": "17/3"
+        },
+        {
+          "m": "-11/2",
+          "b_null": "-79/26",
+          "ADM_velocity_form": "132/13"
+        },
+        {
+          "m": "-13/2",
+          "b_null": "-13/2",
+          "ADM_velocity_form": "24"
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "j": "8",
+      "classification": "extra_non_ADM_zero",
+      "branches": [
+        {
+          "m": "7",
+          "b_null": "-7",
+          "ADM_velocity_form": "26"
+        },
+        {
+          "m": "6",
+          "b_null": "-23/7",
+          "ADM_velocity_form": "78/7"
+        },
+        {
+          "m": "5",
+          "b_null": "-27/13",
+          "ADM_velocity_form": "82/13"
+        },
+        {
+          "m": "4",
+          "b_null": "-3/2",
+          "ADM_velocity_form": "4"
+        },
+        {
+          "m": "3",
+          "b_null": "-13/11",
+          "ADM_velocity_form": "30/11"
+        },
+        {
+          "m": "2",
+          "b_null": "-1",
+          "ADM_velocity_form": "2"
+        },
+        {
+          "m": "1",
+          "b_null": "-19/21",
+          "ADM_velocity_form": "34/21"
+        },
+        {
+          "m": "0",
+          "b_null": "-7/8",
+          "ADM_velocity_form": "3/2"
+        },
+        {
+          "m": "-1",
+          "b_null": "-19/21",
+          "ADM_velocity_form": "34/21"
+        },
+        {
+          "m": "-2",
+          "b_null": "-1",
+          "ADM_velocity_form": "2"
+        },
+        {
+          "m": "-3",
+          "b_null": "-13/11",
+          "ADM_velocity_form": "30/11"
+        },
+        {
+          "m": "-4",
+          "b_null": "-3/2",
+          "ADM_velocity_form": "4"
+        },
+        {
+          "m": "-5",
+          "b_null": "-27/13",
+          "ADM_velocity_form": "82/13"
+        },
+        {
+          "m": "-6",
+          "b_null": "-23/7",
+          "ADM_velocity_form": "78/7"
+        },
+        {
+          "m": "-7",
+          "b_null": "-7",
+          "ADM_velocity_form": "26"
+        }
+      ]
+    }
+  ],
+  "numeric": {
+    "samples": 200,
+    "max_residuals": {
+      "hopf": 8.881784197001252e-16,
+      "dual": 1.887379141862766e-15,
+      "matrix_cone": 8.881784197001252e-16,
+      "velocity": 2.8421709430404007e-13,
+      "boost": 1.0148677349187842e-14,
+      "rotation": 1.3324845752013004e-15,
+      "momentum_PSD_min": 0.14734410358608266,
+      "pure_kernel": 5.458207558694874e-16
+    }
+  },
+  "closure": {
+    "naive_bracket": "-2*g*p1*x1 + 2*g*p1*x2 - 2*g*p2*x1 + 2*g*p2*x2",
+    "on_constraint": "-4*g",
+    "ultralocal_between_cells": "0",
+    "note": "not full HDA; spatial connection and curvature not derived"
+  },
+  "oscillator": [
+    {
+      "lambda_": "1/100",
+      "radial_per_Frobenius": "-11/168",
+      "shear_per_Frobenius": "350/8409",
+      "ratio": 1.573112244897959
+    },
+    {
+      "lambda_": "1",
+      "radial_per_Frobenius": "-11/168",
+      "shear_per_Frobenius": "7/186",
+      "ratio": 1.739795918367347
+    },
+    {
+      "lambda_": "28/11",
+      "radial_per_Frobenius": "-11/168",
+      "shear_per_Frobenius": "11/336",
+      "ratio": 2.0
+    },
+    {
+      "lambda_": "3",
+      "radial_per_Frobenius": "-11/168",
+      "shear_per_Frobenius": "7/222",
+      "ratio": 2.076530612244898
+    }
+  ]
+}

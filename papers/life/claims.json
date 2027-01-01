@@ -17337,5 +17337,145 @@
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_capacity_20270101/clock/clock.py",
   "kill": "failure of leakage bound or fixed-penalty convergence tests"
+ },
+ {
+  "id": "L2478",
+  "claim": "Actual A4 genus-six barycentric map has three genus-two double quotients, Klein-four quotient sphere and five branch orders 2,2,2,3,3",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/quotient/run.py",
+  "kill": "different quotient cell orbit or branch census"
+ },
+ {
+  "id": "L2479",
+  "claim": "Combined integral transfers of three isomorphic genus-two quotients have index64 and C2^6 quotient, giving degree64 Jacobian isogeny from the cube",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/quotient/run.py",
+  "kill": "different exact transferred-cycle lattice or failure of conformal group assumptions"
+ },
+ {
+  "id": "L2480",
+  "claim": "A4 signature 2,2,2,3,3 has one connected unordered Hurwitz braid orbit containing mirrors",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/monodromy/run.py",
+  "kill": "a missed product-one generating tuple or disconnected braid action"
+ },
+ {
+  "id": "L2481",
+  "claim": "Explicit A4 genus-six fiber product of three cubics has genus-two quotients and exact triple Frobenius traces over 15 good split prime fields",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/monodromy/run.py",
+  "kill": "failed curve normalization branch count or point identity"
+ },
+ {
+  "id": "L2482",
+  "claim": "Three symmetric spin-half pair-disagreement projectors give exact spin-3/2 five-quadrupole Clifford and ADM velocity null determinant",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
+  "kill": "different exact normal form or trace coefficient"
+ },
+ {
+  "id": "L2483",
+  "claim": "Symmetric-sector penalty removes spurious trace-zero branch; spin3/2 unique nontrivial common Clifford deficit and superspace Spin(5,1) cone",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
+  "kill": "different spin multiplet or failure of stated normalization"
+ },
+ {
+  "id": "L2484",
+  "claim": "Prepared excited scalar breathing band of a positive parent can have one negative and five positive inertia directions, tuned ADM ratio not automatically selected",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
+  "kill": "wrong signed spectral denominator or shear response"
+ },
+ {
+  "id": "L2485",
+  "claim": "Trace-polar dual of the spin-disagreement PSD cone supplies exact ADM cotangent inverse trace coefficient distinct from velocity",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
+  "kill": "failed trace pairing dual or inverse null form"
+ },
+ {
+  "id": "L2486",
+  "claim": "Genus-six full arithmetic gluing has prime-power reversible encoding; binary torsion gives four GHZ and four Bell each primal/harmonic and dual/harmonic; harmonic erasure leaves only Bell3",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/glue/glue.py",
+  "kill": "different routed arithmetic map or entanglement normal form"
+ },
+ {
+  "id": "L2487",
+  "claim": "Genus-six characteristic phase requires Zw=ones modulo2; compatible lifts count2^16, binary torsion sees only two syndrome bits",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/glue/glue.py",
+  "kill": "different binary rank or incorrect phase character restriction"
+ },
+ {
+  "id": "L2488",
+  "claim": "Actual Ferrers rank histories drive native protected Fourier polar transport through additive chiral parent with fixed penalty O(J) error",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/processor/processor.py",
+  "kill": "failed graph-isometry bound, rank ladder or tested transport"
+ },
+ {
+  "id": "L2489",
+  "claim": "Native projected even and oriented fiber generators enact arctan polar gates during record production, but not naive concurrent spectator controls",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/processor/fiber_record.py",
+  "kill": "failed polar map or commuting spectator counterexample"
+ },
+ {
+  "id": "L2490",
+  "claim": "Exact compact finite-record joint scaling S=L^13 R=L^11 gives two-polarization low-shell spectrum and nonzero magnetic-sine spectral pole under frequency/residue rescaling",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/photon/photonlimit.py",
+  "kill": "failure of single chart, IMS estimates or controlled spectral residue"
+ },
+ {
+  "id": "L2491",
+  "claim": "Actual equivariant monad symmetric cubic has commuting invertible matrix pencils and three distinct rank-one Higgs directions",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/flavor/flavor.py",
+  "kill": "failed exact relation rank or commuting pencil"
+ },
+ {
+  "id": "L2492",
+  "claim": "Ambient 15-point determinantal scheme splits into three Z5 orbits; exact cubic pencil is multiplication in their three-dimensional residue algebra",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/flavor/flavor.py",
+  "kill": "failed rational Groebner or multiplication isomorphism"
+ },
+ {
+  "id": "L2493",
+  "claim": "Diagonal residue algebra metric gives zero mixing; benchmark non-diagonal metrics can fit symmetric two-sector data but are not derived",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/flavor/flavor.py",
+  "kill": "nonzero mixing from diagonal common metric or failed benchmark reconstruction"
+ },
+ {
+  "id": "L2494",
+  "claim": "Iterated order-ideal causal clock reaches D5, E6 and E7 minuscule weights then 232 histories; fifth successor fails event-local linear drift",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/history/history.py",
+  "kill": "different exact poset census, weight orbit or bracket residual"
+ },
+ {
+  "id": "L2495",
+  "claim": "Uniform complete-history flow gives exact reversible detailed-balance couplings and autonomous spin ladder for arbitrary finite poset, including failed 232-history successor",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/history/history.py",
+  "kill": "incorrect legal-chain marginal or exact rank intertwining"
+ },
+ {
+  "id": "L2496",
+  "claim": "Pure symmetric three-record spinor Hopf bilinear saturates exact canonical DeWitt null form, mixed image is unit ball",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
+  "kill": "failed Clifford pure-state norm or trace identification"
+ },
+ {
+  "id": "L2497",
+  "claim": "Two local null constraints with naive nearest coordinate potential fail first-class closure on their joint constraint surface",
+  "status": "theorem and computed",
+  "evidence": "analysis/rocky_toe_replays/genus_six_constraint_20270101/gravity/gravity.py",
+  "kill": "zero Poisson bracket at the explicit supplied counterexample"
  }
 ]
