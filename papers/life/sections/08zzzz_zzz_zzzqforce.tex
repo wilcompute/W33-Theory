@@ -1,0 +1,102 @@
+\section{The force that makes families repel}
+\label{sec:familyforce}
+The staircase law of Section~\ref{sec:ladderlaw} rested on two things we had put in by hand: that carriers in the same family repel each other, and how high each step of the staircase is. This section finds the origin of the first. It is a force we already had. We then switch the forces on for the walls between left and mirror, let a heat bath do the repairs in our small model of a self-checking world, and try the oldest hope for empty space: energies that are sums of squares.
+
+\subsection{Like repels like, and that is enough}
+Two electrons repel because both carry the same charge. The symmetry $E_6$ has not one kind of charge but $78$, and it has $78$ force carriers. Two carriers of the height exchange them all. The other track worked out the total effect exactly \cite{otherreflection}. In our notation it reads
+\[
+\text{exchange}=\tfrac16+\tfrac12\,S_{27}-\tfrac12\,|J(x,y,\cdot)|^2 .
+\]
+Here $S_{27}$ swaps everything about two carriers \emph{except} their family, and $J$ is the cubic meeting point of the last section. We checked the formula again with our own tables, entry by entry.
+
+Now comes the step that matters. The carriers are identical. Swapping two of them completely, family included, changes nothing. So swapping everything except the family has the same effect as swapping \emph{only} the family: $S_{27}=S_F$. Put this in, multiply by the strength $g^2$ of the force, and add the cubic cost with strength $\lambda^2$:
+\[
+E=\tfrac{g^2}{6}+\tfrac{g^2}{2}\,S_F+\Bigl(\lambda^2-\tfrac{g^2}{2}\Bigr)|J(x,y,\cdot)|^2 .
+\]
+The middle term is the family repulsion. Nobody has to add it. Two carriers in the same family must agree in all their charges more than two carriers in different families do, and so the $E_6$ force pushes them apart. \C{L2275}
+
+The last term shows what the cubic cost is up against. The force alone pulls pairs towards merging. Merging is avoided exactly when
+\[
+\lambda^2>\tfrac12\,g^2 .
+\]
+We let a computer search for the lowest state without telling it any of this. At $\lambda^2=0.45\,g^2$ the carriers merge and break nearly everything. At $0.55\,g^2$ there is no merging at all. \C{L2276}
+
+So two of the three costs now have an origin, and the two terms are well known. In theories with supersymmetry they are always there together. One comes from the forces and the other from the meeting point. The third cost was replaced by the staircase. We will see below that supersymmetry brings a problem of its own.
+
+\subsection{How steep may the staircase be?}
+So far the size of the crowd was given. In a real field it adjusts itself. Let a carrier in the top family gain the energy $\mu^2$, in the next $\mu^2-\delta$, and in the last $\mu^2-2\delta$. Working out the lowest state gives
+\begin{center}
+\begin{tabular}{ll}
+$\delta/\mu^2<1/3$ & three heights\\
+$1/3<\delta/\mu^2<3/4$ & two heights: our forces, if three $SU(3)$ come first\\
+$\delta/\mu^2>3/4$ & one height
+\end{tabular}
+\end{center}
+The free computer search agreed at all six values we tried. \C{L2277}
+
+This also tells us where the staircase does \emph{not} come from. A natural guess is that the steps follow from the masses of the families themselves, which drop by a factor of $256$ from one family to the next. Then the gain of the second family is far too small, and only one height appears. Equal steps do arise if the families carry charges $0$, $1$, $2$ under one extra force of their own. That idea is old, and it is also the usual reason for a mass staircase. We have not derived it here. So the height of the step is still open, but the window for it is now wide and no fine adjustment is needed.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_repel}
+\caption{Left: shares of the three families when the crowd adjusts its own size; points are the free search, lines the formula. Middle: part of the runs in which a heat bath kept the stored number (filled) and its quantum phase (open). Right: energy of the wall between left and mirror with the forces on, for a growing price on the forces outside the three $SU(3)$.}\label{fig:repel}\end{figure}
+
+\subsection{Walls with the forces switched on}
+In the last section the wall between a left and a mirror region dissolved only when coloured directions were free. The forces were switched off. With forces on, the comparison of two neighbouring points passes through a link, and the link may itself be a turn of $E_6$. We found such a turn that keeps the first height and carries the left state into the mirror state. If it sits on the links across a flat wall, the wall costs \emph{nothing}, even when coloured directions are expensive. The two sides were the same all along, described in two languages.
+
+If only the three $SU(3)$ are at work, the links do not help: the wall keeps its energy of $0.106$ in our units. This is half the value of the last section, where there were two walls. In between, when the remaining $E_6$ forces are present but heavy, the wall is cheaper or not depending on how heavy. At a price of $0.01$ it costs $0.080$. At $0.1$ and above nothing is gained. \C{L2278}
+
+So in a world where $E_6$ is strongly broken first, walls would be real and heavy, and a period of fast expansion would have to carry them away. Where it is not, they never exist. This calculation covers flat walls in three dimensions. Curved walls and the strings at their edges are not included.
+
+\subsection{Who reads the checks? Heat does}
+Section~\ref{sec:ladderlaw} ended with a worry. Checks can show a fault, but who repairs it? We tested the simplest answer: nobody. We put the slab, which stores one three-valued number, in contact with a heat bath. Each broken check costs one unit of energy. The bath flips registers at random, and prefers flips that lower the energy. That is all.
+
+For the stored \emph{number} this works.
+\begin{center}
+\begin{tabular}{lccc}
+temperature & slab 4 & slab 6 & slab 8\\\hline
+0.50 & 24 of 24 kept & 24 of 24 & 24 of 24\\
+0.58 & 14 of 24 & 24 of 24 & 24 of 24\\
+0.66 & 0 & 0 & 0\\
+0.80 & 0 & 0 & 0
+\end{tabular}
+\end{center}
+Each run lasted $3000$ rounds, in which every register was hit about $3000$ times. Below a sharp temperature, near $0.6$, the memory holds, and larger slabs hold better. Above it the memory is gone. A cold world repairs such a record by itself. The same is known for the simplest model of this kind \cite{selfcorrect}.
+
+For the \emph{quantum phase} of the number it fails at every temperature we tried, down to $0.15$, and larger slabs are \emph{worse}. A single charge that wanders across the slab is enough to spoil it, and more surface means more charges. \C{L2279}
+
+So in this model heat protects facts but not superpositions. It is tempting to see here why the world around us remembers facts and not quantum possibilities. We present it as a picture, not as a result: our world has three dimensions of space and a force without a gap, and this model has a slab and charges counted in threes.
+
+We also report a mistake that we caught. In the first version we read the phase only at moments when no charge was present. In a hot slab there is hardly ever such a moment, so the losses stayed hidden and the phase seemed to last \emph{longer} when hot. Reading both memories in the same way, after cooling, removed the error.
+
+For active protection more is needed. The other track showed that two linked groups of six carriers can hide a quantum bit in a way that the staircase does not disturb \cite{othercell}. That answers the objection we raised against their single group. The link between the two groups is added by hand there.
+
+\subsection{Neutrinos: where a factor of three could come from}
+Last time neutrinos came out too heavy by a factor of about three. We had assumed that the heavy neutral masses are set by the Planck mass. In theories of strings the natural scale is lower, about $5.3\times10^{17}$ GeV times the coupling \cite{kaplunovsky}. With a coupling of $0.7$ this makes the heavy masses $6.6$ times larger and the light ones $6.6$ times smaller.
+\begin{center}
+\begin{tabular}{lcc}
+step price $x$ & neutrino step (eV) & 90 per cent range\\\hline
+2/3 & 0.026 & 0.006 to 0.090\\
+1 & 0.037 & 0.008 to 0.15\\
+1.5 & 0.098 & 0.019 to 0.45
+\end{tabular}
+\end{center}
+The measured $0.050$ now lies well inside. But we changed an assumption after seeing the answer, and that is not a prediction. What we may say is this: the strain of the last section is not a contradiction. It points to a scale about three to ten times below the Planck mass. \C{L2280}
+
+\subsection{Empty space: squares do not save it}
+The law $E$ above is a sum of squares. Such an energy has a lowest possible value, zero. It is an old hope that this explains why empty space weighs almost nothing. We tested it on our own law.
+
+If every carrier has a partner from the mirror set, the pushes of the forces can cancel exactly. Then the energy is indeed zero. But it is zero for one height, for two and for three. The family repulsion has cancelled as well, and nothing chooses our forces any more. If there are no such partners, the repulsion works and two heights can win. Then the energy is not zero. With the scales of Section~\ref{sec:walk} it is about $10^{109}$ times larger than what is seen. If partners are as light as experiments allow, the energy available for the choice is still $10^{87}$ times too large. \C{L2281}
+
+In this law we cannot have both: \emph{either empty space weighs nothing, or it has a reason to choose our forces}. The choice itself needs energy differences, and those are enormous compared with what we see. Any answer to the riddle of empty space must explain why such energy does not weigh, not why it is absent.
+
+There is a second consequence. For the choice to happen at the scale of the heights, supersymmetry must already be broken there. Then its partner particles are far too heavy to be found in any collider. \C{L2282}
+
+\subsection{What is settled and what is not}
+\begin{center}
+\begin{tabular}{p{.32\linewidth}p{.58\linewidth}}
+Settled here & The $E_6$ force makes families repel. Carriers do not merge if the cubic cost is more than half the force. Walls cost nothing when all $E_6$ forces act.\\
+Works in a small model & A cold bath repairs a stored fact. It does not repair a phase.\\
+Eased, not predicted & The neutrino mass scale.\\
+Closed & Sums of squares as a reason for light empty space, in this law.\\
+Open & The source of the staircase. Why three $SU(3)$ come first. Why vacuum energy does not weigh.
+\end{tabular}
+\end{center}

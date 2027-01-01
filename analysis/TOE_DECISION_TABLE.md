@@ -311,6 +311,7 @@
 | Gravity, survival rule? (13178) | walk exchanges give Einstein term exactly, sign needs fields; height record surviving loss of one family gives the standard model; equal heights fit at step 1/16; partners 13 TeV or more |
 | Law for the heights, empty space? (13179) | three positive costs give the standard model state for any number of entangled copies; real-time gravity by turning the metric only; neutrino scale fits; vacuum term still at least 140 times too large, excluded |
 | Origin of the costs, why left, forces as repair? (13180) | first cost = E6 cubic; family ladder replaces the triple cost; third height would remove the photon; left and mirror one E6 vacuum; neutrinos 3 times heavy at best; counting-error vacuum energy closed; forces are half of error correction, heights the other half |
+| Why families repel, walls with forces, who repairs? (13181) | the E6 force itself is the family repulsion; cubic must exceed half the force; flat walls free if all E6 acts; a cold bath repairs a stored number, not its phase; sums of squares give zero only without a choice |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

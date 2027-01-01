@@ -1587,5 +1587,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13180_code.py",
   "kill": "two single faults with equal signals"
+ },
+ {
+  "id": "I160",
+  "claim": "Exchange of the E6 force carriers between identical carriers contains half the family swap, so the E6 force supplies the family repulsion of the height law",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13181_force.py",
+  "kill": "an entry of the exchange matrix that breaks the identity"
+ },
+ {
+  "id": "I161",
+  "claim": "Flat walls between left and mirror cost nothing when all E6 links are free and keep their energy when only SU(3) cubed acts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_wallforce.py",
+  "kill": "a lower wall with SU(3) cubed links only"
+ },
+ {
+  "id": "I162",
+  "claim": "In this law the sum of squares vanishes only where nothing selects the number of heights, and otherwise the selecting energy exceeds the seen vacuum energy by at least ten to the 87",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_squares.py",
+  "kill": "a sum of squares that is zero for two heights only"
  }
 ]

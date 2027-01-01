@@ -371,3 +371,17 @@ ax[1].axhline(.0501, color="0.4", lw=1.2); ax[1].text(1.95, .041, "measured", ha
 c10 = J10("code"); b10 = [100 * c10[k]["unseen"] / c10[k]["faults"] for k in ("forces only", "forces and heights")]; ax[2].bar([0, 1], b10, width=.5, color=["0.65", A]); ax[2].set_xticks([0, 1]); ax[2].set_xticklabels(["forces\nonly", "forces and\nheights"]); ax[2].set_ylabel("single faults not noticed (%)"); ax[2].set_ylim(0, 30)
 for i, v in enumerate(b10): ax[2].text(i, v + .8, "%g" % v, ha="center", fontsize=9)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_staircase.pdf")); f.savefig(os.path.join(H, "fig_staircase.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.8, 3.1)); J11 = lambda n: json.load(open(os.path.join(D8, "toe_pass13181_" + n + ".json"))); x11 = np.linspace(0, 1, 401)
+def occ11(d):
+    if d < 1 / 3: n = 3 * (1 - d); return [(n / 3 + 2 * d) / n, 1 / 3, (n / 3 - 2 * d) / n]
+    n = 6 / 5 * (2 - d); return [(n / 2 + d) / n, (n / 2 - d) / n, 0] if d < .75 else [1, 0, 0]
+O11 = np.array([occ11(d) for d in x11]); ax[0].axvspan(1 / 3, .75, color=A, alpha=.15, lw=0); q11 = J11("force")["free_amplitude"]
+for i, (ls, nm) in enumerate((("-", "top step"), ("--", "middle"), (":", "bottom"))): c11 = A if i < 2 else "0.4"; ax[0].plot(x11, O11[:, i], ls, color=c11, lw=2, label=nm); ax[0].plot([float(k) for k in q11], [v["occupied"][i] for v in q11.values()], "o", color=c11, ms=4.5)
+ax[0].set_xlabel("step / gain of the top family"); ax[0].set_ylabel("share of the crowd"); ax[0].set_ylim(-.03, 1.06); ax[0].legend(frameon=False, fontsize=8, loc="center right")
+r11 = J11("repair")
+for kd, mf, nm in (("value", A, "number"), ("phase", "white", "phase")):
+    for LL, mk in ((4, "v"), (8, "o")): z = [r for r in r11 if r["kind"] == kd and r["L"] == LL]; ax[1].plot([r["T"] for r in z], [100 * r["kept"] for r in z], mk + "-", color=A if kd == "value" else "0.4", mfc=mf, ms=6, lw=1.3, label="%s, slab %d" % (nm, LL))
+ax[1].set_xlabel("temperature (cost of one broken check)"); ax[1].set_ylabel("runs that kept it (%)"); ax[1].legend(frameon=False, fontsize=8, loc="center left"); ax[1].set_ylim(-5, 108)
+w11 = J11("wallforce")["walls"]; b11 = [min(z["wall"] for z in w11 if z["links"] == "E6" and z["M2"] == M) for M in (0., .01, .1, 1.)]; ax[2].bar(range(4), b11, width=.55, color=A); ax[2].set_xticks(range(4)); ax[2].set_xticklabels(["0", "0.01", "0.1", "1"]); ax[2].set_xlabel("price on the other $E_6$ forces"); ax[2].set_ylabel("energy of a flat wall"); ax[2].set_ylim(0, .125)
+for i, v in enumerate(b11): ax[2].text(i, v + .003, "%.3f" % v if v > 1e-4 else "0", ha="center", fontsize=9)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_repel.pdf")); f.savefig(os.path.join(H, "fig_repel.png"), dpi=110)

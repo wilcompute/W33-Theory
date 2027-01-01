@@ -15916,5 +15916,61 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13180_code.py",
   "kill": "a shorter operator that changes the stored value"
+ },
+ {
+  "id": "L2275",
+  "claim": "Exchange of the 78 force carriers of E6 between identical carriers with a family label equals a constant plus half the family swap minus half the squared cubic invariant, so the E6 force itself makes carriers of the same family repel",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13181_force.py",
+  "kill": "an entry of the exchange matrix that breaks the identity"
+ },
+ {
+  "id": "L2276",
+  "claim": "With force strength squared g2 and cubic strength squared l2 the lowest state avoids merging when l2 exceeds half of g2, and a free search finds merging at 0.45 and none at 0.55",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13181_force.py",
+  "kill": "a merging state of lower energy above one half"
+ },
+ {
+  "id": "L2277",
+  "claim": "With a self-adjusting amplitude two families carry a height when the step of the staircase lies between one third and three quarters of the top gain, while steps that follow the family masses give only one height",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_force.py",
+  "kill": "a lower state with another number of heights inside the window"
+ },
+ {
+  "id": "L2278",
+  "claim": "With all E6 links free a flat wall between left and mirror costs nothing, with only SU(3) cubed links it keeps its full energy, and a price of 0.1 or more on the other links restores the full wall",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_wallforce.py",
+  "kill": "a lower wall with SU(3) cubed links only"
+ },
+ {
+  "id": "L2279",
+  "claim": "In the slab model a heat bath alone keeps a stored three-valued number below a temperature near 0.6 and loses its quantum phase at every tested temperature down to 0.15, faster in larger slabs",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_repair.py",
+  "kill": "a larger slab that loses the number sooner when cold"
+ },
+ {
+  "id": "L2280",
+  "claim": "If the heavy neutral masses are set by the heterotic string scale with coupling 0.7 the neutrino step is typically 0.026 eV with a 90 per cent range from 0.006 to 0.090 at step price two thirds",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_squares.py",
+  "kill": "a derived neutral coupling of another size"
+ },
+ {
+  "id": "L2281",
+  "claim": "With mirror partners the sum of squares vanishes for one, two and three heights alike, and without them the energy that chooses the forces is about ten to the 109 times the seen vacuum energy",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13181_squares.py",
+  "kill": "a sum of squares that is zero for two heights only"
+ },
+ {
+  "id": "L2282",
+  "claim": "If mass terms of the carriers drive the heights, those masses are of the order of the coupling times the heights, so supersymmetry would be broken near the scale of the heights",
+  "status": "conditional theorem",
+  "evidence": "analysis/toe_pass13181_force.py",
+  "kill": "a flat direction that still selects two heights"
  }
 ]
