@@ -157,8 +157,21 @@ def influence_control():
       assert abs(sgn-1)<1e-10
       return float(lg)
     base=logZ(0.)
-    # numerical quadratic coefficient using symmetric small external field
-    coeff=(logZ(1e-3)+logZ(-1e-3)-2*base)/(2e-6)
+    # Analytic second Taylor coefficient of the palindromic product (avoid cancelling
+    # almost identical log determinants in a finite difference). The three-by-three block
+    # exponential returns its order 0,1,2 coefficients exactly up to matrix arithmetic.
+    P0=np.eye(n,dtype=complex);P1=np.zeros((n,n),complex);P2=P1.copy()
+    for dt,A in zip(dts,Avals):
+        H1=np.zeros_like(H0);H2=np.zeros_like(H0)
+        for i,j,f in edges:
+            H1[i,j]-=1j*t*A*f; H1[j,i]+=1j*t*A*f
+            H2[i,j]+=t*(A*f)**2/2; H2[j,i]+=t*(A*f)**2/2
+        Z=np.zeros_like(H0);B0=-dt*H0; B1=-dt*H1; B2=-dt*H2
+        ex=expm(np.block([[B0,B1,B2],[Z,B0,B1],[Z,Z,B0]]))
+        E0,E1,E2=ex[:n,:n],ex[:n,n:2*n],ex[:n,2*n:]
+        P0,P1,P2=E0@P0,E0@P1+E1@P0,E0@P2+E1@P1+E2@P0
+    R1=np.linalg.solve(np.eye(n)+P0,P1);R2=np.linalg.solve(np.eye(n)+P0,P2)
+    coeff=float(np.trace(R2-R1@R1/2).real)
     out=[]
     for M in [1,4,16,64,256,1024]:
       val=M*(logZ(1/math.sqrt(M))-base)
