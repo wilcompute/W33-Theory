@@ -320,6 +320,7 @@
 | One E8 parent: ratio, four sets, SU(9) turn (13187) | ratio cubic/force = 1 derived from E8; four sets per family; free E8 turns to SU(9); but extra light nines and 8 of 12 forces with contact: incomplete |
 | Limits of one E8 parent, counting rule, fold tension (13188) | full E8 keeps 10 (not 8) of 12 forces; right turn iff a - 3 > 4N - 2ns; one 10D E8 excluded; ratio 1 needs 5 or 6 adjoint sets; E6 fold has negative tension, size unknown |
 | Counting rule checked globally, one E8 reopened by a family turn (13189) | minimum certified for q/u up to 1, border 1.02; one E8 with family phases .39 to .42 gives 12 forces and light quarks only; couplings miss by 2; ratio one windows loosened by towers; merging and even pattern ideas closed |
+| Coupling count corrected, one E8 meets (13190) | height vectors and a factor 2 in adjoint fermions were missing since 13182; two loop recount closes within .5 at h about 1.5e16, neutrino step fits too; 2/5 not dynamical; rotated planes, family masses from the turn, label protection closed |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

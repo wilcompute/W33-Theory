@@ -447,3 +447,11 @@ for z in o19: b = z["best"][0]; ok = b["forces"] == 12 and b["light"] == [0, 0, 
 ax[1].set_yticks([8, 12]); ax[1].set_ylim(6.5, 13.5); ax[1].axvline(.4, color="0.5", lw=1, ls=":"); ax[1].text(.401, 7, "2/5", fontsize=8.5); ax[1].set_xlabel("family turn x"); ax[1].set_ylabel("our carriers left")
 r19 = [z for z in J19("rescue")["scan"] + J19("stress")["high"] if z["x"] == .4 and z["miss"]]; r19.sort(key=lambda z: z["M"]); ax[2].plot([z["M"] for z in r19], [z["miss"] for z in r19], "o-", color=A, lw=2, label="one E8"); t19 = J19("stress")["towers"]; M19 = sorted({t[1] for t in t19}); ax[2].plot(M19, [min(t[3] for t in t19 if t[1] == m and t[2] == 20 and 1 <= t[0] <= 1.19) for m in M19], "s--", color="0.35", lw=1.8, label="five sets, ratio 1.0-1.19"); ax[2].axhline(.5, color="0.5", lw=1, ls="--"); ax[2].set_xscale("log"); ax[2].set_ylim(0, 6); ax[2].legend(frameon=False, fontsize=8.5, loc="upper right"); ax[2].set_xlabel("lightest turned carrier (GeV)"); ax[2].set_ylabel("miss of the strengths")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_rescue.pdf")); f.savefig(os.path.join(H, "fig_rescue.png"), dpi=110)
+
+f, ax = plt.subplots(1, 2, figsize=(9.4, 3.5)); b20 = json.load(open(os.path.join(D8, "toe_pass13190_best.json")))
+for m20, c20, s20, n20 in ((1e17, A, "o-", "turned carriers at 1e17 GeV"), (2e17, "0.3", "s--", "turned carriers at 2e17 GeV")):
+    r20 = [z for z in b20 if z["M"] == m20]; x20 = [z["h"] for z in r20]; ax[0].plot(x20, [z["miss2"] for z in r20], s20, color=c20, lw=2, ms=6, label=n20); ax[1].plot(x20, [z["neutrino"][1] for z in r20], s20, color=c20, lw=2, ms=6, label=n20)
+    if m20 == 1e17: ax[1].fill_between(x20, [z["neutrino"][0] for z in r20], [z["neutrino"][2] for z in r20], color=A, alpha=.15, lw=0)
+ax[0].axhline(.5, color="0.5", lw=1, ls="--"); ax[1].axhline(.0501, color="0.5", lw=1, ls="--"); ax[1].text(3.1e16, .056, "measured", fontsize=9); ax[0].set_ylim(0, 3.2); ax[1].set_yscale("log"); ax[0].set_ylabel("smallest miss of the strengths"); ax[1].set_ylabel("larger neutrino mass step (eV)"); ax[0].legend(frameon=False, fontsize=9, loc="upper right")
+for a20 in ax: a20.axvline(1.5e16, color="0.6", lw=1, ls=":"); a20.set_xlabel("height (GeV)")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_recount.pdf")); f.savefig(os.path.join(H, "fig_recount.png"), dpi=110)

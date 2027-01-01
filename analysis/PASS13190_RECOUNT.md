@@ -1,0 +1,5 @@
+# Pass 13190 (Claude track)
+
+CORRECTS the coupling counts of 13182 to 13189: vectors made massive only by the heights (mass g h / sqrt 2) were never counted (+4.3 U(1), +2.1 SU(2), 0 SU(3) in one example), and 13189 used a/6 instead of a/3 per index for adjoint fermion towers (check: -11/3 + 8/3 + 1 = 0). Two loop recount: one E8 with family turn .4 MEETS, miss .36 at M 2e17, h 1.6e16; .05 near h 3e16; one loop stays above .5; three free scales. Same height 1.5e16 gives neutrino step .038 eV (.010 to .14). 1/R near the gravity scale. Older worlds with 5 or 6 adjoint sets need h = M/4. Family turn 2/5 NOT dynamical (agrees with L2410 of the other track). 10D E8 with three rotated planes: 21 of 70 break, no light fermions, closed. Family masses from the turn closed. Merging with fixed labels: threshold 1/2 again.
+
+Builds on Passes 13182 to 13189. Scripts: toe_pass13190_{settle,twist,heights,hold,strength,electric,family,count,best}.py (strength and electric still use the old count; they supply the two loop running and the alignment at small heights); data/toe_pass13190_*.json; tests/test_toe_pass13190.py.

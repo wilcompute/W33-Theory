@@ -1776,5 +1776,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13189_rescue.py",
   "kill": "a correction of this size that is left out here"
+ },
+ {
+  "id": "I187",
+  "claim": "Earlier threshold counts left out the vectors made massive by the heights and the last used half the adjoint fermion coefficient with changes of up to four units",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13190_count.py",
+  "kill": "a cancelling contribution that was also left out"
+ },
+ {
+  "id": "I188",
+  "claim": "With the corrected two loop count the couplings meet within 0.5 for a single E8 with heights near 1.4e16 to 4.8e16 GeV and one free adjoint fermion mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13190_best.py",
+  "kill": "particles not counted here that shift the couplings by more than 0.5"
+ },
+ {
+  "id": "I189",
+  "claim": "The family phases do not settle near two fifths dynamically for the rules and the 32 extra matter choices tested",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13190_hold.py",
+  "kill": "matter whose lowest state lies there"
  }
 ]
