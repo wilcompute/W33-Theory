@@ -4,6 +4,18 @@ from pathlib import Path
 src=Path(__file__).resolve().parent
 names=("diagonalphoton","dimselect","foamclock","metricinfluence","neutralroute","orientationcode","orientationgates","skyreroute")
 def compare(a,b,path="$"):
+    # Static Hessian finite differences are independently compared with the
+    # analytic Kubo/seagull value. The roundoff residual itself is not an
+    # invariant and need not match bit-for-bit across LAPACK implementations.
+    if path.startswith("$.static[") and isinstance(a,dict) and "finite_difference" in a:
+        assert a.keys()==b.keys()
+        for row in (a,b):
+            assert abs(row["finite_difference"]-row["predicted"])<6e-7, (path,row)
+            assert abs(row["error"]-abs(row["finite_difference"]-row["predicted"]))<1e-12
+        for k in a:
+            if k not in ("finite_difference","error"):
+                compare(a[k],b[k],f"{path}.{k}")
+        return
     # Adaptive Lanczos early termination depends on floating-point roundoff.
     # Its iteration count is diagnostic, not a physical invariant.
     # The max entry of the small-frequency slope error within a degenerate

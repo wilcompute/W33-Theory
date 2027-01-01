@@ -111,12 +111,16 @@ def run():
         integrated.append(float(abs(boundary+integral-contact)))
     # Static vacuum Hessian includes second metric derivative (contact/seagull).
     static=[]
-    eps=2e-4
+    eps=2e-3
     for name,fn,O,a in zip(names,sources,ops,amps):
         seagull=mean(fn(0,2))
         pair=K0(a,a)
         predicted=seagull+pair
-        fd=(E0(fn(eps))+E0(fn(-eps))-2*E0(H0))/eps**2
+        # Fourth-order centered Richardson derivative reduces cancellation
+        # from dividing an energy subtraction by the square of a tiny step.
+        def d2(h):
+            return (E0(fn(h))+E0(fn(-h))-2*E0(H0))/h**2
+        fd=(4*d2(eps/2)-d2(eps))/3
         assert abs(fd-predicted)<2e-5*max(1,abs(predicted))
         static.append(dict(name=name,contact=seagull,pair=pair,predicted=predicted,finite_difference=float(fd),error=float(abs(fd-predicted))))
     # Actual real-time Gaussian common branch under metric perturbation;

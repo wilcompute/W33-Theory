@@ -282,8 +282,11 @@ def selector_test():
     for ids in [[8,0,3,6,1],[8,0,3,6,4],[8,2,2,6,3]]:
       base=tuple(ids[:2]);Q=frames[base];paths,mats,cost=route_set(base,frames);names=list(mats)
       # independent, cost-only choices; nontrivial excludes identity
-      minpath=min((x for x in names if x!='identity'),key=lambda x:cost[x][0])
-      highsurv=max((x for x in names if x!='identity'),key=lambda x:cost[x][1])
+      nontriv=[x for x in names if x!='identity']
+      mincost=min(cost[x][0] for x in nontriv);maxsurv=max(cost[x][1] for x in nontriv)
+      minpaths=sorted(x for x in nontriv if abs(cost[x][0]-mincost)<1e-10)
+      highsurvs=sorted(x for x in nontriv if abs(cost[x][1]-maxsurv)<1e-10)
+      minpath=minpaths[0];highsurv=highsurvs[0]
       synthetics={}
       for eta,raw,reciprocal,direct in product([1/16,1/8,1.], [False,True],[False,True],[False,True]):
         K,cert=summed_paths(base,frames,paths,eta,raw,reciprocal,direct)
@@ -303,6 +306,7 @@ def selector_test():
             # favorable numerical tie break.
             best=np.max(np.where(valid,score,-np.inf),axis=0)
             ties=(abs(score-best[None])<1e-10)&valid
+            ix=np.argmax(ties,axis=0) # canonical first of a declared tie set
             yes=(ties&(matches==7)).any(0);allpass=np.all(~ties|(matches==7),axis=0)
             # Any passing maximizer is optimistic bound, all passing is robust.
             chosen[lab]=dict(tested=int(v.sum()),tied_success_upper=int((yes&v).sum()),robust_success_lower=int((allpass&v).sum()))
@@ -319,6 +323,9 @@ def selector_test():
                 chosen[lab]['witness']=dict(route=names[n],lep=pairs[i],neutrino=ind[j],observables=data[n][0][i,j].tolist(),J_PMNS=J,m_bb_over_gap=float(ratio),m_beta_over_gap=float(m_beta),mass_sum_over_gap=float(sn[j].sum()/mg))
         for lab,nm in [('identity','identity'),('minimal_nontrivial_cost',minpath),('maximum_nontrivial_survival',highsurv)]:
             z=data[names.index(nm)];chosen[lab]=dict(name=nm,tested=int(z[1].sum()),all7=int((z[1]&(z[2]==7)).sum()))
+            tied=[nm] if lab=='identity' else minpaths if lab=='minimal_nontrivial_cost' else highsurvs
+            chosen[lab]['tied_names']=tied
+            chosen[lab]['all_tied_hits']=sum(int((data[names.index(q)][1]&(data[names.index(q)][2]==7)).sum()) for q in tied)
         syn=[]
         for nm,(T,cert) in synthetics.items():
             M=T.T@MM@T;assert np.max(abs(M-M.swapaxes(1,2)))<1e-7
