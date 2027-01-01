@@ -348,3 +348,13 @@ K = [r for r in J8("keep") if r["al"] > 0]; lab = {15: "left-right", 12: "ours",
 for i, cap in enumerate((1., .5, 1 / 3)): R = [r for r in K if abs(r["cap"] - cap) < 1e-9]; assert all(len(r["left"]) == 1 for r in R); ax[2].bar(i, sum(r["hits"] for r in R), color=A if R[0]["left"] == [12] else "0.65", width=.6); ax[2].text(i, sum(r["hits"] for r in R) + 2, lab[R[0]["left"][0]], ha="center", fontsize=8.5)
 ax[2].set_xticks(range(3)); ax[2].set_xticklabels(["no loss", "loss of\none family", "shared\nby all"], fontsize=8.5); ax[2].set_ylabel("runs ending at the lowest state"); ax[2].set_ylim(0, 92)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_walk.pdf")); f.savefig(os.path.join(H, "fig_walk.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.8, 3.1)); J9 = lambda n: json.load(open(os.path.join(D8, "toe_pass13179_" + n + ".json"))); g9 = J9("law")[-1]["ground"]; nm9 = {"(12, 0, 0)": 1, "(6, 6, 0)": 2, "(4, 4, 4)": 3}; key = ["1/2,9", "3/2,1", "3/2,9", "2,9", "3,18", "6,60"]; fam = [nm9[g9[k]["state"][0].split("), (")[-1].join(["(", ""]).replace("))", ")")] for k in key]
+ax[0].bar(range(6), fam, color=[A if x == 2 else "0.65" for x in fam], width=.6); ax[0].set_xticks(range(6)); ax[0].set_xticklabels([k.replace(",", "\n") for k in key], fontsize=8.5); ax[0].set_yticks([1, 2, 3]); ax[0].set_ylabel("families sharing the record"); ax[0].set_xlabel("pair dislike (top), triple dislike (bottom)", fontsize=8.5)
+c9 = J9("cool"); S9 = [(.5, 9.), (2., 1.), (2., 20.)]
+for i, (a9, b9) in enumerate(S9):
+    for j, K9 in enumerate((0., .3)): q9 = [r for r in c9 if r["ga"] == a9 and r["ka"] == b9 and r["pull"] == K9]; ax[1].bar(i + (j - .5) * .38, 100 * np.mean([r["left"] + r["right"] for r in q9]), width=.34, color=[A, "0.65"][j], label=["no pull", "with pull"][j] if i == 0 else None)
+ax[1].set_xticks(range(3)); ax[1].set_xticklabels(["one\nfamily", "three\nfamilies", "two\nfamilies"], fontsize=8.5); ax[1].set_ylabel("points with our law or its mirror (%)"); ax[1].legend(frameon=False, fontsize=8, loc="upper left")
+n9 = J9("neutrino")
+for i, k in enumerate(("heights 1:16", "heights 1:8", "equal heights")): q9 = n9[k]["given_data"]["splitting_before_rescale"]; ax[2].plot([i, i], [q9[0], q9[2]], color=A, lw=3); ax[2].plot(i, q9[1], "o", color=A, ms=8)
+ax[2].axhline(.0501, color="0.4", lw=1.2); ax[2].text(2.35, .06, "measured", ha="right", fontsize=8.5); ax[2].set_yscale("log"); ax[2].set_xlim(-.5, 2.5); ax[2].set_xticks(range(3)); ax[2].set_xticklabels(["16 to 1", "8 to 1", "equal"]); ax[2].set_xlabel("the two heights"); ax[2].set_ylabel("larger neutrino mass step (eV)")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_copies.pdf")); f.savefig(os.path.join(H, "fig_copies.png"), dpi=110)

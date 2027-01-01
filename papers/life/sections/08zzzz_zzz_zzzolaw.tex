@@ -1,0 +1,71 @@
+\section{A law that holds when the copies are entangled}
+\label{sec:entangledlaw}
+Section~\ref{sec:walk} ended with a rule: the record that fixes the forces must survive the loss of any one family. That was a wish, not a law. A law says what every state costs, including states in which many copies of the record are entangled. This section writes such a law down and solves it. It then takes up the four other open ends: empty space, real time, the masses of neutrinos, and what comes after Einstein's term. Two of these end in a clear failure, and we say so.
+
+\subsection{Three simple dislikes}
+Think of the height not as one fixed arrow but as a crowd of $N$ identical carriers, like the photons in a laser beam. Each carrier has three labels: a left one, a right one and a family one, each with three possible values. The crowd may be entangled in any way that quantum theory allows.
+
+A first attempt at such a law, on the other track of this project, ran into trouble. They turned an earlier score into a true quantum law for four copies, and found that entangled states beat every ordinary state. The score had been built for copies that do not know of each other. They asked for costs that stay positive for \emph{all} states. Here are three of them.
+\begin{enumerate}
+\item No two carriers should differ in \emph{both} left and right. (In exact terms: no pair should be antisymmetric, that is change sign when swapped, in both labels.)
+\item Two carriers dislike being in the same family.
+\item Three carriers strongly dislike being in three different families.
+\end{enumerate}
+Each of these is a cost that can never be negative, whatever the entanglement.
+
+\subsection{Why it can be solved exactly}
+Write $s_L$ for the average result of swapping the left labels of two carriers. It is $1$ if all left labels agree. Define $s_R$ and $s_F$ in the same way, and let $a_F$ be the average chance that three carriers sit in three different families in the antisymmetric way. The law is
+\[
+E=-\alpha\,(s_L+s_R)+\gamma\,s_F+\kappa\,a_F .
+\]
+The carriers are identical. So swapping all three labels of a pair at once changes nothing, and swapping the families is the same as swapping left and right together: $S_F=S_LS_R$. Therefore
+\[
+1-S_L-S_R+S_F=(1-S_L)(1-S_R)\ \ge 0 .
+\]
+That one line is the whole proof. It gives $s_L+s_R\le 1+s_F$ for every state of every number of carriers, entangled or not. In Section~\ref{sec:walk} we had this bound only for a single record. Once it is used up, only the family labels are left to arrange, and that is easy. If $\gamma>\alpha$ and $\kappa$ is large enough, the best the crowd can do is to share itself equally between \emph{two} families. One side, left or right, is then completely definite, and the other side is shared between two values. This is the state with the standard model law. \C{L2194}
+
+We also solved the law completely for $2$ to $12$ carriers. Its energies can be read off from diagrams of boxes that mathematicians use to sort symmetries, so nothing was approximated. For large crowds the needed strength is $\kappa>4.5\,(\gamma-\alpha)$. In four settings with $\gamma>\alpha$ and a strong third dislike, the lowest state was the expected one for every number of carriers. With $\gamma<\alpha$ all carriers fall into one family and the left-right law stays. With a weak third dislike they spread over three families and too little symmetry is left. So the standard model law belongs to a whole region of settings, not to a single tuned point.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_copies.pdf}
+\caption{Left: the lowest state of the exact law for $12$ entangled carriers, for different strengths of the two family dislikes. Middle: cooling the same law in a box of $1000$ points. Right: the size of the larger neutrino mass step, for a theory whose mixing angles are as measured. Bars cover $90$ per cent of the draws; the line is the measured value.}\end{figure}
+
+\subsection{The same law in space}
+A law must also be local: a point should only need to know its neighbours. We put the law at each of $1000$ points of a small box, let neighbouring points pull each other into line, started from random states and cooled. Without the pull, every single point ended in the standard model state or in its mirror image. With the pull, about nine points in ten did, and they formed regions, some left-handed and some right-handed, with walls between them. \C{L2195} A real world would have to lose these walls, since walls that stretch across the sky would be seen. The forces themselves were switched off in this test, and the carriers were treated as classical waves.
+
+\emph{What is not shown.} We chose the three dislikes; we did not derive them. And a word of caution about error correction, which the other track rightly insisted on: being shared between two families is \emph{not} the same as being protected against losing one. A true protecting code needs at least two carriers that know of each other, and they built the smallest one. Our lowest state has the right sharing. Whether it also protects information is open.
+
+\subsection{Gravity in real time}
+Our result for gravity used four directions of space and none of time. The other track showed that the obvious repair fails. If one turns both the time direction and the duration of the walk into their real-time versions, the volume term and the curvature term pick up different factors, and no sensible law results.
+
+There is another way, and it works. The duration $t$ of a walk is a step size. It is not a time that anyone measures. So leave it alone and turn only the \emph{geometry}: multiply the time part of the distance rule by $e^{i\theta}$ and raise the angle $\theta$ slowly from $0$ (four directions of space) to $180$ degrees (three of space and one of time). Kontsevich, Segal and Witten studied which such in-between geometries make sense, and these do. Every term then depends on the geometry in the usual way, so at the end all of them carry one common factor $i$, as a real-time law needs.
+
+We tested this on a world whose size swings up and down. Einstein's term then contains the energy of the swinging, and in real time it must enter with the sign opposite to the volume term. We computed the walks directly for angles up to $75$ degrees. The swinging part agrees with the prediction within about $3$ per cent in the limit of short walks. \C{L2196} The last stretch to $180$ degrees is by continuation of the formula, because the sums themselves stop converging at $90$ degrees.
+
+\subsection{What empty space weighs}
+Now the worst number in physics. In Section~\ref{sec:walk} the volume term was huge. Partner particles cancel it if they are as light as the known ones, but ours weigh at least $13$ TeV. What is left?
+\begin{center}\begin{tabular}{p{.62\linewidth}l}
+What is assumed & left over, compared with the sky\\\hline
+no partners & $10^{121}$ times too much\\
+partners at $13$ TeV, masses not balanced & $10^{91}$\\
+squares of the masses balanced & $10^{60}$\\
+only gravity knows about the mismatch & $10^{6}$\\
+the number of walks is given & $140$
+\end{tabular}\end{center}
+The last line is a different idea. The volume term is, literally, the average number of closed walks in space-time. If the world is made of countable records, perhaps that number is simply \emph{given}. A given number has no weight; only its random error has. If one expects $n$ events, the error is $\sqrt n$. Sorkin had this thought long ago, for a world made of points, and predicted a cosmological constant of about the right size before it was measured. What is new here is that our walks leave no freedom: their step is fixed by the strength of gravity. The result is $7.7$ thousandths of an electronvolt against the measured $2.2$, or in energy per volume a factor $140$ too much.
+
+That is vastly better than $10^{121}$, but it is still wrong, and not by bad luck. The same error would be there at every age of the universe, always about $95$ times the energy of everything else, and no atoms or galaxies could have formed. So this version is excluded. \C{L2197} Something must make the walks far less random than independent throws. The survival rule does not help either: it speaks about labels, not about volume.
+
+\subsection{How heavy are neutrinos?}
+Neutrinos are light because each has a very heavy partner. In our picture every family has two such partners. One gets its mass from the first height, the other from the second, and gravity passes the mass on, so the masses are products of two heights divided by the Planck mass. The heights were already fixed in Section~\ref{sec:walk} by the strengths of the forces: $1.2\times10^{16}$ GeV, and one sixteenth of it. Nothing is left to adjust except the random numbers of order one that we always use.
+
+If we draw such worlds at random, the larger mass step between neutrinos comes out typically as $0.35$ eV, seven times the measured $0.050$, with a very broad spread; the measured value sits near the lower edge. But mixing angles and masses belong together. If we keep the worlds whose mixing angles and mass ratio are close to ours, the typical value moves to $0.053$ eV, with a range from $0.013$ to $0.22$. \C{L2198} Two \emph{equal} heights would make neutrinos sixty times too light and are excluded, so the neutrinos ask for the gap between the heights too. \C{L2199}
+
+The picture then expects the lightest neutrino below about $2.5$ thousandths of an eV, the sum of the three masses between $0.057$ and $0.063$ eV, and neutrinoless double beta decay at $0.4$ to $3.7$ thousandths of an eV, too rare for the next experiments. A clear signal in that search, or a sum well above $0.07$ eV, would count against it. Much of this only says that the lightest neutrino is very light, which many theories say. One worry: the lightest heavy partner weighs only about $10^7$ GeV, too little for the simplest explanation of why matter won over antimatter.
+
+\subsection{The term after Einstein's}
+The count of walks does not stop at Einstein's term. The next term contains the square of the curvature, multiplied by a slowly growing logarithm. Its size is not free either. We checked the formula on five closed worlds, to within about one part in a thousand. \C{L2200}
+
+Is it visible? No. It would change gravity only at distances below about $4\times10^{-34}$ metres, while experiments reach a twentieth of a millimetre. It could also have driven the rapid early growth of the universe, as in a well-known proposal by Starobinsky, but for that it is three billion times too small. So if that growth happened, it needs another cause. \C{L2201} This is a real prediction, but an empty-handed one: gravity should follow Einstein in every test we can think of.
+
+\subsection{Where this leaves us}
+The choice of our forces now follows from a law that holds for any entanglement and works point by point in space. Real time works for gravity. The heights that fit the forces also give the neutrinos their mass scale. Still open: where the three dislikes come from, why the left side won everywhere, and, above all, why empty space weighs so little.

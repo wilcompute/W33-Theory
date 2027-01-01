@@ -1,0 +1,25 @@
+{
+ "rms_over_critical": 94.64649285282007,
+ "rms_meV": 7.681188362568006,
+ "seen_meV": 2.2403223013655813,
+ "V4_H4": 0.12299050547473228,
+ "walks_per_planck_volume": 15.696855032609562,
+ "rms_over_seen": 138.18842043661286,
+ "chance_below_seen": 0.0057738383183569475,
+ "chance_below_seen_if_galaxies_form": {
+  "10": 0.10016828445277193,
+  "50": 0.02041779791905552,
+  "200": 0.0067733271392363785
+ },
+ "partner_mass_for_gravity_only_TeV": 2.3357775794188114,
+ "ladder": {
+  "no partners: one field": 2.176877037445949e+121,
+  "partners at 13 TeV, mismatch M^2/t per field": 1.3263061067871782e+91,
+  "partners at 13 TeV, squares balanced: M^4/64pi^2": 1.7949472145440577e+60,
+  "partners at 13 TeV, only through gravity: (M^2/Mred)^4": 920650.8002786458,
+  "partners at 73 TeV, mismatch M^2/t per field": 4.182180617200516e+92,
+  "partners at 73 TeV, squares balanced: M^4/64pi^2": 1.784718447564891e+63,
+  "partners at 73 TeV, only through gravity: (M^2/Mred)^4": 910187773834.1007,
+  "number of walks given: random error": 138.18842043661286
+ }
+}

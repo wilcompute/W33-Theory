@@ -1545,5 +1545,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13178_partners.py",
   "kill": "threshold effects that bring them below 10 TeV"
+ },
+ {
+  "id": "I154",
+  "claim": "A law of three positive pair and triple costs for identical carriers selects the standard model state for every number of carriers, entangled states included",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13179_law.py",
+  "kill": "a symmetric state that violates the swap bound"
+ },
+ {
+  "id": "I155",
+  "claim": "The walk determinant gives volume and curvature terms one common real-time factor when only the metric is turned and the walk duration stays real",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_realtime.py",
+  "kill": "an angle at which the two terms need different factors"
+ },
+ {
+  "id": "I156",
+  "claim": "Heavy neutral partners from the two heights give the measured size of the large neutrino splitting with nothing fitted",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_neutrino.py",
+  "kill": "a sum of neutrino masses well above 0.07 eV"
  }
 ]

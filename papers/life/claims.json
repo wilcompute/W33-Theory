@@ -15349,5 +15349,61 @@
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/dimension_protected_exchange_20270101/skyreroute.py",
   "kill": "a different context multiplicity or conjugation failure"
+ },
+ {
+  "id": "L2194",
+  "claim": "For any number of identical carriers, entangled or not, the sum of the average left and right swaps is at most one plus the family swap, and a law of three positive costs has its lowest state shared equally by two families with one side definite, which is the state with the standard model law",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13179_law.py",
+  "kill": "a symmetric state that violates the swap bound"
+ },
+ {
+  "id": "L2195",
+  "claim": "The same law as a local law on 1000 points, cooled from random states, puts every point into the standard model state or its mirror without neighbour pull and about nine in ten with it",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_cool.py",
+  "kill": "a cooled box that ends elsewhere"
+ },
+ {
+  "id": "L2196",
+  "claim": "With the walk duration kept real and only the time part of the metric turned, the expansion energy and the volume term of the walk determinant follow the predicted real-time factors up to 75 degrees within about 3 per cent in the short walk limit",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_realtime.py",
+  "kill": "an angle at which the two terms need different factors"
+ },
+ {
+  "id": "L2197",
+  "claim": "If the number of closed walks is given and only its Poisson error weighs, the step fixed by Newton's constant gives a vacuum energy about 140 times the measured one and about 95 times critical at every epoch, so this version is excluded",
+  "status": "fails",
+  "evidence": "analysis/toe_pass13179_vacuum.py",
+  "kill": "a reason for much smaller fluctuations"
+ },
+ {
+  "id": "L2198",
+  "claim": "With heavy neutral partners set by products of the two heights over the Planck mass, and mixing angles and mass ratio near the measured ones, the large neutrino splitting is typically 0.053 eV with a 90 per cent range from 0.013 to 0.22, nothing fitted",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_neutrino.py",
+  "kill": "a sum of neutrino masses well above 0.07 eV"
+ },
+ {
+  "id": "L2199",
+  "claim": "Two equal heights at the upper scale make neutrinos about sixty times too light",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_neutrino.py",
+  "kill": "a measured large splitting below 0.01 eV"
+ },
+ {
+  "id": "L2200",
+  "claim": "The logarithmic term after Einstein's in the walk determinant has the coefficient of the third heat kernel term, checked on five closed spaces to one part in a thousand",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_next.py",
+  "kill": "a closed space with another slope"
+ },
+ {
+  "id": "L2201",
+  "claim": "With the full particle content the term after Einstein's acts only below about 4 times ten to the minus 34 metres and is about three billion times too small to drive early growth in Starobinsky's way",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13179_next.py",
+  "kill": "a seen deviation from Newton's law at laboratory distance with this origin"
  }
 ]
