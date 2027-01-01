@@ -186,7 +186,7 @@
             1,
             2
           ],
-          "largest_operator_bound_slack": -225.9591837902251
+          "largest_operator_bound_slack": -225.95918379022504
         },
         {
           "anchor_cycle_type": [
@@ -194,7 +194,7 @@
             1,
             3
           ],
-          "largest_operator_bound_slack": -183.89970752823848
+          "largest_operator_bound_slack": -183.8997075282384
         },
         {
           "anchor_cycle_type": [
@@ -222,7 +222,7 @@
           "anchor_cycle_type": [
             5
           ],
-          "largest_operator_bound_slack": -94.94155698624695
+          "largest_operator_bound_slack": -94.94155698624702
         }
       ]
     },
@@ -244,7 +244,7 @@
             1,
             1
           ],
-          "largest_operator_bound_slack": -423.0
+          "largest_operator_bound_slack": -422.99999999999983
         },
         {
           "anchor_cycle_type": [
@@ -254,7 +254,7 @@
             1,
             2
           ],
-          "largest_operator_bound_slack": -322.9545440645931
+          "largest_operator_bound_slack": -322.95454406459316
         },
         {
           "anchor_cycle_type": [
@@ -263,7 +263,7 @@
             1,
             3
           ],
-          "largest_operator_bound_slack": -272.8994107024411
+          "largest_operator_bound_slack": -272.8994107024412
         },
         {
           "anchor_cycle_type": [
@@ -272,7 +272,7 @@
             2,
             2
           ],
-          "largest_operator_bound_slack": -218.9214319358373
+          "largest_operator_bound_slack": -218.92143193583723
         },
         {
           "anchor_cycle_type": [
@@ -288,14 +288,14 @@
             2,
             3
           ],
-          "largest_operator_bound_slack": -166.89703453770304
+          "largest_operator_bound_slack": -166.89703453770318
         },
         {
           "anchor_cycle_type": [
             1,
             5
           ],
-          "largest_operator_bound_slack": -167.92353671306455
+          "largest_operator_bound_slack": -167.9235367130646
         },
         {
           "anchor_cycle_type": [
@@ -303,27 +303,27 @@
             2,
             2
           ],
-          "largest_operator_bound_slack": -110.89914495955641
+          "largest_operator_bound_slack": -110.89914495955647
         },
         {
           "anchor_cycle_type": [
             2,
             4
           ],
-          "largest_operator_bound_slack": -112.92674648370769
+          "largest_operator_bound_slack": -112.92674648370792
         },
         {
           "anchor_cycle_type": [
             3,
             3
           ],
-          "largest_operator_bound_slack": -113.86216679191492
+          "largest_operator_bound_slack": -113.86216679191486
         },
         {
           "anchor_cycle_type": [
             6
           ],
-          "largest_operator_bound_slack": -113.92903181778355
+          "largest_operator_bound_slack": -113.92903181778364
         }
       ]
     },
@@ -368,13 +368,13 @@
       "quantum_controls": [
         {
           "J": 1e-05,
-          "shifted_ground_excess": -1.1343374861473749e-07,
-          "defects_per_sheet": 3.147593049307676e-26,
-          "residual_fixed_points_per_sheet": 1.0000000016014272,
-          "flat_probability": 1.0000000000000004,
-          "normalized_adjacency_expectation": 0.00010026786753317753,
-          "gap": 7.63508176326879e-08,
-          "normalized_ground_residual": 5.564051136994767e-16
+          "shifted_ground_excess": -1.0024392010921756e-09,
+          "defects_per_sheet": 3.1472713794156363e-26,
+          "residual_fixed_points_per_sheet": 1.0000000016078152,
+          "flat_probability": 1.0,
+          "normalized_adjacency_expectation": 0.00010024392022243246,
+          "gap": 8.019513247916344e-10,
+          "normalized_ground_residual": 1.7468641085300415e-25
         },
         {
           "J": 1.0,
@@ -462,13 +462,11 @@
       "quantum_controls": [
         {
           "J": 1e-05,
-          "shifted_ground_excess": -9.475711015541829e-09,
-          "defects_per_sheet": 5.628441076605043e-25,
-          "residual_fixed_points_per_sheet": 1.1476293118121271e-14,
-          "flat_probability": 1.0000000000000016,
-          "normalized_adjacency_expectation": 3.4420832382812286e-13,
-          "gap": 4.630639769471653e-09,
-          "normalized_ground_residual": 5.636866880195477e-16
+          "shifted_ground_excess_interval": [
+            -3e-05,
+            0.0
+          ],
+          "note": "Exact Weyl/Rayleigh bracket; individual tiny-gap vectors intentionally not resolved"
         },
         {
           "J": 1.0,

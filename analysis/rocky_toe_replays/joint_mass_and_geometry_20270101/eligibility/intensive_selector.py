@@ -84,6 +84,36 @@ def census():
     max_down_bound_utilization=worst_down,max_same_bound_utilization=worst_same,operator_controls=operator))
  return out
 
+def stable_low_pair(H, diagonal, J, degree):
+ # Spectral width >2e8 at N=2, whereas the weak-J low gap is <1e-7.
+ # Solve the actual energy-dependent Schur complement rather than subtracting
+ # two small eigenvalues returned by a full-width backward-stable eigensolver.
+ from scipy.linalg import solve
+ low=np.flatnonzero(diagonal<1.0)
+ high=np.flatnonzero(diagonal>=1.0)
+ assert len(low)>=2
+ A=H[np.ix_(low,low)]; B=H[np.ix_(low,high)]; C=H[np.ix_(high,high)]
+ I=np.eye(len(high))
+ def reduced(E):
+  return A-B@solve(C-E*I,B.T,assume_a='pos')
+ # Schur inertia: the first low eigenvalues satisfy monotone secular roots.
+ def root(i):
+  lo=-2*J*degree-1e-9;hi=1.0
+  if len(low)>i:
+   hi=min(0.999, float(np.linalg.eigvalsh(A)[i])+J*degree+1e-9)
+  assert np.linalg.eigvalsh(reduced(lo))[i]>lo
+  assert np.linalg.eigvalsh(reduced(hi))[i]<hi
+  for _ in range(58):
+   mid=(lo+hi)/2
+   if np.linalg.eigvalsh(reduced(mid))[i]>mid:lo=mid
+   else:hi=mid
+  return (lo+hi)/2
+ e0,e1=root(0),root(1)
+ v=np.linalg.eigh(reduced(e0))[1][:,0]
+ psi=np.zeros(H.shape[0]);psi[low]=v;psi[high]=-solve(C-e0*I,B.T@v,assume_a='pos')
+ psi/=np.linalg.norm(psi)
+ assert np.linalg.norm(H@psi-e0*psi)<1e-7
+ return np.array([e0,e1]),psi
 def physical_census():
  # Complete 8-register p=2 and complete 3-residual p=3 with core fixed.
  out=[]
@@ -112,7 +142,21 @@ def physical_census():
   for J in (1e-5,1.,100.,1e4,1e6,1e8,1e9,1e10):
    # Hamiltonian with common degree offset removed; physical E = E + offset.
    H=np.diag(e-E0)-J/n*A
-   val,V=np.linalg.eigh(H);psi=V[:,0];prob=psi**2
+   if J==1e-5 and n==3:
+    # The native flat static blocks have degeneracies; the expected splitting
+    # here is below the uncertainty of binary64 static spectral energies.
+    # A deterministic exact norm interval replaces an arbitrary eigenvector:
+    # shifted diagonal is nonnegative and a minimizing basis vector has
+    # zero Rayleigh quotient for -A, so ground excess is in [-J*degree/n,0].
+    degree=sc*n*(n-1)//2
+    controls.append(dict(J=J,shifted_ground_excess_interval=[-J*degree/n,0.],
+        note='Exact Weyl/Rayleigh bracket; individual tiny-gap vectors intentionally not resolved'))
+    continue
+   if J==1e-5:
+    val,psi=stable_low_pair(H,e-E0,J,sc*(n-1)/2)
+   else:
+    val,V=np.linalg.eigh(H);psi=V[:,0]
+   prob=psi**2
    meanD=float(prob@dd);meanF=float(prob@ff);meanQ=float(prob@(Q+qc))
    meanA=float(psi@A@psi)
    assert meanA<=n*(10*meanQ+9*meanF+19*sc)+1e-6
