@@ -1,0 +1,3689 @@
+{
+  "triangle": [
+    {
+      "twist": 0,
+      "dimension": 8000,
+      "second_order": [
+        -6.0,
+        -6.0,
+        -6.0,
+        -6.0,
+        -6.0,
+        -6.0,
+        0.0,
+        0.0
+      ],
+      "data": [
+        {
+          "t": 0.1,
+          "energy": -0.06090824020886743,
+          "energy_scaled": -6.090824020886742,
+          "encoded_weight": 0.9687613170965094,
+          "flux_cost_over_t2": 3.0345567284434076
+        },
+        {
+          "t": 0.05,
+          "energy": -0.015054010468313022,
+          "energy_scaled": -6.021604187325208,
+          "encoded_weight": 0.9924287571626863,
+          "flux_cost_over_t2": 3.008710883326296
+        },
+        {
+          "t": 0.025,
+          "energy": -0.0037533340531486254,
+          "energy_scaled": -6.0053344850378,
+          "encoded_weight": 0.9981206400134932,
+          "flux_cost_over_t2": 3.0021849550996835
+        },
+        {
+          "t": 0.0125,
+          "energy": -0.0009377077338596595,
+          "energy_scaled": -6.00132949670182,
+          "encoded_weight": 0.9995309789343028,
+          "flux_cost_over_t2": 3.0005467148801626
+        }
+      ]
+    },
+    {
+      "twist": 1,
+      "dimension": 8000,
+      "second_order": [
+        -9.0,
+        -9.0,
+        -3.0,
+        -3.0,
+        -3.0,
+        -3.0,
+        -3.0,
+        -3.0
+      ],
+      "data": [
+        {
+          "t": 0.1,
+          "energy": -0.09125380749330152,
+          "energy_scaled": -9.12538074933015,
+          "encoded_weight": 0.9536060582251717
+        },
+        {
+          "t": 0.05,
+          "energy": -0.022575787676628763,
+          "energy_scaled": -9.030315070651504,
+          "encoded_weight": 0.988667416066472
+        },
+        {
+          "t": 0.025,
+          "energy": -0.005629699650085928,
+          "energy_scaled": -9.007519440137482,
+          "encoded_weight": 0.9971824014005298
+        },
+        {
+          "t": 0.0125,
+          "energy": -0.001406543158059685,
+          "energy_scaled": -9.001876211581983,
+          "encoded_weight": 0.9992965572984647
+        }
+      ]
+    }
+  ],
+  "planar": {
+    "vertices": 16,
+    "edges": 24,
+    "faces": 9,
+    "syndromes": 512,
+    "spin_checks": 16777216,
+    "rows": [
+      {
+        "syndrome": 0,
+        "defects": 0,
+        "unsatisfied": 0,
+        "energy_cost_over_t2": 0,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 1,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 3,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 2,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 6,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 4,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 8,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 9,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 24,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 18,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 48,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 36,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 32,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 64,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 72,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 192,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 144,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 384,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 288,
+        "defects": 2,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 256,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 128,
+        "defects": 1,
+        "unsatisfied": 1,
+        "energy_cost_over_t2": 3,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 7,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 5,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 25,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 19,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 49,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 37,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 33,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 65,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 73,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 193,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 145,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 385,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 289,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 257,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 129,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 11,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 10,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 27,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 17,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 51,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 39,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 35,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 67,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 75,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 195,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 147,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 387,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 291,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 259,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 131,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 26,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 16,
+        "defects": 1,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 50,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 38,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 34,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 66,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 74,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 194,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 146,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 386,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 290,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 258,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 130,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 14,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 15,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 30,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 20,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 54,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 70,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 78,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 198,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 150,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 390,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 294,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 262,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 134,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 12,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 13,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 28,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 22,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 52,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 68,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 76,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 196,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 148,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 388,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 292,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 260,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 132,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 56,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 44,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 40,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 200,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 152,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 392,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 296,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 264,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 136,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 57,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 45,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 41,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 201,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 153,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 393,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 297,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 265,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 137,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 60,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 88,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 80,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 216,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 408,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 312,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 280,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 82,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 90,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 210,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 402,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 306,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 274,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 112,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 120,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 240,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 160,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 432,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 272,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 304,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 176,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 100,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 108,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 228,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 180,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 420,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 164,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 96,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 104,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 224,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 416,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 208,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 448,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 352,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 320,
+        "defects": 2,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 456,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 360,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 328,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 480,
+        "defects": 4,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 400,
+        "defects": 3,
+        "unsatisfied": 2,
+        "energy_cost_over_t2": 6,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 31,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 21,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 55,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 71,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 79,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 199,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 151,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 391,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 295,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 263,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 135,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 29,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 23,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 53,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 69,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 77,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 197,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 149,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 389,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 293,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 261,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 133,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 61,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 89,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 81,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 217,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 409,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 313,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 281,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 83,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 91,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 211,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 403,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 307,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 275,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 113,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 121,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 241,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 161,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 433,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 273,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 305,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 177,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 101,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 109,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 229,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 181,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 421,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 165,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 97,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 105,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 225,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 417,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 209,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 449,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 353,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 321,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 457,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 361,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 329,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 481,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 401,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 59,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 47,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 43,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 203,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 155,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 395,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 299,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 267,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 139,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 58,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 46,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 42,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 202,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 154,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 394,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 298,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 266,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 138,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 63,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 219,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 411,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 315,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 283,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 115,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 123,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 243,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 163,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 435,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 179,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 103,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 111,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 231,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 183,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 423,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 167,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 99,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 107,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 227,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 419,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 451,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 355,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 323,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 459,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 363,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 331,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 483,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 62,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 218,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 410,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 314,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 282,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 114,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 122,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 242,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 162,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 434,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 178,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 102,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 110,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 230,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 182,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 422,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 166,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 98,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 106,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 226,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 418,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 450,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 354,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 322,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 458,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 362,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 330,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 482,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 206,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 158,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 398,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 302,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 270,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 142,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 207,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 159,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 399,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 303,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 271,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 143,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 94,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 86,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 222,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 414,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 318,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 286,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 84,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 92,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 212,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 404,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 308,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 276,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 118,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 126,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 246,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 438,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 278,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 310,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 214,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 454,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 358,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 326,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 462,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 366,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 334,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 486,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 406,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 204,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 156,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 396,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 300,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 268,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 140,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 205,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 157,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 397,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 301,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 269,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 141,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 220,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 412,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 316,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 284,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 116,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 124,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 244,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 436,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 452,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 356,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 9
+      },
+      {
+        "syndrome": 324,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 460,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 364,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 332,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 484,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 248,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 168,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 440,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 184,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 236,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 188,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 428,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 172,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 232,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 424,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 488,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 249,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 169,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 441,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 185,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 237,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 189,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 429,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 173,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 233,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 425,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 489,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 252,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 444,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 472,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 376,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 344,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 464,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 368,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 7
+      },
+      {
+        "syndrome": 336,
+        "defects": 3,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 504,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 3
+      },
+      {
+        "syndrome": 466,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 370,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 338,
+        "defects": 4,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 5
+      },
+      {
+        "syndrome": 474,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 378,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 346,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 498,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 496,
+        "defects": 5,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 492,
+        "defects": 6,
+        "unsatisfied": 3,
+        "energy_cost_over_t2": 9,
+        "ground_spin_pairs": 1
+      },
+      {
+        "syndrome": 95,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 87,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 223,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 415,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 319,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 287,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 85,
+        "defects": 4,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 28
+      },
+      {
+        "syndrome": 93,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 213,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 405,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 309,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 277,
+        "defects": 4,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 28
+      },
+      {
+        "syndrome": 119,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 127,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 247,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 439,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 279,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 311,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 215,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 455,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 18
+      },
+      {
+        "syndrome": 359,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 14
+      },
+      {
+        "syndrome": 327,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 463,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 367,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 335,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 14
+      },
+      {
+        "syndrome": 487,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 407,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 221,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 413,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 317,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 285,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 117,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 125,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 245,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 437,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 453,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 357,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 325,
+        "defects": 4,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 34
+      },
+      {
+        "syndrome": 461,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 14
+      },
+      {
+        "syndrome": 365,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 18
+      },
+      {
+        "syndrome": 333,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 485,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 14
+      },
+      {
+        "syndrome": 253,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 445,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 473,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 377,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 345,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 465,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 369,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 337,
+        "defects": 4,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 28
+      },
+      {
+        "syndrome": 505,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 467,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 371,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 339,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 475,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 379,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 347,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 499,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 497,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 493,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 251,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 171,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 443,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 187,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 239,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 191,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 431,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 175,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 235,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 427,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 10
+      },
+      {
+        "syndrome": 491,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 250,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 170,
+        "defects": 4,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 18
+      },
+      {
+        "syndrome": 442,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 186,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 238,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 10
+      },
+      {
+        "syndrome": 190,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 430,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 174,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 234,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 426,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 490,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 255,
+        "defects": 8,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 447,
+        "defects": 8,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 507,
+        "defects": 8,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 495,
+        "defects": 8,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 2
+      },
+      {
+        "syndrome": 254,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 446,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 506,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 6
+      },
+      {
+        "syndrome": 494,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 478,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 382,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 8
+      },
+      {
+        "syndrome": 350,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 470,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 374,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 342,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 510,
+        "defects": 8,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 4
+      },
+      {
+        "syndrome": 468,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 372,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 24
+      },
+      {
+        "syndrome": 340,
+        "defects": 4,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 28
+      },
+      {
+        "syndrome": 476,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 380,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 16
+      },
+      {
+        "syndrome": 348,
+        "defects": 5,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 500,
+        "defects": 6,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 20
+      },
+      {
+        "syndrome": 502,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 508,
+        "defects": 7,
+        "unsatisfied": 4,
+        "energy_cost_over_t2": 12,
+        "ground_spin_pairs": 12
+      },
+      {
+        "syndrome": 479,
+        "defects": 8,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 48
+      },
+      {
+        "syndrome": 383,
+        "defects": 8,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 48
+      },
+      {
+        "syndrome": 351,
+        "defects": 7,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 64
+      },
+      {
+        "syndrome": 471,
+        "defects": 7,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 64
+      },
+      {
+        "syndrome": 375,
+        "defects": 7,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 64
+      },
+      {
+        "syndrome": 343,
+        "defects": 6,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 80
+      },
+      {
+        "syndrome": 511,
+        "defects": 9,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 32
+      },
+      {
+        "syndrome": 469,
+        "defects": 6,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 80
+      },
+      {
+        "syndrome": 373,
+        "defects": 6,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 80
+      },
+      {
+        "syndrome": 341,
+        "defects": 5,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 96
+      },
+      {
+        "syndrome": 477,
+        "defects": 7,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 64
+      },
+      {
+        "syndrome": 381,
+        "defects": 7,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 64
+      },
+      {
+        "syndrome": 349,
+        "defects": 6,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 80
+      },
+      {
+        "syndrome": 501,
+        "defects": 7,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 64
+      },
+      {
+        "syndrome": 503,
+        "defects": 8,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 48
+      },
+      {
+        "syndrome": 509,
+        "defects": 8,
+        "unsatisfied": 5,
+        "energy_cost_over_t2": 15,
+        "ground_spin_pairs": 48
+      }
+    ]
+  },
+  "gauss": {
+    "gauss_checks": 24,
+    "total_state_dimension": 64000,
+    "physical_gauss_rank": 8000,
+    "encoded_gauss_rank": 8,
+    "local_generators": 3,
+    "global_flip_trace": 0
+  }
+}

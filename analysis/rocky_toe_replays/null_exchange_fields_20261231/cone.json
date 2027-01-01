@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "four_star": {
+    "metric": [
+      [
+        -4.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        12.0
+      ]
+    ],
+    "shift": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "centered_cone": [
+      [
+        3.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.0
+      ]
+    ],
+    "macrosteps": 1,
+    "clifford_compression_residual": 5.104048147583204e-16,
+    "unitarity_residual": 5.206858444905818e-15,
+    "intertwiner_residual": 8.995988779902796e-15,
+    "isometry_residual": 6.430112390874652e-15,
+    "maxwell_residual": 4.965068306494546e-16,
+    "cone_errors": [
+      {
+        "k_norm": 0.04,
+        "max_relative_squared_cone_error": 0.0003101302210904988,
+        "max_shifted_null_residual": 0.0003101302210903065
+      },
+      {
+        "k_norm": 0.02,
+        "max_relative_squared_cone_error": 7.75120674094687e-05,
+        "max_shifted_null_residual": 7.751206740924754e-05
+      },
+      {
+        "k_norm": 0.01,
+        "max_relative_squared_cone_error": 1.937673652641081e-05,
+        "max_shifted_null_residual": 1.937673652620007e-05
+      },
+      {
+        "k_norm": 0.005,
+        "max_relative_squared_cone_error": 4.844104114276604e-06,
+        "max_shifted_null_residual": 4.844104114098543e-06
+      }
+    ],
+    "quasienergy_range": [
+      0.4784680527269172,
+      2.0943951023931953
+    ]
+  },
+  "three_star": {
+    "metric": [
+      [
+        -2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        14.0,
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        2.0,
+        14.0,
+        2.0
+      ],
+      [
+        2.0,
+        2.0,
+        2.0,
+        14.0
+      ]
+    ],
+    "shift": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "centered_cone": [
+      [
+        8.0,
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        8.0,
+        2.0
+      ],
+      [
+        2.0,
+        2.0,
+        8.0
+      ]
+    ],
+    "macrosteps": 2,
+    "clifford_compression_residual": 6.483784781634451e-16,
+    "unitarity_residual": 4.4967381202611454e-15,
+    "intertwiner_residual": 1.1887559547312565e-14,
+    "isometry_residual": 4.237125055197247e-15,
+    "maxwell_residual": 5.087681048627601e-16,
+    "cone_errors": [
+      {
+        "k_norm": 0.04,
+        "max_relative_squared_cone_error": 0.0005113112498912331,
+        "max_shifted_null_residual": 0.0005113112498911523
+      },
+      {
+        "k_norm": 0.02,
+        "max_relative_squared_cone_error": 0.00012782159895963208,
+        "max_shifted_null_residual": 0.00012782159895993668
+      },
+      {
+        "k_norm": 0.01,
+        "max_relative_squared_cone_error": 3.195501090702546e-05,
+        "max_shifted_null_residual": 3.195501090733817e-05
+      },
+      {
+        "k_norm": 0.005,
+        "max_relative_squared_cone_error": 7.988728417229751e-06,
+        "max_shifted_null_residual": 7.988728417133865e-06
+      }
+    ],
+    "quasienergy_range": [
+      0.7588857796490578,
+      3.392111141853802
+    ]
+  },
+  "primitive_grid_points": 64000,
+  "native_four_star_unstable_points": 39621,
+  "native_four_star_unstable_fraction": 0.619078125,
+  "native_example_r1_growth": 6.854101966249685,
+  "single_centered_zero_nodes": 1
+}
