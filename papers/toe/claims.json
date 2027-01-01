@@ -1566,5 +1566,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13179_neutrino.py",
   "kill": "a sum of neutrino masses well above 0.07 eV"
+ },
+ {
+  "id": "I157",
+  "claim": "The first cost of the height law is the squared cubic invariant of E6, and a price per family depth between two thirds and two times the family repulsion replaces the triple cost",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13180_law.py",
+  "kill": "a state of lower energy with one or three families inside the window"
+ },
+ {
+  "id": "I158",
+  "claim": "Left and right vacua of the height law are one connected vacuum when all of E6 acts",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_walls.py",
+  "kill": "a rise of the cost along the stated path"
+ },
+ {
+  "id": "I159",
+  "claim": "Gauss checks and height checks together locate every single fault and leave one state, and a slab of unbroken force stores one unit",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_code.py",
+  "kill": "two single faults with equal signals"
  }
 ]

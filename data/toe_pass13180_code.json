@@ -1,0 +1,71 @@
+{
+ "forces only": {
+  "registers": 108,
+  "checks": 27,
+  "free": 81,
+  "faults": 864,
+  "unseen": 216,
+  "distinct_signals": 216
+ },
+ "forces and heights": {
+  "registers": 108,
+  "clash": 0,
+  "checks": 108,
+  "free": 0,
+  "smallest_check": 3,
+  "faults": 864,
+  "unseen": 0,
+  "distinct_signals": 864
+ },
+ "magnetic checks follow from heights": true,
+ "slab": [
+  {
+   "L": 3,
+   "w": 2,
+   "registers": 144,
+   "clash": 0,
+   "stored_trits": 1,
+   "line_allowed": true,
+   "line_new": true,
+   "line_links": 2,
+   "sheet_allowed": true,
+   "sheet_new": true,
+   "sheet_links": 9,
+   "faults": 1152,
+   "unseen": 18,
+   "distinct_signals": 1098
+  },
+  {
+   "L": 3,
+   "w": 3,
+   "registers": 180,
+   "clash": 0,
+   "stored_trits": 1,
+   "line_allowed": true,
+   "line_new": true,
+   "line_links": 3,
+   "sheet_allowed": true,
+   "sheet_new": true,
+   "sheet_links": 9,
+   "faults": 1440,
+   "unseen": 36,
+   "distinct_signals": 1332
+  },
+  {
+   "L": 4,
+   "w": 3,
+   "registers": 320,
+   "clash": 0,
+   "stored_trits": 1,
+   "line_allowed": true,
+   "line_new": true,
+   "line_links": 3,
+   "sheet_allowed": true,
+   "sheet_new": true,
+   "sheet_links": 16,
+   "faults": 2560,
+   "unseen": 64,
+   "distinct_signals": 2368
+  }
+ ]
+}

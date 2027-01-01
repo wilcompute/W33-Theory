@@ -310,6 +310,7 @@
 | Space-time, our law? (13177) | ten pairs of five places = ten metric components; tree count of a lattice is Einstein to 80 per cent; left-right symmetric height energy can pick the standard model (selection first by the other track) |
 | Gravity, survival rule? (13178) | walk exchanges give Einstein term exactly, sign needs fields; height record surviving loss of one family gives the standard model; equal heights fit at step 1/16; partners 13 TeV or more |
 | Law for the heights, empty space? (13179) | three positive costs give the standard model state for any number of entangled copies; real-time gravity by turning the metric only; neutrino scale fits; vacuum term still at least 140 times too large, excluded |
+| Origin of the costs, why left, forces as repair? (13180) | first cost = E6 cubic; family ladder replaces the triple cost; third height would remove the photon; left and mirror one E6 vacuum; neutrinos 3 times heavy at best; counting-error vacuum energy closed; forces are half of error correction, heights the other half |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

@@ -358,3 +358,16 @@ n9 = J9("neutrino")
 for i, k in enumerate(("heights 1:16", "heights 1:8", "equal heights")): q9 = n9[k]["given_data"]["splitting_before_rescale"]; ax[2].plot([i, i], [q9[0], q9[2]], color=A, lw=3); ax[2].plot(i, q9[1], "o", color=A, ms=8)
 ax[2].axhline(.0501, color="0.4", lw=1.2); ax[2].text(2.35, .06, "measured", ha="right", fontsize=8.5); ax[2].set_yscale("log"); ax[2].set_xlim(-.5, 2.5); ax[2].set_xticks(range(3)); ax[2].set_xticklabels(["16 to 1", "8 to 1", "equal"]); ax[2].set_xlabel("the two heights"); ax[2].set_ylabel("larger neutrino mass step (eV)")
 f.tight_layout(); f.savefig(os.path.join(H, "fig_copies.pdf")); f.savefig(os.path.join(H, "fig_copies.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.8, 3.1)); J10 = lambda n: json.load(open(os.path.join(D8, "toe_pass13180_" + n + ".json"))); x10 = np.linspace(0, 2.5, 501)
+def occ(x):
+    if x < 2 / 3: return [1 / 3 + x / 2, 1 / 3, 1 / 3 - x / 2]
+    return [.5 + x / 4, .5 - x / 4, 0] if x < 2 else [1, 0, 0]
+O10 = np.array([occ(x) for x in x10]); ax[0].axvspan(2 / 3, 2, color=A, alpha=.15, lw=0)
+for i, (ls, nm) in enumerate((("-", "top step"), ("--", "middle"), (":", "bottom"))): ax[0].plot(x10, O10[:, i], ls, color=A if i < 2 else "0.4", lw=2, label=nm)
+ax[0].set_xlabel("price per step / repulsion"); ax[0].set_ylabel("share of the crowd"); ax[0].legend(frameon=False, fontsize=8, loc="center right"); ax[0].set_ylim(-.02, 1.05)
+n10 = J10("neutrino"); ks = [k for k in n10 if float(k) < 1.9]
+for k in ks: q = n10[k]["splitting_given_mixing"]; ax[1].plot([float(k)] * 2, [q[0], q[2]], color=A, lw=3); ax[1].plot(float(k), q[1], "o", color=A, ms=7)
+ax[1].axhline(.0501, color="0.4", lw=1.2); ax[1].text(1.95, .041, "measured", ha="right", va="top", fontsize=8.5); ax[1].set_yscale("log"); ax[1].set_xlabel("price per step / repulsion"); ax[1].set_ylabel("larger neutrino mass step (eV)")
+c10 = J10("code"); b10 = [100 * c10[k]["unseen"] / c10[k]["faults"] for k in ("forces only", "forces and heights")]; ax[2].bar([0, 1], b10, width=.5, color=["0.65", A]); ax[2].set_xticks([0, 1]); ax[2].set_xticklabels(["forces\nonly", "forces and\nheights"]); ax[2].set_ylabel("single faults not noticed (%)"); ax[2].set_ylim(0, 30)
+for i, v in enumerate(b10): ax[2].text(i, v + .8, "%g" % v, ha="center", fontsize=9)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_staircase.pdf")); f.savefig(os.path.join(H, "fig_staircase.png"), dpi=110)

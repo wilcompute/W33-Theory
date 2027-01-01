@@ -15860,5 +15860,61 @@
   "status": "conditional theorem",
   "evidence": "analysis/rocky_toe_replays/reciprocal_volume_witness_20270101/e6351.py",
   "kill": "a nonzero D-flat neutral rank-two block in the specified standalone scalar"
+ },
+ {
+  "id": "L2267",
+  "claim": "On carriers with a left and a right label the squared cubic invariant of E6 for a pair equals one minus the left swap times one minus the right swap, so the first cost of the law forbids two carriers to merge into a third",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13180_law.py",
+  "kill": "an entry of the cubic table that breaks the identity"
+ },
+ {
+  "id": "L2268",
+  "claim": "With no merging, family repulsion and a price per step of family depth, two families carry a height for a large crowd exactly when the price is between two thirds and two times the repulsion, entangled states included",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13180_law.py",
+  "kill": "a state of lower energy with one or three families inside the window"
+ },
+ {
+  "id": "L2269",
+  "claim": "Two heights in three SU(3) groups leave 12 force carriers and 45 massless matter particles, and a third height removes the hypercharge carrier and leaves 11 and 38",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_law.py",
+  "kill": "another count of the unbroken algebra"
+ },
+ {
+  "id": "L2270",
+  "claim": "In the full 27 of E6 the left state and its mirror are joined by a path through a coloured direction on which the cost does not rise, while the direct path rises",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_walls.py",
+  "kill": "a rise of the cost along the stated path"
+ },
+ {
+  "id": "L2271",
+  "claim": "The ladder law makes the two heights unequal and the larger neutrino splitting typically 0.17 eV at the lower edge of its window and 0.25 eV at price equal to repulsion, so prices above about one are disfavoured by the measured 0.050 eV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_neutrino.py",
+  "kill": "a derived heavy neutral coupling that changes the scale"
+ },
+ {
+  "id": "L2272",
+  "claim": "No single power law for the counting error of our past gives the seen vacuum energy today and stays below five per cent of critical at the microwave sky and the first nuclei, unless the counts are strongly bunched with a strength tuned to about one part in ten to the 22",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_vacuum.py",
+  "kill": "a count law with a derived change of power"
+ },
+ {
+  "id": "L2273",
+  "claim": "In a lattice model with charge modulo three, Gauss checks alone miss 216 of 864 single faults, while Gauss and height checks together give every single fault its own signal and leave exactly one state",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_code.py",
+  "kill": "two single faults with equal signals"
+ },
+ {
+  "id": "L2274",
+  "claim": "A slab with unbroken force between two height regions stores exactly one three-valued quantum number, acted on only by lines through the slab or sheets across it",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13180_code.py",
+  "kill": "a shorter operator that changes the stored value"
  }
 ]
