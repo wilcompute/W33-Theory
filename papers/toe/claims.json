@@ -2007,5 +2007,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13200_class.py",
   "kill": "converged metrics that give other ratios"
+ },
+ {
+  "id": "I220",
+  "claim": "At most one neutrino coupling together with two or more heavy up-type quarks occurs only for ranks two and one among 3662 patterns",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13201_ranks.py",
+  "kill": "a pattern with another pair of ranks"
+ },
+ {
+  "id": "I221",
+  "claim": "The class with these ranks has no overlap of top and bottom when charm is light and is excluded",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13201_vtb.py",
+  "kill": "a member with a light charm quark and an overlap near one"
+ },
+ {
+  "id": "I222",
+  "claim": "The common zeros of the five cubics on the axes nearly fix the mass ranks",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13201_base2.py",
+  "kill": "a list of zeros with many different ranks"
  }
 ]

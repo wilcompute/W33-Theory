@@ -535,3 +535,13 @@ ax[0].axhline(1, color="0.3", lw=1, ls="--"); ax[0].axvline(2.5, color="0.85", l
 ax[1].plot([r["M"] for r in a30], [r["best_return"] for r in a30], "o-", color=A, lw=2, ms=6, mec="white", mew=.5); ax[1].set_ylim(0, 1.02); ax[1].set_xticks(range(0, 11, 2)); ax[1].set_xlabel("blank bits in the ring"); ax[1].set_ylabel("best chance to be back at the start")
 for z in ax: z.spines[["top", "right"]].set_visible(False)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_lightsrc.pdf")); f.savefig(os.path.join(H, "fig_lightsrc.png"), dpi=110)
+
+r31 = json.load(open(os.path.join(D8, "toe_pass13201_ranks.json")))["S"]; g31 = {}
+for k, v in r31.items(): t = json.loads(k); g31[t[0], t[1]] = g31.get((t[0], t[1]), 0) + v[0]
+a31 = json.load(open(os.path.join(D8, "toe_pass13200_arrow.json"))); f, ax = plt.subplots(1, 2, figsize=(9.6, 3.8), gridspec_kw=dict(width_ratios=[1.1, 1])); ax[0].axhspan(-.5, 1.5, xmin=.5, color="0.92", lw=0); ax[0].scatter([k[0] for k in g31], [k[1] for k in g31], s=[v * .24 for v in g31.values()], color=A, edgecolor="white", lw=.5, zorder=3)
+for (x, y), v in g31.items(): ax[0].text(x, y + (.05 if v > 1500 else .17), str(v), ha="center", va="center" if v > 1500 else "bottom", fontsize=8.5, color="white" if v > 1500 else "0.25", zorder=4)
+ax[0].text(3, .1, "needed:\nnarrow window", ha="center", fontsize=8.5, color="0.35"); ax[0].set_xlim(-.5, 3.5); ax[0].set_ylim(-.5, 3.5); ax[0].set_xticks(range(4)); ax[0].set_yticks(range(4)); ax[0].set_xlabel("heavy up-type quarks"); ax[0].set_ylabel("neutrino couplings")
+for par, cl, lb in ((0, A, "even ring"), (1, "0.5", "odd ring")): z31 = [r for r in a31 if r["M"] and r["M"] % 2 == par]; ax[1].plot([r["M"] for r in z31], [r["best_return"] for r in z31], "o-", color=cl, lw=2, ms=7, mec="white", mew=.5, label=lb)
+ax[1].set_yscale("log"); ax[1].set_xticks(range(1, 11)); ax[1].set_xlabel("blank bits in the ring"); ax[1].set_ylabel("best chance to be back at the start"); ax[1].legend(frameon=False, fontsize=9)
+for z in ax: z.spines[["top", "right"]].set_visible(False)
+f.tight_layout(); f.savefig(os.path.join(H, "fig_charmnu.pdf")); f.savefig(os.path.join(H, "fig_charmnu.png"), dpi=110)

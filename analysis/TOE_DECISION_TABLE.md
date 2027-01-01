@@ -331,6 +331,7 @@
 | Real sizes, neutrinos, proton (13198) | zero neutrino table always with one heavy top; aligned class top/g near 1.06 with trial metrics; one fourth order proton coupling left, conflict with light partners; no proof of the two laws |
 | Light proton coupling, metrics, loops (13199) | coupling zero on massless quarks in all 1114 aligned cases; neutrino law proved in parallel work; no diagonal symmetry for the class; fitted metrics keep the top coupling; loops fail for the light families |
 | New class with five missing terms, B-L breaking, light families (13200) | Higgs pair without a condition; two heavy quarks for proton decay; second family apart from charm within a factor of a few; charm, electron, neutrino masses open |
+| Charm against neutrinos (13201) | tied in all sampled patterns; the one class with charm and one neutrino coupling is excluded by V_tb = 0; class N stays best; charm open |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
