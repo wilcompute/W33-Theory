@@ -1,0 +1,5 @@
+# Pass 13185 (Claude track)
+
+One rule, two jobs: cost of a bulk scalar 27 at the height = g2/2 |<phi,X>|^2 + (l2 - g2/2)|d(phi,X,.)|^2; quark nine cheapest for l2/g2 = .55 to 5 and overall strengths .1 to 100, tie at 1/2, unstable below: the no-merging threshold of 13181. Spin coupling forbidden by heavy quark number (axion symmetry), tolerated up to mu2 about 2 times the cost. CORRECTS 13184: 27 neutral antitriplets are massless by an exact Z3 (81 Weyl, 3.8 extra neutrinos if hot); one (1,10bar) cancels 27 (A(10) = 27), smallest of all sets of up to three irreps. Gauged SU(3)_F: rank left 6 not 4, 7 of 10 massive from F = X*X, all 10 with two family fields. Radius energy r^-6 - 5 r^-2 + 4/r: top at 2.46, eta -1.26, V^1/4 3.5e16 GeV, 10.8 folds from jitter, 20 needed for monopoles; cannot make ripples. Axion: f 1e11 to 1e15, mass 8e7 allowed not derived, needs H < 4e8 GeV. Negative tension not computable from walks (Ponton-Poppitz).
+
+Builds on Passes 13181 and 13184; exchange identity from the other track (e6351). Scripts: toe_pass13185_{win,ten,grow,axion}.py; data/toe_pass13185_*.json; tests/test_toe_pass13185.py.

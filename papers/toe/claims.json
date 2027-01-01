@@ -1671,5 +1671,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13184_tension.py",
   "kill": "a direction in which this balance is unstable"
+ },
+ {
+  "id": "I172",
+  "claim": "E6 exchange plus cubic cost between a bulk scalar 27 and the heights makes the quark nine the cheapest light group at every tested ratio above the no-merging threshold",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13185_win.py",
+  "kill": "a ratio above one half at which another group is cheaper"
+ },
+ {
+  "id": "I173",
+  "claim": "The smallest neutral set that cancels the family SU(3) anomaly of three 27s is one ten-dimensional multiplet, and a gauged family SU(3) needs breaking beyond the two heights",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13185_ten.py",
+  "kill": "a smaller set"
+ },
+ {
+  "id": "I174",
+  "claim": "The radius energy has a maximum at 2.46 times the stable radius where growth can dilute monopoles but cannot make the observed density waves",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13185_grow.py",
+  "kill": "a correct treatment of the motion with much less growth"
  }
 ]

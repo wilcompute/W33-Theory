@@ -315,6 +315,7 @@
 | Why SU(3) cubed first, one family charge, strengths, given volume (13182) | a small circle with enough periodic adjoint matter selects it (character bound -3); one charge gives equal steps, not 1/16; strengths meet with heavy 2Q+2D, not with light partners; given volume silences the constant, not the transition |
 | Heavy quarks, special points, circle size, beginning (13183) | two bulk 27s leave exactly 2Q+2D; E8 on T2/Z3 gives three chiral families and the height field, but not together with SU(3) cubed; winding energy does not hold the circle; given volume ties vacuum energy to size, not the hot start |
 | Why the quark nine, one space, circle size, hot start (13184) | cubic cost of a bulk scalar with two heights picks Q + D; families at a point keep all components; tension of the point fixes the radius at given volume; in real time a random start is hot; heavy quark mass and smooth start open |
+| Does the quark nine win, family force, monopoles, heavy mass, tension (13185) | the no-merging rule also selects Q + D; one ten-state neutral multiplet balances a family force (27 triplets withdrawn); radius maximum can dilute monopoles, not make ripples; mass 8e7 and negative tension open |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

@@ -1,0 +1,255 @@
+{
+ "leftover_charges": {
+  "without": 4,
+  "with_family_force": 6
+ },
+ "ten_rank_generic_family_field": 7,
+ "ten_rank_two_family_fields": 10,
+ "check": {
+  "three": 1,
+  "six": 7,
+  "ten": 27,
+  "eight": 0
+ },
+ "solutions": [
+  {
+   "reps": [
+    [
+     0,
+     3
+    ]
+   ],
+   "states": 10,
+   "triality_zero": true
+  },
+  {
+   "reps": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "states": 16,
+   "triality_zero": false
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "states": 18,
+   "triality_zero": true
+  },
+  {
+   "reps": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "states": 22,
+   "triality_zero": false
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "states": 26,
+   "triality_zero": true
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "states": 30,
+   "triality_zero": true
+  },
+  {
+   "reps": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "states": 33,
+   "triality_zero": false
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "states": 37,
+   "triality_zero": true
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "states": 40,
+   "triality_zero": false
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "states": 40,
+   "triality_zero": false
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "states": 45,
+   "triality_zero": true
+  },
+  {
+   "reps": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "states": 52,
+   "triality_zero": false
+  }
+ ],
+ "smallest_complete": {
+  "reps": [
+   [
+    0,
+    3
+   ]
+  ],
+  "states": 10,
+  "triality_zero": true
+ },
+ "massless_27_triplets": 81,
+ "extra_neutrino_kinds_if_hot": 3.794947681648512,
+ "ten_masses": [
+  0.1604950617333334,
+  0.14403448560000004,
+  0.14403448560000004,
+  0.057612757200000024,
+  0.05761275720000002,
+  0.04115218106666668,
+  0.04115218106666668,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ten_rank": 7,
+ "ten_rank_with_singlet_part": 7,
+ "masses_with_singlet_part": [
+  0.16049506173333333,
+  0.14403448559999998,
+  0.14403448559999998,
+  0.05761275720000003,
+  0.05761275720000003,
+  0.04115218106666669,
+  0.04115218106666669,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "scale_GeV": 18434228493400.09
+}

@@ -1,0 +1,92 @@
+{
+ "scan": {
+  "0.0": {
+   "energy": {},
+   "cheapest": "unstable: negative cost"
+  },
+  "0.25": {
+   "energy": {},
+   "cheapest": "unstable: negative cost"
+  },
+  "0.45": {
+   "energy": {},
+   "cheapest": "unstable: negative cost"
+  },
+  "0.5": {
+   "energy": {
+    "leptons": 3.882288963314454e-05,
+    "antiquarks": -1.962920795226181e-05,
+    "quarks": -1.9629207952261793e-05
+   },
+   "cheapest": "antiquarks"
+  },
+  "0.55": {
+   "energy": {
+    "leptons": 4.538597912384233e-05,
+    "antiquarks": -2.0778315986757413e-05,
+    "quarks": -2.1557970063465652e-05
+   },
+   "cheapest": "quarks"
+  },
+  "0.75": {
+   "energy": {
+    "leptons": 6.0911375086449456e-05,
+    "antiquarks": -2.509301904020936e-05,
+    "quarks": -3.522612486745934e-05
+   },
+   "cheapest": "quarks"
+  },
+  "1.0": {
+   "energy": {
+    "leptons": 7.22255274626867e-05,
+    "antiquarks": -2.726926190835775e-05,
+    "quarks": -5.3383370608010074e-05
+   },
+   "cheapest": "quarks"
+  },
+  "2.0": {
+   "energy": {
+    "leptons": 9.444279572246585e-05,
+    "antiquarks": -2.179994085887506e-05,
+    "quarks": -0.00010973305497733131
+   },
+   "cheapest": "quarks"
+  },
+  "5.0": {
+   "energy": {
+    "leptons": 0.0001168063623053948,
+    "antiquarks": 5.084301014949734e-06,
+    "quarks": -0.0001947044790040788
+   },
+   "cheapest": "quarks"
+  }
+ },
+ "tolerance": {
+  "1.0": {
+   "mu": 1.4,
+   "mu2_over_cost": 1.9600000000000022
+  },
+  "3.0": {
+   "mu": 4.22,
+   "mu2_over_cost": 5.936133333333327
+  },
+  "10.0": {
+   "mu": 30.02,
+   "mu2_over_cost": 90.12003999999669
+  }
+ },
+ "other_strengths": {
+  "0.55,0.1": "quarks",
+  "0.55,1": "quarks",
+  "0.55,10": "quarks",
+  "0.55,100": "quarks",
+  "0.75,0.1": "quarks",
+  "0.75,1": "quarks",
+  "0.75,10": "quarks",
+  "0.75,100": "quarks",
+  "2,0.1": "quarks",
+  "2,1": "quarks",
+  "2,10": "quarks",
+  "2,100": "quarks"
+ }
+}
