@@ -1713,5 +1713,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13186_solve.py",
   "kill": "a second order running that removes the window for four sets"
+ },
+ {
+  "id": "I178",
+  "claim": "For matter from one E8 parent the commutator potential fixes the ratio of cubic cost to force to one, for all pairs of labels",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13187_ratio.py",
+  "kill": "a pair of labels for which the two costs differ"
+ },
+ {
+  "id": "I179",
+  "claim": "A free E8 on a small circle with dominant periodic adjoint fermions turns to SU(9) at order three, which is the trinification turn together with a family turn",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13187_parent.py",
+  "kill": "a turn with lower energy"
+ },
+ {
+  "id": "I180",
+  "claim": "With the contact cost of the parent the best state found leaves 8 and not 12 carriers",
+  "status": "open",
+  "evidence": "analysis/toe_pass13187_parent.py",
+  "kill": "a lower state that keeps twelve carriers"
  }
 ]

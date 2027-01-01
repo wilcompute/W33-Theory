@@ -16455,5 +16455,54 @@
   "status": "theorem",
   "evidence": "analysis/rocky_toe_replays/exchange_arithmetic_gravity_20270101/extraexchange.py",
   "kill": "a smaller support exact code-preserving unitary orientation or parity"
+ },
+ {
+  "id": "L2352",
+  "claim": "If all matter comes from one E8 parent the cost of two fields in different directions is fixed by the order in which they act, and the ratio of cubic cost to force is exactly one, for all pairs of labels",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13187_ratio.py",
+  "kill": "a pair of labels for which the two costs differ"
+ },
+ {
+  "id": "L2353",
+  "claim": "Walks change the ratio from one at the scale of strong gravity to between 1.00 and 1.19 at the circle, in a law where cost and force are tied as in the parent, and without a parent no resting point near one was found",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13187_ratio.py",
+  "kill": "a full calculation that moves the ratio out of the window for four sets"
+ },
+ {
+  "id": "L2354",
+  "claim": "A free E8 on the circle has its lowest energy at a turn of order three that leaves 80 carriers, the symmetry SU(9), which is our turn together with a turn of the three families",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13187_parent.py",
+  "kill": "a turn with lower energy"
+ },
+ {
+  "id": "L2355",
+  "claim": "With the contact cost of the parent at the natural strength the best state found leaves only 8 of our 12 carriers, in a search where one start of forty reached it",
+  "status": "open",
+  "evidence": "analysis/toe_pass13187_parent.py",
+  "kill": "a lower state that keeps twelve carriers"
+ },
+ {
+  "id": "L2356",
+  "claim": "With four sets the coupling that lets the heavy quarks decay may lie between 8e-6 and 6e-4",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13187_decay.py",
+  "kill": "a calculation of the relic number that closes this range"
+ },
+ {
+  "id": "L2357",
+  "claim": "A first field with a top as sharp as that of the circle can leave the ripples to a second field only at growth rates below 7e9 GeV, while the circle has 3e14 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13187_second.py",
+  "kill": "a start that hides the ripples of the circle itself"
+ },
+ {
+  "id": "L2358",
+  "claim": "Two family curves of third degree can fit all quark masses and mixings but only with inputs adjusted to better than about two per cent and without a fixed step between families",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13187_two.py",
+  "kill": "a fit without such an adjustment"
  }
 ]
