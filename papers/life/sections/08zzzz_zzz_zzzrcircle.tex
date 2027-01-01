@@ -1,0 +1,87 @@
+\section{One small circle}
+\label{sec:onecircle}
+Our story of the forces begins with $E_6$, a symmetry with $78$ force carriers, and then says: first it breaks into three $SU(3)$. We have used that first step many times and never explained it. This section finds a setting in which it happens by itself. We then ask whether one extra charge can build the staircase of the families, whether the strengths of the forces still meet, what becomes of curved walls, and whether a law about the \emph{volume} of space and time can silence the energy of empty space.
+
+\subsection{Walking around a small circle}
+Suppose that, besides the directions we know, there is one more, rolled up into a tiny circle. This is an assumption. A particle can walk around it and return to where it started. On the way it may have been \emph{turned}: its $E_6$ labels may come back changed by some turn $h$. Nothing we can see at one place tells us about $h$. Only the walk around the circle does.
+
+Empty space is full of such walks, as we saw in Section~\ref{sec:walk}. Every particle contributes walks that wind once, twice, three times around. Their total depends on $h$, so some turns are cheaper than others, and the world settles into the cheapest. This is an old and well-tested idea, named after Hosotani \cite{hosotani}. What counts is one number for each kind of particle: the \emph{character} of the turn, which is the sum of the phases the turn gives to all its labels. For the $78$ labels of the force carriers we call it $\chi_{78}(h)$, and for the $27$ labels of matter $\chi_{27}(h)$. With no turn at all they are $78$ and $27$.
+
+In five dimensions the energy is
+\[
+V(h)=\sum_{k=1}^{\infty}\frac{1}{k^5}\Bigl[(a-3)\,\chi_{78}(h^k)+b\,\mathrm{Re}\,\chi_{27}(h^k)\Bigr],
+\]
+up to a common factor. Here $k$ counts the windings. The $-3$ comes from the force carriers. The number $a$ counts matter particles that carry the same $78$ labels as the forces, and $b$ those with $27$ labels. Both are meant to be of the kind that makes up matter, and to return from the circle without an extra minus sign.
+
+\subsection{Why three SU(3)}
+Look at the sign of $a-3$. If force carriers dominate, the energy is lowest when $\chi_{78}$ is as large as possible. That means no turn, and $E_6$ stays whole. If matter dominates, the energy is lowest when $\chi_{78}$ is as \emph{small} as possible. So the question becomes one of pure mathematics: how negative can the character of $E_6$ get?
+
+Serre gave the answer \cite{serre}: never below $-3$. The value $-3$ is reached by a turn that gives the identity after three steps. Under this turn the $78$ carriers split into $24$ that do not notice it and $54$ that do. The character is $24-\frac12\cdot54=-3$. And those $24$ are exactly the carriers of three $SU(3)$.
+
+We let a computer minimise the full energy, with all windings up to twelve, over all six angles that describe a turn. It started from random places and was told nothing about $SU(3)$. \C{L2283}
+\begin{center}
+\begin{tabular}{lll}
+matter with $78$ labels & result & force carriers left\\\hline
+$a=0,\ 2,\ 2.9$ & no turn & $78$: $E_6$ whole\\
+$a=3.1,\ 3.5,\ 4,\ 8,\ 16$ & turn of order three & $24$: three $SU(3)$
+\end{tabular}
+\end{center}
+The smallest natural amount, a single such particle in five dimensions, has $a=4$. It is enough. The same happens in four, six and ten dimensions, each time exactly when matter outweighs the force carriers.
+
+There is a condition. If too many particles with the $27$ labels can also walk around the circle, they prefer other turns. Three $SU(3)$ win for $b$ up to about $1$ when $a=4$, up to at least $4$ when $a=8$, and up to at least $12$ when $a=16$. A whole particle counts four, in $a$ as in $b$. So one particle with $78$ labels tolerates no particle with $27$ labels on the circle, two tolerate one, and four tolerate three. \C{L2284} Ordinary matter must therefore sit mostly \emph{at a point} of the circle and not run around it. That is common in such models.
+
+So the first step has a reason: \emph{three $SU(3)$ is the most negative that $E_6$ can be}. What we assume is the circle, and one kind of matter that outweighs the forces on it. Such matter has not been seen. A circle alone also cannot make left differ from right. That needs special points on it, and we have not built them.
+
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{fig_winding}
+\caption{Left: force carriers left after the circle has settled, for growing amounts of matter with the $78$ labels. Middle: inverse strengths of the three forces with the known particles only (dashed) and with two heavy quark doublets and two heavy down-type quarks (solid). Right: energy of a flat slab of mirror world over time, walls eight places apart, with all $E_6$ forces free (solid, two runs) and with three $SU(3)$ only (dashed, two runs on top of each other).}\label{fig:winding}\end{figure}
+
+\subsection{One charge for the staircase}
+Section~\ref{sec:familyforce} needed a staircase: the top family gains most, the next less, the last least, in \emph{equal} steps. Give the families charges $0$, $1$, $2$ under one extra force, and let that force be broken by a field $s$ of charge $-1$. The extra force balances the charges. Every carrier then pays an amount proportional to its charge. The steps come out equal, and their height is the mass term of $s$. We repeated the free search with $s$ included, without putting in any staircase. The shares of the three families agree with those of the earlier law at all four values tested. \C{L2285}
+
+The same charge gives a staircase of masses. A family of charge $n$ needs $n$ helpers $s$ on each side to get its mass, and each helper costs a factor. Is this factor our $1/16$? With charges $0,k,2k$ on a complete set of matter, the extra force is not consistent by itself. The known cure also fixes the size of $s$ \cite{dsw}:
+\begin{center}
+\begin{tabular}{lcccc}
+charge step $k$ & 1 & 2 & 3 & 4\\\hline
+factor per family & 0.24 & 0.11 & 0.071 & 0.052
+\end{tabular}
+\end{center}
+for a squared coupling of $0.5$. The fitted value $0.0625$ lies between $k=3$ and $k=4$. So one charge explains why the steps are equal and why the factor is small. It does not predict $1/16$: we can choose $k$ and the coupling. \C{L2286}
+
+\subsection{Do the strengths still meet?}
+The forces change their strength with energy. If they come from one symmetry, they should meet. With the known particles alone they miss. The usual remedy is a set of partner particles with supersymmetry, but the last section pushed the partners up to the scale of the heights. May we keep only the light ones that do not feel that scale? The answer is no, for two reasons. One of the light partners, the gluino, would live far longer than $100$ seconds and disturb the making of the first elements whenever the forces meet high enough. And the measured mass of the Higgs particle then requires the heavy partners to be below about $10^8$ GeV \cite{unnatural}, not $10^{16}$. \C{L2287}
+
+But there is something else to notice. The strengths of the left force and of the strong force meet on their own, at $1.0\times10^{17}$ GeV, with known particles only. It is the third one, from the right side, that is off. So we tried heavy copies of ordinary matter, in pairs of left and right so that they can have a mass by themselves. Among all sets of up to five such pairs with one common mass, five work with a meeting point between $1.2\times10^{16}$ and $2.2\times10^{17}$ GeV. The simplest is two quark doublets and two down-type quarks at $8\times10^{7}$ GeV. Protons then live about $10^{39}$ years if the carriers that split them have the mass of the meeting point, far beyond any experiment. \C{L2288} This works, but it is a repair. We chose the set because it works. The pieces do occur in the $27$, yet we have no reason why just these should be lighter than the rest.
+
+If the circle has the size of this meeting point, gravity becomes strong at a lower energy than the Planck mass, about $4.6\times10^{17}$ GeV. This is the scale that the heavy neutral particles would feel. The neutrino step is then $0.032$ eV for step price $2/3$ and $0.046$ eV for step price $1$, with a range from $0.01$ to $0.18$ for the latter. The measured value is $0.050$. In the last section we had to assume such a lower scale. Here it follows from the circle, but the size of the circle is taken from the meeting point and not derived.
+
+\subsection{Curved walls}
+In Section~\ref{sec:familyforce} we saw flat walls between left and mirror dissolve when all forces of $E_6$ act. Flat walls are special: no magnetic energy arises. We now put a ball of mirror world inside a left world, on a three-dimensional grid of $8\times8\times8$ places, with a turn on each link, magnetic energy included, and let everything slide downhill. For comparison we did the same with a flat slab. \C{L2289}
+The ball always disappears. Its surface pulls it together, and a smaller ball has less surface. This happened for every kind of link: none, three $SU(3)$, all of $E_6$, and $E_6$ with a price on the extra forces. So closed bubbles of mirror world are no danger, whatever the forces do. Only walls that stretch across the whole world can last.
+
+The flat slab is more interesting. In the large box it still stood at the end of our run, even with all $E_6$ forces free. That seemed to contradict Section~\ref{sec:familyforce}. So we took a narrower slab and ran it longer. With all $E_6$ forces free it collapsed after a few hundred steps, and we had already written down that the forces were the reason. Then we ran the same slab with three $SU(3)$ only, as a control. \emph{It collapsed too.} The true reason was a different one: a slab has two walls, here only four places apart, and they attract and destroy each other.
+
+So we moved the walls eight places apart. Now the two cases separate. With three $SU(3)$ on the links the energy stays at $0.849$ for all $900$ steps. That is $0.106$ per wall, the value of Section~\ref{sec:familyforce}. With all $E_6$ forces free it sinks by about two thirds in the same time and is still sinking, in both runs. There is no hill to climb. If the links are turned from the start, the energy is gone after $150$ steps. So the earlier result was right, and we can add that a flat wall melts \emph{slowly}. How slowly in a large world we have not measured.
+
+\subsection{A law of given volume}
+Empty space should weigh enormously and does not. The last section closed one way out. Here is another, and it is old: suppose the law fixes the \emph{total volume of space and time}, as a card game fixes the number of cards. Then a constant energy in every place adds the same amount to every possible history. It cancels from all comparisons, like a fee that every player pays. The other track found that time in a small closed world enters as a single such condition for the whole, not one for each place. That fits this kind of law.
+
+There is a gain here that the last section said we could not have. \emph{Differences} still count. The choice between one, two and three heights is made by differences of energy, and these survive. So a law can choose our forces while the common part of the energy weighs nothing.
+
+And there is a catch. The world did not sit in one state. When it fell into the state with two heights, the energy of empty space changed by about $(8\times10^{15}\ \text{GeV})^4$. A change does weigh, even in such a law. For empty space to be light \emph{now}, it must have been heavy before by exactly that much. The riddle moves from the law to the beginning. \C{L2290}
+
+Could that early energy have driven the great expansion at the start? Its size would be right: the gravitational waves it leaves would be about three thousandths of the density waves, about ten times below today's limits. But the slope is ten thousand times too steep for a slow roll. So not with this field alone.
+
+A stronger version fixes the volume \emph{and} the scale of masses \cite{sequester}. Then the jumps drop out too, and what remains is minus a quarter of the average density of matter over the whole history. We computed it for our universe. If history ended today, it would be $-0.28$ of the critical density. If it lasts longer, it is closer to zero. We need $+0.69$. So this law removes the giant number and gives the small one with the wrong sign. The observed acceleration would then need another cause.
+
+\subsection{What is settled and what is not}
+\begin{center}
+\begin{tabular}{p{.32\linewidth}p{.58\linewidth}}
+Explained, given a circle & Why $E_6$ breaks into three $SU(3)$ first: there its character is lowest.\\
+Explained, given one charge & Equal steps of the staircase, and a small factor between family masses. Not the value $1/16$.\\
+Closed & Light partners of the forces as the reason why strengths meet.\\
+Works, chosen by us & Heavy quark copies that make the strengths meet.\\
+Settled in a small box & Closed bubbles of mirror world vanish. Flat walls melt slowly when all $E_6$ forces are free, and stand when only three $SU(3)$ act.\\
+Moved, not solved & Empty space: a law of given volume silences the constant but not the changes.\\
+Open & Why such a circle and its matter. Left and right from special points on it. What the beginning looked like.
+\end{tabular}
+\end{center}

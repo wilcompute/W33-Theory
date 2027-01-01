@@ -15972,5 +15972,61 @@
   "status": "conditional theorem",
   "evidence": "analysis/toe_pass13181_force.py",
   "kill": "a flat direction that still selects two heights"
+ },
+ {
+  "id": "L2283",
+  "claim": "On a small circle where periodic matter with the 78 labels of E6 outweighs the force carriers, the energy of winding walks is lowest at the order three turn that leaves three SU(3), because the character of the 78 is never below minus three there",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_twist.py",
+  "kill": "a turn of lower energy when matter outweighs the force carriers"
+ },
+ {
+  "id": "L2284",
+  "claim": "Three SU(3) stays the choice only while few particles with the 27 labels run around the circle: none for one particle with 78 labels, one for two and three for four, where tested",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_twist.py",
+  "kill": "a lower energy at another turn inside these limits"
+ },
+ {
+  "id": "L2285",
+  "claim": "One extra family force with charges 0, 1, 2 gives exactly equal steps of the staircase, and a free search including the breaking field reproduces the shares of the three families",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_charge.py",
+  "kill": "a free search with unequal steps"
+ },
+ {
+  "id": "L2286",
+  "claim": "The anomaly-driven size of the breaking field gives a mass factor per family of 0.24, 0.11, 0.071 and 0.052 for charge steps 1 to 4 at squared coupling 0.5, so the fitted 1/16 is natural but not predicted",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_charge.py",
+  "kill": "a derivation that fixes the charge step and the coupling"
+ },
+ {
+  "id": "L2287",
+  "claim": "Light higgsino, wino and gluino without their heavier partners do not repair the meeting of the three strengths at or above the first height, because every solution has a gluino living longer than 100 seconds or meets too low",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_unify.py",
+  "kill": "a solution with a short-lived gluino that meets above 1.2e16 GeV"
+ },
+ {
+  "id": "L2288",
+  "claim": "The left and strong strengths meet at 1.0e17 GeV with the known particles alone, and two heavy quark doublets with two heavy down-type quarks at 8e7 GeV bring in the third",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_unify.py",
+  "kill": "a more exact running that moves the three apart"
+ },
+ {
+  "id": "L2289",
+  "claim": "In a small box a mirror ball vanishes for every kind of link, and flat walls eight places apart lose about two thirds of their energy in 900 steps when all E6 links are free but keep it with SU(3) cubed links",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_barrier.py",
+  "kill": "a pair of distant walls with SU(3) cubed links that loses energy in the same time"
+ },
+ {
+  "id": "L2290",
+  "claim": "In a law of given space-time volume a constant energy drops out while energy differences still choose the forces, but the change of state itself shifts the weight of empty space by about the fourth power of 8e15 GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13182_volume.py",
+  "kill": "a mechanism in this law that also removes the change"
  }
 ]

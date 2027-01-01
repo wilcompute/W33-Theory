@@ -385,3 +385,13 @@ ax[1].set_xlabel("temperature (cost of one broken check)"); ax[1].set_ylabel("ru
 w11 = J11("wallforce")["walls"]; b11 = [min(z["wall"] for z in w11 if z["links"] == "E6" and z["M2"] == M) for M in (0., .01, .1, 1.)]; ax[2].bar(range(4), b11, width=.55, color=A); ax[2].set_xticks(range(4)); ax[2].set_xticklabels(["0", "0.01", "0.1", "1"]); ax[2].set_xlabel("price on the other $E_6$ forces"); ax[2].set_ylabel("energy of a flat wall"); ax[2].set_ylim(0, .125)
 for i, v in enumerate(b11): ax[2].text(i, v + .003, "%.3f" % v if v > 1e-4 else "0", ha="center", fontsize=9)
 f.tight_layout(); f.savefig(os.path.join(H, "fig_repel.pdf")); f.savefig(os.path.join(H, "fig_repel.png"), dpi=110)
+f, ax = plt.subplots(1, 3, figsize=(9.8, 3.1)); J12 = lambda n: json.load(open(os.path.join(D8, "toe_pass13182_" + n + ".json")))
+z12 = sorted({(r["adj"], r["forces"]) for r in J12("twist")["scan"] if r["dim"] == 5 and r["fund"] == 0 and r["sA"] == 1 and r["adj"] < 9}); ax[0].plot([0, 3, 3, 8.6], [78, 78, 24, 24], color="0.6", lw=1.3); ax[0].plot([p[0] for p in z12], [p[1] for p in z12], "o", color=A, ms=7); ax[0].set_ylim(0, 88); ax[0].set_xlabel("matter with the 78 labels, $a$"); ax[0].set_ylabel("force carriers left"); ax[0].text(.1, 70, "$E_6$ whole", fontsize=9, va="top"); ax[0].text(4.6, 28, "three $SU(3)$", fontsize=9)
+u12 = np.linspace(2, 17.5, 200); L12 = lambda u: np.log(10) * u; A12 = np.array([59.01, 29.59, 8.44]); B12 = np.array([4.1, -19 / 6, -7]); E12 = 2 * np.array([2 / 15, 2, 4 / 3]) + 2 * np.array([4 / 15, 0, 2 / 3]); m12 = np.log(next(r["mass"] for r in J12("unify")["copies"] if r["copies"] == {"Q": 2, "D": 2}))
+for i, (c12, nm) in enumerate(((A, "hypercharge"), ("0.35", "left"), ("0.65", "strong"))):
+    y = A12[i] - B12[i] / 2 / np.pi * (L12(u12) - np.log(91.19)); ax[1].plot(u12, y, "--", color=c12, lw=1.1); ax[1].plot(u12, y - E12[i] / 2 / np.pi * np.maximum(0, L12(u12) - m12), color=c12, lw=2); ax[1].text(*((6.2, 56), (2.3, 36), (6.6, 15))[i], nm, fontsize=8.5)
+ax[1].set_xlabel("energy (power of ten, GeV)"); ax[1].set_ylabel("inverse strength"); ax[1].set_ylim(5, 66)
+for r in J12("barrier"):
+    if r["turned"] == 0 and r["length"] == 16: n12 = np.arange(len(r["energy"])) * 25; ax[2].plot(n12[1:], r["energy"][1:], "-" if r["links"] == "E6" else "--", color=A if r["links"] == "E6" else "0.4", lw=1.8)
+ax[2].text(890, .87, "three $SU(3)$", fontsize=8.5, ha="right", va="bottom"); ax[2].text(330, .45, "all of $E_6$", fontsize=8.5); ax[2].set_ylim(0, 1); ax[2].set_xlabel("steps"); ax[2].set_ylabel("energy of a flat slab")
+f.tight_layout(); f.savefig(os.path.join(H, "fig_winding.pdf")); f.savefig(os.path.join(H, "fig_winding.png"), dpi=110)
