@@ -1986,5 +1986,26 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13199_metric.py",
   "kill": "a converged field metric that gives another size"
+ },
+ {
+  "id": "I217",
+  "claim": "A class with five missing terms has a generic Higgs pair and massless neutrinos and its one remaining fourth order coupling needs two heavy quark doublets",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_class.py",
+  "kill": "a member with another spectrum or a coupling of fewer heavy doublets"
+ },
+ {
+  "id": "I218",
+  "claim": "In the paired class the value of a right-handed sneutrino breaks lepton number only at fourth order",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_parity.py",
+  "kill": "a nonzero coupling of it to three quarks"
+ },
+ {
+  "id": "I219",
+  "claim": "Small coefficients of the new class give the second family apart from charm within a factor of a few but not the electron",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_class.py",
+  "kill": "converged metrics that give other ratios"
  }
 ]

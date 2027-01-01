@@ -18877,5 +18877,54 @@
   "status": "conditional theorem and computed",
   "evidence": "analysis/rocky_toe_replays/history_law_20270101/matter/soft.py",
   "kill": "Vanishing mixed-propagator dressing or nonzero stabilizing quartic on stated ray"
+ },
+ {
+  "id": "L2698",
+  "claim": "In the paired class the coupling of a right-handed neutrino partner to three quarks vanishes on all states at fourth order so its value breaks lepton number only",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_parity.py",
+  "kill": "a member of the class with a nonzero coupling of this kind"
+ },
+ {
+  "id": "L2699",
+  "claim": "The class with five missing terms has three families and a generic Higgs pair and one heavy up quark and massless neutrinos and full down and lepton tables",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_class.py",
+  "kill": "a smooth member with another spectrum or other ranks"
+ },
+ {
+  "id": "L2700",
+  "claim": "In the new class four of the five fourth order matter couplings vanish on all states and the last one needs two heavy quark doublets",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_class.py",
+  "kill": "a member with a nonzero coupling of fewer heavy quark doublets"
+ },
+ {
+  "id": "L2701",
+  "claim": "With fitted metrics two small coefficients bring three second family ratios within a factor three in 19 of 20 spaces while the electron stays about 14 times too heavy in the median",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_class.py",
+  "kill": "converged metrics that give other ratios"
+ },
+ {
+  "id": "L2702",
+  "claim": "When the second small coefficient of the new class is exactly zero a coloured partner pair of the Higgs appears",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_limit.py",
+  "kill": "a smooth member without the coloured pair"
+ },
+ {
+  "id": "L2703",
+  "claim": "At one loop a positive soft mass pushes away from the point where a pair is massless and a negative one pulls towards it",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_scale.py",
+  "kill": "a one loop energy with the opposite sign"
+ },
+ {
+  "id": "L2704",
+  "claim": "In the closed puzzle world a ring of ten blank bits lowers the best return chance within 600 ticks from 95 to 6 percent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13200_arrow.py",
+  "kill": "a replay with another return chance"
  }
 ]
