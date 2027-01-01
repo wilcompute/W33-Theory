@@ -1,0 +1,444 @@
+{
+  "native_wedge_metric_integer": [
+    [
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      48
+    ]
+  ],
+  "native_form_terms": [
+    [
+      [
+        0,
+        1,
+        3
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        4
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        1,
+        5
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        2,
+        3
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        2,
+        4
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        2,
+        5
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        2,
+        6
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        3,
+        5
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        3,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        4,
+        5
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        4,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        2,
+        3
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        2,
+        4
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        2,
+        5
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        2,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        3,
+        4
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        3,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        4,
+        5
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        5,
+        6
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        3,
+        4
+      ],
+      -1
+    ],
+    [
+      [
+        2,
+        3,
+        5
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        4,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        2,
+        5,
+        6
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        4,
+        5
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        4,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        3,
+        5,
+        6
+      ],
+      -1
+    ],
+    [
+      [
+        4,
+        5,
+        6
+      ],
+      1
+    ]
+  ],
+  "native_one_body_density": "(3/7)I",
+  "particle_hole_dual": true,
+  "orbit_dimension": 34,
+  "CP_dimension": 34,
+  "projective_stabilizer": "G2 x Z7",
+  "fundamental_group": "Z7",
+  "metric": {
+    "3": {
+      "metric_eigenvalues_HS_basis": [
+        {
+          "value": "0",
+          "multiplicity": 14
+        },
+        {
+          "value": "6/7",
+          "multiplicity": 7
+        },
+        {
+          "value": "2/7",
+          "multiplicity": 27
+        }
+      ],
+      "gaps": [
+        12,
+        28
+      ],
+      "berry_curvature_residual": 2.2189905781006194e-17
+    },
+    "4": {
+      "metric_eigenvalues_HS_basis": [
+        {
+          "value": "0",
+          "multiplicity": 14
+        },
+        {
+          "value": "6/7",
+          "multiplicity": 7
+        },
+        {
+          "value": "2/7",
+          "multiplicity": 27
+        }
+      ],
+      "gaps": [
+        12,
+        28
+      ],
+      "berry_curvature_residual": 2.2189905781006194e-17
+    }
+  },
+  "loop": [
+    {
+      "charge": 3,
+      "time": 1,
+      "infidelity": 0.047330804683901495,
+      "phase_distance": 0.344575618715386
+    },
+    {
+      "charge": 3,
+      "time": 2,
+      "infidelity": 0.0034161562937243817,
+      "phase_distance": 0.1774802537174144
+    },
+    {
+      "charge": 3,
+      "time": 4,
+      "infidelity": 0.0019482960386369985,
+      "phase_distance": 0.08768212327651122
+    },
+    {
+      "charge": 3,
+      "time": 8,
+      "infidelity": 0.0007727696388553085,
+      "phase_distance": 0.043349701649879356
+    },
+    {
+      "charge": 3,
+      "time": 16,
+      "infidelity": 4.7711629090452234e-05,
+      "phase_distance": 0.02158093575233306
+    },
+    {
+      "charge": 3,
+      "time": 32,
+      "infidelity": 4.7630720452329633e-05,
+      "phase_distance": 0.010798271668333616
+    },
+    {
+      "charge": 3,
+      "time": 64,
+      "infidelity": 4.885161802858917e-07,
+      "phase_distance": 0.005396684332254861
+    },
+    {
+      "charge": 3,
+      "time": 128,
+      "infidelity": 1.6884626559132698e-06,
+      "phase_distance": 0.0026975213631703215
+    },
+    {
+      "charge": 4,
+      "time": 1,
+      "infidelity": 0.02837323979622486,
+      "phase_distance": 0.34001302401789235
+    },
+    {
+      "charge": 4,
+      "time": 2,
+      "infidelity": 0.0013418200656439838,
+      "phase_distance": 0.1673419109608498
+    },
+    {
+      "charge": 4,
+      "time": 4,
+      "infidelity": 6.182656603348491e-07,
+      "phase_distance": 0.08556740596422018
+    },
+    {
+      "charge": 4,
+      "time": 8,
+      "infidelity": 0.00024754944532734413,
+      "phase_distance": 0.04315654530945647
+    },
+    {
+      "charge": 4,
+      "time": 16,
+      "infidelity": 0.0001873908270587643,
+      "phase_distance": 0.021521664869401408
+    },
+    {
+      "charge": 4,
+      "time": 32,
+      "infidelity": 2.4169637273474542e-05,
+      "phase_distance": 0.010791421367663362
+    },
+    {
+      "charge": 4,
+      "time": 64,
+      "infidelity": 9.558114774765869e-06,
+      "phase_distance": 0.005390037421841146
+    },
+    {
+      "charge": 4,
+      "time": 128,
+      "infidelity": 2.9201413489499117e-06,
+      "phase_distance": 0.0026971726496227287
+    }
+  ],
+  "charge3_phase_exponent": 3,
+  "charge4_phase_exponent": 4,
+  "dual_rail_relative_phase_exponent": 1
+}

@@ -1,0 +1,184 @@
+{
+  "physical_Fock_states": 8008,
+  "exact_Gauss_hop_checks": 32032,
+  "perturbative_quantum_metric_coefficient": "3/686",
+  "perturbative_electric_inertia_coefficient": "3/9604",
+  "transverse_gap_pair": 28,
+  "Born_Oppenheimer": "kappa(sum covariant rotor momenta squared + Tr quantum metric) + E_vac(A)",
+  "results": [
+    {
+      "t": 0.0125,
+      "ground": -1.9132682235916858e-05,
+      "quantum_metric": 6.833117241961841e-07,
+      "metric_over_t_squared": 0.0043731950348555775,
+      "fidelity_second_difference": 6.833117099604281e-07,
+      "energy_derivative": 6.83264393485885e-07,
+      "mean_charge": -1.6972305658223378e-20,
+      "electric_inertia": 4.8808027568924656e-08,
+      "inertia_over_t_squared": 0.00031237137644111773,
+      "diamagnetic": 3.8265422912492393e-05,
+      "finite_frequency_Ward": [
+        {
+          "omega": 1.0,
+          "kernel": -4.887036234603787e-08,
+          "mixed_identity_residual": 4.089580948462169e-21
+        },
+        {
+          "omega": 3.0,
+          "kernel": -4.443734851014218e-07,
+          "mixed_identity_residual": 1.4293680984916318e-21
+        },
+        {
+          "omega": 5.0,
+          "kernel": -1.2603918403556893e-06,
+          "mixed_identity_residual": 1.8422966602781032e-20
+        }
+      ]
+    },
+    {
+      "t": 0.025,
+      "ground": -7.653107937204834e-05,
+      "quantum_metric": 2.7332791322960713e-06,
+      "metric_over_t_squared": 0.004373246611673713,
+      "fidelity_second_difference": 2.73327907535122e-06,
+      "energy_derivative": 2.7331502628751567e-06,
+      "mean_charge": -6.53532566127324e-20,
+      "electric_inertia": 1.9523498004222578e-07,
+      "inertia_over_t_squared": 0.00031237596806756116,
+      "diamagnetic": 0.00015306309312951302,
+      "finite_frequency_Ward": [
+        {
+          "omega": 1.0,
+          "kernel": -1.954843243929898e-07,
+          "mixed_identity_residual": 2.5887444450459554e-20
+        },
+        {
+          "omega": 3.0,
+          "kernel": -1.7775201987284603e-06,
+          "mixed_identity_residual": 1.2705494208814505e-21
+        },
+        {
+          "omega": 5.0,
+          "kernel": -5.04164251975605e-06,
+          "mixed_identity_residual": 5.166900978251232e-20
+        }
+      ]
+    },
+    {
+      "t": 0.05,
+      "ground": -0.00030612992354084746,
+      "quantum_metric": 1.0933632295401682e-05,
+      "metric_over_t_squared": 0.004373452918160672,
+      "fidelity_second_difference": 1.0933632067593123e-05,
+      "energy_derivative": 1.0933253303461836e-05,
+      "mean_charge": -1.7723299877697536e-20,
+      "electric_inertia": 7.809858362712673e-07,
+      "inertia_over_t_squared": 0.00031239433450850685,
+      "diamagnetic": 0.0006122747961309199,
+      "finite_frequency_Ward": [
+        {
+          "omega": 1.0,
+          "kernel": -7.81983297551555e-07,
+          "mixed_identity_residual": 5.2304284492953046e-20
+        },
+        {
+          "omega": 3.0,
+          "kernel": -7.110500926624296e-06,
+          "mixed_identity_residual": 1.5500702934753696e-19
+        },
+        {
+          "omega": 5.0,
+          "kernel": -2.0167772608354272e-05,
+          "mixed_identity_residual": 1.0842021724855044e-19
+        }
+      ]
+    },
+    {
+      "t": 0.1,
+      "ground": -0.0012246093880204387,
+      "quantum_metric": 4.374278131525751e-05,
+      "metric_over_t_squared": 0.00437427813152575,
+      "fidelity_second_difference": 4.3742780403556626e-05,
+      "energy_derivative": 4.374120102712195e-05,
+      "mean_charge": 8.579029335405355e-20,
+      "electric_inertia": 3.124677992333706e-06,
+      "inertia_over_t_squared": 0.00031246779923337054,
+      "diamagnetic": 0.0024494579584973413,
+      "finite_frequency_Ward": [
+        {
+          "omega": 1.0,
+          "kernel": -3.1286691794928795e-06,
+          "mixed_identity_residual": 1.0164395367051604e-19
+        },
+        {
+          "omega": 3.0,
+          "kernel": -2.8448725720654723e-05,
+          "mixed_identity_residual": 1.7957098481791167e-19
+        },
+        {
+          "omega": 5.0,
+          "kernel": -8.069033064608236e-05,
+          "mixed_identity_residual": 2.168404344971009e-19
+        }
+      ]
+    },
+    {
+      "t": 0.2,
+      "ground": -0.004899872613722576,
+      "quantum_metric": 0.00017510315128413975,
+      "metric_over_t_squared": 0.004377578782103493,
+      "fidelity_second_difference": 0.00017510314762986658,
+      "energy_derivative": 0.00017509688675278884,
+      "mean_charge": -3.254310170245062e-19,
+      "electric_inertia": 1.2510465654106009e-05,
+      "inertia_over_t_squared": 0.0003127616413526502,
+      "diamagnetic": 0.009803571969943532,
+      "finite_frequency_Ward": [
+        {
+          "omega": 1.0,
+          "kernel": -1.252645187553407e-05,
+          "mixed_identity_residual": 3.869246503057644e-18
+        },
+        {
+          "omega": 3.0,
+          "kernel": -0.000113902449086053,
+          "mixed_identity_residual": 2.4936649967166602e-18
+        },
+        {
+          "omega": 5.0,
+          "kernel": -0.0003230691493969094,
+          "mixed_identity_residual": 2.3310346708438345e-18
+        }
+      ]
+    },
+    {
+      "t": 0.5,
+      "ground": -0.030686975741761862,
+      "quantum_metric": 0.0011001684521643206,
+      "metric_over_t_squared": 0.0044006738086572825,
+      "fidelity_second_difference": 0.0011001684289972849,
+      "energy_derivative": 0.0011001287709005991,
+      "mean_charge": -3.836174167806549e-19,
+      "electric_inertia": 7.870443503152793e-05,
+      "inertia_over_t_squared": 0.0003148177401261117,
+      "diamagnetic": 0.0615233822752407,
+      "finite_frequency_Ward": [
+        {
+          "omega": 1.0,
+          "kernel": -7.880528837483913e-05,
+          "mixed_identity_residual": 1.3566079683224874e-17
+        },
+        {
+          "omega": 3.0,
+          "kernel": -0.0007165936649216921,
+          "mixed_identity_residual": 7.806255641895632e-18
+        },
+        {
+          "omega": 5.0,
+          "kernel": -0.0020326446678483115,
+          "mixed_identity_residual": 9.974659986866641e-18
+        }
+      ]
+    }
+  ]
+}

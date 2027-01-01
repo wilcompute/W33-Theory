@@ -1,0 +1,195 @@
+{
+  "pi_flux": {
+    "plaquette_sign_checks": 648,
+    "magnetic_Bloch_residual": 0,
+    "Dirac_nodes": 2,
+    "Weyl_each_chirality_per_Dirac_node": 1,
+    "cell_sites": 4,
+    "velocity_in_t_units": 2
+  },
+  "ground_energy": [
+    {
+      "L": 8,
+      "pi_sea_energy_per_site_t": -1.1949448600657129,
+      "zero_sea_energy_per_site_t": -1.00964334886624,
+      "improvement": 0.1853015111994729,
+      "minimum_pointwise_Jensen_slack": 0.08880199952354895
+    },
+    {
+      "L": 16,
+      "pi_sea_energy_per_site_t": -1.1938533674984277,
+      "zero_sea_energy_per_site_t": -1.0037296388147185,
+      "improvement": 0.1901237286837092,
+      "minimum_pointwise_Jensen_slack": 0.03806712978401383
+    },
+    {
+      "L": 32,
+      "pi_sea_energy_per_site_t": -1.1938041726910462,
+      "zero_sea_energy_per_site_t": -1.0025912932360586,
+      "improvement": 0.19121287945498766,
+      "minimum_pointwise_Jensen_slack": 0.00960747064941092
+    },
+    {
+      "L": 64,
+      "pi_sea_energy_per_site_t": -1.1938013090736084,
+      "zero_sea_energy_per_site_t": -1.0024419132107687,
+      "improvement": 0.19135939586283968,
+      "minimum_pointwise_Jensen_slack": 0.002407638408453594
+    },
+    {
+      "L": 128,
+      "pi_sea_energy_per_site_t": -1.1938011331106,
+      "zero_sea_energy_per_site_t": -1.0024242392186702,
+      "improvement": 0.1913768938919298,
+      "minimum_pointwise_Jensen_slack": 0.0006022719247216202
+    }
+  ],
+  "quadratic_gauge_response": [
+    {
+      "L": 96,
+      "diamagnetic": 0.3979337194617536,
+      "uniform_current_susceptibility": 0.3978595953750028,
+      "finite_twist_curvature": 7.412408675078197e-05,
+      "rows": [
+        {
+          "q": 0.39269908169872414,
+          "static_subtracted": 0.02039168533419895,
+          "euclidean_time_subtracted": 0.02528533675682235,
+          "space_coefficient": 0.13223102044948082,
+          "time_coefficient": 0.040991043983941614,
+          "common_cone_ratio": 0.8064628733369342
+        },
+        {
+          "q": 0.19634954084936207,
+          "static_subtracted": 0.006826808671871777,
+          "euclidean_time_subtracted": 0.008104918018494946,
+          "space_coefficient": 0.17707528579425905,
+          "time_coefficient": 0.05255679276531321,
+          "common_cone_ratio": 0.8423044694953609
+        },
+        {
+          "q": 0.1308996938995747,
+          "static_subtracted": 0.0034621085724910743,
+          "euclidean_time_subtracted": 0.004027937948184051,
+          "space_coefficient": 0.20205212455473412,
+          "time_coefficient": 0.058768623438897244,
+          "common_cone_ratio": 0.8595238102046546
+        }
+      ]
+    },
+    {
+      "L": 192,
+      "diamagnetic": 0.39793370791180166,
+      "uniform_current_susceptibility": 0.3979152262148595,
+      "finite_twist_curvature": 1.8481696942185266e-05,
+      "rows": [
+        {
+          "q": 0.39269908169872414,
+          "static_subtracted": 0.02044675619249106,
+          "euclidean_time_subtracted": 0.025341592260855885,
+          "space_coefficient": 0.13258813050044763,
+          "time_coefficient": 0.0410822419720228,
+          "common_cone_ratio": 0.8068457570471735
+        },
+        {
+          "q": 0.19634954084936207,
+          "static_subtracted": 0.006880887567520727,
+          "euclidean_time_subtracted": 0.008163590791853644,
+          "space_coefficient": 0.1784779962498679,
+          "time_coefficient": 0.05293725963534725,
+          "common_cone_ratio": 0.8428751199027624
+        },
+        {
+          "q": 0.09817477042468103,
+          "static_subtracted": 0.0021564501228534196,
+          "euclidean_time_subtracted": 0.0024808887393731566,
+          "space_coefficient": 0.22373793680708934,
+          "time_coefficient": 0.06434984539090828,
+          "common_cone_ratio": 0.8692248421419686
+        },
+        {
+          "q": 0.06544984694978735,
+          "static_subtracted": 0.0010657958425051722,
+          "euclidean_time_subtracted": 0.0012083653064587105,
+          "space_coefficient": 0.24880365223766018,
+          "time_coefficient": 0.07052140979869409,
+          "common_cone_ratio": 0.8820146000621627
+        }
+      ]
+    },
+    {
+      "L": 384,
+      "diamagnetic": 0.39793370719127713,
+      "uniform_current_susceptibility": 0.397929089844022,
+      "finite_twist_curvature": 4.617347255153614e-06,
+      "rows": [
+        {
+          "q": 0.09817477042468103,
+          "static_subtracted": 0.002169931308616311,
+          "euclidean_time_subtracted": 0.002495514602535702,
+          "space_coefficient": 0.22513664881824927,
+          "time_coefficient": 0.0647292142913678,
+          "common_cone_ratio": 0.8695326031798952
+        },
+        {
+          "q": 0.04908738521234052,
+          "static_subtracted": 0.000651821841359055,
+          "euclidean_time_subtracted": 0.0007333133056895389,
+          "space_coefficient": 0.27051360456879137,
+          "time_coefficient": 0.0760833762438549,
+          "common_cone_ratio": 0.8888722409668308
+        },
+        {
+          "q": 0.032724923474893676,
+          "static_subtracted": 0.00031656881282227545,
+          "euclidean_time_subtracted": 0.0003522954582724402,
+          "space_coefficient": 0.29560436876761464,
+          "time_coefficient": 0.08224126346645791,
+          "common_cone_ratio": 0.8985889695389252
+        }
+      ]
+    }
+  ],
+  "leading_log": {
+    "space_slope": 0.06754745576155852,
+    "time_slope": 0.01688686394038963,
+    "measured_space_doubling_slope": 0.06546510903194501,
+    "measured_time_doubling_slope": 0.016380593142303296
+  },
+  "environment_only_harmonic_photon_stiffness_coefficient": "33/235298",
+  "weak_coupling_example": [
+    {
+      "t": 0.5,
+      "K4": 8.765480369573902e-06,
+      "kappa": 8.765480369573902e-07,
+      "photon_velocity": 3.920041992361445e-06,
+      "bare_Dirac_velocity": 1.0,
+      "ratio": 3.920041992361445e-06
+    },
+    {
+      "t": 0.25,
+      "K4": 5.478425230983689e-07,
+      "kappa": 5.478425230983689e-08,
+      "photon_velocity": 2.450026245225903e-07,
+      "bare_Dirac_velocity": 0.5,
+      "ratio": 4.900052490451806e-07
+    },
+    {
+      "t": 0.125,
+      "K4": 3.4240157693648053e-08,
+      "kappa": 3.4240157693648054e-09,
+      "photon_velocity": 1.5312664032661893e-08,
+      "bare_Dirac_velocity": 0.25,
+      "ratio": 6.125065613064757e-08
+    },
+    {
+      "t": 0.0625,
+      "K4": 2.1400098558530033e-09,
+      "kappa": 2.1400098558530034e-10,
+      "photon_velocity": 9.570415020413683e-10,
+      "bare_Dirac_velocity": 0.125,
+      "ratio": 7.656332016330947e-09
+    }
+  ],
+  "scope": "background-field half-filled vectorlike free uniform carrier; projected quadratic gauge response, no interacting compact pole or chiral gauge proof"
+}

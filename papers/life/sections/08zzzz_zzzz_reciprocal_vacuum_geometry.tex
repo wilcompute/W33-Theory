@@ -1,0 +1,286 @@
+\section{Reciprocal vacuum geometry, torsion holonomy, and the limits of local assembly}
+This pass distinguishes a finite-temperature selection law from a zero-energy
+local parent, geometry of the occupied orbital bundle from physical
+electromagnetism, and a leading response coefficient from a dynamical
+continuum limit. All executable evidence is in the accompanying
+\texttt{reciprocal\_vacuum\_geometry\_20270101} packet.
+
+\subsection{Local assembly need not produce space}
+The local permutation-cover construction removes the synchronized-deck
+orthogonality catastrophe. It does not, however, remove configurational
+entropy. For the supplied massive Heawood band a single sheet
+transposition changes its energy by less than $9/250$; its energy difference
+is exponentially approximable by traces of local walks. A conditional
+matching exposure argument applies to any positive graph weight for
+which the ratio under a transposition lies between $e^{-\beta C}$ and
+$e^{\beta C}$. At fixed $\beta$, a fixed-radius neighborhood is the
+infinite cubic tree in the large-sheet limit. This applies also to
+finite-dimensional noncommuting quantum matter Boltzmann traces with
+a uniform bound $\|H(P)-H(Q)\|\le C$.
+The additive band model allows a stronger result. In units of the supplied
+mass and hopping, the infinite-tree and isolated-sheet energies per sheet are
+$e_\infty=-9.11962000138714\ldots$ and
+$e_H=-9.151244866\ldots$. Exact insertion of one extra sheet and local
+walk convergence give, for the partition function after removing
+factorial entropy,
+\[
+ F_{N+1}-F_N\longrightarrow-\beta e_\infty,
+ \qquad
+ \Pr(\text{disconnected})\sim
+ e^{\beta(e_\infty-e_H)}N^{-7}.
+\]
+Thus the geometry is almost surely connected but locally tree-like,
+not a three-dimensional Euclidean lattice.
+A supplied reversible heat-bath RK parent has this very Gibbs-amplitude
+ground state. For the bare unnormalized sum over all transpositions a
+second concentration argument gives asymptotically uniform ground
+amplitude if the strength per pair exceeds $e_\infty-e_H$.
+Neither theorem establishes the result for an intensive normalization
+of the latter kinetic term. The lesson is that eligibility, not another
+bounded local energy term at fixed temperature, must carry more
+geometrical information.
+
+\subsection{Magnetic response from a native conserved-charge parent}
+The actual charge-preserving Cayley pair-transfer parent has three transverse
+fermions in seven orbitals (or the particle-hole dual). Full matched hopping
+induces magnetic terms without supplying a bare plaquette interaction.
+At filling $p=3/7$ the oriented first-loop coefficient on a simple loop
+of length $L$ is
+\[
+ C_L(p)=7\sum_{r=1}^{L-1}(-1)^{r-1}
+ {L\choose r}{L-2\choose r-1}p^r(1-p)^{L-r};
+ \qquad H^{(L)}=-\frac{t^L}{28^{L-1}}C_L(p)(W+W^\dagger).
+\]
+The signed combinatorial count comes from the ordered virtual
+transfer histories, not a postulated magnetic action.
+In particular $C_3=36/49$, $C_4=-528/343$, and $C_6=2232/2401$.
+The square selects $\pi$-flux at this order. On a supplied cubic lattice
+the matched uniform fermion then has a magnetic cell with
+\[
+ H(k)=-2t(\cos k_x X\otimes I+\cos k_y Z\otimes X+
+ \cos k_z Z\otimes Z).
+\]
+Two vectorlike Dirac nodes emerge, without inserting a Dirac matrix in
+the microscopic hopping. A strict Jensen comparison shows the half-filled
+uniform fermion sea prefers this $\pi$-flux to zero flux also.
+This compares the two static flux patterns; it does not establish the
+global many-body minimum or a chiral theory.
+
+With no electric kinetic term, link angles commute with the full
+Hamiltonian. Eliminating matter cannot create their conjugate dynamics.
+A supplied electric term gives a covariant projected kinetic operator
+and a calculable Born--Oppenheimer quantum metric from the virtual
+transverse shell. The full two-cell Gauss calculation verifies $32,032$
+elementary hopping transitions. Heavy-loop magnetic stiffness alone
+would give a velocity parametrically smaller than that of the carrier
+in the small-$t$ controlled regime. A potential route beyond that
+obstruction is the carrier's own polarization: the two-Dirac infrared
+bubble has logarithmic spatial and temporal coefficients at $t=1$,
+$2/(3\pi^2)$ and $1/(6\pi^2)$, agreeing with the carrier cone $v=2$.
+The lattice quadrature reaches $384^3$ momentum configurations.
+At finite volume sixteen below-continuum RPA transverse poles were
+computed. These results use the Gaussian response and supplied
+electric coefficient; they are not a nonperturbative compact
+Coulomb phase or a demonstration of a shared observable limiting speed.
+
+\subsection{Torsion and curvature of a moving native vacuum}
+The same parent gives a stable real three-form in the transverse
+seven-orbital Hadamard coordinates, with 28 nonzero signed integer
+coefficients. Its unnormalized cubic metric is $\pm48I$; its
+particle-hole partner is its Hodge dual.
+The fourteen integer $G_2$ generators commute with the parent in all
+nine number sectors. In the charge-three transverse state the
+one-body density is $(3/7)I$, so the $SU(7)$ moving-frame Berry
+connection vanishes. The projective orbit
+\[
+ \mathcal M_7=SU(7)/(G_2\times\mathbb Z_7)
+ \subset\mathbb{CP}^{34}
+\]
+is Lagrangian, but $\pi_1(\mathcal M_7)=\mathbb Z_7$.
+A loop whose lift ends at $e^{2\pi i/7}I$ has state holonomies
+$e^{6\pi i/7}$ and $e^{8\pi i/7}$ at fillings three and four.
+This gives a relative seventh-root phase on the charge-four
+pair $c_0^\dagger\phi,\star\phi$, without unequal total charge.
+A supplied gapped orbital path suffices in the adiabatic limit;
+finite-time errors are explicitly computed, and arbitrary perturbations
+outside the orbit are not covered.
+The nonzero metric and response are distinct from the flat Berry connection:
+\[
+ \operatorname{spec}g=0^{(14)},(6/7)^{(7)},(2/7)^{(27)},
+ \qquad\Delta_7=12,\quad\Delta_{27}=28 .
+\]
+The strong direction itself may also move. In the full charge-four
+doublet the projected $64$ one-body matrices give the connection
+\[
+ \mathcal A=\operatorname{diag}(4/7,-4/7)(U^\dagger dU)_{00}.
+\]
+It has rank-fourteen curvature. The actual orbit is
+$\mathcal M_8=SU(8)/(G_2\times U(1))$, not $\mathbb{CP}^7$ alone.
+The stabilizer circle is $\operatorname{diag}(c^{-7},c,\ldots,c)$.
+Its winding on the carrier line and the two fixed-charge ground lines is
+\[
+ (c_1(n),c_1(u),c_1(v))=(-7,-4,+4).
+\]
+An explicit sphere constructed by filling that loop with seven
+two-orbital disks reproduces all three integers directly using the
+physical 70-dimensional states on two meshes. The minimal nonzero
+degree of the carrier sphere that lifts to the entire vacuum geometry
+is seven. This is parameter-space topology, not a physical monopole
+measurement.
+
+Moreover full matched CAR hopping actually responds to distinct
+carrier directions. With one link, backgrounds $(3,3)$, empty uniform
+modes and $x=|\langle n_L,n_R\rangle|^2$, the second-order ground correction is
+\[
+ -t^2\left[\frac{2(3/7)(1-x)}{16+\kappa}+
+ \frac{2(12/49)(6+x)}{28+\kappa}\right].
+\]
+The two denominators follow from the native removal/addition shells plus
+the electric unit cost $\kappa$. The slope is positive for
+$\kappa\ge0$, equal to $99t^2/2744$ at zero electric coefficient.
+All sixty full $8,008$-state Gauss controls have the predicted
+ordering. The empty-carrier vacuum prefers orthogonal directions, even
+though a projected itinerant uniform hop favors alignment. Deriving
+the many-body frame selection and relating its topology to spatial
+gauge dynamics is a new target. Simple pairwise orthogonality is
+insufficient to select dimension.
+
+\subsection{Serial histories: one non-Gaussian law, two local responses}
+At finite depth the normalized serial-history coefficient is a
+determinant expectation over independent gamma edge metrics, not a
+Gaussian determinant itself. For cycle rank $g$ and serial length
+$\ell>3/2$ the global normalized ratio has the bound
+\[
+ 1\le R\le
+ \left[\sqrt\ell\,\frac{\Gamma(\ell-1/2)}{\Gamma(\ell)}\right]^g.
+\]
+The first log correction is
+$\frac{3}{8\ell}\sum_e (1-J_e^2R_{\rm eff}(e))^2$.
+On the tetrahedron the Hessian of this correction has distinct shear
+eigenvalues $3/(64\ell)$ and $27/(256\ell)$. A single overall
+normalization is therefore not a finite-depth restoration of the
+affine isotropic gravitational response.
+Joint vertex and edge sources give complementary cut and cycle
+kernels, an exact source-shift Ward phase, and a finite non-Gaussian
+mixed phase. For the cycle susceptibility $\chi_\ell$ with limiting
+kernel $K/2$,
+\[
+ K/2\preceq\chi_\ell\preceq
+ \frac{\ell}{\ell-3/2}\,K/2 .
+\]
+This holds uniformly in graph size and positive edge weights in the
+specified serial model. The direct link-source kernel is inverse-curl,
+not a local Einstein curvature action. If plaquettes $D_2$ and a dual
+coexact source $a=W^{-1}D_2^\mathsf T\beta$ are supplied, the same law
+instead yields the local magnetic quadratic functional
+$\beta^\mathsf TD_2W^{-1}D_2^\mathsf T\beta/4$ with the same
+finite-depth relative bound. Thus there is a precise dual response
+route but no derivation of spacetime geometry, conjugate dynamics,
+Newton's constant or the Einstein action.
+
+\subsection{Exceptional matter: a conic boundary rather than an isolated-line count}
+The Dwork phase space $\{a\in\mathbb F_5^5:\sum a_i=0\}/\langle\mathbf1\rangle$
+carries a well-defined quadratic form $q(a)=\sum a_i^2$.
+The degree-five smooth Jacobian-ring moduli characters are precisely
+the trivial character and the 100 non-null characters.
+The native deck generator is null; only 20 nontrivial characters
+are accessible to the deck-invariant infinitesimal obstruction
+on either quotient genus-126 family. Actual finite-prime line
+calculations attain this rank. On a smooth Dwork quintic any line has
+five mutually disjoint native deck translates: intersection would
+force the Fourier moment equalities giving $\psi^5=1$, contradicting
+smoothness. Products of linear forms vanishing on the other translates,
+followed by Reynolds averaging, then span all binary quintics on
+the chosen line. Hence the invariant deformation obstruction system is
+basepoint-free; generic deformation produces the continuous-family
+zeros as well as isolated-line contributions.
+The leading continuous-family meromorphic residues cancel separately.
+Isolated-line values thus do not determine the finite physical instanton
+sum.
+
+There is an independent possible escape at degree two. Parameterize
+plane conics by the projective bundle over $\operatorname{Gr}(3,5)$.
+Writing $a=c_1(S^*)$, $b=c_1(\mathcal O(1))$, the conic residue
+bundle has class $16a+4b$; the combined native determinant comparator
+has normalized class $20a+10b$. Their discrepancy is twice the
+discriminant class $2a+3b$. In a generic reducible chart the actual
+hidden and visible determinants vanish at orders seven and three;
+the leading coefficients are products of line determinants. After
+removing the corresponding discriminant power the comparison with the
+residue bundle needs a double pole. This is a concrete boundary
+calculation to investigate, not an established nonzero physical
+Yukawa correction. The physical spin compactification and boundary
+measure must be derived, and the observed flavor spectrum remains open.
+
+\subsection{Protected exchange clocks and a finite classical-memory witness}
+The native odd-parity optical codes admit symmetry-invariant independent
+check parents of maximum effective support five cells: six checks for
+the edge family and five for the theta family. These parents have
+exact sector-isospectrality under uniform parity field. No Hermitian
+four-cell Hamiltonian has just the intended undressed code as ground
+space, since the larger comparison code has identical four-cell
+marginals. Degeneracy alone does not ensure correction of an unknown
+one-cell error under nonzero field: the new first-order witnesses
+detect the distinction. Compiling the check holonomies into local
+pair gates and supplied clock hops gives a subsystem in which
+arbitrary clock-register error or arbitrary single original-cell
+error is exactly correctable, and the clock propagation acts as
+the graph Laplacian on the clock tensor the logical identity.
+Arbitrary clock-only vertex cost can act within this subsystem.
+The graph, synchronized control and ancillas remain supplied.
+
+As a separate operational test, the native order-three exchange
+word has a multiplicity-qubit irrational phase with
+$\cos\varphi=-1/8$ and full-visibility probabilities
+$p_n=\sin^2(n\varphi)$. No finite homogeneous classical stochastic
+Markov model has that exact peripheral frequency.
+A fixed-contact two-input protocol prepares and reads integer powers
+with a zero diagonal and positive off-diagonal probabilities. On a
+classical stochastic cut of $C$ internal states, the low-response
+subsets must form an antichain, so the number of labels obeys
+$N\le {C\choose\lfloor C/2\rfloor}$. A robust version survives
+diagonal error $\epsilon$ if all off-diagonal probabilities exceed
+$2\sqrt{\epsilon}-\epsilon$.
+This is a finite-state information-processing witness under a stated
+causal cut and fixed controls, not a proof of a one-photon ontology or
+an exclusion of arbitrary classical hidden-variable models.
+
+A bare-field mediator is possible too: use symmetry-related loop
+compilations so the intermediate parity-flip masks transform by
+the site-label translations. Six four-edge loops and nineteen
+clock vertices suffice. Its all-field logical-sector covariance is
+certified for all 49 codes, but the restricted compiled family
+retains the joint clock-or-cell fault test in only four cases.
+The conditioned version passes all 49; this is a concrete
+tradeoff between strictly bare physical field and stronger
+error protection, not a no-go for every alternative compiler.
+A coupled legal-stage cooldown RK clock and optical loop clock
+has the same protected subsystem; positive vertex-dependent loop
+speed and the signed covering graph give a uniform ideal
+gap bound $2/37^2$. The ten-stage example has 2736 clock
+states per logical sector and gap $0.07545515$ at unit weight.
+The clocks can entangle during evolution without affecting the
+logical factor. This is supplied autonomous Hamiltonian dynamics
+on a chosen eligible graph, not a derivation of time or a
+circuit-level fault threshold.
+
+For the temporal witness, four setting labels with a total of
+42 primitive contacts reach minimum ideal off-diagonal probability
+$0.40861985$ and admit an error budget about $0.04174$, excluding
+a three-state classical cut. A finite precision classical polygon
+can approximate the phase table, and if an unbounded continuously
+shared seed is treated as free, a known two-bit protocol reproduces
+the complete qubit correlation. Thus the memory accounting and
+fixed-cut assumptions are essential to the operational claim.
+
+The conic boundary discrepancy is accessible in an explicit rational
+deck-invariant quintic comparator: along a supplied deformation of a
+rigid reducible conic, the rank-eleven normal Jacobian is invertible,
+the two branch normal derivatives certify smoothness along the conic,
+and the product of line determinants is nonzero. The local normalized
+meromorphic residue comparator therefore has order $-2$. This is
+stronger than a line-bundle class difference alone, but establishes
+neither global smoothness of the entire comparator nor the value of
+the physical worldsheet residue.
+
+\paragraph{Registered claims.} \C{L2804}--\C{L2844}.

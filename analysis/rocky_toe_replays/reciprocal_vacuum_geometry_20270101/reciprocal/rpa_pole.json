@@ -1,0 +1,187 @@
+{
+  "t": 1,
+  "derived_heavy_stiffness": 0.00014024768591318243,
+  "controls": [
+    {
+      "L": 192,
+      "q": 0.39269908169872414,
+      "continuum_threshold_lower": 0.7653668647301796,
+      "finite_grid_threshold": 0.7834213666308005,
+      "subtracted_static": 0.020446756192491047,
+      "rows": [
+        {
+          "kappa": 0.02,
+          "below_threshold_pole": true,
+          "omega": 0.028593987770179196,
+          "omega_over_q": 0.07281399194133154,
+          "fraction_of_Dirac_speed": 0.03640699597066577,
+          "pole_weight_in_omega_squared": 0.03994584866767295,
+          "inverse_kernel_residual": 1.9312351197398048e-18
+        },
+        {
+          "kappa": 0.2,
+          "below_threshold_pole": true,
+          "omega": 0.08987535857872742,
+          "omega_over_q": 0.2288657212793768,
+          "fraction_of_Dirac_speed": 0.1144328606396884,
+          "pole_weight_in_omega_squared": 0.3946324389943101,
+          "inverse_kernel_residual": 9.05850915111639e-17
+        },
+        {
+          "kappa": 2.0,
+          "below_threshold_pole": true,
+          "omega": 0.2682441960526266,
+          "omega_over_q": 0.6830782361197921,
+          "fraction_of_Dirac_speed": 0.34153911805989606,
+          "pole_weight_in_omega_squared": 3.5080170779019255,
+          "inverse_kernel_residual": 3.469446951953614e-18
+        },
+        {
+          "kappa": 10.0,
+          "below_threshold_pole": true,
+          "omega": 0.48780570963547654,
+          "omega_over_q": 1.2421870393109742,
+          "fraction_of_Dirac_speed": 0.6210935196554871,
+          "pole_weight_in_omega_squared": 11.29458705496474,
+          "inverse_kernel_residual": 0.0
+        }
+      ]
+    },
+    {
+      "L": 192,
+      "q": 0.19634954084936207,
+      "continuum_threshold_lower": 0.3901806440322565,
+      "finite_grid_threshold": 0.403079242324626,
+      "subtracted_static": 0.0068808875675207305,
+      "rows": [
+        {
+          "kappa": 0.02,
+          "below_threshold_pole": true,
+          "omega": 0.01658179920754,
+          "omega_over_q": 0.08445040989559245,
+          "fraction_of_Dirac_speed": 0.042225204947796226,
+          "pole_weight_in_omega_squared": 0.03992810204099327,
+          "inverse_kernel_residual": 4.2690460541616737e-19
+        },
+        {
+          "kappa": 0.2,
+          "below_threshold_pole": true,
+          "omega": 0.05201655994342446,
+          "omega_over_q": 0.2649181644042202,
+          "fraction_of_Dirac_speed": 0.1324590822021101,
+          "pole_weight_in_omega_squared": 0.3929031134248644,
+          "inverse_kernel_residual": 5.44811591673966e-17
+        },
+        {
+          "kappa": 2.0,
+          "below_threshold_pole": true,
+          "omega": 0.15260437601391857,
+          "omega_over_q": 0.7772077049622211,
+          "fraction_of_Dirac_speed": 0.38860385248111057,
+          "pole_weight_in_omega_squared": 3.3734071850477307,
+          "inverse_kernel_residual": 1.734723475976807e-18
+        },
+        {
+          "kappa": 10.0,
+          "below_threshold_pole": true,
+          "omega": 0.265877995082883,
+          "omega_over_q": 1.3541055096577113,
+          "fraction_of_Dirac_speed": 0.6770527548288556,
+          "pole_weight_in_omega_squared": 9.963401426508407,
+          "inverse_kernel_residual": 8.673617379884035e-19
+        }
+      ]
+    },
+    {
+      "L": 192,
+      "q": 0.09817477042468103,
+      "continuum_threshold_lower": 0.1960342806591212,
+      "finite_grid_threshold": 0.216999509217359,
+      "subtracted_static": 0.002156450122853419,
+      "rows": [
+        {
+          "kappa": 0.02,
+          "below_threshold_pole": true,
+          "omega": 0.009279944300199806,
+          "omega_over_q": 0.09452473644763255,
+          "fraction_of_Dirac_speed": 0.04726236822381628,
+          "pole_weight_in_omega_squared": 0.039909770249585336,
+          "inverse_kernel_residual": 3.1424922343134543e-19
+        },
+        {
+          "kappa": 0.2,
+          "below_threshold_pole": true,
+          "omega": 0.029051906799103418,
+          "omega_over_q": 0.29592029269263054,
+          "fraction_of_Dirac_speed": 0.14796014634631527,
+          "pole_weight_in_omega_squared": 0.3911307071324295,
+          "inverse_kernel_residual": 1.782157321023048e-17
+        },
+        {
+          "kappa": 2.0,
+          "below_threshold_pole": true,
+          "omega": 0.08379258280470697,
+          "omega_over_q": 0.8535042398595882,
+          "fraction_of_Dirac_speed": 0.4267521199297941,
+          "pole_weight_in_omega_squared": 3.2445663856357463,
+          "inverse_kernel_residual": 4.336808689942018e-19
+        },
+        {
+          "kappa": 10.0,
+          "below_threshold_pole": true,
+          "omega": 0.14058044006530881,
+          "omega_over_q": 1.431940604059381,
+          "fraction_of_Dirac_speed": 0.7159703020296905,
+          "pole_weight_in_omega_squared": 8.882580564927352,
+          "inverse_kernel_residual": 2.168404344971009e-19
+        }
+      ]
+    },
+    {
+      "L": 192,
+      "q": 0.06544984694978735,
+      "continuum_threshold_lower": 0.13080625846028612,
+      "finite_grid_threshold": 0.16517845556244315,
+      "subtracted_static": 0.0010657958425051722,
+      "rows": [
+        {
+          "kappa": 0.02,
+          "below_threshold_pole": true,
+          "omega": 0.006522897411264932,
+          "omega_over_q": 0.09966253116327761,
+          "fraction_of_Dirac_speed": 0.049831265581638806,
+          "pole_weight_in_omega_squared": 0.039899021498689236,
+          "inverse_kernel_residual": 9.740878893424454e-20
+        },
+        {
+          "kappa": 0.2,
+          "below_threshold_pole": true,
+          "omega": 0.020396477881466805,
+          "omega_over_q": 0.3116352265439954,
+          "fraction_of_Dirac_speed": 0.1558176132719977,
+          "pole_weight_in_omega_squared": 0.3900985214089733,
+          "inverse_kernel_residual": 5.251604272976662e-18
+        },
+        {
+          "kappa": 2.0,
+          "below_threshold_pole": true,
+          "omega": 0.05826436001708495,
+          "omega_over_q": 0.8902138466692664,
+          "fraction_of_Dirac_speed": 0.4451069233346332,
+          "pole_weight_in_omega_squared": 3.173818000775897,
+          "inverse_kernel_residual": 5.421010862427522e-20
+        },
+        {
+          "kappa": 10.0,
+          "below_threshold_pole": true,
+          "omega": 0.09587924665829965,
+          "omega_over_q": 1.464926980377166,
+          "fraction_of_Dirac_speed": 0.732463490188583,
+          "pole_weight_in_omega_squared": 8.369906652768563,
+          "inverse_kernel_residual": 1.0842021724855044e-19
+        }
+      ]
+    }
+  ],
+  "scope": "Gaussian/RPA finite-grid bubble with subtracted twist curvature; neither genuine interacting compact phase nor nonperturbative pole claim"
+}

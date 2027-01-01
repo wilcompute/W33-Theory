@@ -1,0 +1,11 @@
+{
+  "provenance": "02f92615cfd98372518a725b06eb791d88afa3b9:analysis/rocky_toe_replays/moving_blank_20270101/proton.json",
+  "cubics": [
+    "x2*(-3*x1*x2 - 3*x4**2) - x3**2*x4 + x4*(-2*x2*x4 + 3*x3**2)",
+    "x1*(3*x1*x2 + 3*x4**2) + x3*(3*x2*x4 - x3**2) + x4*(-x1*x4 + 2*x2*x3)",
+    "x1*x3*x4 + x2*(-3*x2*x4 + x3**2) + x4*(-2*x1*x3 + 2*x2**2)",
+    "x1*(2*x2*x4 - 3*x3**2) + x2*(x1*x4 - 2*x2*x3) + x3*(2*x1*x3 - 2*x2**2)",
+    "2*x1*x2*x3 + 3*x2**3 - 2*x3*x4**2"
+  ],
+  "quintic": "x1**5+x2**5+x3**5+x4**5"
+}

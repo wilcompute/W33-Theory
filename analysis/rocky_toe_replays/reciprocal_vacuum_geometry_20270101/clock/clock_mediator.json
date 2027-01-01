@@ -1,0 +1,6388 @@
+{
+  "codes": 49,
+  "compilation_counts": {
+    "clock_plus_one_cell": 49
+  },
+  "total_exact_symmetry_checks": 154,
+  "total_clock_pair_checks": 14749,
+  "total_mixed_clock_cell_checks": 132741,
+  "cases": [
+    {
+      "omission": [
+        19
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          432,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 21,
+      "prefix_masks": [
+        0,
+        514,
+        8738,
+        8747,
+        2064,
+        3092,
+        3612,
+        2304,
+        6912,
+        6912,
+        10,
+        78,
+        78,
+        768,
+        34560,
+        34560,
+        129,
+        177,
+        177
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            514,
+            8224,
+            9,
+            3072
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11836,
+          "gates": [
+            2064,
+            1028,
+            520,
+            8224
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            10,
+            68,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            768,
+            33792,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 177,
+          "gates": [
+            129,
+            48,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -5.816442855767389e-16,
+          "gap": 0.055420320132716014
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632317,
+          "gap": 0.04496988996231248
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843956,
+          "gap": 0.056880045880650654
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701184,
+          "gap": 0.0707491203872217
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705057444
+        }
+      ]
+    },
+    {
+      "omission": [
+        21
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 67,
+      "prefix_masks": [
+        0,
+        36,
+        16932,
+        25125,
+        20,
+        12308,
+        12348,
+        2304,
+        6912,
+        6912,
+        10,
+        78,
+        78,
+        16640,
+        25344,
+        25344,
+        5120,
+        39936,
+        39936
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            36,
+            16896,
+            8193,
+            320
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            20,
+            12288,
+            40,
+            1280
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            10,
+            68,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            16640,
+            8704,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 39936,
+          "gates": [
+            5120,
+            34816,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.148156074068615e-15,
+          "gap": 0.055420320132715375
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632383,
+          "gap": 0.04496988996231487
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843745,
+          "gap": 0.05688004588064899
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701175,
+          "gap": 0.07074912038721548
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793735,
+          "gap": 0.0725242170505851
+        }
+      ]
+    },
+    {
+      "omission": [
+        22
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 18,
+      "prefix_masks": [
+        0,
+        33,
+        3105,
+        3115,
+        16386,
+        18498,
+        30786,
+        2304,
+        6912,
+        6912,
+        36,
+        60,
+        60,
+        9,
+        141,
+        141,
+        3,
+        195,
+        195
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            33,
+            3072,
+            10,
+            8704
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            16386,
+            2112,
+            12288,
+            48
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            36,
+            24,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 141,
+          "gates": [
+            9,
+            132,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -7.160665481605537e-16,
+          "gap": 0.055420320132718186
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021558068266323352,
+          "gap": 0.044969889962314234
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416844033,
+          "gap": 0.056880045880651764
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697035270670119,
+          "gap": 0.07074912038721726
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705057799
+        }
+      ]
+    },
+    {
+      "omission": [
+        33
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          432,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 27,
+      "prefix_masks": [
+        0,
+        65,
+        16961,
+        16997,
+        1028,
+        5156,
+        5180,
+        3,
+        23,
+        23,
+        12,
+        60,
+        60,
+        16640,
+        19712,
+        19712,
+        65,
+        195,
+        195
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            65,
+            16896,
+            36,
+            8448
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            1028,
+            4128,
+            24,
+            8448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            16640,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            65,
+            130,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.7319476234720734e-15,
+          "gap": 0.055420320132717873
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632312,
+          "gap": 0.04496988996231283
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416844067,
+          "gap": 0.05688004588065332
+        },
+        {
+          "h": 0.5,
+          "energy": -2.69703527067012,
+          "gap": 0.07074912038721903
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793726,
+          "gap": 0.07252421705057799
+        }
+      ]
+    },
+    {
+      "omission": [
+        36
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 25,
+      "prefix_masks": [
+        0,
+        513,
+        8709,
+        8805,
+        65,
+        18497,
+        18521,
+        33,
+        43,
+        43,
+        16640,
+        19712,
+        19712,
+        33024,
+        34560,
+        34560,
+        4608,
+        45568,
+        45568
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            513,
+            8196,
+            96,
+            16640
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            65,
+            18432,
+            24,
+            12288
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            16640,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            33024,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 45568,
+          "gates": [
+            4608,
+            40960,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 5.573226579045165e-17,
+          "gap": 0.05542032013271685
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021558068266320948,
+          "gap": 0.04496988996231136
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843944,
+          "gap": 0.056880045880648655
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697035270670115,
+          "gap": 0.07074912038721104
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705058154
+        }
+      ]
+    },
+    {
+      "omission": [
+        37
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 21,
+      "prefix_masks": [
+        0,
+        66,
+        16706,
+        16718,
+        6,
+        2566,
+        2583,
+        33,
+        43,
+        43,
+        4352,
+        13568,
+        13568,
+        2304,
+        19712,
+        19712,
+        16896,
+        51712,
+        51712
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            66,
+            16640,
+            12,
+            3072
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            6,
+            2560,
+            17,
+            4352
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            4352,
+            9216,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            2304,
+            17408,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 51712,
+          "gates": [
+            16896,
+            34816,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 8.097986978920251e-16,
+          "gap": 0.055420320132716125
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632179,
+          "gap": 0.044969889962312284
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3741263141684422,
+          "gap": 0.05688004588065654
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701197,
+          "gap": 0.07074912038721726
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793731,
+          "gap": 0.07252421705058332
+        }
+      ]
+    },
+    {
+      "omission": [
+        50
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          432,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 29,
+      "prefix_masks": [
+        0,
+        10,
+        16458,
+        16718,
+        16400,
+        18456,
+        18521,
+        1536,
+        22016,
+        22016,
+        65,
+        101,
+        101,
+        33024,
+        34560,
+        34560,
+        10,
+        154,
+        154
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            10,
+            16448,
+            260,
+            3072
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            16400,
+            2056,
+            65,
+            1280
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            1536,
+            20480,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 101,
+          "gates": [
+            65,
+            36,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            33024,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 154,
+          "gates": [
+            10,
+            144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 7.161459622191763e-16,
+          "gap": 0.055420320132717145
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021558068266320157,
+          "gap": 0.04496988996231087
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843967,
+          "gap": 0.05688004588065221
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701206,
+          "gap": 0.07074912038721992
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793733,
+          "gap": 0.07252421705057444
+        }
+      ]
+    },
+    {
+      "omission": [
+        53
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 20,
+      "prefix_masks": [
+        0,
+        9,
+        8713,
+        11785,
+        4112,
+        5137,
+        5143,
+        33,
+        43,
+        43,
+        6,
+        78,
+        78,
+        1280,
+        34560,
+        34560,
+        129,
+        177,
+        177
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            9,
+            8704,
+            3072,
+            34
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            4112,
+            1025,
+            6,
+            8448
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            6,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            1280,
+            33280,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 177,
+          "gates": [
+            129,
+            48,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 5.573226579045165e-17,
+          "gap": 0.05542032013271685
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021558068266320948,
+          "gap": 0.04496988996231136
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843944,
+          "gap": 0.056880045880648655
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697035270670115,
+          "gap": 0.07074912038721104
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705058154
+        }
+      ]
+    },
+    {
+      "omission": [
+        55
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 35,
+      "prefix_masks": [
+        0,
+        1026,
+        17474,
+        17486,
+        2049,
+        2563,
+        2583,
+        8704,
+        11776,
+        11776,
+        12,
+        60,
+        60,
+        33024,
+        34560,
+        34560,
+        3,
+        195,
+        195
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1026,
+            16448,
+            12,
+            2304
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            2049,
+            514,
+            20,
+            4352
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            8704,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            33024,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -2.0229969612205742e-15,
+          "gap": 0.055420320132713634
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021876228727483966,
+          "gap": 0.044769949772554156
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37509877095654137,
+          "gap": 0.04983067943625097
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697284429778392,
+          "gap": 0.06573537525789774
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66900404334995,
+          "gap": 0.06947923795242161
+        }
+      ]
+    },
+    {
+      "omission": [
+        65
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          432,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 9,
+      "prefix_masks": [
+        0,
+        65,
+        16705,
+        16741,
+        18,
+        16914,
+        17010,
+        4352,
+        6912,
+        6912,
+        33,
+        43,
+        43,
+        4608,
+        22016,
+        22016,
+        132,
+        212,
+        212
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            65,
+            16640,
+            36,
+            8704
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25458,
+          "gates": [
+            18,
+            16896,
+            96,
+            8448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            4352,
+            2560,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            4608,
+            17408,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 212,
+          "gates": [
+            132,
+            80,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.8941831712350633e-15,
+          "gap": 0.05542032013271872
+        },
+        {
+          "h": 0.02,
+          "energy": -0.0217875558012521,
+          "gap": 0.04547147781236865
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3748356935695626,
+          "gap": 0.057558742011108
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697236275920217,
+          "gap": 0.0708639944051268
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668993083046132,
+          "gap": 0.0725477408407933
+        }
+      ]
+    },
+    {
+      "omission": [
+        70
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          3,
+          436,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 12,
+      "prefix_masks": [
+        0,
+        6,
+        16646,
+        16718,
+        2304,
+        6912,
+        6912,
+        9,
+        8713,
+        25099,
+        6,
+        78,
+        78,
+        18,
+        114,
+        114,
+        9,
+        141,
+        141
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            6,
+            16640,
+            72,
+            3072
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            9,
+            8704,
+            16386,
+            288
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            6,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 114,
+          "gates": [
+            18,
+            96,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 141,
+          "gates": [
+            9,
+            132,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.4438247602092292e-15,
+          "gap": 0.055420320132717485
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632312,
+          "gap": 0.04496988996231396
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3741263141684411,
+          "gap": 0.05688004588065054
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697035270670116,
+          "gap": 0.07074912038721637
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705057799
+        }
+      ]
+    },
+    {
+      "omission": [
+        71
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          432,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 19,
+      "prefix_masks": [
+        0,
+        8193,
+        8707,
+        10763,
+        66,
+        4178,
+        12402,
+        768,
+        6912,
+        6912,
+        36,
+        60,
+        60,
+        16640,
+        19712,
+        19712,
+        129,
+        195,
+        195
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            8193,
+            514,
+            2056,
+            1056
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            66,
+            4112,
+            8224,
+            18432
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            36,
+            24,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            16640,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            129,
+            66,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.0855486994741012e-15,
+          "gap": 0.05542032013271873
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632323,
+          "gap": 0.044969889962312735
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843745,
+          "gap": 0.056880045880648766
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701193,
+          "gap": 0.07074912038721592
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705057799
+        }
+      ]
+    },
+    {
+      "omission": [
+        82
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 12,
+      "prefix_masks": [
+        0,
+        2052,
+        3332,
+        19718,
+        18,
+        4626,
+        4883,
+        5,
+        23,
+        23,
+        8704,
+        11776,
+        11776,
+        65,
+        101,
+        101,
+        18,
+        154,
+        154
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            2052,
+            1280,
+            16386,
+            72
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            18,
+            4608,
+            257,
+            2052
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            5,
+            18,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            8704,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 101,
+          "gates": [
+            65,
+            36,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 154,
+          "gates": [
+            18,
+            136,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.2427231291394615e-15,
+          "gap": 0.05542032013271805
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632274,
+          "gap": 0.04496988996231343
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843734,
+          "gap": 0.05688004588064721
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701175,
+          "gap": 0.07074912038721459
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793735,
+          "gap": 0.0725242170505851
+        }
+      ]
+    },
+    {
+      "omission": [
+        84
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          432,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 50,
+      "prefix_masks": [
+        0,
+        72,
+        17480,
+        17486,
+        12,
+        17420,
+        17486,
+        33,
+        43,
+        43,
+        1536,
+        11776,
+        11776,
+        17,
+        89,
+        89,
+        16640,
+        53504,
+        53504
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            72,
+            17408,
+            6,
+            2304
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            12,
+            17408,
+            66,
+            4608
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 89,
+          "gates": [
+            17,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 53504,
+          "gates": [
+            16640,
+            36864,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.0430370060728939e-15,
+          "gap": 0.055420320132717325
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02178755580125065,
+          "gap": 0.04547147781236809
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37483569356956387,
+          "gap": 0.057558742011113495
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6972362759202198,
+          "gap": 0.07086399440512725
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668993083046129,
+          "gap": 0.0725477408407933
+        }
+      ]
+    },
+    {
+      "omission": [
+        86
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 9,
+      "prefix_masks": [
+        0,
+        5,
+        773,
+        17221,
+        12,
+        8460,
+        13580,
+        768,
+        6912,
+        6912,
+        36,
+        60,
+        60,
+        66,
+        78,
+        78,
+        129,
+        195,
+        195
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            5,
+            768,
+            16448,
+            8224
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            12,
+            8448,
+            5120,
+            48
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            36,
+            24,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            66,
+            12,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            129,
+            66,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.0855486994741012e-15,
+          "gap": 0.05542032013271873
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632323,
+          "gap": 0.044969889962312735
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843745,
+          "gap": 0.056880045880648766
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701193,
+          "gap": 0.07074912038721592
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705057799
+        }
+      ]
+    },
+    {
+      "omission": [
+        97
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          432,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 13,
+      "prefix_masks": [
+        0,
+        33,
+        1569,
+        9769,
+        2050,
+        10306,
+        30786,
+        3,
+        23,
+        23,
+        2560,
+        11776,
+        11776,
+        768,
+        25344,
+        25344,
+        5120,
+        39936,
+        39936
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            33,
+            1536,
+            8200,
+            2050
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            2050,
+            8256,
+            20480,
+            48
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            2560,
+            9216,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 39936,
+          "gates": [
+            5120,
+            34816,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.2427231291394615e-15,
+          "gap": 0.05542032013271805
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826632274,
+          "gap": 0.04496988996231343
+        },
+        {
+          "h": 0.1,
+          "energy": -0.37412631416843734,
+          "gap": 0.05688004588064721
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701175,
+          "gap": 0.07074912038721459
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793735,
+          "gap": 0.0725242170505851
+        }
+      ]
+    },
+    {
+      "omission": [
+        98
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          432,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 15,
+      "prefix_masks": [
+        0,
+        33,
+        801,
+        25377,
+        20,
+        1300,
+        1340,
+        17,
+        23,
+        23,
+        16640,
+        19712,
+        19712,
+        768,
+        25344,
+        25344,
+        5120,
+        39936,
+        39936
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            33,
+            768,
+            24576,
+            68
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            20,
+            1280,
+            40,
+            12288
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            17,
+            6,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            16640,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 39936,
+          "gates": [
+            5120,
+            34816,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -8.784519243059236e-16,
+          "gap": 0.055420320132719324
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021558068266322027,
+          "gap": 0.04496988996231146
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3741263141684389,
+          "gap": 0.056880045880649543
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701175,
+          "gap": 0.07074912038721504
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66892536779373,
+          "gap": 0.07252421705057976
+        }
+      ]
+    },
+    {
+      "omission": [
+        99
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          3,
+          432,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 11,
+      "prefix_masks": [
+        0,
+        10,
+        330,
+        2382,
+        5,
+        23,
+        23,
+        514,
+        16930,
+        22050,
+        1536,
+        11776,
+        11776,
+        2304,
+        19712,
+        19712,
+        8704,
+        45568,
+        45568
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            10,
+            320,
+            2052,
+            17408
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            5,
+            18,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            514,
+            16416,
+            5120,
+            80
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            2304,
+            17408,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 45568,
+          "gates": [
+            8704,
+            36864,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.1703642474420043e-15,
+          "gap": 0.05542032013271179
+        },
+        {
+          "h": 0.02,
+          "energy": -0.021558068266321666,
+          "gap": 0.044969889962313214
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3741263141684371,
+          "gap": 0.05688004588064888
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6970352706701184,
+          "gap": 0.07074912038721903
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793731,
+          "gap": 0.0725242170505851
+        }
+      ]
+    },
+    {
+      "omission": [
+        115
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          432,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 13,
+      "prefix_masks": [
+        0,
+        2050,
+        10274,
+        10787,
+        2050,
+        18498,
+        22610,
+        5,
+        23,
+        23,
+        1280,
+        13568,
+        13568,
+        6,
+        78,
+        78,
+        2560,
+        51712,
+        51712
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            2050,
+            8224,
+            513,
+            1032
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            2050,
+            16448,
+            4112,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            5,
+            18,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            6,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 51712,
+          "gates": [
+            2560,
+            49152,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.5652226653279823e-15,
+          "gap": 0.05542032013271904
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02187622872748738,
+          "gap": 0.044769949772557105
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3750987709565413,
+          "gap": 0.04983067943625141
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697284429778391,
+          "gap": 0.0657353752578973
+        },
+        {
+          "h": 2.0,
+          "energy": -11.669004043349949,
+          "gap": 0.06947923795242517
+        }
+      ]
+    },
+    {
+      "omission": [
+        116
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          436,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 8,
+      "prefix_masks": [
+        0,
+        66,
+        16706,
+        18762,
+        3,
+        4611,
+        4631,
+        9,
+        43,
+        43,
+        4352,
+        13568,
+        13568,
+        5,
+        141,
+        141,
+        33280,
+        51712,
+        51712
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            66,
+            16640,
+            2056,
+            1028
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            3,
+            4608,
+            20,
+            2304
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            9,
+            34,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            4352,
+            9216,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 141,
+          "gates": [
+            5,
+            136,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 51712,
+          "gates": [
+            33280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.8172670598729403e-16,
+          "gap": 0.055420320132717374
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02155806826631874,
+          "gap": 0.044969889962310314
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3741263141684402,
+          "gap": 0.056880045880651875
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697035270670116,
+          "gap": 0.07074912038721237
+        },
+        {
+          "h": 2.0,
+          "energy": -11.668925367793733,
+          "gap": 0.07252421705058154
+        }
+      ]
+    },
+    {
+      "omission": [
+        119
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "representative_sector_dimension": 1216,
+      "full_odd_dimension": 2432,
+      "exact_permutation_checks": 2,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          432,
+          436,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "search_trials": 31,
+      "prefix_masks": [
+        0,
+        258,
+        2310,
+        3398,
+        258,
+        2307,
+        6411,
+        8448,
+        13568,
+        13568,
+        12,
+        60,
+        60,
+        16640,
+        25344,
+        25344,
+        3,
+        195,
+        195
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            258,
+            2052,
+            1088,
+            16392
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            258,
+            2049,
+            4104,
+            544
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            8448,
+            5120,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            16640,
+            8704,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -7.836174947382328e-16,
+          "gap": 0.05542032013271688
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02187622872748808,
+          "gap": 0.04476994977255893
+        },
+        {
+          "h": 0.1,
+          "energy": -0.375098770956542,
+          "gap": 0.04983067943625186
+        },
+        {
+          "h": 0.5,
+          "energy": -2.697284429778391,
+          "gap": 0.06573537525789508
+        },
+        {
+          "h": 2.0,
+          "energy": -11.66900404334995,
+          "gap": 0.06947923795242694
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        33,
+        50
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          3,
+          44,
+          44,
+          48
+        ]
+      },
+      "search_trials": 640,
+      "prefix_masks": [
+        0,
+        24,
+        5144,
+        5180,
+        3,
+        23,
+        23,
+        34,
+        1570,
+        1650,
+        72,
+        2632,
+        2649,
+        72,
+        232,
+        10472
+      ],
+      "gates": [
+        {
+          "stabilizer": 13628,
+          "gates": [
+            24,
+            5120,
+            36,
+            8448
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            34,
+            1536,
+            80,
+            20480
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            72,
+            2560,
+            17,
+            4352
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            72,
+            160,
+            10240,
+            20480
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 4.679435146371167e-16,
+          "gap": 0.06658268861137072
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275022272,
+          "gap": 0.0526712090933654
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477497,
+          "gap": 0.09942415490212164
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325208,
+          "gap": 0.10553646972794173
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424169,
+          "gap": 0.10364839918635127
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        36,
+        55
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          48,
+          3,
+          44
+        ]
+      },
+      "search_trials": 17,
+      "prefix_masks": [
+        0,
+        20,
+        2324,
+        2327,
+        12,
+        9228,
+        9276,
+        17,
+        89,
+        18521,
+        17,
+        89,
+        89,
+        12,
+        16652,
+        16781
+      ],
+      "gates": [
+        {
+          "stabilizer": 6935,
+          "gates": [
+            20,
+            2304,
+            3,
+            4608
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11836,
+          "gates": [
+            12,
+            9216,
+            48,
+            2560
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            17,
+            72,
+            18432,
+            12288
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 89,
+          "gates": [
+            17,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            12,
+            16640,
+            129,
+            3072
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 6.650223271623436e-16,
+          "gap": 0.06658268861136997
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275022848,
+          "gap": 0.05267120909336828
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477797,
+          "gap": 0.09942415490212586
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252073,
+          "gap": 0.10553646972793818
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        65,
+        82
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          3,
+          44,
+          44,
+          44
+        ]
+      },
+      "search_trials": 52,
+      "prefix_masks": [
+        0,
+        5,
+        773,
+        6917,
+        5,
+        23,
+        23,
+        24,
+        10264,
+        10329,
+        33,
+        1313,
+        1381,
+        132,
+        17028,
+        17108
+      ],
+      "gates": [
+        {
+          "stabilizer": 6935,
+          "gates": [
+            5,
+            768,
+            6144,
+            18
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            5,
+            18,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            24,
+            10240,
+            65,
+            20480
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            33,
+            1280,
+            68,
+            12288
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            132,
+            16896,
+            80,
+            5120
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.7166765321933319e-16,
+          "gap": 0.06658268861136973
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502024,
+          "gap": 0.05267120909336382
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547785,
+          "gap": 0.09942415490212553
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252073,
+          "gap": 0.10553646972793995
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424169,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        71,
+        84
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          3,
+          44,
+          48,
+          44
+        ]
+      },
+      "search_trials": 90,
+      "prefix_masks": [
+        0,
+        40,
+        9256,
+        9259,
+        2304,
+        6912,
+        6912,
+        5,
+        1285,
+        1381,
+        17,
+        89,
+        2393,
+        40,
+        12328,
+        12520
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            40,
+            9216,
+            3,
+            2560
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            5,
+            1280,
+            96,
+            18432
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            17,
+            72,
+            2304,
+            4608
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            40,
+            12288,
+            192,
+            18432
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 4.679435146371167e-16,
+          "gap": 0.06658268861137072
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275022272,
+          "gap": 0.0526712090933654
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477497,
+          "gap": 0.09942415490212164
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325208,
+          "gap": 0.10553646972794173
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424169,
+          "gap": 0.10364839918635127
+        }
+      ]
+    },
+    {
+      "omission": [
+        21,
+        65,
+        84
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          3,
+          48,
+          44,
+          44
+        ]
+      },
+      "search_trials": 64,
+      "prefix_masks": [
+        0,
+        65,
+        16705,
+        16741,
+        2304,
+        6912,
+        6912,
+        33,
+        43,
+        2347,
+        17,
+        5137,
+        5143,
+        132,
+        3204,
+        3238
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            65,
+            16640,
+            36,
+            8704
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            33,
+            10,
+            2304,
+            4608
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            17,
+            5120,
+            6,
+            16896
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            132,
+            3072,
+            34,
+            8704
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -8.211489422477763e-16,
+          "gap": 0.0665826886113704
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502221,
+          "gap": 0.05267120909336586
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547772,
+          "gap": 0.09942415490212275
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325208,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        21,
+        71,
+        82
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          3,
+          44,
+          44,
+          48
+        ]
+      },
+      "search_trials": 174,
+      "prefix_masks": [
+        0,
+        24,
+        16664,
+        16729,
+        768,
+        6912,
+        6912,
+        17,
+        9233,
+        9239,
+        9,
+        16905,
+        16939,
+        130,
+        154,
+        922
+      ],
+      "gates": [
+        {
+          "stabilizer": 19801,
+          "gates": [
+            24,
+            16640,
+            65,
+            3072
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            17,
+            9216,
+            6,
+            4352
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            9,
+            16896,
+            34,
+            8448
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            130,
+            24,
+            768,
+            6144
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -3.153278237685354e-16,
+          "gap": 0.06658268861136861
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275022963,
+          "gap": 0.05267120909336652
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547775,
+          "gap": 0.09942415490212564
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325209,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        21,
+        97,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          48,
+          44
+        ]
+      },
+      "search_trials": 182,
+      "prefix_masks": [
+        0,
+        20,
+        10260,
+        10300,
+        18,
+        17426,
+        17522,
+        33,
+        43,
+        43,
+        33,
+        43,
+        8491,
+        130,
+        2434,
+        2458
+      ],
+      "gates": [
+        {
+          "stabilizer": 11836,
+          "gates": [
+            20,
+            10240,
+            40,
+            1536
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            18,
+            17408,
+            96,
+            4608
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            33,
+            10,
+            8448,
+            16896
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            130,
+            2304,
+            24,
+            4608
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 3.247520645240057e-17,
+          "gap": 0.06658268861137012
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021446,
+          "gap": 0.052671209093365784
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477486,
+          "gap": 0.09942415490212564
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        21,
+        98,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          44,
+          44,
+          3,
+          44
+        ]
+      },
+      "search_trials": 7,
+      "prefix_masks": [
+        0,
+        65,
+        833,
+        25409,
+        36,
+        12324,
+        12348,
+        34,
+        6178,
+        6187,
+        768,
+        25344,
+        25344,
+        129,
+        17537,
+        17549
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            65,
+            768,
+            24576,
+            36
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            36,
+            12288,
+            24,
+            1280
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            34,
+            6144,
+            9,
+            768
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            129,
+            17408,
+            12,
+            2304
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 7.17793554658531e-16,
+          "gap": 0.06658268861136783
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021523,
+          "gap": 0.05267120909336509
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547765,
+          "gap": 0.09942415490212653
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252073,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.10364839918635127
+        }
+      ]
+    },
+    {
+      "omission": [
+        22,
+        33,
+        55
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          48,
+          44
+        ]
+      },
+      "search_trials": 407,
+      "prefix_masks": [
+        0,
+        18,
+        8242,
+        24690,
+        18,
+        4370,
+        4375,
+        36,
+        60,
+        60,
+        36,
+        60,
+        18492,
+        6,
+        2566,
+        2726
+      ],
+      "gates": [
+        {
+          "stabilizer": 25458,
+          "gates": [
+            18,
+            8224,
+            16448,
+            768
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            18,
+            4352,
+            5,
+            9216
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            36,
+            24,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            36,
+            24,
+            18432,
+            12288
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            6,
+            2560,
+            160,
+            9216
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.3284063337389907e-15,
+          "gap": 0.06658268861137061
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021738,
+          "gap": 0.05267120909336487
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547744,
+          "gap": 0.09942415490212297
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252046,
+          "gap": 0.10553646972793818
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        22,
+        36,
+        50
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          44,
+          44,
+          3,
+          44
+        ]
+      },
+      "search_trials": 28,
+      "prefix_masks": [
+        0,
+        6144,
+        6178,
+        6258,
+        24,
+        3096,
+        3161,
+        17,
+        16913,
+        16919,
+        34,
+        114,
+        114,
+        3,
+        8707,
+        8899
+      ],
+      "gates": [
+        {
+          "stabilizer": 30834,
+          "gates": [
+            6144,
+            34,
+            80,
+            24576
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            24,
+            3072,
+            65,
+            16640
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            17,
+            16896,
+            6,
+            5120
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 114,
+          "gates": [
+            34,
+            80,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            3,
+            8704,
+            192,
+            16640
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -4.553287460802885e-16,
+          "gap": 0.06658268861137057
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275019982,
+          "gap": 0.05267120909336437
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547784,
+          "gap": 0.09942415490212697
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.10553646972793729
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.10364839918634594
+        }
+      ]
+    },
+    {
+      "omission": [
+        22,
+        97,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          44,
+          48
+        ]
+      },
+      "search_trials": 103,
+      "prefix_masks": [
+        0,
+        33,
+        10273,
+        10283,
+        96,
+        18528,
+        18546,
+        20,
+        60,
+        60,
+        65,
+        1345,
+        1381,
+        65,
+        16705,
+        25409
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            33,
+            10240,
+            10,
+            1536
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            96,
+            18432,
+            18,
+            12288
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            20,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            65,
+            1280,
+            36,
+            12288
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            65,
+            16640,
+            8704,
+            130
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -9.541635922622894e-16,
+          "gap": 0.06658268861137016
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502272,
+          "gap": 0.052671209093367706
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547761,
+          "gap": 0.09942415490212608
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.1055364697279435
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424169,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        22,
+        98,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          44,
+          44,
+          3,
+          44
+        ]
+      },
+      "search_trials": 23,
+      "prefix_masks": [
+        0,
+        18,
+        786,
+        25362,
+        36,
+        2340,
+        2405,
+        40,
+        10280,
+        10300,
+        768,
+        25344,
+        25344,
+        144,
+        1680,
+        1748
+      ],
+      "gates": [
+        {
+          "stabilizer": 25458,
+          "gates": [
+            18,
+            768,
+            24576,
+            96
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            36,
+            2304,
+            65,
+            17408
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            40,
+            10240,
+            20,
+            20480
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            144,
+            1536,
+            68,
+            20480
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.0520985515566872e-15,
+          "gap": 0.06658268861136904
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502024,
+          "gap": 0.05267120909336382
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477724,
+          "gap": 0.09942415490212497
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252073,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424169,
+          "gap": 0.10364839918635127
+        }
+      ]
+    },
+    {
+      "omission": [
+        33,
+        82,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          3,
+          44,
+          48,
+          44,
+          44
+        ]
+      },
+      "search_trials": 79,
+      "prefix_masks": [
+        0,
+        5,
+        23,
+        23,
+        72,
+        4680,
+        4686,
+        5,
+        23,
+        1303,
+        48,
+        24624,
+        24636,
+        24,
+        792,
+        922
+      ],
+      "gates": [
+        {
+          "stabilizer": 23,
+          "gates": [
+            5,
+            18,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            72,
+            4608,
+            6,
+            17408
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            5,
+            18,
+            1280,
+            12288
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            48,
+            24576,
+            12,
+            6144
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            24,
+            768,
+            130,
+            6144
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -2.381763180896912e-16,
+          "gap": 0.06658268861136847
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502228,
+          "gap": 0.05267120909336634
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547774,
+          "gap": 0.09942415490212564
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325209,
+          "gap": 0.10553646972794173
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.10364839918634594
+        }
+      ]
+    },
+    {
+      "omission": [
+        33,
+        86,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          48,
+          3,
+          44,
+          44
+        ]
+      },
+      "search_trials": 117,
+      "prefix_masks": [
+        0,
+        33,
+        8481,
+        8549,
+        12,
+        60,
+        1340,
+        1280,
+        13568,
+        13568,
+        12,
+        10252,
+        10318,
+        72,
+        24648,
+        24808
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            33,
+            8448,
+            68,
+            16896
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            12,
+            48,
+            1280,
+            12288
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            12,
+            10240,
+            66,
+            1536
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            72,
+            24576,
+            160,
+            6144
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -5.328546935164995e-16,
+          "gap": 0.0665826886113701
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021724,
+          "gap": 0.05267120909336604
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547765,
+          "gap": 0.09942415490212275
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252055,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        36,
+        70,
+        98
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          44,
+          3,
+          48
+        ]
+      },
+      "search_trials": 7,
+      "prefix_masks": [
+        0,
+        36,
+        8740,
+        8805,
+        72,
+        16968,
+        16974,
+        9,
+        20489,
+        20569,
+        16640,
+        19712,
+        19712,
+        9,
+        16649,
+        16781
+      ],
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            36,
+            8704,
+            65,
+            16640
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            72,
+            16896,
+            6,
+            5120
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            9,
+            20480,
+            80,
+            10240
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            16640,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            9,
+            16640,
+            132,
+            3072
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.0267641346678982e-15,
+          "gap": 0.06658268861136854
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502228,
+          "gap": 0.05267120909336857
+        },
+        {
+          "h": 0.1,
+          "energy": -0.394884519254776,
+          "gap": 0.09942415490212408
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252055,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        36,
+        71,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          48,
+          3,
+          44,
+          44
+        ]
+      },
+      "search_trials": 114,
+      "prefix_masks": [
+        0,
+        96,
+        24672,
+        24690,
+        17,
+        89,
+        1369,
+        2304,
+        19712,
+        19712,
+        66,
+        9282,
+        9294,
+        10,
+        778,
+        922
+      ],
+      "gates": [
+        {
+          "stabilizer": 30834,
+          "gates": [
+            96,
+            24576,
+            18,
+            6144
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            17,
+            72,
+            1280,
+            18432
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            2304,
+            17408,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            66,
+            9216,
+            12,
+            2560
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            10,
+            768,
+            144,
+            6144
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -2.3469978566310946e-17,
+          "gap": 0.06658268861136832
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275020822,
+          "gap": 0.05267120909336456
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477674,
+          "gap": 0.09942415490212564
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325208,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.68667317742417,
+          "gap": 0.10364839918635305
+        }
+      ]
+    },
+    {
+      "omission": [
+        37,
+        70,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          44,
+          3,
+          44,
+          44
+        ]
+      },
+      "search_trials": 117,
+      "prefix_masks": [
+        0,
+        2304,
+        2310,
+        2382,
+        80,
+        5200,
+        5234,
+        16640,
+        19712,
+        19712,
+        5,
+        9221,
+        9317,
+        130,
+        1666,
+        1702
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            2304,
+            6,
+            72,
+            17408
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            80,
+            5120,
+            34,
+            16896
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            16640,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            5,
+            9216,
+            96,
+            4352
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            130,
+            1536,
+            36,
+            10240
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 2.205525745782423e-15,
+          "gap": 0.06658268861136674
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502024,
+          "gap": 0.05267120909336382
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477464,
+          "gap": 0.09942415490212464
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.10553646972794173
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.10364839918634594
+        }
+      ]
+    },
+    {
+      "omission": [
+        37,
+        71,
+        98
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          48,
+          44,
+          3,
+          44
+        ]
+      },
+      "search_trials": 11,
+      "prefix_masks": [
+        0,
+        34,
+        24610,
+        24690,
+        65,
+        101,
+        16741,
+        17,
+        6161,
+        6233,
+        1280,
+        19712,
+        19712,
+        48,
+        9264,
+        9393
+      ],
+      "gates": [
+        {
+          "stabilizer": 25458,
+          "gates": [
+            34,
+            24576,
+            80,
+            768
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            65,
+            36,
+            16640,
+            3072
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            17,
+            6144,
+            72,
+            768
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            48,
+            9216,
+            129,
+            4352
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -6.630712619593845e-16,
+          "gap": 0.06658268861137029
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502117,
+          "gap": 0.052671209093365146
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547764,
+          "gap": 0.09942415490212486
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        37,
+        82,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          48,
+          44
+        ]
+      },
+      "search_trials": 66,
+      "prefix_masks": [
+        0,
+        66,
+        18498,
+        18510,
+        3,
+        6147,
+        6167,
+        4352,
+        13568,
+        13568,
+        4352,
+        4385,
+        4453,
+        3,
+        16643,
+        16835
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            66,
+            18432,
+            12,
+            1280
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            3,
+            6144,
+            20,
+            768
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            4352,
+            9216,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            4352,
+            33,
+            68,
+            9216
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            3,
+            16640,
+            192,
+            8704
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.261410968190974e-15,
+          "gap": 0.06658268861136833
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021665,
+          "gap": 0.05267120909336788
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547782,
+          "gap": 0.0994241549021253
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252038,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        37,
+        86,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          44,
+          48
+        ]
+      },
+      "search_trials": 34,
+      "prefix_masks": [
+        0,
+        20,
+        10260,
+        10300,
+        36,
+        1316,
+        1381,
+        8448,
+        13568,
+        13568,
+        20,
+        4628,
+        4631,
+        8448,
+        8481,
+        8625
+      ],
+      "gates": [
+        {
+          "stabilizer": 11836,
+          "gates": [
+            20,
+            10240,
+            40,
+            1536
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            36,
+            1280,
+            65,
+            18432
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            8448,
+            5120,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            20,
+            4608,
+            3,
+            17408
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            8448,
+            33,
+            144,
+            5120
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 4.95268971746218e-16,
+          "gap": 0.06658268861136914
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275023493,
+          "gap": 0.052671209093366554
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547773,
+          "gap": 0.09942415490212547
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252073,
+          "gap": 0.10553646972793995
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424169,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        50,
+        65,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          3,
+          44,
+          48,
+          44
+        ]
+      },
+      "search_trials": 70,
+      "prefix_masks": [
+        0,
+        34,
+        20514,
+        20594,
+        17,
+        23,
+        23,
+        10,
+        778,
+        811,
+        17,
+        1553,
+        22033,
+        17,
+        1297,
+        1457
+      ],
+      "gates": [
+        {
+          "stabilizer": 30834,
+          "gates": [
+            34,
+            20480,
+            80,
+            10240
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            17,
+            6,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            10,
+            768,
+            33,
+            6144
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            17,
+            1536,
+            20480,
+            6
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            17,
+            1280,
+            160,
+            12288
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -8.211489422477763e-16,
+          "gap": 0.0665826886113704
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502221,
+          "gap": 0.05267120909336586
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547772,
+          "gap": 0.09942415490212275
+        },
+        {
+          "h": 0.5,
+          "energy": -2.716934340325208,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        50,
+        70,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          48,
+          44,
+          3,
+          44
+        ]
+      },
+      "search_trials": 66,
+      "prefix_masks": [
+        0,
+        6,
+        3078,
+        3150,
+        1536,
+        1570,
+        1650,
+        9,
+        8713,
+        8747,
+        1536,
+        22016,
+        22016,
+        192,
+        18624,
+        18664
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            6,
+            3072,
+            72,
+            16640
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            1536,
+            34,
+            80,
+            20480
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            9,
+            8704,
+            34,
+            16640
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            1536,
+            20480,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            192,
+            18432,
+            40,
+            12288
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 2.2467348079677626e-15,
+          "gap": 0.06658268861136703
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275020964,
+          "gap": 0.05267120909336418
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547745,
+          "gap": 0.09942415490212242
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252055,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.10364839918635127
+        }
+      ]
+    },
+    {
+      "omission": [
+        53,
+        65,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          44,
+          48
+        ]
+      },
+      "search_trials": 613,
+      "prefix_masks": [
+        0,
+        6,
+        774,
+        791,
+        96,
+        16736,
+        16754,
+        33,
+        43,
+        43,
+        12,
+        3084,
+        3150,
+        132,
+        1668,
+        22148
+      ],
+      "gates": [
+        {
+          "stabilizer": 6935,
+          "gates": [
+            6,
+            768,
+            17,
+            6144
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25458,
+          "gates": [
+            96,
+            16640,
+            18,
+            8704
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            33,
+            10,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            12,
+            3072,
+            66,
+            8704
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            132,
+            1536,
+            20480,
+            80
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -5.328546935164995e-16,
+          "gap": 0.0665826886113701
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021724,
+          "gap": 0.05267120909336604
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547765,
+          "gap": 0.09942415490212275
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252055,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        53,
+        70,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          48,
+          44,
+          3,
+          44
+        ]
+      },
+      "search_trials": 9,
+      "prefix_masks": [
+        0,
+        3,
+        2563,
+        2603,
+        66,
+        16962,
+        16974,
+        3,
+        8451,
+        8471,
+        66,
+        78,
+        78,
+        12,
+        3084,
+        3213
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            3,
+            2560,
+            40,
+            9216
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            66,
+            16896,
+            12,
+            5120
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            3,
+            8448,
+            20,
+            5120
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            66,
+            12,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            12,
+            3072,
+            129,
+            16640
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.0267641346678982e-15,
+          "gap": 0.06658268861136854
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02652105227502228,
+          "gap": 0.05267120909336857
+        },
+        {
+          "h": 0.1,
+          "energy": -0.394884519254776,
+          "gap": 0.09942415490212408
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252055,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.10364839918634772
+        }
+      ]
+    },
+    {
+      "omission": [
+        53,
+        84,
+        97
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          44,
+          3,
+          44,
+          44
+        ]
+      },
+      "search_trials": 1279,
+      "prefix_masks": [
+        0,
+        3,
+        43,
+        2603,
+        68,
+        5188,
+        5198,
+        3,
+        43,
+        43,
+        72,
+        6216,
+        6233,
+        65,
+        8513,
+        8643
+      ],
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            3,
+            40,
+            2560,
+            9216
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            68,
+            5120,
+            10,
+            16896
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            72,
+            6144,
+            17,
+            768
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            65,
+            8448,
+            130,
+            16896
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.261410968190974e-15,
+          "gap": 0.06658268861136833
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021665,
+          "gap": 0.05267120909336788
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547782,
+          "gap": 0.0994241549021253
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252038,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        53,
+        86,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          44,
+          3,
+          48,
+          44
+        ]
+      },
+      "search_trials": 12,
+      "prefix_masks": [
+        0,
+        24,
+        4376,
+        4412,
+        9,
+        2313,
+        2393,
+        2560,
+        11776,
+        11776,
+        10,
+        78,
+        8782,
+        68,
+        4676,
+        4820
+      ],
+      "gates": [
+        {
+          "stabilizer": 13628,
+          "gates": [
+            24,
+            4352,
+            36,
+            9216
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            9,
+            2304,
+            80,
+            17408
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            2560,
+            9216,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            10,
+            68,
+            8704,
+            3072
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            68,
+            4608,
+            144,
+            17408
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -5.328546935164995e-16,
+          "gap": 0.0665826886113701
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021724,
+          "gap": 0.05267120909336604
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547765,
+          "gap": 0.09942415490212275
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252055,
+          "gap": 0.10553646972793906
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        55,
+        84,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          44,
+          3,
+          44,
+          44,
+          48
+        ]
+      },
+      "search_trials": 413,
+      "prefix_masks": [
+        0,
+        72,
+        18504,
+        18510,
+        1536,
+        11776,
+        11776,
+        10,
+        6154,
+        6187,
+        20,
+        20500,
+        20540,
+        1536,
+        1542,
+        1702
+      ],
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            72,
+            18432,
+            6,
+            1280
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            10,
+            6144,
+            33,
+            768
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            20,
+            20480,
+            40,
+            10240
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            1536,
+            6,
+            160,
+            10240
+          ],
+          "final_sign": 1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -2.1083771639327385e-15,
+          "gap": 0.0665826886113718
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275023077,
+          "gap": 0.05267120909336674
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3948845192547781,
+          "gap": 0.0994241549021257
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.10553646972793995
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424167,
+          "gap": 0.1036483991863495
+        }
+      ]
+    },
+    {
+      "omission": [
+        55,
+        86,
+        97
+      ],
+      "encoded": 2,
+      "clock_vertices": 16,
+      "clock_edges": 20,
+      "representative_sector_dimension": 512,
+      "full_odd_dimension": 2048,
+      "exact_permutation_checks": 4,
+      "compilation_class": "clock_plus_one_cell",
+      "candidate_counts": {
+        "clock_plus_one_cell": [
+          48,
+          44,
+          3,
+          44,
+          44
+        ]
+      },
+      "search_trials": 20,
+      "prefix_masks": [
+        0,
+        8704,
+        8716,
+        8764,
+        17,
+        6161,
+        6233,
+        8704,
+        11776,
+        11776,
+        33,
+        801,
+        811,
+        129,
+        5249,
+        5297
+      ],
+      "gates": [
+        {
+          "stabilizer": 11836,
+          "gates": [
+            8704,
+            12,
+            48,
+            3072
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            17,
+            6144,
+            72,
+            24576
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            8704,
+            3072,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            33,
+            768,
+            10,
+            24576
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            129,
+            5120,
+            48,
+            8448
+          ],
+          "final_sign": -1
+        }
+      ],
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 3.247520645240057e-17,
+          "gap": 0.06658268861137012
+        },
+        {
+          "h": 0.02,
+          "energy": -0.026521052275021446,
+          "gap": 0.052671209093365784
+        },
+        {
+          "h": 0.1,
+          "energy": -0.39488451925477486,
+          "gap": 0.09942415490212564
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7169343403252064,
+          "gap": 0.10553646972794084
+        },
+        {
+          "h": 2.0,
+          "energy": -11.686673177424165,
+          "gap": 0.10364839918634772
+        }
+      ]
+    }
+  ]
+}

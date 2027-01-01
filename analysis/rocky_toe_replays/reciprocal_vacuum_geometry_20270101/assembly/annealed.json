@@ -1,0 +1,728 @@
+{
+  "base_graph": "Heawood",
+  "spanning_tree": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    15,
+    18
+  ],
+  "cotree_edges": [
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20
+  ],
+  "single_switch_certificate": {
+    "derivative_error_upper": "63/10000",
+    "derivative_tangent_lower": "-1251/200000",
+    "trace_norm_squared": 32,
+    "energy_variation_bound": "9/250"
+  },
+  "tree_energy": {
+    "K": 80,
+    "even_moments": [
+      1,
+      3,
+      15,
+      87,
+      543,
+      3543,
+      23823,
+      163719,
+      1143999,
+      8099511,
+      57959535
+    ],
+    "energy_interval": [
+      -9.119620001387144,
+      -9.119620001387144
+    ],
+    "isolated_interval": [
+      -9.151244866081528,
+      -9.151244866081528
+    ],
+    "preference_interval": [
+      0.03162486469438533,
+      0.03162486469438533
+    ],
+    "rigorous_interval_width": 1.838429887158818e-21,
+    "outward_decimal_bounds_K": 15,
+    "energy_exact_decimal_enclosure": [
+      "-1139952500173393/125000000000000",
+      "-9119620001387143/1000000000000000"
+    ],
+    "e0_exact_decimal_enclosure": [
+      "-9151244866081529/1000000000000000",
+      "-1143905608260191/125000000000000"
+    ]
+  },
+  "connectivity_asymptotic_exponent": -7,
+  "connectivity_prefactor": [
+    {
+      "beta": 0,
+      "value": 1.0
+    },
+    {
+      "beta": 1,
+      "value": 1.0321302441774145
+    },
+    {
+      "beta": 4,
+      "value": 1.1348488369702232
+    },
+    {
+      "beta": 16,
+      "value": 1.6586397439740728
+    },
+    {
+      "beta": 64,
+      "value": 7.5684730805593485
+    },
+    {
+      "beta": 256,
+      "value": 3281.202866568526
+    }
+  ],
+  "finite_controls": [
+    {
+      "N": 2,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.142287080493963,
+      "energy_excess_above_tree": -0.022667079106819088,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "switch_energy_change": 0.008546022529746011,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 0.0010759030059313088,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 1.4137903468176144e-05,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.3737059178543787e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 3.297331102082579e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 1.9716450867790503e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.116953793727689,
+      "insertion_error_from_tree": 0.0026662076594554662
+    },
+    {
+      "N": 2,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.129991819872997,
+      "energy_excess_above_tree": -0.010371818485852558,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "switch_energy_change": -0.010596211710332426,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 0.0017298081633758868,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 6.618633434690539e-05,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 3.3932550419970425e-06,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 1.9630828246818e-07,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 7.633287769232e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.120445930097212,
+      "insertion_error_from_tree": -0.0008259287100678137
+    },
+    {
+      "N": 4,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.127505202924523,
+      "energy_excess_above_tree": -0.007885201537378705,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.9821428571428571,
+        1.0
+      ],
+      "switch_energy_change": -0.000480668471631418,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 0.00013159746584581733,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 9.55903335361438e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 5.816903226682642e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 3.356460060208828e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 1.0936050399675337e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.11849485898125,
+      "insertion_error_from_tree": 0.0011251424058933424
+    },
+    {
+      "N": 4,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.129784045659802,
+      "energy_excess_above_tree": -0.010164044272658046,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.9285714285714286,
+        1.0
+      ],
+      "switch_energy_change": 0.001687682550581826,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 5.311827478426305e-06,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 1.0837052017353185e-05,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 6.739885908379605e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 3.4665560326137615e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 6.540875263291723e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.115944097854836,
+      "insertion_error_from_tree": 0.003675903532307956
+    },
+    {
+      "N": 8,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.124795689997121,
+      "energy_excess_above_tree": -0.0051756886099774135,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.9285714285714286,
+        1.0
+      ],
+      "switch_energy_change": -0.0007354937937691375,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 0.00029915503653964555,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 2.066311677097947e-05,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.200688322573122e-06,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 6.81524577150587e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 2.241625402009742e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.116394532433247,
+      "insertion_error_from_tree": 0.0032254689538966375
+    },
+    {
+      "N": 8,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.123095387248327,
+      "energy_excess_above_tree": -0.0034753858611829003,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.7767857142857143,
+        1.0
+      ],
+      "switch_energy_change": -3.470289442475405e-05,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 3.4702894422201655e-05,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 4.276675922134338e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 3.9142637309772053e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 3.165717350198436e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 1.7864064647167424e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.113991879218673,
+      "insertion_error_from_tree": 0.0056281221684706395
+    },
+    {
+      "N": 16,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.121560310244696,
+      "energy_excess_above_tree": -0.0019403088575522531,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.5580357142857143,
+        0.9375
+      ],
+      "switch_energy_change": 7.016803562009954e-05,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 1.7099715826791526e-05,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 2.3205418295315234e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.203187005148097e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 4.128667563347644e-09,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 1.4623710215314577e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.117774021871355,
+      "insertion_error_from_tree": 0.0018459795157887982
+    },
+    {
+      "N": 16,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.122094964587601,
+      "energy_excess_above_tree": -0.0024749632004574806,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.6830357142857143,
+        0.9776785714285714
+      ],
+      "switch_energy_change": 0.002531407335396807,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 0.0004893419515503207,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 2.194023324086393e-05,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.1769495676765274e-06,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 6.838859527508526e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 2.610198068971059e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.112435078216606,
+      "insertion_error_from_tree": 0.007184923170537871
+    },
+    {
+      "N": 32,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.1207327370829,
+      "energy_excess_above_tree": -0.0011127356957558732,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.3125,
+        0.640625
+      ],
+      "switch_energy_change": 7.045150346129958e-05,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 7.045150346107497e-05,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 6.006191299012638e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 3.961653776777803e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 2.5215674144071928e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 1.0252276269964462e-10,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.11702236205383,
+      "insertion_error_from_tree": 0.00259763933331314
+    },
+    {
+      "N": 32,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.120944649874469,
+      "energy_excess_above_tree": -0.001324648487324609,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.40848214285714285,
+        0.78125
+      ],
+      "switch_energy_change": 0.003589602991837637,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 0.0005265049160692661,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 1.547665972920437e-05,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 5.832662152011059e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 2.4160213627465177e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 3.9510157732319806e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.121721361781567,
+      "insertion_error_from_tree": -0.002101360394423324
+    },
+    {
+      "N": 64,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.120259345326495,
+      "energy_excess_above_tree": -0.0006393439393512779,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.23102678571428573,
+        0.5580357142857143
+      ],
+      "switch_energy_change": -5.423416610028653e-05,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 5.423416607873507e-05,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 5.09985022214786e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 3.3037205717919915e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 1.9857650140055964e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 7.173906124501679e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.12072531158367,
+      "insertion_error_from_tree": -0.0011053101965252665
+    },
+    {
+      "N": 64,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.120079411069462,
+      "energy_excess_above_tree": -0.00045940968231761303,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.16294642857142858,
+        0.46875
+      ],
+      "switch_energy_change": -0.00012813326361538202,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 4.086551213470996e-05,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 3.0167241610435215e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.6992413078269902e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 9.353441338024859e-09,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 3.059677665851086e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.120690624192548,
+      "insertion_error_from_tree": -0.0010706228054040423
+    },
+    {
+      "N": 128,
+      "rep": 0,
+      "components": 1,
+      "energy_per_sheet": -9.119905931232203,
+      "energy_excess_above_tree": -0.00028592984505948493,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.10546875,
+        0.2661830357142857
+      ],
+      "switch_energy_change": 7.130921403586399e-06,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 7.130921334880513e-06,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 2.00204321035571e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.8330728220320443e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 1.3862458234664511e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 6.87117167574893e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.118389345860123,
+      "insertion_error_from_tree": 0.0012306555270207298
+    },
+    {
+      "N": 128,
+      "rep": 1,
+      "components": 1,
+      "energy_per_sheet": -9.119841166353336,
+      "energy_excess_above_tree": -0.00022116496619162263,
+      "non_tree_ball_fractions": [
+        0.0,
+        0.0,
+        0.08258928571428571,
+        0.23381696428571427
+      ],
+      "switch_energy_change": -0.00013541607972911152,
+      "local_polynomial_controls": {
+        "4": {
+          "error": 4.8148328238411075e-05,
+          "bound": 0.9919160334483216
+        },
+        "8": {
+          "error": 3.0532696910572327e-06,
+          "bound": 0.1288066251288163
+        },
+        "12": {
+          "error": 1.77881596482172e-07,
+          "bound": 0.01411581566078059
+        },
+        "16": {
+          "error": 1.0856590254749868e-08,
+          "bound": 0.0014228852888574907
+        },
+        "24": {
+          "error": 4.6011466880470364e-11,
+          "bound": 1.26560119904544e-05
+        }
+      },
+      "insertion_energy": -9.120594165622151,
+      "insertion_error_from_tree": -0.00097416423500718
+    }
+  ],
+  "two_sheet_exhaustive": {
+    "total_tuples": 256,
+    "connected_tuples": 255,
+    "gibbs_controls": [
+      {
+        "beta": 0,
+        "partition_relative": 256.0,
+        "disconnected_probability": 0.00390625
+      },
+      {
+        "beta": 1,
+        "partition_relative": 248.02920101818438,
+        "disconnected_probability": 0.004031783337989645
+      },
+      {
+        "beta": 4,
+        "partition_relative": 225.63079877531425,
+        "disconnected_probability": 0.004432019056918784
+      },
+      {
+        "beta": 16,
+        "partition_relative": 155.10737051747972,
+        "disconnected_probability": 0.006447146880665517
+      },
+      {
+        "beta": 64,
+        "partition_relative": 37.1497541152559,
+        "disconnected_probability": 0.026918078566483445
+      },
+      {
+        "beta": 256,
+        "partition_relative": 1.301473138627771,
+        "disconnected_probability": 0.7683600762243669
+      }
+    ]
+  },
+  "local_insertion_checks": [
+    {
+      "N": 512,
+      "K": 2,
+      "predecessor_trials": 25,
+      "affected_old_line_roots": 56,
+      "affected_new_line_roots": 63,
+      "trace_increment": [
+        7,
+        21,
+        105
+      ],
+      "expected": [
+        7,
+        21,
+        105
+      ]
+    },
+    {
+      "N": 4096,
+      "K": 3,
+      "predecessor_trials": 73,
+      "affected_old_line_roots": 120,
+      "affected_new_line_roots": 127,
+      "trace_increment": [
+        7,
+        21,
+        105,
+        609
+      ],
+      "expected": [
+        7,
+        21,
+        105,
+        609
+      ]
+    },
+    {
+      "N": 32768,
+      "K": 4,
+      "predecessor_trials": 732,
+      "affected_old_line_roots": 248,
+      "affected_new_line_roots": 255,
+      "trace_increment": [
+        7,
+        21,
+        105,
+        609,
+        3801
+      ],
+      "expected": [
+        7,
+        21,
+        105,
+        609,
+        3801
+      ]
+    }
+  ]
+}

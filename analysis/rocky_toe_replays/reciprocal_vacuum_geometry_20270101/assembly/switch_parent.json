@@ -1,0 +1,94 @@
+{
+  "two_sheet_graph_dimension": 256,
+  "edges": 1024,
+  "bare_L_gap": 1.9999999999999925,
+  "RK_controls": [
+    {
+      "beta": 0.0,
+      "ground_residual": 0.0,
+      "gap": 0.9999999999999966,
+      "disconnected_probability": 0.00390625
+    },
+    {
+      "beta": 1.0,
+      "ground_residual": 5.838265915236163e-16,
+      "gap": 0.9974378620884815,
+      "disconnected_probability": 0.0040317833379896455
+    },
+    {
+      "beta": 4.0,
+      "ground_residual": 4.488745742068292e-16,
+      "gap": 0.9894274458226413,
+      "disconnected_probability": 0.004432019056918783
+    },
+    {
+      "beta": 16.0,
+      "ground_residual": 4.738685413206908e-16,
+      "gap": 0.9523998462438709,
+      "disconnected_probability": 0.006447146880665516
+    },
+    {
+      "beta": 64.0,
+      "ground_residual": 3.983825604612489e-16,
+      "gap": 0.7264993341719225,
+      "disconnected_probability": 0.02691807856648345
+    },
+    {
+      "beta": 256.0,
+      "ground_residual": 1.5626479196848366e-16,
+      "gap": 0.11559012137965505,
+      "disconnected_probability": 0.768360076224367
+    }
+  ],
+  "bare_controls": [
+    {
+      "J": 0.01,
+      "uniform_fidelity": 0.9320722134248164,
+      "orthogonal_weight_bound": 1.0,
+      "gap": 0.016217306087455086,
+      "disconnected_probability": 0.0306751137289556
+    },
+    {
+      "J": 0.02,
+      "uniform_fidelity": 0.9874835538464732,
+      "orthogonal_weight_bound": 0.5842992534109184,
+      "gap": 0.03690621101109315,
+      "disconnected_probability": 0.010210099592440874
+    },
+    {
+      "J": 0.031625,
+      "uniform_fidelity": 0.9954126899860581,
+      "orthogonal_weight_bound": 0.04078780415913338,
+      "gap": 0.06038551510506096,
+      "disconnected_probability": 0.007070634241587703
+    },
+    {
+      "J": 0.04,
+      "uniform_fidelity": 0.9972136793451324,
+      "orthogonal_weight_bound": 0.01742202454010021,
+      "gap": 0.07721161223462403,
+      "disconnected_probability": 0.006220677107020511
+    },
+    {
+      "J": 0.1,
+      "uniform_fidelity": 0.9995802401310533,
+      "orthogonal_weight_bound": 0.001436970897459614,
+      "gap": 0.19737006145911096,
+      "disconnected_probability": 0.0046898207150839
+    },
+    {
+      "J": 0.5,
+      "uniform_fidelity": 0.999983699058362,
+      "orthogonal_weight_bound": 4.3431389145770036e-05,
+      "gap": 0.9974464436683057,
+      "disconnected_probability": 0.004050367111529234
+    },
+    {
+      "J": 1,
+      "uniform_fidelity": 0.9999959393368114,
+      "orthogonal_weight_bound": 1.0511463029434832e-05,
+      "gap": 1.9974555926148412,
+      "disconnected_probability": 0.003977574746400575
+    }
+  ]
+}

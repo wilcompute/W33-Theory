@@ -1,0 +1,399 @@
+{
+  "loop_gaps": [
+    {
+      "loops": 5,
+      "negative_holonomies": 0,
+      "gap": 0.5857864376269044,
+      "elementary_bound": 0.002081165452653486
+    },
+    {
+      "loops": 5,
+      "negative_holonomies": 1,
+      "gap": 0.06658268861137007,
+      "elementary_bound": 0.002081165452653486
+    },
+    {
+      "loops": 5,
+      "negative_holonomies": 2,
+      "gap": 0.14359799158950537,
+      "elementary_bound": 0.002081165452653486
+    },
+    {
+      "loops": 5,
+      "negative_holonomies": 3,
+      "gap": 0.23679855163607622,
+      "elementary_bound": 0.002081165452653486
+    },
+    {
+      "loops": 5,
+      "negative_holonomies": 4,
+      "gap": 0.36023487061133697,
+      "elementary_bound": 0.002081165452653486
+    },
+    {
+      "loops": 5,
+      "negative_holonomies": 5,
+      "gap": 0.5857864376269032,
+      "elementary_bound": 0.002081165452653486
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 0,
+      "gap": 0.5857864376269036,
+      "elementary_bound": 0.0014609203798392988
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 1,
+      "gap": 0.0554203201327188,
+      "elementary_bound": 0.0014609203798392988
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 2,
+      "gap": 0.11762322074551612,
+      "elementary_bound": 0.0014609203798392988
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 3,
+      "gap": 0.18931548428077205,
+      "elementary_bound": 0.0014609203798392988
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 4,
+      "gap": 0.2756059146985348,
+      "elementary_bound": 0.0014609203798392988
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 5,
+      "gap": 0.3887225610923579,
+      "elementary_bound": 0.0014609203798392988
+    },
+    {
+      "loops": 6,
+      "negative_holonomies": 6,
+      "gap": 0.585786437626904,
+      "elementary_bound": 0.0014609203798392988
+    }
+  ],
+  "joint": [
+    {
+      "stages": 3,
+      "legal_paths": 5,
+      "q": 1.0,
+      "loops": 5,
+      "coupling": 1.0,
+      "clock_dim": 80,
+      "joint_gap": 0.09162357868264459,
+      "proved_lower": 0.002081165452653486,
+      "twisted_sectors": [
+        {
+          "negative_holonomies": 0,
+          "gap": 0.41495675668698295,
+          "residual": 2.9695615907085282e-15
+        },
+        {
+          "negative_holonomies": 1,
+          "gap": 0.09162357868264459,
+          "residual": 1.1720869186502321e-14
+        },
+        {
+          "negative_holonomies": 2,
+          "gap": 0.19378988722086013,
+          "residual": 1.7757301476795437e-14
+        },
+        {
+          "negative_holonomies": 3,
+          "gap": 0.31246414340498724,
+          "residual": 2.688870444611692e-12
+        },
+        {
+          "negative_holonomies": 4,
+          "gap": 0.4625682783808035,
+          "residual": 9.38560267660442e-15
+        },
+        {
+          "negative_holonomies": 5,
+          "gap": 0.7216770979995697,
+          "residual": 2.576230713933175e-15
+        }
+      ],
+      "entangling_clock_evolution": [
+        {
+          "t": 0.0,
+          "loop_clock_purity": 0.9999999999999996
+        },
+        {
+          "t": 0.15,
+          "loop_clock_purity": 0.9082428081939631
+        },
+        {
+          "t": 0.5,
+          "loop_clock_purity": 0.9157651926517885
+        },
+        {
+          "t": 1.0,
+          "loop_clock_purity": 0.8866882403680945
+        }
+      ]
+    },
+    {
+      "stages": 5,
+      "legal_paths": 13,
+      "q": 0.8,
+      "loops": 6,
+      "coupling": 1.0,
+      "clock_dim": 247,
+      "joint_gap": 0.06605691560920057,
+      "proved_lower": 0.0014609203798392988,
+      "twisted_sectors": [
+        {
+          "negative_holonomies": 0,
+          "gap": 0.5045125879257688,
+          "residual": 1.0326464026222813e-12
+        },
+        {
+          "negative_holonomies": 1,
+          "gap": 0.06605691560920057,
+          "residual": 2.8448442010372436e-15
+        },
+        {
+          "negative_holonomies": 2,
+          "gap": 0.13901120117540422,
+          "residual": 5.6259315207173026e-15
+        },
+        {
+          "negative_holonomies": 3,
+          "gap": 0.2217269622758646,
+          "residual": 1.8345678245058735e-15
+        },
+        {
+          "negative_holonomies": 4,
+          "gap": 0.31961767262505725,
+          "residual": 2.42980171392887e-15
+        },
+        {
+          "negative_holonomies": 5,
+          "gap": 0.4456537674657721,
+          "residual": 5.29901650437772e-15
+        },
+        {
+          "negative_holonomies": 6,
+          "gap": 0.6604805258322305,
+          "residual": 9.623535128115774e-14
+        }
+      ],
+      "entangling_clock_evolution": [
+        {
+          "t": 0.0,
+          "loop_clock_purity": 0.9999999999999996
+        },
+        {
+          "t": 0.15,
+          "loop_clock_purity": 0.8989469362635798
+        },
+        {
+          "t": 0.5,
+          "loop_clock_purity": 0.9740537167286303
+        },
+        {
+          "t": 1.0,
+          "loop_clock_purity": 0.9273058728743675
+        }
+      ]
+    },
+    {
+      "stages": 8,
+      "legal_paths": 55,
+      "q": 1.0,
+      "loops": 5,
+      "coupling": 1.0,
+      "clock_dim": 880,
+      "joint_gap": 0.09037589992509015,
+      "proved_lower": 0.002081165452653486,
+      "twisted_sectors": [
+        {
+          "negative_holonomies": 0,
+          "gap": 0.322212459224307,
+          "residual": 7.09103235360879e-15
+        },
+        {
+          "negative_holonomies": 1,
+          "gap": 0.09037589992509015,
+          "residual": 3.115345102438923e-15
+        },
+        {
+          "negative_holonomies": 2,
+          "gap": 0.19105714269840626,
+          "residual": 3.646651881687231e-15
+        },
+        {
+          "negative_holonomies": 3,
+          "gap": 0.30798366706321545,
+          "residual": 2.7135782053266397e-14
+        },
+        {
+          "negative_holonomies": 4,
+          "gap": 0.4560147392579683,
+          "residual": 1.449216732875791e-13
+        },
+        {
+          "negative_holonomies": 5,
+          "gap": 0.7122682198011838,
+          "residual": 3.1630316401398875e-13
+        }
+      ],
+      "entangling_clock_evolution": [
+        {
+          "t": 0.0,
+          "loop_clock_purity": 0.9999999999999996
+        },
+        {
+          "t": 0.15,
+          "loop_clock_purity": 0.9082428081925629
+        },
+        {
+          "t": 0.5,
+          "loop_clock_purity": 0.9157651885333071
+        },
+        {
+          "t": 1.0,
+          "loop_clock_purity": 0.8866835542095666
+        }
+      ]
+    },
+    {
+      "stages": 10,
+      "legal_paths": 144,
+      "q": 0.8,
+      "loops": 6,
+      "coupling": 1.0,
+      "clock_dim": 2736,
+      "joint_gap": 0.060039263451185695,
+      "proved_lower": 0.0014609203798392988,
+      "twisted_sectors": [
+        {
+          "negative_holonomies": 0,
+          "gap": 0.5036534902985584,
+          "residual": 4.2872988887532526e-14
+        },
+        {
+          "negative_holonomies": 1,
+          "gap": 0.060039263451185695,
+          "residual": 3.72998576560988e-15
+        },
+        {
+          "negative_holonomies": 2,
+          "gap": 0.1269078348674712,
+          "residual": 2.0692793865112016e-12
+        },
+        {
+          "negative_holonomies": 3,
+          "gap": 0.20339322467817003,
+          "residual": 7.698757947888701e-15
+        },
+        {
+          "negative_holonomies": 4,
+          "gap": 0.2947531767523843,
+          "residual": 9.438447019999983e-15
+        },
+        {
+          "negative_holonomies": 5,
+          "gap": 0.4135682733795349,
+          "residual": 6.147199875655651e-15
+        },
+        {
+          "negative_holonomies": 6,
+          "gap": 0.6186060869168786,
+          "residual": 1.7053076029782526e-12
+        }
+      ],
+      "entangling_clock_evolution": [
+        {
+          "t": 0.0,
+          "loop_clock_purity": 0.9999999999999996
+        },
+        {
+          "t": 0.15,
+          "loop_clock_purity": 0.8988632355735522
+        },
+        {
+          "t": 0.5,
+          "loop_clock_purity": 0.9737344010859541
+        },
+        {
+          "t": 1.0,
+          "loop_clock_purity": 0.9255167209594524
+        }
+      ]
+    },
+    {
+      "stages": 10,
+      "legal_paths": 144,
+      "q": 1.0,
+      "loops": 6,
+      "coupling": 1.0,
+      "clock_dim": 2736,
+      "joint_gap": 0.0754551500564489,
+      "proved_lower": 0.0014609203798392988,
+      "twisted_sectors": [
+        {
+          "negative_holonomies": 0,
+          "gap": 0.3131571544295018,
+          "residual": 3.7447300027682967e-14
+        },
+        {
+          "negative_holonomies": 1,
+          "gap": 0.0754551500564489,
+          "residual": 6.451073389185625e-15
+        },
+        {
+          "negative_holonomies": 2,
+          "gap": 0.15755432821742096,
+          "residual": 6.023332356183367e-15
+        },
+        {
+          "negative_holonomies": 3,
+          "gap": 0.24906072505169402,
+          "residual": 1.9449303796877816e-13
+        },
+        {
+          "negative_holonomies": 4,
+          "gap": 0.3553152450660505,
+          "residual": 6.405774174523353e-13
+        },
+        {
+          "negative_holonomies": 5,
+          "gap": 0.48931012157993165,
+          "residual": 2.2461137376626764e-12
+        },
+        {
+          "negative_holonomies": 6,
+          "gap": 0.7123267784943341,
+          "residual": 8.353994006261324e-15
+        }
+      ],
+      "entangling_clock_evolution": [
+        {
+          "t": 0.0,
+          "loop_clock_purity": 0.9999999999999996
+        },
+        {
+          "t": 0.15,
+          "loop_clock_purity": 0.8989909079104493
+        },
+        {
+          "t": 0.5,
+          "loop_clock_purity": 0.9746157855268975
+        },
+        {
+          "t": 1.0,
+          "loop_clock_purity": 0.9318037199538026
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5394 @@
+{
+  "codes": 49,
+  "compilation_counts": {
+    "clock_only": 45,
+    "clock_plus_one_cell": 4
+  },
+  "total_exact_symmetry_checks": 154,
+  "total_clock_error_pairs": 17689,
+  "total_mixed_pairs": 159201,
+  "cases": [
+    {
+      "omission": [
+        19
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 8,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            8224,
+            2056,
+            514,
+            1025
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11836,
+          "gates": [
+            8224,
+            2056,
+            1028,
+            528
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            10,
+            68,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            768,
+            33792,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 177,
+          "gates": [
+            129,
+            48,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        27,
+        27,
+        10,
+        78,
+        78,
+        3,
+        135,
+        135,
+        129,
+        177,
+        177
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 20,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          257
+        ]
+      ],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -5.816442855767389e-16,
+          "gap": 0.055420320132716014
+        },
+        {
+          "h": 0.02,
+          "energy": -0.02357641012354009,
+          "gap": 0.044323379305846414
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3840707091169933,
+          "gap": 0.06496608455674047
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6947615627756285,
+          "gap": 0.09479886396529036
+        },
+        {
+          "h": 2.0,
+          "energy": -11.657753486041642,
+          "gap": 0.09968697922294112
+        }
+      ]
+    },
+    {
+      "omission": [
+        21
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            16448,
+            257,
+            8224,
+            516
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            8224,
+            4112,
+            1028,
+            264
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            12,
+            66,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 39936,
+          "gates": [
+            3072,
+            36864,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        27,
+        27,
+        12,
+        78,
+        78,
+        3,
+        99,
+        99,
+        12,
+        156,
+        156
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 22,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          514
+        ]
+      ],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.148156074068615e-15,
+          "gap": 0.055420320132715375
+        },
+        {
+          "h": 0.02,
+          "energy": -0.023773587914491738,
+          "gap": 0.04467842364748956
+        },
+        {
+          "h": 0.1,
+          "energy": -0.3851038340591359,
+          "gap": 0.06799092500842763
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6957799970693133,
+          "gap": 0.09100567368538837
+        },
+        {
+          "h": 2.0,
+          "energy": -11.65836121286036,
+          "gap": 0.09142302367281019
+        }
+      ]
+    },
+    {
+      "omission": [
+        22
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 23,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            2056,
+            514,
+            8224,
+            1025
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            4112,
+            16448,
+            8224,
+            2050
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            2304,
+            4608,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 141,
+          "gates": [
+            9,
+            132,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        27,
+        27,
+        12,
+        60,
+        60,
+        9,
+        141,
+        141,
+        3,
+        195,
+        195
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 24,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          32896
+        ]
+      ],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -7.160665481605537e-16,
+          "gap": 0.055420320132718186
+        },
+        {
+          "h": 0.02,
+          "energy": -0.023928504841527136,
+          "gap": 0.04445859556351044
+        },
+        {
+          "h": 0.1,
+          "energy": -0.38614845952500115,
+          "gap": 0.06872140779571467
+        },
+        {
+          "h": 0.5,
+          "energy": -2.6965419120433403,
+          "gap": 0.09147837035749351
+        },
+        {
+          "h": 2.0,
+          "energy": -11.658807680497633,
+          "gap": 0.09179097273398362
+        }
+      ]
+    },
+    {
+      "omission": [
+        33
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_plus_one_cell",
+      "search_trials": 126,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            8224,
+            16448,
+            257,
+            516
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            8224,
+            1028,
+            4112,
+            264
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            6,
+            17,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            2304,
+            17408,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        23,
+        23,
+        12,
+        60,
+        60,
+        9,
+        77,
+        77,
+        3,
+        195,
+        195
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": []
+    },
+    {
+      "omission": [
+        36
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 7,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            8224,
+            16448,
+            257,
+            516
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            2056,
+            16448,
+            4112,
+            8193
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            768,
+            33792,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 45568,
+          "gates": [
+            8704,
+            36864,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        43,
+        43,
+        5,
+        77,
+        77,
+        3,
+        135,
+        135,
+        34,
+        178,
+        178
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 22,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        37
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 7,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            2056,
+            1028,
+            16448,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            4112,
+            514,
+            257,
+            2052
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            3072,
+            16640,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 51712,
+          "gates": [
+            2560,
+            49152,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        43,
+        43,
+        5,
+        53,
+        53,
+        12,
+        77,
+        77,
+        10,
+        202,
+        202
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 20,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          16448
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        50
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 8,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1028,
+            2056,
+            16448,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            16448,
+            257,
+            2056,
+            1040
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            1536,
+            20480,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 101,
+          "gates": [
+            33,
+            68,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            1536,
+            33024,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 154,
+          "gates": [
+            24,
+            130,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        86,
+        86,
+        33,
+        101,
+        101,
+        6,
+        135,
+        135,
+        24,
+        154,
+        154
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 20,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          514
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        53
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            514,
+            8224,
+            2056,
+            1025
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            257,
+            4112,
+            1028,
+            8194
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            6,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            768,
+            33792,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 177,
+          "gates": [
+            33,
+            144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        43,
+        43,
+        6,
+        78,
+        78,
+        3,
+        135,
+        135,
+        33,
+        177,
+        177
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 20,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        55
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            16448,
+            2056,
+            1028,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            257,
+            4112,
+            514,
+            2052
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 34560,
+          "gates": [
+            1536,
+            33024,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        46,
+        46,
+        12,
+        60,
+        60,
+        6,
+        135,
+        135,
+        3,
+        195,
+        195
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 38,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        65
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            8224,
+            16448,
+            257,
+            516
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25458,
+          "gates": [
+            16448,
+            514,
+            8224,
+            272
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            5120,
+            16896,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 212,
+          "gates": [
+            20,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        27,
+        27,
+        3,
+        43,
+        43,
+        20,
+        86,
+        86,
+        20,
+        212,
+        212
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 22,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          4112
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        70
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 8,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            16448,
+            2056,
+            1028,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            257,
+            8224,
+            514,
+            16392
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            72,
+            6,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 114,
+          "gates": [
+            18,
+            96,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 141,
+          "gates": [
+            12,
+            129,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        27,
+        27,
+        0,
+        0,
+        0,
+        72,
+        78,
+        78,
+        18,
+        114,
+        114,
+        12,
+        141,
+        141
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 24,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          9,
+          1028
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        71
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 7,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            514,
+            2056,
+            8224,
+            1025
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            4112,
+            8224,
+            16448,
+            2050
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            3072,
+            16640,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        27,
+        27,
+        12,
+        60,
+        60,
+        12,
+        77,
+        77,
+        3,
+        195,
+        195
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 24,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          16448
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        82
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 7,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1028,
+            16448,
+            2056,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            514,
+            257,
+            4112,
+            2052
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            3072,
+            8704,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 101,
+          "gates": [
+            5,
+            96,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 154,
+          "gates": [
+            10,
+            144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        23,
+        23,
+        12,
+        46,
+        46,
+        5,
+        101,
+        101,
+        10,
+        154,
+        154
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 22,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          4112
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        84
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            2056,
+            1028,
+            16448,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            1028,
+            514,
+            16448,
+            4104
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 89,
+          "gates": [
+            24,
+            65,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 53504,
+          "gates": [
+            36864,
+            16640,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        43,
+        43,
+        6,
+        46,
+        46,
+        24,
+        89,
+        89,
+        144,
+        209,
+        209
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 20,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          257
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        86
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            16448,
+            257,
+            8224,
+            516
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            1028,
+            4112,
+            8224,
+            264
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            12,
+            66,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            3,
+            192,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        27,
+        27,
+        12,
+        60,
+        60,
+        12,
+        78,
+        78,
+        3,
+        195,
+        195
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 22,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        97
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_plus_one_cell",
+      "search_trials": 751,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            8224,
+            514,
+            1025,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            8224,
+            16448,
+            2050,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            6,
+            17,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            8704,
+            16640,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 39936,
+          "gates": [
+            5120,
+            34816,
+            0,
+            0
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        10,
+        6,
+        23,
+        23,
+        6,
+        46,
+        46,
+        34,
+        99,
+        99,
+        20,
+        156,
+        156
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": []
+    },
+    {
+      "omission": [
+        98
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_plus_one_cell",
+      "search_trials": 174,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            16448,
+            257,
+            8224,
+            516
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            4112,
+            1028,
+            8224,
+            264
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            6,
+            17,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            2304,
+            17408,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 39936,
+          "gates": [
+            3072,
+            36864,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        23,
+        23,
+        9,
+        77,
+        77,
+        3,
+        99,
+        99,
+        12,
+        156,
+        156
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": []
+    },
+    {
+      "omission": [
+        99
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_plus_one_cell",
+      "search_trials": 7,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            16448,
+            2056,
+            1028,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            16448,
+            4112,
+            514,
+            1056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            9216,
+            2560,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 45568,
+          "gates": [
+            8704,
+            36864,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        23,
+        23,
+        0,
+        0,
+        0,
+        36,
+        46,
+        46,
+        5,
+        77,
+        77,
+        34,
+        178,
+        178
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 0,
+      "first_clock_witness": [],
+      "first_mixed_witness": [],
+      "spectra": []
+    },
+    {
+      "omission": [
+        115
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 7,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            8224,
+            2056,
+            514,
+            1025
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            16448,
+            8224,
+            4112,
+            2050
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            12,
+            66,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 51712,
+          "gates": [
+            2560,
+            49152,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        23,
+        23,
+        5,
+        53,
+        53,
+        12,
+        78,
+        78,
+        10,
+        202,
+        202
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 22,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          4112
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        116
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1028,
+            16448,
+            2056,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            257,
+            4112,
+            514,
+            2052
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 141,
+          "gates": [
+            12,
+            129,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 51712,
+          "gates": [
+            2560,
+            49152,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        43,
+        43,
+        5,
+        53,
+        53,
+        12,
+        141,
+        141,
+        10,
+        202,
+        202
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 38,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          3,
+          8224
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        119
+      ],
+      "encoded": 1,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 6,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            16448,
+            1028,
+            2056,
+            258
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            257,
+            2056,
+            514,
+            4128
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            24576,
+            768,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 195,
+          "gates": [
+            192,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        53,
+        53,
+        12,
+        60,
+        60,
+        96,
+        99,
+        99,
+        192,
+        195,
+        195
+      ],
+      "exact_symmetry_checks": 2,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 26,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          0,
+          6,
+          1028
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        19,
+        33,
+        50
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 138,
+      "gates": [
+        {
+          "stabilizer": 13628,
+          "gates": [
+            8224,
+            4112,
+            264,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            20,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            4112,
+            16448,
+            1056,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            2056,
+            257,
+            576,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            16448,
+            2056,
+            4224,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        9,
+        3,
+        23,
+        23,
+        20,
+        23,
+        23,
+        0,
+        0,
+        36,
+        0,
+        0,
+        66,
+        0,
+        0,
+        144
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 40,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          4,
+          16448
+        ]
+      ],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": 1.550262612581624e-15,
+          "gap": 0.05542032013271695
+        },
+        {
+          "h": 0.02,
+          "energy": -0.030229930111047344,
+          "gap": 0.05842621130241616
+        },
+        {
+          "h": 0.1,
+          "energy": -0.40194376754186645,
+          "gap": 0.09757099818112602
+        },
+        {
+          "h": 0.5,
+          "energy": -2.711913804561548,
+          "gap": 0.15419903889409126
+        },
+        {
+          "h": 2.0,
+          "energy": -11.673564846342126,
+          "gap": 0.17511737912468206
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        36,
+        55
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1219,
+      "gates": [
+        {
+          "stabilizer": 6935,
+          "gates": [
+            4112,
+            257,
+            2052,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11836,
+          "gates": [
+            1028,
+            8224,
+            528,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            2056,
+            16448,
+            8193,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 89,
+          "gates": [
+            9,
+            80,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 89,
+          "gates": [
+            80,
+            9,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            1028,
+            257,
+            16512,
+            2056
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        18,
+        0,
+        0,
+        33,
+        9,
+        89,
+        89,
+        80,
+        89,
+        89,
+        0,
+        0,
+        192
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 50,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          10,
+          2056
+        ]
+      ],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -2.4688820705692176e-16,
+          "gap": 0.055420320132716805
+        },
+        {
+          "h": 0.02,
+          "energy": -0.030229930111047888,
+          "gap": 0.05842621130241714
+        },
+        {
+          "h": 0.1,
+          "energy": -0.4019437675418669,
+          "gap": 0.09757099818112613
+        },
+        {
+          "h": 0.5,
+          "energy": -2.7119138045615463,
+          "gap": 0.1541990388940926
+        },
+        {
+          "h": 2.0,
+          "energy": -11.673564846342131,
+          "gap": 0.17511737912468917
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        65,
+        82
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1399,
+      "gates": [
+        {
+          "stabilizer": 6935,
+          "gates": [
+            4112,
+            514,
+            2052,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            20,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            16448,
+            2056,
+            8193,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            8224,
+            1028,
+            4160,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            16448,
+            4112,
+            640,
+            1028
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        12,
+        3,
+        23,
+        23,
+        20,
+        23,
+        23,
+        0,
+        0,
+        33,
+        0,
+        0,
+        80,
+        0,
+        0,
+        130
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 50,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          4,
+          257
+        ]
+      ],
+      "spectra": [
+        {
+          "h": 0.0,
+          "energy": -1.1963719058381604e-15,
+          "gap": 0.05542032013271936
+        },
+        {
+          "h": 0.02,
+          "energy": -0.030229930111047337,
+          "gap": 0.05842621130241554
+        },
+        {
+          "h": 0.1,
+          "energy": -0.40194376754186867,
+          "gap": 0.0975709981811258
+        },
+        {
+          "h": 0.5,
+          "energy": -2.711913804561547,
+          "gap": 0.15419903889409303
+        },
+        {
+          "h": 2.0,
+          "energy": -11.673564846342131,
+          "gap": 0.17511737912468917
+        }
+      ]
+    },
+    {
+      "omission": [
+        19,
+        71,
+        84
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1220,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            514,
+            2056,
+            1025,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            6144,
+            768,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            257,
+            1028,
+            2080,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            4112,
+            2056,
+            576,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            16448,
+            2056,
+            4224,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        5,
+        3,
+        27,
+        27,
+        24,
+        27,
+        27,
+        0,
+        0,
+        40,
+        0,
+        0,
+        66,
+        0,
+        0,
+        144
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 46,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          11,
+          16448
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        21,
+        65,
+        84
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1435,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            257,
+            16448,
+            516,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            6144,
+            768,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            2056,
+            514,
+            4128,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            1028,
+            4112,
+            16385,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            1028,
+            8224,
+            2176,
+            514
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        6,
+        3,
+        27,
+        27,
+        24,
+        27,
+        27,
+        0,
+        0,
+        48,
+        0,
+        0,
+        65,
+        0,
+        0,
+        136
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 38,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          4,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        21,
+        71,
+        82
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 139,
+      "gates": [
+        {
+          "stabilizer": 19801,
+          "gates": [
+            257,
+            16448,
+            1040,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            768,
+            6144,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6912,
+          "gates": [
+            6144,
+            768,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            1028,
+            257,
+            8194,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            257,
+            514,
+            16392,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            2056,
+            4112,
+            384,
+            514
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        20,
+        3,
+        27,
+        27,
+        24,
+        27,
+        27,
+        0,
+        0,
+        34,
+        0,
+        0,
+        72,
+        0,
+        0,
+        129
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 26,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          2,
+          3,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        21,
+        97,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1222,
+      "gates": [
+        {
+          "stabilizer": 11836,
+          "gates": [
+            8224,
+            1028,
+            528,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            16448,
+            514,
+            1056,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            40,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            257,
+            514,
+            16392,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            2056,
+            514,
+            384,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        36,
+        3,
+        43,
+        43,
+        40,
+        43,
+        43,
+        0,
+        0,
+        72,
+        0,
+        0,
+        129
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 42,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          7,
+          257
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        21,
+        98,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1403,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            257,
+            8224,
+            516,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            4112,
+            8224,
+            264,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            257,
+            514,
+            4128,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            24576,
+            768,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            257,
+            1028,
+            16512,
+            2056
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        9,
+        0,
+        0,
+        48,
+        3,
+        99,
+        99,
+        96,
+        99,
+        99,
+        0,
+        0,
+        192
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 54,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          5,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        22,
+        33,
+        55
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1220,
+      "gates": [
+        {
+          "stabilizer": 25458,
+          "gates": [
+            514,
+            8224,
+            272,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            1028,
+            257,
+            8194,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            48,
+            12,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            4112,
+            2056,
+            16388,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            1028,
+            514,
+            2176,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        34,
+        12,
+        60,
+        60,
+        48,
+        60,
+        60,
+        0,
+        0,
+        68,
+        0,
+        0,
+        136
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 34,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          7,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        22,
+        36,
+        50
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1398,
+      "gates": [
+        {
+          "stabilizer": 30834,
+          "gates": [
+            16448,
+            4112,
+            2050,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            16448,
+            2056,
+            1040,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            1028,
+            514,
+            16385,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 114,
+          "gates": [
+            18,
+            96,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 114,
+          "gates": [
+            96,
+            18,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            16448,
+            514,
+            8320,
+            257
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        20,
+        0,
+        0,
+        65,
+        18,
+        114,
+        114,
+        96,
+        114,
+        114,
+        0,
+        0,
+        160
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 28,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          2,
+          6,
+          1028
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        22,
+        97,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 138,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            514,
+            8224,
+            1025,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30834,
+          "gates": [
+            16448,
+            4112,
+            2050,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            12,
+            48,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 60,
+          "gates": [
+            48,
+            12,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            8224,
+            257,
+            4160,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            514,
+            257,
+            8320,
+            16448
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        10,
+        12,
+        60,
+        60,
+        48,
+        60,
+        60,
+        0,
+        0,
+        80,
+        0,
+        0,
+        160
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 32,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          5,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        22,
+        98,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1398,
+      "gates": [
+        {
+          "stabilizer": 25458,
+          "gates": [
+            16448,
+            514,
+            272,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            16448,
+            1028,
+            2080,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            2056,
+            4112,
+            16388,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            768,
+            24576,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25344,
+          "gates": [
+            24576,
+            768,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            1028,
+            16448,
+            640,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        40,
+        0,
+        0,
+        68,
+        3,
+        99,
+        99,
+        96,
+        99,
+        99,
+        0,
+        0,
+        130
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 40,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          2,
+          16,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        33,
+        82,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 482,
+      "gates": [
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            20,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            16448,
+            1028,
+            4104,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            257,
+            1028,
+            8194,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            8224,
+            2056,
+            16388,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            514,
+            2056,
+            384,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        3,
+        23,
+        23,
+        20,
+        23,
+        23,
+        0,
+        0,
+        24,
+        0,
+        0,
+        34,
+        0,
+        0,
+        68,
+        0,
+        0,
+        129
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 50,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          10,
+          4112
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        33,
+        86,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1436,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            16448,
+            257,
+            516,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13628,
+          "gates": [
+            4112,
+            1028,
+            264,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            12288,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            514,
+            1028,
+            8256,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            16448,
+            2056,
+            4224,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        9,
+        5,
+        53,
+        53,
+        48,
+        53,
+        53,
+        0,
+        0,
+        96,
+        0,
+        0,
+        144
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 54,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          7,
+          514
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        36,
+        70,
+        98
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 138,
+      "gates": [
+        {
+          "stabilizer": 25445,
+          "gates": [
+            16448,
+            257,
+            516,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            16448,
+            514,
+            4104,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            16448,
+            2056,
+            8193,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            18432,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            1028,
+            257,
+            16512,
+            2056
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        24,
+        0,
+        0,
+        33,
+        5,
+        77,
+        77,
+        72,
+        77,
+        77,
+        0,
+        0,
+        192
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 26,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          2,
+          3,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        36,
+        71,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1434,
+      "gates": [
+        {
+          "stabilizer": 30834,
+          "gates": [
+            4112,
+            16448,
+            2050,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            2056,
+            257,
+            1040,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            18432,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            2056,
+            1028,
+            8256,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7066,
+          "gates": [
+            514,
+            2056,
+            384,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        20,
+        5,
+        77,
+        77,
+        72,
+        77,
+        77,
+        0,
+        0,
+        96,
+        0,
+        0,
+        129
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 30,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          14,
+          514
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        37,
+        70,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1403,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1028,
+            16448,
+            258,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            16448,
+            4112,
+            1056,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            18432,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            257,
+            8224,
+            4160,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            8224,
+            514,
+            2176,
+            1028
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        36,
+        5,
+        77,
+        77,
+        72,
+        77,
+        77,
+        0,
+        0,
+        80,
+        0,
+        0,
+        136
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 52,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          5,
+          8224
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        37,
+        71,
+        98
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1435,
+      "gates": [
+        {
+          "stabilizer": 25458,
+          "gates": [
+            514,
+            16448,
+            272,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            257,
+            1028,
+            2080,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            4112,
+            2056,
+            576,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            1280,
+            18432,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 19712,
+          "gates": [
+            18432,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            8224,
+            4112,
+            1152,
+            257
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        40,
+        0,
+        0,
+        66,
+        5,
+        77,
+        77,
+        72,
+        77,
+        77,
+        0,
+        0,
+        132
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 54,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          10,
+          4112
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        37,
+        82,
+        119
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1219,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1028,
+            16448,
+            258,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 6935,
+          "gates": [
+            514,
+            257,
+            2052,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            12288,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13669,
+          "gates": [
+            257,
+            1028,
+            4160,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            257,
+            514,
+            8320,
+            16448
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        12,
+        5,
+        53,
+        53,
+        48,
+        53,
+        53,
+        0,
+        0,
+        80,
+        0,
+        0,
+        160
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 40,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          5,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        37,
+        86,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 138,
+      "gates": [
+        {
+          "stabilizer": 11836,
+          "gates": [
+            1028,
+            2056,
+            528,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19813,
+          "gates": [
+            1028,
+            16448,
+            2080,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            1280,
+            12288,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13568,
+          "gates": [
+            12288,
+            1280,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            514,
+            4112,
+            16385,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            4112,
+            8224,
+            1152,
+            257
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        40,
+        5,
+        53,
+        53,
+        48,
+        53,
+        53,
+        0,
+        0,
+        65,
+        0,
+        0,
+        132
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 36,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          14,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        50,
+        65,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1218,
+      "gates": [
+        {
+          "stabilizer": 30834,
+          "gates": [
+            16448,
+            4112,
+            2050,
+            8224
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            3,
+            20,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 23,
+          "gates": [
+            20,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            2056,
+            257,
+            4128,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22039,
+          "gates": [
+            514,
+            4112,
+            16385,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            257,
+            4112,
+            1152,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        10,
+        3,
+        23,
+        23,
+        20,
+        23,
+        23,
+        0,
+        0,
+        48,
+        0,
+        0,
+        65,
+        0,
+        0,
+        132
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 40,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          11,
+          514
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        50,
+        70,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1435,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            1028,
+            16448,
+            258,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22130,
+          "gates": [
+            4112,
+            514,
+            1056,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            257,
+            8224,
+            16392,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            1536,
+            20480,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 22016,
+          "gates": [
+            20480,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 30952,
+          "gates": [
+            16448,
+            2056,
+            4224,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        36,
+        0,
+        0,
+        72,
+        6,
+        86,
+        86,
+        80,
+        86,
+        86,
+        0,
+        0,
+        144
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 40,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          8,
+          514
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        53,
+        65,
+        116
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 139,
+      "gates": [
+        {
+          "stabilizer": 6935,
+          "gates": [
+            514,
+            4112,
+            2052,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25458,
+          "gates": [
+            8224,
+            514,
+            272,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            40,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            514,
+            1028,
+            8256,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            16448,
+            1028,
+            640,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        17,
+        3,
+        43,
+        43,
+        40,
+        43,
+        43,
+        0,
+        0,
+        96,
+        0,
+        0,
+        130
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 32,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          2,
+          3,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        53,
+        70,
+        115
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1434,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            2056,
+            8224,
+            1025,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            16448,
+            514,
+            4104,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13591,
+          "gates": [
+            257,
+            1028,
+            8194,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            6,
+            72,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 78,
+          "gates": [
+            72,
+            6,
+            0,
+            0
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19853,
+          "gates": [
+            2056,
+            257,
+            16512,
+            1028
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        24,
+        0,
+        0,
+        34,
+        6,
+        78,
+        78,
+        72,
+        78,
+        78,
+        0,
+        0,
+        192
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 36,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          8,
+          4112
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        53,
+        84,
+        97
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1401,
+      "gates": [
+        {
+          "stabilizer": 11819,
+          "gates": [
+            8224,
+            2056,
+            1025,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22094,
+          "gates": [
+            514,
+            1028,
+            4104,
+            16448
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            3,
+            40,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 43,
+          "gates": [
+            40,
+            3,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 7001,
+          "gates": [
+            2056,
+            257,
+            576,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 25539,
+          "gates": [
+            514,
+            257,
+            8320,
+            16448
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        24,
+        3,
+        43,
+        43,
+        40,
+        43,
+        43,
+        0,
+        0,
+        66,
+        0,
+        0,
+        160
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 40,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          2,
+          15,
+          32896
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        53,
+        86,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1218,
+      "gates": [
+        {
+          "stabilizer": 13628,
+          "gates": [
+            1028,
+            8224,
+            264,
+            4112
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 19801,
+          "gates": [
+            16448,
+            2056,
+            1040,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            10240,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11854,
+          "gates": [
+            1028,
+            514,
+            8256,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 22228,
+          "gates": [
+            1028,
+            16448,
+            640,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        20,
+        6,
+        46,
+        46,
+        40,
+        46,
+        46,
+        0,
+        0,
+        96,
+        0,
+        0,
+        130
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 44,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          7,
+          2056
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        55,
+        84,
+        99
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 138,
+      "gates": [
+        {
+          "stabilizer": 19790,
+          "gates": [
+            16448,
+            2056,
+            258,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            10240,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 6955,
+          "gates": [
+            2056,
+            514,
+            4128,
+            257
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30780,
+          "gates": [
+            8224,
+            4112,
+            16388,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11942,
+          "gates": [
+            1028,
+            514,
+            2176,
+            8224
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        3,
+        6,
+        46,
+        46,
+        40,
+        46,
+        46,
+        0,
+        0,
+        48,
+        0,
+        0,
+        68,
+        0,
+        0,
+        136
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 34,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          14,
+          1028
+        ]
+      ],
+      "spectra": []
+    },
+    {
+      "omission": [
+        55,
+        86,
+        97
+      ],
+      "encoded": 2,
+      "clock_vertices": 19,
+      "clock_edges": 24,
+      "full_odd_dimension": 2432,
+      "compilation_class": "clock_only",
+      "search_trials": 1398,
+      "gates": [
+        {
+          "stabilizer": 11836,
+          "gates": [
+            2056,
+            8224,
+            528,
+            1028
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 30809,
+          "gates": [
+            4112,
+            16448,
+            8193,
+            2056
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            1536,
+            10240,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 11776,
+          "gates": [
+            10240,
+            1536,
+            0,
+            0
+          ],
+          "final_sign": 1
+        },
+        {
+          "stabilizer": 25387,
+          "gates": [
+            257,
+            8224,
+            16392,
+            514
+          ],
+          "final_sign": -1
+        },
+        {
+          "stabilizer": 13745,
+          "gates": [
+            257,
+            8224,
+            1152,
+            4112
+          ],
+          "final_sign": -1
+        }
+      ],
+      "parity_prefixes": [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        33,
+        6,
+        46,
+        46,
+        40,
+        46,
+        46,
+        0,
+        0,
+        72,
+        0,
+        0,
+        132
+      ],
+      "exact_symmetry_checks": 4,
+      "clock_malignant_pair_count": 0,
+      "mixed_malignant_pair_count": 46,
+      "first_clock_witness": [],
+      "first_mixed_witness": [
+        [
+          1,
+          5,
+          514
+        ]
+      ],
+      "spectra": []
+    }
+  ]
+}
