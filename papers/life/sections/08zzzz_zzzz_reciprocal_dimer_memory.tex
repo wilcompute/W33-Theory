@@ -1,0 +1,106 @@
+\section{Autonomous count selection, reciprocal dimer matter, and the exact cost of a history}
+\label{sec:reciprocal_dimer_history}
+This pass tests five independent ways of replacing supplied physical parameters by exchange geometry. It also establishes a joint quantum and classical memory theorem for the input/output interpretation of the qutrit. The results are conditional on the described microscopic systems, not a derivation of a measured mass or an assertion that nonlinear gravity is complete.
+
+\subsection{When local exchange can choose its own count}
+The earlier positive frustration-free obstruction to an exactly half-filled symmetric Dicke ground state can be strengthened even when the terms need not annihilate the state individually. For a graph with connected interaction edges, consider the totally symmetric state of fixed count \(2\le k\le n-2\). Twirling a candidate two-local Hamiltonian under the global number phase preserves the candidate as a unique ground, if it was one. The real row sums in the count basis then have the form
+\[
+ f(S)=c_0+\sum_{i\in S}a_i+\sum_{i<j\in S}b_{ij},
+\]
+where \(b_{ij}=0\) on missing interaction edges. Constancy on the count-\(k\) slice forces \(b_{ij}=u_i+u_j\) and \(a_i+(k-1)u_i=c\). Along every complement edge the \(u_i\) alternate in sign; an odd cycle forces zero. Thus a nonzero average \(\bar u\) is possible precisely when a bipartite component of the complement has unequal partition sizes (including a single isolated vertex). The Dicke expectations at all other counts \(\ell\) differ by a quadratic \(\bar u\ell(\ell-k)+c\ell\) plus a constant. If \(\bar u=0\), an affine count energy cannot uniquely minimize at the interior count. Conversely choose \(c=-k\bar u\) with \(\bar u>0\), and add the corresponding weak diagonal interaction to positive connected swaps; the count expectations differ by \(\bar u(\ell-k)^2\) and the nonzero sector gaps control small perturbations. This proves an exact graph criterion. \C{L3140} It excludes exact autonomous half Dicke selection by sparse two-local interactions whose complement is connected and nonbipartite, but does not exclude correlated finite-range ordered phases.
+
+The five-channel clock selector no longer requires projecting to the one-token sector: positive star exchanges plus repulsion \(U\sum_{\langle i,j\rangle}n_i n_j\) and chemical cost \(-\mu\sum_i n_i\) select one token for an open interval of positive \(\mu\). In the one-token sector the unique ground is uniform; for unit swap and repulsion the upper threshold is \(3-\sqrt7\), and at \(\mu=1/4\) the gap is approximately \(0.104249\). \C{L3141} The chemical potential and five-site graph are modelling inputs. This gives an actual energy selection, not merely normalization of a state.
+
+For the correlated two-clock architecture use orthogonal spin axes on two antiferromagnetically coupled sublattices. In any spin-rotation-invariant state the two one-point expectations and the orthogonal two-point correlation vanish, so
+\[
+ R=(1+Z_A)(1-X_B)/4,\quad \langle R\rangle=1/4,\quad
+ \langle F\rangle=1/5+(4/5)\langle R\rangle=2/5 .
+\]
+The previous factorized readiness value now survives correlations exactly. \C{L3142} The gate overlaps with staggered fluctuations. In the uniform cubic spin-half antiferromagnet, the established N\'eel-order theorem implies that the normalized collective gate variance grows as the volume, while its energy-weighted spectral sum stays bounded by locality. The mean excitation energy is therefore of order inverse volume, and the static susceptibility grows at least quadratically in volume. In a selected ordered state, the commutator of the gate and a nearly conserved transverse spin density gives a further nonzero-momentum bound: the susceptibility is bounded below by a constant times the inverse lattice squared momentum, and the gate spectrum has support at an energy at most proportional to momentum. These are exact spectral constraints under the stated ordered-phase assumptions, not a proof of a sharp photon or graviton pole. The conditional classical angle lapse retains its weak quadratic coefficient but fails the Schwarzschild cubic coefficient. \C{L3143}
+
+\subsection{A physical filled reference with unequal small masses}
+Earlier trion bands have a quadratic common binding energy that is much larger than the cubic mass gaps. Instead of subtracting a freely chosen counterterm, use ordinary fermion exchange on a medium with a strongly coupled dimer for each central orbital. Let \(T=tN\), \(D=KN\) for a positive diagonal local lapse \(N\), and put the desired weak internal and spatial adjacency \(B\) exclusively on the far member of each dimer:
+\[
+ H=\begin{pmatrix}0&T&0\\T&0&D\\0&D&B\end{pmatrix}.
+\]
+The zero-energy Schur complement of the central orbital is exactly
+\[
+ S(0)=-\begin{pmatrix}T&0\end{pmatrix}
+ \begin{pmatrix}0&D\\D&B\end{pmatrix}^{-1}
+ \begin{pmatrix}T\\0\end{pmatrix}
+ =TD^{-1}BD^{-1}T=(t/K)^2 B .
+\]
+This is true for arbitrary complex Hermitian \(B\), with arbitrary spatially varying positive lapse. The eliminated block has equal positive and negative inertia. Sylvester inertia therefore protects each target zero and the sign of each low mode at all finite \(t\). \C{L3144} For uniform lapse and \(B=tA\), an eigenvalue \(a\) of the unit exchange graph gives the cubic
+\[
+ E^3-ta E^2-(K^2+t^2)E+t^3a=0.
+\]
+The central branch is odd in \(a\), with slope \(t^3/(K^2+t^2)\) at zero, and starts at cubic order in weak exchange. Filling the physical bonding levels and negative low levels gives a many-body Fermi sea. Adding or removing a low excitation changes the energy of that same parent by its cubic gap, rather than by a separate common quadratic binding. \C{L3145} The native three target gaps are approximately \(0.000744908,0.0840213,0.4052023\) in graph units, and their cone derivatives converge jointly to squared velocity four after rescaling by the exact massless derivative. At \(t/K=0.02\) the maximum tested discrepancy is below \(5\times10^{-7}\). \C{L3146}
+
+The lapse multiplies actual microscopic terms; local strain derivatives are extracted from the occupied-state difference and independently checked in finite CAR sectors. The uniform lapse derivative is the excitation energy exactly. \C{L3147} This is a vacuum-relative inertial/source comparator, not a cancellation of the absolute stress of the filled background, nor an independent derivation of the selected target graph.
+
+An interacting control uses two sites, two local central flavors, physical dimers, and a quantum compact \(\mathbb Z_3\) electric link. The physical fixed-number Gauss sector has 924 states. With electric cost 0.5 and \(t=0.02\), three neutral excitation gaps divided by \(t^3/(1+t^2)\) are about 1.79981, 4.39986, 6.19974, versus leading 1.8, 4.4, 6.2. The reference has nonzero electric excitation probability and the local stress differences obey the same uniform-lapse sum. \C{L3148} This is evidence that the mechanism is not immediately lost to reciprocal quantum flux. It does not establish a propagating interacting charged band, common cone at finite density, or absolute vacuum energy cancellation.
+
+\subsection{Mobile charge changes the geometry of compact flux}
+The previous doubled cubic compact model had an extensive family of frozen neutral sign patterns. Introduce explicit charge endpoints and a local link toggle that changes their divergence together with the link. The difference of two neutral configurations decomposes into oriented alternating cycles. A cycle can be traversed by birthing one oppositely charged pair, moving one endpoint link by link and annihilating on the final edge. An arbitrary charged configuration with unit signed charges similarly decomposes into paths from positive to negative divergence plus cycles. Thus every admissible configuration can reach a neutral one, and every neutral pair can be connected with only one temporary pair. \C{L3149} The bare pair-cost barrier is at most \(2\Delta\), independent of the loop length; this is a constructive connectivity bound, not a claim of short mixing time. \C{L3150}
+
+The leading virtual loop coefficient for length \(\ell\) is the same boundary-history combinatorics encountered for exceptional junction tunnelling:
+\[
+ C_\ell=2^{1-\ell}\binom{2\ell-2}{\ell-1}.
+\]
+It follows by factoring the proper-subset recurrence into Catalan histories of contiguous path components. \C{L3151} Exact rational checks through length 16 and finite charged configuration searches through doubled cubes of width 16 support the construction.
+
+A positive detailed-balance charged RK parent selects the weighted superposition with weights proportional to the Boltzmann factor of the bare charge cost. For fugacity \(z=e^{-2\beta\Delta}\) a disjoint central matching gives
+\[
+ \Pr(\mathrm{neutral})\le(1+z)^{-N},\qquad
+ \frac{\langle\sum_v q_v^2\rangle}{2N}\ge\frac{z}{1+z}.
+\]
+The finite-volume ground is unique, but fixed nonzero fugacity cannot yield a globally neutral reference. \C{L3152} Real charges also give genuine short-time activation: on the balanced frozen stripe, \(\operatorname{Var}H=7Nt^2\) and each link's change probability starts at \(t^2\tau^2\). A bounded local fourth commutator gives a volume-uniform small-time lower bound. \C{L3153} The charged RK tube now has nonzero transverse first moment even at zero momentum. \C{L3154} Charge unlocks the configuration graph and makes local evolution possible, but the photon still has to be identified as a sharp transverse low-frequency pole separate from gapped charge contributions.
+
+\subsection{What can function as an actual geometric shift?}
+The previous Whitney energy-current consistency ideal overconstrained all physical modes at finite refinement. We test whether those same currents can be absorbed by actual geometric shifts of vertices. Uniform magnetic curl probes have face flux given by the oriented area vector. The geometric derivative map from all vertex velocities to these three probe variations has rank \(3V-3\) for an arbitrary nested interior one-to-four hierarchy: fixing all original boundary area vectors forces the affine part of the old boundary velocities to vanish; the new point in each tetrahedron cannot move without affecting at least one of its new faces. The remaining kernel is common translation. \C{L3155}
+
+Exact rational tests of the energy-current maps yield five or six additional non-vertex directions after one insertion and twelve after two. \C{L3156} This is a finite obstruction independent of interface averaging on the constant-curl probes. It persists for piecewise-linear lapses with only interior support, so independent cellwise lapse values are not the sole source of the problem. \C{L3157} It does not exclude more general gauge-field-dependent shifts or a different microscopic constraint.
+
+A constructive complementary model retains the actual piecewise-affine vertex charts and transports the metric reciprocally:
+\[
+ g_c=F_c^{-T}hF_c^{-1}.
+\]
+With this choice the pullback to the material chart cancels all the chart Jacobians in the Whitney mass and curl stiffness. Embedding coordinate momenta are first-class chart constraints, while physical anisotropic strain \(h\) and the actual electromagnetic degrees of freedom survive. This is verified on single and nested refinements, including nonzero reciprocal strain force and shared-face metric compatibility. The physical counts are six and nine Maxwell pairs, plus one independent supplied strain pair in each. \C{L3158} This implements exactly a spatial relabeling symmetry; deriving the nonlinear normal/refoliation algebra and independent gravitational dynamics is still necessary.
+
+\subsection{Full joint internal normalization and the mass texture}
+The incoming Pass 13205 tests two independent coefficient ratios, eight fitted quantities, colored partners, and split superpartner estimates. We preserve it and separately test the full non-diagonal kinetic ruler. For the apolar quartic tensor \(Q\) and defining cubic plane \(P_0\wedge P_1\) minimize
+\[
+ \log\|g\cdot Q\|^2+\log\|g\cdot(P_0\wedge P_1)\|^2
+\]
+in the tracefree Hermitian deck-block directions. The action on the plane is contragredient. The geodesic Hessian is the sum of generator variances. All nine actual inputs converge to stationary metrics with strictly positive numerical Hessian. \C{L3159} Complex block shears transport the whole relation spaces and bilinear pairing, with invariant normalized singular values in the covariance tests. \C{L3160} Unlike diagonal-only balancing, this resolves rotations within each deck block. It is not the Ricci-flat or Hermitian Yang--Mills metric.
+
+Thirty actual members on the new two-knob path retain inverse-\(q\) charm suppression under this full ruler, but with widely varying coefficients. \C{L3161} The origin is the exact active apolar matrix
+\[
+ M_u=\begin{pmatrix}e&q f\\a&0\\0&q c\end{pmatrix}.
+\]
+For the flat polynomial ruler its Gram determinant is \(8q^2[a^2(f^2+c^2)+e^2c^2]\) for real coefficients. Rank is at most two under any invertible positive kinetic normalization. Uniformly nonsingular metrics preserve the inverse-\(q\) suppression order, but cannot supply a third up mass. \C{L3162} The four entries of the bipartite pairing graph form a tree, so all isolated active complex phases can be removed by row and column rephasings. Physical CP is a joint invariant of the up and down Hermitian matrices, not the phase of one polynomial coefficient. \C{L3163} The new normalization is an independent bridge, not a validation of every health and proton claim in an arbitrary two-knob limit. One upstream sampled large-\(q\) member has extra light partners; the fitted member and a uniform physical-family construction are separate questions.
+
+\subsection{Exact joint resource cost of a temporal qutrit}
+An input/output qutrit history must satisfy positivity and the recursive deterministic comb trace conditions. W33 Pauli commutation geometry alone does not enforce them. For an arbitrary stabilizer comb with stabilizer label subspace \(L\), cut the history into past and future and denote by \(L_A,L_B\) the local-only subspaces. Pull back the symplectic form on the past to \(L\); let its rank be \(2e\), and set
+\[
+ c=\dim L-\dim L_A-\dim L_B-2e .
+\]
+There are exactly \(e\) Bell qutrit factors in the local Choi normal form. Therefore a process with arbitrary classical storage has a minimum coherent register dimension
+\[
+ \boxed{D=3^e}.
+\]
+Unlike the earlier lower bound, this is now attainable for arbitrary stabilizer combs. Resolve the commuting residual projected past generators into orthogonal character flags. Replace each Bell half on the future side of the past instrument by a memory output, and each Bell half on the past side of the future conditional channel by its memory input. The original comb constraints, expanded in the linearly independent past matrix units and residual flags, imply the future Choi matrices satisfy all deterministic causal constraints individually. Their link contraction reconstructs the original history. \C{L3164}
+
+The Pauli coefficient matrix has disjoint rank-one blocks indexed by \(L/(L_A+L_B)\). Its operator Schmidt rank is \(3^{2e+c}\); any quantum memory of dimension \(d\) with \(C'\) classical flags must satisfy \(C'd^2\ge3^{2e+c}\). At the minimum quantum dimension the least classical cardinality is exactly \(C=3^c\), attained by the character flags. \C{L3165} All later cut forms pull back exactly to the original form under the replacement of the previous past by Bell memory labels; the removed radical contributes zero at every later cut. Recursive conditional factorization consequently attains the minimum \emph{quantum} dimension simultaneously at every cut. \C{L3166} An entirely classical realization exists exactly when all prefix cut Bell exponents vanish: successive zero forms imply commuting restrictions on every individual slot and the causal equations then normalize each conditional instrument. \C{L3167} These statements assume that every cross-cut coherent resource is counted, not hidden in additional ancillas.
+
+The two-slot census separates the previously known 270,745 causal stabilizer geometries by this exact joint resource:
+\[
+\begin{array}{c|c|r}
+ D&C&\text{geometries}\\\hline
+ 1&1&3721\\1&3&48576\\1&9&46080\\3&1&172368
+\end{array}
+\]
+The character-labelled total is 3,875,689. \C{L3168} The all-prime arithmetic uses the rank and alternating form of the extension into the earlier logical quotient. In particular, the memory-requiring two-slot qutrit histories need no extra classical pointer at their minimal coherent dimension. This sharpens the temporal self-entanglement proposal: the required resources are exactly distinguishable from a single memoryless carrier. It is not a proof that the universe is one photon, nor that the required memory comes from no additional optical degree of freedom.
+
+\paragraph{Interpretation.}
+A physically selected reference can cancel a leading excitation source without canceling the background vacuum; charge can circumvent a pure-gauge locality obstruction without proving a photon; reciprocal geometric relabeling can preserve local stress without automatically furnishing nonlinear gravity. These distinctions are essential for the next unification attempt. All proof details, literature links, exact finite arithmetic and numerical replay files accompany the section.

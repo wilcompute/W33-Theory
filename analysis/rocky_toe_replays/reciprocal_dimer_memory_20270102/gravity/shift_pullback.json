@@ -1,0 +1,37 @@
+{
+  "scope": "Supplied piecewise-affine embeddings and reciprocal pulled-back metric: exact spatial relabeling gauge plus independent physical anisotropic metric strain, not nonlinear refoliation or autonomous GR.",
+  "cases": [
+    {
+      "tag": "single-refinement",
+      "tets": 4,
+      "vertices": 5,
+      "physical_Maxwell_pairs": 6,
+      "compensated_metric_pair_count": 7,
+      "embedding_coordinate_constraints": 3,
+      "shared_face_metric_compatibility_checks": 18,
+      "affine_composition_checks": 4,
+      "matrix_identity_checks": 12,
+      "anisotropic_physical_stress": -2.0088956056866096,
+      "centered_stress_FD_error": 2.268318936265107e-10,
+      "reference_trace_frequency_squared": 453.41614906832297,
+      "uncompensated_trace_frequency_squared": 476.52217582566254,
+      "minimum_physical_frequency_squared": 40.000000000000014
+    },
+    {
+      "tag": "nested-refinement",
+      "tets": 7,
+      "vertices": 6,
+      "physical_Maxwell_pairs": 9,
+      "compensated_metric_pair_count": 10,
+      "embedding_coordinate_constraints": 6,
+      "shared_face_metric_compatibility_checks": 36,
+      "affine_composition_checks": 7,
+      "matrix_identity_checks": 12,
+      "anisotropic_physical_stress": -4.133921775582819,
+      "centered_stress_FD_error": 1.0358962408056181e-10,
+      "reference_trace_frequency_squared": 951.6039891501582,
+      "uncompensated_trace_frequency_squared": 928.8729382178199,
+      "minimum_physical_frequency_squared": 39.99841691336404
+    }
+  ]
+}

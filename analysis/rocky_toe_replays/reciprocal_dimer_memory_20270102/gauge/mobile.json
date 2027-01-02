@@ -1,0 +1,850 @@
+{
+  "local_Gauss_preserving_transitions": 8,
+  "small_exhaustive": {
+    "states": 24,
+    "ordered_pairs": 576,
+    "max_steps": 8,
+    "max_cycle": 8
+  },
+  "stripe_conversion": [
+    {
+      "L": 2,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "cycles": 18,
+      "cycle_lengths": {
+        "12": 2,
+        "18": 4,
+        "10": 2,
+        "8": 2,
+        "4": 4,
+        "16": 2,
+        "6": 2
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "cycles": 38,
+      "cycle_lengths": {
+        "24": 4,
+        "16": 10,
+        "30": 4,
+        "12": 6,
+        "14": 2,
+        "8": 2,
+        "18": 8,
+        "6": 2
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "cycles": 66,
+      "cycle_lengths": {
+        "24": 12,
+        "42": 6,
+        "36": 4,
+        "22": 12,
+        "30": 8,
+        "18": 10,
+        "20": 2,
+        "8": 2,
+        "14": 2,
+        "12": 6,
+        "6": 2
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 12,
+      "cycles": 146,
+      "cycle_lengths": {
+        "36": 20,
+        "66": 10,
+        "60": 4,
+        "34": 16,
+        "48": 12,
+        "54": 8,
+        "42": 16,
+        "30": 18,
+        "32": 2,
+        "18": 10,
+        "20": 2,
+        "8": 2,
+        "14": 2,
+        "12": 6,
+        "24": 14,
+        "26": 2,
+        "6": 2
+      },
+      "steps": 5184,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 16,
+      "cycles": 258,
+      "cycle_lengths": {
+        "48": 28,
+        "90": 14,
+        "84": 4,
+        "46": 20,
+        "60": 20,
+        "78": 8,
+        "66": 16,
+        "54": 24,
+        "42": 26,
+        "44": 2,
+        "72": 12,
+        "30": 18,
+        "32": 2,
+        "18": 10,
+        "20": 2,
+        "8": 2,
+        "14": 2,
+        "12": 6,
+        "24": 14,
+        "36": 22,
+        "38": 2,
+        "26": 2,
+        "6": 2
+      },
+      "steps": 12288,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    }
+  ],
+  "random_conversion": [
+    {
+      "L": 2,
+      "trial": 0,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 2,
+      "trial": 1,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 2,
+      "trial": 2,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 2,
+      "trial": 3,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 2,
+      "trial": 4,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 2,
+      "trial": 5,
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "trial": 0,
+      "cycles": 30,
+      "cycle_lengths": {
+        "4": 20,
+        "8": 4,
+        "12": 2,
+        "18": 1,
+        "14": 2,
+        "10": 1
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "trial": 1,
+      "cycles": 39,
+      "cycle_lengths": {
+        "4": 34,
+        "14": 2,
+        "12": 1,
+        "6": 1,
+        "10": 1
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "trial": 2,
+      "cycles": 48,
+      "cycle_lengths": {
+        "4": 48
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "trial": 3,
+      "cycles": 40,
+      "cycle_lengths": {
+        "4": 34,
+        "8": 4,
+        "10": 1,
+        "14": 1
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "trial": 4,
+      "cycles": 48,
+      "cycle_lengths": {
+        "4": 48
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "trial": 5,
+      "cycles": 29,
+      "cycle_lengths": {
+        "8": 8,
+        "4": 17,
+        "18": 2,
+        "14": 1,
+        "10": 1
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "trial": 0,
+      "cycles": 62,
+      "cycle_lengths": {
+        "12": 12,
+        "6": 37,
+        "38": 1,
+        "24": 2,
+        "14": 1,
+        "30": 1,
+        "16": 2,
+        "10": 2,
+        "22": 1,
+        "34": 1,
+        "26": 1,
+        "18": 1
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "trial": 1,
+      "cycles": 49,
+      "cycle_lengths": {
+        "12": 4,
+        "6": 26,
+        "24": 4,
+        "14": 1,
+        "40": 1,
+        "22": 3,
+        "28": 2,
+        "20": 2,
+        "26": 1,
+        "18": 1,
+        "16": 1,
+        "30": 1,
+        "34": 1,
+        "8": 1
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "trial": 2,
+      "cycles": 64,
+      "cycle_lengths": {
+        "6": 41,
+        "14": 2,
+        "12": 10,
+        "22": 2,
+        "36": 1,
+        "16": 2,
+        "10": 1,
+        "18": 1,
+        "24": 1,
+        "34": 1,
+        "28": 2
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "trial": 3,
+      "cycles": 70,
+      "cycle_lengths": {
+        "6": 52,
+        "12": 7,
+        "30": 3,
+        "20": 2,
+        "24": 1,
+        "18": 3,
+        "16": 1,
+        "28": 1
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "trial": 4,
+      "cycles": 50,
+      "cycle_lengths": {
+        "12": 14,
+        "6": 18,
+        "26": 3,
+        "20": 2,
+        "16": 4,
+        "22": 3,
+        "14": 2,
+        "18": 3,
+        "42": 1
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "trial": 5,
+      "cycles": 60,
+      "cycle_lengths": {
+        "12": 13,
+        "6": 33,
+        "10": 1,
+        "28": 2,
+        "14": 3,
+        "20": 1,
+        "26": 2,
+        "18": 2,
+        "32": 1,
+        "22": 1,
+        "24": 1
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "trial": 0,
+      "cycles": 74,
+      "cycle_lengths": {
+        "6": 3,
+        "28": 4,
+        "8": 29,
+        "18": 4,
+        "14": 1,
+        "12": 1,
+        "32": 7,
+        "30": 2,
+        "22": 3,
+        "16": 5,
+        "80": 1,
+        "36": 3,
+        "42": 2,
+        "26": 2,
+        "24": 1,
+        "76": 1,
+        "38": 1,
+        "20": 1,
+        "50": 1,
+        "46": 1,
+        "68": 1
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "trial": 1,
+      "cycles": 86,
+      "cycle_lengths": {
+        "8": 41,
+        "18": 3,
+        "16": 5,
+        "46": 2,
+        "38": 1,
+        "64": 1,
+        "14": 2,
+        "30": 3,
+        "22": 4,
+        "26": 4,
+        "12": 4,
+        "42": 2,
+        "28": 4,
+        "36": 3,
+        "20": 2,
+        "32": 1,
+        "58": 1,
+        "24": 2,
+        "40": 1
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "trial": 2,
+      "cycles": 68,
+      "cycle_lengths": {
+        "8": 23,
+        "44": 1,
+        "24": 9,
+        "42": 1,
+        "36": 2,
+        "52": 2,
+        "22": 2,
+        "16": 4,
+        "70": 1,
+        "40": 1,
+        "20": 2,
+        "12": 2,
+        "34": 2,
+        "38": 2,
+        "30": 2,
+        "74": 1,
+        "10": 2,
+        "56": 1,
+        "32": 3,
+        "18": 2,
+        "26": 2,
+        "54": 1
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "trial": 3,
+      "cycles": 81,
+      "cycle_lengths": {
+        "22": 6,
+        "16": 8,
+        "44": 3,
+        "12": 8,
+        "8": 29,
+        "28": 3,
+        "30": 3,
+        "26": 1,
+        "14": 1,
+        "32": 2,
+        "48": 1,
+        "50": 2,
+        "18": 2,
+        "20": 3,
+        "24": 4,
+        "34": 3,
+        "58": 1,
+        "38": 1
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "trial": 4,
+      "cycles": 93,
+      "cycle_lengths": {
+        "8": 53,
+        "16": 9,
+        "44": 2,
+        "22": 2,
+        "26": 2,
+        "6": 1,
+        "30": 2,
+        "18": 1,
+        "36": 2,
+        "12": 3,
+        "28": 2,
+        "74": 2,
+        "20": 2,
+        "24": 3,
+        "34": 1,
+        "42": 1,
+        "38": 2,
+        "10": 1,
+        "52": 1,
+        "62": 1
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "trial": 5,
+      "cycles": 68,
+      "cycle_lengths": {
+        "24": 7,
+        "36": 3,
+        "8": 23,
+        "56": 1,
+        "26": 4,
+        "16": 7,
+        "32": 2,
+        "14": 3,
+        "58": 1,
+        "18": 2,
+        "42": 1,
+        "40": 3,
+        "52": 3,
+        "22": 2,
+        "50": 1,
+        "34": 2,
+        "28": 1,
+        "76": 1,
+        "20": 1
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    }
+  ],
+  "winding_conversion": [
+    {
+      "L": 2,
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "final": [
+        8,
+        8,
+        8
+      ],
+      "cycles": 12,
+      "cycle_lengths": {
+        "2": 12
+      },
+      "steps": 24,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 4,
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "final": [
+        64,
+        64,
+        64
+      ],
+      "cycles": 48,
+      "cycle_lengths": {
+        "4": 48
+      },
+      "steps": 192,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 6,
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "final": [
+        216,
+        216,
+        216
+      ],
+      "cycles": 108,
+      "cycle_lengths": {
+        "6": 108
+      },
+      "steps": 648,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 8,
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "final": [
+        512,
+        512,
+        512
+      ],
+      "cycles": 192,
+      "cycle_lengths": {
+        "8": 192
+      },
+      "steps": 1536,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 12,
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "final": [
+        1728,
+        1728,
+        1728
+      ],
+      "cycles": 432,
+      "cycle_lengths": {
+        "12": 432
+      },
+      "steps": 5184,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    },
+    {
+      "L": 16,
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "final": [
+        4096,
+        4096,
+        4096
+      ],
+      "cycles": 768,
+      "cycle_lengths": {
+        "16": 768
+      },
+      "steps": 12288,
+      "endpoint_max": 1,
+      "charge_barrier": 2
+    }
+  ],
+  "charge_paths": [
+    {
+      "L": 2,
+      "kind": "block",
+      "available_vertices": 15,
+      "reachable": 15,
+      "max_hops": 4,
+      "paths_verified": 15
+    },
+    {
+      "L": 2,
+      "kind": "random",
+      "available_vertices": 15,
+      "reachable": 15,
+      "max_hops": 4,
+      "paths_verified": 15
+    },
+    {
+      "L": 4,
+      "kind": "block",
+      "available_vertices": 127,
+      "reachable": 127,
+      "max_hops": 7,
+      "paths_verified": 127
+    },
+    {
+      "L": 4,
+      "kind": "random",
+      "available_vertices": 127,
+      "reachable": 127,
+      "max_hops": 7,
+      "paths_verified": 127
+    },
+    {
+      "L": 6,
+      "kind": "block",
+      "available_vertices": 431,
+      "reachable": 431,
+      "max_hops": 10,
+      "paths_verified": 13
+    },
+    {
+      "L": 6,
+      "kind": "random",
+      "available_vertices": 431,
+      "reachable": 431,
+      "max_hops": 10,
+      "paths_verified": 13
+    },
+    {
+      "L": 8,
+      "kind": "block",
+      "available_vertices": 1023,
+      "reachable": 1023,
+      "max_hops": 14,
+      "paths_verified": 13
+    },
+    {
+      "L": 8,
+      "kind": "random",
+      "available_vertices": 1023,
+      "reachable": 1023,
+      "max_hops": 13,
+      "paths_verified": 13
+    },
+    {
+      "L": 12,
+      "kind": "block",
+      "available_vertices": 3455,
+      "reachable": 3455,
+      "max_hops": 19,
+      "paths_verified": 13
+    },
+    {
+      "L": 12,
+      "kind": "random",
+      "available_vertices": 3455,
+      "reachable": 3455,
+      "max_hops": 19,
+      "paths_verified": 13
+    },
+    {
+      "L": 16,
+      "kind": "block",
+      "available_vertices": 8191,
+      "reachable": 8191,
+      "max_hops": 25,
+      "paths_verified": 13
+    },
+    {
+      "L": 16,
+      "kind": "random",
+      "available_vertices": 8191,
+      "reachable": 8191,
+      "max_hops": 25,
+      "paths_verified": 13
+    }
+  ],
+  "cycle_coefficients": [
+    {
+      "length": 4,
+      "all_coeff": "5/2",
+      "one_pair_coeff": "2",
+      "multi_pair_enhancement": "5/4"
+    },
+    {
+      "length": 6,
+      "all_coeff": "63/8",
+      "one_pair_coeff": "3",
+      "multi_pair_enhancement": "21/8"
+    },
+    {
+      "length": 8,
+      "all_coeff": "429/16",
+      "one_pair_coeff": "4",
+      "multi_pair_enhancement": "429/64"
+    },
+    {
+      "length": 10,
+      "all_coeff": "12155/128",
+      "one_pair_coeff": "5",
+      "multi_pair_enhancement": "2431/128"
+    },
+    {
+      "length": 12,
+      "all_coeff": "88179/256",
+      "one_pair_coeff": "6",
+      "multi_pair_enhancement": "29393/512"
+    },
+    {
+      "length": 14,
+      "all_coeff": "1300075/1024",
+      "one_pair_coeff": "7",
+      "multi_pair_enhancement": "185725/1024"
+    },
+    {
+      "length": 16,
+      "all_coeff": "9694845/2048",
+      "one_pair_coeff": "8",
+      "multi_pair_enhancement": "9694845/16384"
+    }
+  ]
+}

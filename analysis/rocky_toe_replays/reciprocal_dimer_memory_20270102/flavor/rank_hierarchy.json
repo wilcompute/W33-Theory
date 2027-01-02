@@ -1,0 +1,203 @@
+{
+  "active_matrix": "Matrix([[e, f*q], [a, 0], [0, c*q]])",
+  "weighted_matrix": "Matrix([[sqrt(2)*e, 2*f*q], [sqrt(2)*a, 0], [0, 2*c*q]])",
+  "determinant": "8*q**2*(a**2*c**2 + a**2*f**2 + c**2*e**2)",
+  "trace": "2*a**2 + 4*c**2*q**2 + 2*e**2 + 4*f**2*q**2",
+  "limit_formula": "sqrt(a^2(f^2+c^2)+e^2 c^2)/(sqrt(2)(f^2+c^2))",
+  "rank_maximum": 2,
+  "rank_two_when": "q nonzero and a*c nonzero",
+  "checks": [
+    {
+      "seed": 300,
+      "p": 1,
+      "q": 1,
+      "quotient_ratio": 0.2795819977644746,
+      "formula_ratio": 0.27958199776447457,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 1,
+      "q": 100,
+      "quotient_ratio": 0.002812890577247408,
+      "formula_ratio": 0.002812890577247354,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 1,
+      "q": 10000.0,
+      "quotient_ratio": 2.8128921596638578e-05,
+      "formula_ratio": 2.8128921596624833e-05,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 1,
+      "q": 1000000.0,
+      "quotient_ratio": 2.812892159708909e-07,
+      "formula_ratio": 2.8128921598207235e-07,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 30,
+      "q": 1,
+      "quotient_ratio": 0.2795819977644745,
+      "formula_ratio": 0.27958199776447457,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 30,
+      "q": 100,
+      "quotient_ratio": 0.002812890577247357,
+      "formula_ratio": 0.002812890577247354,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 30,
+      "q": 10000.0,
+      "quotient_ratio": 2.8128921596671396e-05,
+      "formula_ratio": 2.8128921596624833e-05,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 300,
+      "p": 30,
+      "q": 1000000.0,
+      "quotient_ratio": 2.8128921596389815e-07,
+      "formula_ratio": 2.8128921598207235e-07,
+      "asymptotic_q_times_ratio": 0.28128921598207396
+    },
+    {
+      "seed": 301,
+      "p": 1,
+      "q": 1,
+      "quotient_ratio": 0.1120435405151303,
+      "formula_ratio": 0.11204354051513025,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 1,
+      "q": 100,
+      "quotient_ratio": 0.0011206697245980015,
+      "formula_ratio": 0.001120669724598013,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 1,
+      "q": 10000.0,
+      "quotient_ratio": 1.1206697477454396e-05,
+      "formula_ratio": 1.1206697477405766e-05,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 1,
+      "q": 1000000.0,
+      "quotient_ratio": 1.1206697477154572e-07,
+      "formula_ratio": 1.1206697477428907e-07,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 30,
+      "q": 1,
+      "quotient_ratio": 0.11204354051513025,
+      "formula_ratio": 0.11204354051513025,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 30,
+      "q": 100,
+      "quotient_ratio": 0.001120669724598019,
+      "formula_ratio": 0.001120669724598013,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 30,
+      "q": 10000.0,
+      "quotient_ratio": 1.1206697477353602e-05,
+      "formula_ratio": 1.1206697477405766e-05,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 301,
+      "p": 30,
+      "q": 1000000.0,
+      "quotient_ratio": 1.1206697477760709e-07,
+      "formula_ratio": 1.1206697477428907e-07,
+      "asymptotic_q_times_ratio": 0.11206697477428909
+    },
+    {
+      "seed": 302,
+      "p": 1,
+      "q": 1,
+      "quotient_ratio": 0.0847080261122168,
+      "formula_ratio": 0.08470802611221662,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 1,
+      "q": 100,
+      "quotient_ratio": 0.0008503037825576634,
+      "formula_ratio": 0.0008503037825576766,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 1,
+      "q": 10000.0,
+      "quotient_ratio": 8.503041038121013e-06,
+      "formula_ratio": 8.503041038059772e-06,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 1,
+      "q": 1000000.0,
+      "quotient_ratio": 8.503041040649915e-08,
+      "formula_ratio": 8.503041038381021e-08,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 30,
+      "q": 1,
+      "quotient_ratio": 0.08470802611221653,
+      "formula_ratio": 0.08470802611221662,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 30,
+      "q": 100,
+      "quotient_ratio": 0.0008503037825576814,
+      "formula_ratio": 0.0008503037825576766,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 30,
+      "q": 10000.0,
+      "quotient_ratio": 8.503041038018673e-06,
+      "formula_ratio": 8.503041038059772e-06,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    },
+    {
+      "seed": 302,
+      "p": 30,
+      "q": 1000000.0,
+      "quotient_ratio": 8.503041032179283e-08,
+      "formula_ratio": 8.503041038381021e-08,
+      "asymptotic_q_times_ratio": 0.08503041038381053
+    }
+  ]
+}

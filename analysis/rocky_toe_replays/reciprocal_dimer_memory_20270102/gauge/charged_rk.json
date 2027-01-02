@@ -1,0 +1,164 @@
+{
+  "K44": {
+    "physical_states": 7343,
+    "switch_edges": 37744,
+    "charge_pair_partition": {
+      "4": 223,
+      "3": 2752,
+      "2": 3528,
+      "1": 816,
+      "0": 24
+    }
+  },
+  "tubes": [
+    {
+      "L": 1,
+      "states": 91,
+      "switch_edges": 245,
+      "charge_pair_partition": {
+        "1": 56,
+        "0": 35
+      },
+      "data": [
+        {
+          "fugacity": "1",
+          "mode": "zero",
+          "vacuum_probability": "5/13",
+          "neutral_upper": "1/2",
+          "charge_density": "8/13",
+          "density_lower": "1/2",
+          "variance": "50/91",
+          "f_sum": "10/13",
+          "f_sum_float": 0.7692307692307693,
+          "normalized_first_moment": "7/5",
+          "pair_transitions": 70,
+          "motion_transitions": 0
+        },
+        {
+          "fugacity": "1/4",
+          "mode": "zero",
+          "vacuum_probability": "5/7",
+          "neutral_upper": "4/5",
+          "charge_density": "2/7",
+          "density_lower": "1/5",
+          "variance": "55/98",
+          "f_sum": "5/7",
+          "f_sum_float": 0.7142857142857143,
+          "normalized_first_moment": "14/11",
+          "pair_transitions": 70,
+          "motion_transitions": 0
+        },
+        {
+          "fugacity": "1/100",
+          "mode": "zero",
+          "vacuum_probability": "125/127",
+          "neutral_upper": "100/101",
+          "charge_density": "2/127",
+          "density_lower": "1/101",
+          "variance": "145/254",
+          "f_sum": "25/127",
+          "f_sum_float": 0.1968503937007874,
+          "normalized_first_moment": "10/29",
+          "pair_transitions": 70,
+          "motion_transitions": 0
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "states": 6081,
+      "switch_edges": 28800,
+      "charge_pair_partition": {
+        "2": 1446,
+        "1": 4110,
+        "0": 525
+      },
+      "data": [
+        {
+          "fugacity": "1",
+          "mode": "zero",
+          "vacuum_probability": "175/2027",
+          "neutral_upper": "1/4",
+          "charge_density": "1167/2027",
+          "density_lower": "1/2",
+          "variance": "2292/2027",
+          "f_sum": "8200/6081",
+          "f_sum_float": 1.3484624239434304,
+          "normalized_first_moment": "2050/1719",
+          "pair_transitions": 5320,
+          "motion_transitions": 2880
+        },
+        {
+          "fugacity": "1",
+          "mode": "pi",
+          "vacuum_probability": "175/2027",
+          "neutral_upper": "1/4",
+          "charge_density": "1167/2027",
+          "density_lower": "1/2",
+          "variance": "2292/2027",
+          "f_sum": "8200/6081",
+          "f_sum_float": 1.3484624239434304,
+          "normalized_first_moment": "2050/1719",
+          "pair_transitions": 5320,
+          "motion_transitions": 2880
+        },
+        {
+          "fugacity": "1/4",
+          "mode": "zero",
+          "vacuum_probability": "1400/4381",
+          "neutral_upper": "16/25",
+          "charge_density": "1611/4381",
+          "density_lower": "1/5",
+          "variance": "5038/4381",
+          "f_sum": "17380/13143",
+          "f_sum_float": 1.322376930685536,
+          "normalized_first_moment": "790/687",
+          "pair_transitions": 5320,
+          "motion_transitions": 2880
+        },
+        {
+          "fugacity": "1/4",
+          "mode": "pi",
+          "vacuum_probability": "1400/4381",
+          "neutral_upper": "16/25",
+          "charge_density": "1611/4381",
+          "density_lower": "1/5",
+          "variance": "5038/4381",
+          "f_sum": "17380/13143",
+          "f_sum_float": 1.322376930685536,
+          "normalized_first_moment": "790/687",
+          "pair_transitions": 5320,
+          "motion_transitions": 2880
+        },
+        {
+          "fugacity": "1/100",
+          "mode": "zero",
+          "vacuum_probability": "875000/943741",
+          "neutral_upper": "10000/10201",
+          "charge_density": "34491/943741",
+          "density_lower": "1/101",
+          "variance": "1111662/943741",
+          "f_sum": "1210100/2831223",
+          "f_sum_float": 0.4274124645073878,
+          "normalized_first_moment": "605050/1667493",
+          "pair_transitions": 5320,
+          "motion_transitions": 2880
+        },
+        {
+          "fugacity": "1/100",
+          "mode": "pi",
+          "vacuum_probability": "875000/943741",
+          "neutral_upper": "10000/10201",
+          "charge_density": "34491/943741",
+          "density_lower": "1/101",
+          "variance": "1111662/943741",
+          "f_sum": "1210100/2831223",
+          "f_sum_float": 0.4274124645073878,
+          "normalized_first_moment": "605050/1667493",
+          "pair_transitions": 5320,
+          "motion_transitions": 2880
+        }
+      ]
+    }
+  ]
+}
