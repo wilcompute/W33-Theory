@@ -1,0 +1,333 @@
+{
+  "vacancy_mediator": [
+    {
+      "hop": 0.05,
+      "buffer_penalty": 0.0,
+      "gap": 0.04999999999999999,
+      "analytic": 0.04999999999999999,
+      "leading_gap": null,
+      "buffer_weight": 0.666666666666667
+    },
+    {
+      "hop": 0.05,
+      "buffer_penalty": 1.0,
+      "gap": 0.0004938152970363902,
+      "analytic": 0.0004938152970364595,
+      "leading_gap": 0.0005000000000000001,
+      "buffer_weight": 0.00544975401941409
+    },
+    {
+      "hop": 0.05,
+      "buffer_penalty": 10.0,
+      "gap": 4.999375065650735e-06,
+      "analytic": 4.9993750650401125e-06,
+      "leading_gap": 5.000000000000001e-06,
+      "buffer_weight": 5.049612455121654e-05
+    },
+    {
+      "hop": 0.05,
+      "buffer_penalty": 100.0,
+      "gap": 4.999993755139265e-08,
+      "analytic": 4.9999933082744974e-08,
+      "leading_gap": 5.000000000000001e-08,
+      "buffer_weight": 5.004996237496595e-07
+    },
+    {
+      "hop": 0.1,
+      "buffer_penalty": 0.0,
+      "gap": 0.09999999999999998,
+      "analytic": 0.09999999999999998,
+      "leading_gap": null,
+      "buffer_weight": 0.666666666666667
+    },
+    {
+      "hop": 0.1,
+      "buffer_penalty": 1.0,
+      "gap": 0.003808222022802926,
+      "analytic": 0.0038082220228027874,
+      "leading_gap": 0.004000000000000001,
+      "buffer_weight": 0.023000953997137984
+    },
+    {
+      "hop": 0.1,
+      "buffer_penalty": 10.0,
+      "gap": 3.9980008398304845e-05,
+      "analytic": 3.9980008398110556e-05,
+      "leading_gap": 4.000000000000001e-05,
+      "buffer_weight": 0.00020393597259067106
+    },
+    {
+      "hop": 0.1,
+      "buffer_penalty": 100.0,
+      "gap": 3.9999800000023455e-07,
+      "analytic": 3.9999801515477884e-07,
+      "leading_gap": 4.000000000000001e-07,
+      "buffer_weight": 2.0039939599700247e-06
+    },
+    {
+      "hop": 0.2,
+      "buffer_penalty": 0.0,
+      "gap": 0.19999999999999996,
+      "analytic": 0.19999999999999996,
+      "leading_gap": null,
+      "buffer_weight": 0.666666666666667
+    },
+    {
+      "hop": 0.2,
+      "buffer_penalty": 1.0,
+      "gap": 0.026572990485555614,
+      "analytic": 0.02657299048555567,
+      "leading_gap": 0.03200000000000001,
+      "buffer_weight": 0.09175170953613701
+    },
+    {
+      "hop": 0.2,
+      "buffer_penalty": 10.0,
+      "gap": 0.0003193610743569275,
+      "analytic": 0.00031936107435814876,
+      "leading_gap": 0.0003200000000000001,
+      "buffer_weight": 0.00083091042042899
+    },
+    {
+      "hop": 0.2,
+      "buffer_penalty": 100.0,
+      "gap": 3.199936001008208e-06,
+      "analytic": 3.199936003284165e-06,
+      "leading_gap": 3.2000000000000007e-06,
+      "buffer_weight": 8.031902718112345e-06
+    },
+    {
+      "hop": 1.0,
+      "buffer_penalty": 0.0,
+      "gap": 0.9999999999999998,
+      "analytic": 1.0,
+      "leading_gap": null,
+      "buffer_weight": 0.6666666666666662
+    },
+    {
+      "hop": 1.0,
+      "buffer_penalty": 1.0,
+      "gap": 0.6821627548042175,
+      "analytic": 0.682162754804218,
+      "leading_gap": 4.0,
+      "buffer_weight": 0.5000000000000003
+    },
+    {
+      "hop": 1.0,
+      "buffer_penalty": 10.0,
+      "gap": 0.03808222022802821,
+      "analytic": 0.038082220228027985,
+      "leading_gap": 0.04,
+      "buffer_weight": 0.023000953997138036
+    },
+    {
+      "hop": 1.0,
+      "buffer_penalty": 100.0,
+      "gap": 0.000399800083983326,
+      "analytic": 0.0003998000839828819,
+      "leading_gap": 0.0004,
+      "buffer_weight": 0.00020393597259067583
+    }
+  ],
+  "arrangement_graph": [
+    {
+      "N": 6,
+      "vertices": 120,
+      "external_gap": 2.9999999999999987,
+      "full_gap": 5.999999999999993,
+      "gap_bound": 0.8571428571428571,
+      "max_directed_edge_path_load": 4,
+      "path_count": 1080
+    },
+    {
+      "N": 9,
+      "vertices": 504,
+      "external_gap": 5.999999999999999,
+      "full_gap": 8.99999999999999,
+      "gap_bound": 2.25,
+      "max_directed_edge_path_load": 4,
+      "path_count": 9072
+    },
+    {
+      "N": 12,
+      "vertices": 1320,
+      "external_gap": 8.999999999999993,
+      "full_gap": 11.999999999999988,
+      "gap_bound": 4.0,
+      "max_directed_edge_path_load": 4,
+      "path_count": 35640
+    },
+    {
+      "N": 18,
+      "vertices": 4896,
+      "external_gap": 14.99999999999996,
+      "full_gap": 17.999999999999993,
+      "gap_bound": 8.181818181818182,
+      "max_directed_edge_path_load": 4,
+      "path_count": 220320
+    },
+    {
+      "N": 24,
+      "vertices": 12144,
+      "external_gap": 20.999999999999986,
+      "full_gap": 24.00000000000001,
+      "gap_bound": 12.923076923076923,
+      "max_directed_edge_path_load": 4,
+      "path_count": 765072
+    }
+  ],
+  "tag_path": [
+    {
+      "N": 3,
+      "permutation_states": 6,
+      "exact_tag_identities": 18,
+      "gap": 0.9999999999999998,
+      "analytic": 0.9999999999999998
+    },
+    {
+      "N": 6,
+      "permutation_states": 720,
+      "exact_tag_identities": 4320,
+      "gap": 0.26794919243112497,
+      "analytic": 0.2679491924311226
+    },
+    {
+      "N": 7,
+      "permutation_states": 5040,
+      "exact_tag_identities": 35280,
+      "gap": 0.19806226419515965,
+      "analytic": 0.1980622641951617
+    }
+  ],
+  "uniform_defect_density": [
+    {
+      "N": 6,
+      "mean": 0.25,
+      "asymptotic": 0.36787944117144233
+    },
+    {
+      "N": 12,
+      "mean": 0.31640625,
+      "asymptotic": 0.36787944117144233
+    },
+    {
+      "N": 30,
+      "mean": 0.3486784401000001,
+      "asymptotic": 0.36787944117144233
+    },
+    {
+      "N": 99,
+      "mean": 0.3622340475055147,
+      "asymptotic": 0.36787944117144233
+    },
+    {
+      "N": 999,
+      "mean": 0.36732637744304963,
+      "asymptotic": 0.36787944117144233
+    },
+    {
+      "N": 9999,
+      "mean": 0.36782424683640136,
+      "asymptotic": 0.36787944117144233
+    }
+  ],
+  "rescaling_examples": [
+    {
+      "alpha": 0,
+      "N": 30,
+      "second_order_gap": 0.20250000000000004,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0,
+      "N": 300,
+      "second_order_gap": 2.2275000000000005,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0,
+      "N": 30000,
+      "second_order_gap": 224.97750000000005,
+      "rank_density_error_bound": 0.10957737321213722
+    },
+    {
+      "alpha": 0,
+      "N": 3000000,
+      "second_order_gap": 22499.977500000005,
+      "rank_density_error_bound": 0.010954484013440341
+    },
+    {
+      "alpha": 0.5,
+      "N": 30,
+      "second_order_gap": 0.00675,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0.5,
+      "N": 300,
+      "second_order_gap": 0.007425,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0.5,
+      "N": 30000,
+      "second_order_gap": 0.007499250000000002,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0.5,
+      "N": 3000000,
+      "second_order_gap": 0.007499992500000003,
+      "rank_density_error_bound": 0.45590277909450583
+    },
+    {
+      "alpha": 0.75,
+      "N": 30,
+      "second_order_gap": 0.0012323757543866237,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0.75,
+      "N": 300,
+      "second_order_gap": 0.0004286825748732972,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0.75,
+      "N": 30000,
+      "second_order_gap": 4.3296940062203015e-05,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 0.75,
+      "N": 3000000,
+      "second_order_gap": 4.330122688795175e-06,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 1,
+      "N": 30,
+      "second_order_gap": 0.00022500000000000005,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 1,
+      "N": 300,
+      "second_order_gap": 2.4750000000000005e-05,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 1,
+      "N": 30000,
+      "second_order_gap": 2.4997500000000004e-07,
+      "rank_density_error_bound": 1
+    },
+    {
+      "alpha": 1,
+      "N": 3000000,
+      "second_order_gap": 2.4999975e-09,
+      "rank_density_error_bound": 1
+    }
+  ],
+  "enumerated_mean_N6": 0.25
+}

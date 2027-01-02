@@ -1,0 +1,211 @@
+{
+  "proton": [
+    {
+      "support": 16960,
+      "seed": 1,
+      "rank_up": 2,
+      "rank_down": 2,
+      "wedge_tensor_multilinear_ranks": [
+        1,
+        1,
+        1
+      ],
+      "down_null_dimension": 1,
+      "up_null_dimension": 1,
+      "couples_down_null": false,
+      "couples_up_null": true,
+      "QQQL_nonzero": false
+    },
+    {
+      "support": 16960,
+      "seed": 2,
+      "rank_up": 2,
+      "rank_down": 2,
+      "wedge_tensor_multilinear_ranks": [
+        1,
+        1,
+        1
+      ],
+      "down_null_dimension": 1,
+      "up_null_dimension": 1,
+      "couples_down_null": false,
+      "couples_up_null": true,
+      "QQQL_nonzero": false
+    },
+    {
+      "support": 16967,
+      "seed": 1,
+      "rank_up": 2,
+      "rank_down": 2,
+      "wedge_tensor_multilinear_ranks": [
+        1,
+        1,
+        1
+      ],
+      "down_null_dimension": 1,
+      "up_null_dimension": 1,
+      "couples_down_null": false,
+      "couples_up_null": true,
+      "QQQL_nonzero": false
+    },
+    {
+      "support": 53570,
+      "seed": 1,
+      "rank_up": 3,
+      "rank_down": 2,
+      "wedge_tensor_multilinear_ranks": [
+        1,
+        1,
+        1
+      ],
+      "down_null_dimension": 1,
+      "up_null_dimension": 0,
+      "couples_down_null": false,
+      "couples_up_null": false,
+      "QQQL_nonzero": true
+    }
+  ],
+  "price": [
+    {
+      "name": "z2z4^3^+1",
+      "invariant_powers": [
+        -1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": -0.5324332264469568,
+      "colored_partner_proxy_ratio_100": 1.0963021913881275
+    },
+    {
+      "name": "z1z3z5^2^-1",
+      "invariant_powers": [
+        0,
+        0
+      ],
+      "coordinate_only": true,
+      "charm_log_slope": -0.28989679593246365,
+      "colored_partner_proxy_ratio_100": 0.004577986944334898
+    },
+    {
+      "name": "z3z4z5^2^+1",
+      "invariant_powers": [
+        0,
+        0
+      ],
+      "coordinate_only": true,
+      "charm_log_slope": -0.5395735327631116,
+      "colored_partner_proxy_ratio_100": 0.00035350999450315616
+    },
+    {
+      "name": "z2z4^3^+1 z3z4z5^2^+1",
+      "invariant_powers": [
+        -1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": -0.14954454029323377,
+      "colored_partner_proxy_ratio_100": 0.0010486155494844036
+    },
+    {
+      "name": "z1z3z5^2^+1 z3z4z5^2^+1",
+      "invariant_powers": [
+        0,
+        0
+      ],
+      "coordinate_only": true,
+      "charm_log_slope": -0.8198174532508433,
+      "colored_partner_proxy_ratio_100": 1.3631996417206937
+    },
+    {
+      "name": "z2z4^3^-1",
+      "invariant_powers": [
+        1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": 0.01792374709892958,
+      "colored_partner_proxy_ratio_100": 0.0005722237759476851
+    },
+    {
+      "name": "z4^3z5^+1",
+      "invariant_powers": [
+        1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": -0.7869279253782214,
+      "colored_partner_proxy_ratio_100": 0.0009692507848842296
+    },
+    {
+      "name": "z3z4z5^2^-1",
+      "invariant_powers": [
+        0,
+        0
+      ],
+      "coordinate_only": true,
+      "charm_log_slope": 0.035767526612716184,
+      "colored_partner_proxy_ratio_100": 1.036336926635021
+    },
+    {
+      "name": "z2z4^3^+1 z4^3z5^+1",
+      "invariant_powers": [
+        0,
+        0
+      ],
+      "coordinate_only": true,
+      "charm_log_slope": -0.9470510401090259,
+      "colored_partner_proxy_ratio_100": 0.6850088528844857
+    },
+    {
+      "name": "z2z4^3^+1 z1z3z5^2^+1",
+      "invariant_powers": [
+        -1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": -0.022800622939114487,
+      "colored_partner_proxy_ratio_100": 8.608599043325253
+    },
+    {
+      "name": "z1z3z5^2^+1",
+      "invariant_powers": [
+        0,
+        0
+      ],
+      "coordinate_only": true,
+      "charm_log_slope": -0.5604322180104332,
+      "colored_partner_proxy_ratio_100": 1.8062084645740102
+    },
+    {
+      "name": "z4^3z5^-1",
+      "invariant_powers": [
+        -1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": -0.02694363816802739,
+      "colored_partner_proxy_ratio_100": 0.7567366958691938
+    },
+    {
+      "name": "z4^3z5^+1 z3z4z5^2^+1",
+      "invariant_powers": [
+        1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": -0.8630089574734899,
+      "colored_partner_proxy_ratio_100": 0.00021204414598609113
+    },
+    {
+      "name": "z1z3z5^2^+1 z4^3z5^+1",
+      "invariant_powers": [
+        1,
+        0
+      ],
+      "coordinate_only": false,
+      "charm_log_slope": 0.10505252433268808,
+      "colored_partner_proxy_ratio_100": 0.0006860229997773788
+    }
+  ],
+  "price_coordinate_only": 6
+}
