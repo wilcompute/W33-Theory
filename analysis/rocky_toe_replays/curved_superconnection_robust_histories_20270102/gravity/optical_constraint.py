@@ -81,7 +81,7 @@ def finite_checks():
     else:defect=None
     rows.append(dict(n=n,p=p,minimum_R_curvature_positive=float(v[0]),maximum_R_curvature_positive=float(v[1]),kinetic_minimum=float(vals[0]),kinetic_maximum=float(vals[1]),scalar_preservation_defect=defect))
  assert maxG<1e-12 and maxH<1e-12 and maxS<1e-11
- return dict(cases=len(rows),zero_scalar_or_rank_failures=bad,max_cube_vertex_null=maxG,max_regge_vertex_null=maxH,max_scalar_vertex_null=maxS,min_scalar_norm=minscalar,minimum_positive_curvature=min(x["minimum_R_curvature_positive"] for x in rows),minimum_dewitt_kinetic=min(x["kinetic_minimum"] for x in rows),max_scalar_preservation_defect=max(x["scalar_preservation_defect"] or 0 for x in rows),samples=[x for x in rows if x["n"]==4 and x["p"] in [(1,0,0),(1,1,0),(1,1,1),(2,0,0),(2,2,0),(2,2,2)]],worst_curvature=sorted(rows,key=lambda x:x["minimum_R_curvature_positive"])[:5],worst_kinetic=sorted(rows,key=lambda x:x["kinetic_minimum"])[:5])
+ return dict(cases=len(rows),zero_scalar_or_rank_failures=bad,max_cube_vertex_null=maxG,max_regge_vertex_null=maxH,max_scalar_vertex_null=maxS,min_scalar_norm=minscalar,minimum_positive_curvature=min(x["minimum_R_curvature_positive"] for x in rows),minimum_dewitt_kinetic=min(x["kinetic_minimum"] for x in rows),max_scalar_preservation_defect=max(x["scalar_preservation_defect"] or 0 for x in rows),samples=[x for x in rows if x["n"]==4 and x["p"] in [(1,0,0),(1,1,0),(1,1,1),(2,0,0),(2,2,0),(2,2,2)]],worst_curvature=sorted(rows,key=lambda x:(round(x["minimum_R_curvature_positive"],10),x["n"],x["p"]))[:5],worst_kinetic=sorted(rows,key=lambda x:(round(x["kinetic_minimum"],10),x["n"],x["p"]))[:5])
 def raw_shift_failures():
  # Independent tetrad-integrated DeWitt metric and natural local scalar:
  # eliminate shifts by stationary Schur form if nonsingular; singular cross
@@ -103,7 +103,7 @@ def raw_shift_failures():
    vals=np.linalg.eigvalsh(P);minval=min(minval,float(vals[0]))
    if vals[0]<-1e-9:negative.append(dict(n=n,p=p,eigenvalues=vals.tolist()))
    rows.append(dict(n=n,p=p,minimum_reduced_kinetic=float(vals[0])))
- return dict(cases=len(rows),singular_shift_cases=sing,inconsistent_count=len(inconsistent),negative_count=len(negative),min_reduced_kinetic=minval,max_singular_cross=maxcross,inconsistent_example=inconsistent[0],negative_example=sorted(negative,key=lambda x:x['eigenvalues'][0])[0])
+ return dict(cases=len(rows),singular_shift_cases=sing,inconsistent_count=len(inconsistent),negative_count=len(negative),min_reduced_kinetic=minval,max_singular_cross=maxcross,inconsistent_example=inconsistent[0],negative_example=sorted(negative,key=lambda x:(round(x['eigenvalues'][0],10),x['n'],x['p']))[0])
 def main():
  res=dict(momentum_scan=finite_checks(),raw_shift_failures=raw_shift_failures())
  print(json.dumps(res,indent=2))

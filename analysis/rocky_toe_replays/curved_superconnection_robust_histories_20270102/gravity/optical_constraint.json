@@ -94,27 +94,14 @@
         "n": 8,
         "p": [
           0,
-          7,
-          0
-        ],
-        "minimum_R_curvature_positive": 0.07322330470336295,
-        "maximum_R_curvature_positive": 0.14644660940672638,
-        "kinetic_minimum": 0.524407768234452,
-        "kinetic_maximum": 1.4023689270621817,
-        "scalar_preservation_defect": 2.1764431063491886e-15
-      },
-      {
-        "n": 8,
-        "p": [
-          7,
           0,
-          0
+          1
         ],
-        "minimum_R_curvature_positive": 0.07322330470336295,
-        "maximum_R_curvature_positive": 0.1464466094067264,
-        "kinetic_minimum": 0.5244077682344518,
-        "kinetic_maximum": 1.4023689270621822,
-        "scalar_preservation_defect": 2.2478750281285922e-15
+        "minimum_R_curvature_positive": 0.07322330470336329,
+        "maximum_R_curvature_positive": 0.14644660940672605,
+        "kinetic_minimum": 0.5244077682344559,
+        "kinetic_maximum": 1.4023689270621824,
+        "scalar_preservation_defect": 2.942764961893053e-15
       },
       {
         "n": 8,
@@ -133,14 +120,27 @@
         "n": 8,
         "p": [
           0,
-          0,
-          1
+          1,
+          0
         ],
-        "minimum_R_curvature_positive": 0.07322330470336329,
-        "maximum_R_curvature_positive": 0.14644660940672605,
-        "kinetic_minimum": 0.5244077682344559,
-        "kinetic_maximum": 1.4023689270621824,
-        "scalar_preservation_defect": 2.942764961893053e-15
+        "minimum_R_curvature_positive": 0.07322330470336355,
+        "maximum_R_curvature_positive": 0.14644660940672602,
+        "kinetic_minimum": 0.5244077682344574,
+        "kinetic_maximum": 1.4023689270621829,
+        "scalar_preservation_defect": 4.10524977366641e-15
+      },
+      {
+        "n": 8,
+        "p": [
+          0,
+          7,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.07322330470336295,
+        "maximum_R_curvature_positive": 0.14644660940672638,
+        "kinetic_minimum": 0.524407768234452,
+        "kinetic_maximum": 1.4023689270621817,
+        "scalar_preservation_defect": 2.1764431063491886e-15
       },
       {
         "n": 8,
@@ -161,19 +161,6 @@
         "n": 8,
         "p": [
           0,
-          7,
-          1
-        ],
-        "minimum_R_curvature_positive": 0.09365428102031065,
-        "maximum_R_curvature_positive": 0.36639622531852534,
-        "kinetic_minimum": 0.3468593090757571,
-        "kinetic_maximum": 1.2364740242575745,
-        "scalar_preservation_defect": 0.046980325372525784
-      },
-      {
-        "n": 8,
-        "p": [
-          0,
           1,
           7
         ],
@@ -182,6 +169,19 @@
         "kinetic_minimum": 0.3468593090757572,
         "kinetic_maximum": 1.2364740242575742,
         "scalar_preservation_defect": 0.04698032537252626
+      },
+      {
+        "n": 8,
+        "p": [
+          0,
+          7,
+          1
+        ],
+        "minimum_R_curvature_positive": 0.09365428102031065,
+        "maximum_R_curvature_positive": 0.36639622531852534,
+        "kinetic_minimum": 0.3468593090757571,
+        "kinetic_maximum": 1.2364740242575745,
+        "scalar_preservation_defect": 0.046980325372525784
       },
       {
         "n": 8,
@@ -213,14 +213,14 @@
         "n": 8,
         "p": [
           7,
-          1,
-          0
+          0,
+          1
         ],
-        "minimum_R_curvature_positive": 0.09365428102031062,
-        "maximum_R_curvature_positive": 0.366396225318526,
-        "kinetic_minimum": 0.3468593090757576,
-        "kinetic_maximum": 1.2364740242575745,
-        "scalar_preservation_defect": 0.0469803253725268
+        "minimum_R_curvature_positive": 0.09365428102031065,
+        "maximum_R_curvature_positive": 0.3663962253185252,
+        "kinetic_minimum": 0.3468593090757577,
+        "kinetic_maximum": 1.236474024257575,
+        "scalar_preservation_defect": 0.04698032537252498
       }
     ]
   },
@@ -243,13 +243,13 @@
     "negative_example": {
       "n": 8,
       "p": [
-        4,
-        5,
-        0
+        0,
+        3,
+        4
       ],
       "eigenvalues": [
-        -3.4054578187628546,
-        0.6862362605005418
+        -3.405457818762824,
+        0.6862362605005439
       ]
     }
   }
