@@ -1,0 +1,653 @@
+{
+  "clifford_anticommutator_checks": 49,
+  "stencils": {
+    "1": {
+      "clock_range": 1,
+      "gradient_and_dirac_range": 1,
+      "gradient_coefficients": {
+        "-1": "-1",
+        "0": "1"
+      },
+      "half_dispersion_deficit": "1/8"
+    },
+    "2": {
+      "clock_range": 3,
+      "gradient_and_dirac_range": 2,
+      "gradient_coefficients": {
+        "-2": "1/24",
+        "-1": "-9/8",
+        "0": "9/8",
+        "1": "-1/24"
+      },
+      "half_dispersion_deficit": "3/128"
+    },
+    "3": {
+      "clock_range": 5,
+      "gradient_and_dirac_range": 3,
+      "gradient_coefficients": {
+        "-3": "-3/640",
+        "-2": "25/384",
+        "-1": "-75/64",
+        "0": "75/64",
+        "1": "-25/384",
+        "2": "3/640"
+      },
+      "half_dispersion_deficit": "5/1024"
+    },
+    "4": {
+      "clock_range": 7,
+      "gradient_and_dirac_range": 4,
+      "gradient_coefficients": {
+        "-4": "5/7168",
+        "-3": "-49/5120",
+        "-2": "245/3072",
+        "-1": "-1225/1024",
+        "0": "1225/1024",
+        "1": "-245/3072",
+        "2": "49/5120",
+        "3": "-5/7168"
+      },
+      "half_dispersion_deficit": "35/32768"
+    },
+    "5": {
+      "clock_range": 9,
+      "gradient_and_dirac_range": 5,
+      "gradient_coefficients": {
+        "-5": "-35/294912",
+        "-4": "405/229376",
+        "-3": "-567/40960",
+        "-2": "735/8192",
+        "-1": "-19845/16384",
+        "0": "19845/16384",
+        "1": "-735/8192",
+        "2": "567/40960",
+        "3": "-405/229376",
+        "4": "35/294912"
+      },
+      "half_dispersion_deficit": "63/262144"
+    }
+  },
+  "cases": [
+    {
+      "r": 1,
+      "L": 4,
+      "n_momenta": 64,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 1.1102230246251565e-16,
+      "curlgrad_residual": 0.0,
+      "magnetic_square_residual": 8.881784197001252e-16,
+      "maxwell_eigen_residual": 8.881784197001252e-15,
+      "dirac_square_residual": 8.881784197001252e-16,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.7071067811865477,
+          "energy_error": 2.6645352591003757e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.7054099596684114,
+          "energy_error": 3.552713678800501e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.6546536707079772,
+          "energy_error": 4.440892098500626e-15
+        }
+      ],
+      "small_axis_relative_error": 0.09968368384289394
+    },
+    {
+      "r": 1,
+      "L": 7,
+      "n_momenta": 343,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 2.220446049250313e-16,
+      "curlgrad_residual": 2.220446049250313e-16,
+      "magnetic_square_residual": 1.7798229048217483e-15,
+      "maxwell_eigen_residual": 1.0658141036401503e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9009688679024191,
+          "energy_error": 4.440892098500626e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.8952605657889084,
+          "energy_error": 4.884981308350689e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.7501144377669123,
+          "energy_error": 4.884981308350689e-15
+        }
+      ],
+      "small_axis_relative_error": 0.03323361469144781
+    },
+    {
+      "r": 1,
+      "L": 12,
+      "n_momenta": 1728,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 1.1102230246251565e-16,
+      "curlgrad_residual": 2.220446049250313e-16,
+      "magnetic_square_residual": 1.7770906201182504e-15,
+      "maxwell_eigen_residual": 1.0658141036401503e-14,
+      "dirac_square_residual": 1.7763568394002505e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9659258262890683,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9490168921081878,
+          "energy_error": 6.217248937900877e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.7500000000000001,
+          "energy_error": 6.217248937900877e-15
+        }
+      ],
+      "small_axis_relative_error": 0.011384070534630752
+    },
+    {
+      "r": 1,
+      "L": 19,
+      "n_momenta": 6859,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 2.482534153247273e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 1.790180836524724e-15,
+      "maxwell_eigen_residual": 1.0658141036401503e-14,
+      "dirac_square_residual": 1.7763568394002505e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9863613034027223,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9452413056893652,
+          "energy_error": 6.217248937900877e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.7519684140322893,
+          "energy_error": 5.773159728050814e-15
+        }
+      ],
+      "small_axis_relative_error": 0.004550379324166687
+    },
+    {
+      "r": 2,
+      "L": 4,
+      "n_momenta": 64,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.440892098500626e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 1.7766245234713477e-15,
+      "maxwell_eigen_residual": 7.105427357601002e-15,
+      "dirac_square_residual": 1.7763568394002505e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.8838834764831845,
+          "energy_error": 4.440892098500626e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.8820752488460302,
+          "energy_error": 3.552713678800501e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8271032226588423,
+          "energy_error": 4.440892098500626e-15
+        }
+      ],
+      "small_axis_relative_error": 0.02465732416313504
+    },
+    {
+      "r": 2,
+      "L": 7,
+      "n_momenta": 343,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 2.220446049250313e-16,
+      "curlgrad_residual": 2.220446049250313e-16,
+      "magnetic_square_residual": 3.554369147452207e-15,
+      "maxwell_eigen_residual": 8.881784197001252e-15,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9857748596456822,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9799001304579031,
+          "energy_error": 4.440892098500626e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8283709205812624,
+          "energy_error": 3.9968028886505635e-15
+        }
+      ],
+      "small_axis_relative_error": 0.0029004977507112173
+    },
+    {
+      "r": 2,
+      "L": 12,
+      "n_momenta": 1728,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.577566798522237e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.5537512419966294e-15,
+      "maxwell_eigen_residual": 1.2434497875801753e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9982782069268836,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9811768947540681,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8521423206118348,
+          "energy_error": 5.329070518200751e-15
+        }
+      ],
+      "small_axis_relative_error": 0.00034661887109777023
+    },
+    {
+      "r": 2,
+      "L": 19,
+      "n_momenta": 6859,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.440892098500626e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.554503244075037e-15,
+      "maxwell_eigen_residual": 1.7763568394002505e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9997222474272515,
+          "energy_error": 7.993605777301127e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9848715579428788,
+          "energy_error": 7.993605777301127e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8578672531417793,
+          "energy_error": 7.105427357601002e-15
+        }
+      ],
+      "small_axis_relative_error": 5.5695474477257534e-05
+    },
+    {
+      "r": 3,
+      "L": 4,
+      "n_momenta": 64,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 2.220446049250313e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 1.7763568394002505e-15,
+      "maxwell_eigen_residual": 8.881784197001252e-15,
+      "dirac_square_residual": 1.7763568394002505e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9501747372194234,
+          "energy_error": 3.552713678800501e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9482962776855614,
+          "energy_error": 4.884981308350689e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8910069389575166,
+          "energy_error": 3.9968028886505635e-15
+        }
+      ],
+      "small_axis_relative_error": 0.007776393235189527
+    },
+    {
+      "r": 3,
+      "L": 7,
+      "n_momenta": 343,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 2.220446049250313e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 1.7780018169825966e-15,
+      "maxwell_eigen_residual": 1.0658141036401503e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9977487299287409,
+          "energy_error": 3.9968028886505635e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9918329011429423,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8568194226550252,
+          "energy_error": 7.549516567451064e-15
+        }
+      ],
+      "small_axis_relative_error": 0.00033083398005140374
+    },
+    {
+      "r": 3,
+      "L": 12,
+      "n_momenta": 1728,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.440892098500626e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.5596458096434965e-15,
+      "maxwell_eigen_residual": 1.7763568394002505e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9999036058515948,
+          "energy_error": 6.217248937900877e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9902292187970221,
+          "energy_error": 5.773159728050814e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8910069389575166,
+          "energy_error": 6.217248937900877e-15
+        }
+      ],
+      "small_axis_relative_error": 1.3902791876962972e-05
+    },
+    {
+      "r": 3,
+      "L": 19,
+      "n_momenta": 6859,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.577566798522237e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.560349775892195e-15,
+      "maxwell_eigen_residual": 1.9539925233402755e-14,
+      "dirac_square_residual": 5.329070518200751e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9999937222275261,
+          "energy_error": 7.993605777301127e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9911645308483297,
+          "energy_error": 6.661338147750939e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8978406999396686,
+          "energy_error": 7.993605777301127e-15
+        }
+      ],
+      "small_axis_relative_error": 9.002415288783538e-07
+    },
+    {
+      "r": 4,
+      "L": 4,
+      "n_momenta": 64,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.930380657631324e-32,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 1.7891020938579095e-15,
+      "maxwell_eigen_residual": 1.0658141036401503e-14,
+      "dirac_square_residual": 1.7763568394002505e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9777960958595228,
+          "energy_error": 3.552713678800501e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9758824012707488,
+          "energy_error": 4.440892098500626e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.917464790365418,
+          "energy_error": 4.440892098500626e-15
+        }
+      ],
+      "small_axis_relative_error": 0.0027523066494911097
+    },
+    {
+      "r": 4,
+      "L": 7,
+      "n_momenta": 343,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 8.881784197001252e-16,
+      "curlgrad_residual": 2.220446049250313e-16,
+      "magnetic_square_residual": 1.790180836524724e-15,
+      "maxwell_eigen_residual": 1.0658141036401503e-14,
+      "dirac_square_residual": 1.7763568394002505e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9996271817090709,
+          "energy_error": 4.884981308350689e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9937035979422187,
+          "energy_error": 5.773159728050814e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.8998914149743897,
+          "energy_error": 4.440892098500626e-15
+        }
+      ],
+      "small_axis_relative_error": 4.288617783487769e-05
+    },
+    {
+      "r": 4,
+      "L": 12,
+      "n_momenta": 1728,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.440892098500626e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.5614684822307055e-15,
+      "maxwell_eigen_residual": 1.7763568394002505e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9999943400868561,
+          "energy_error": 5.329070518200751e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9944451534226392,
+          "energy_error": 5.773159728050814e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.917464790365418,
+          "energy_error": 6.661338147750939e-15
+        }
+      ],
+      "small_axis_relative_error": 6.362733148135291e-07
+    },
+    {
+      "r": 4,
+      "L": 19,
+      "n_momenta": 6859,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 8.95090418262362e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.5608829857646396e-15,
+      "maxwell_eigen_residual": 2.1316282072803006e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.999999851083146,
+          "energy_error": 7.993605777301127e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9943484704372759,
+          "energy_error": 7.549516567451064e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.9140299384047621,
+          "energy_error": 7.105427357601002e-15
+        }
+      ],
+      "small_axis_relative_error": 1.6623414755834176e-08
+    },
+    {
+      "r": 5,
+      "L": 4,
+      "n_momenta": 64,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.965068306494546e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 1.790180836524724e-15,
+      "maxwell_eigen_residual": 8.881784197001252e-15,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9898804402645666,
+          "energy_error": 3.552713678800501e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9879497007718457,
+          "energy_error": 4.440892098500626e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.9289935107220402,
+          "energy_error": 4.440892098500626e-15
+        }
+      ],
+      "small_axis_relative_error": 0.0010427216307468123
+    },
+    {
+      "r": 5,
+      "L": 7,
+      "n_momenta": 343,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.577566798522237e-16,
+      "curlgrad_residual": 2.220446049250313e-16,
+      "magnetic_square_residual": 1.7822509782509683e-15,
+      "maxwell_eigen_residual": 8.881784197001252e-15,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9999366063193255,
+          "energy_error": 4.440892098500626e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.994011622275613,
+          "energy_error": 5.773159728050814e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.9228585967776805,
+          "energy_error": 5.329070518200751e-15
+        }
+      ],
+      "small_axis_relative_error": 5.994865895364576e-06
+    },
+    {
+      "r": 5,
+      "L": 12,
+      "n_momenta": 1728,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.965068306494546e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.556633026224558e-15,
+      "maxwell_eigen_residual": 1.7763568394002505e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9999996583729639,
+          "energy_error": 5.773159728050814e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9953671134455024,
+          "energy_error": 7.993605777301127e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.9289935107220402,
+          "energy_error": 6.661338147750939e-15
+        }
+      ],
+      "small_axis_relative_error": 3.1471600436816516e-08
+    },
+    {
+      "r": 5,
+      "L": 19,
+      "n_momenta": 6859,
+      "zero_momenta": 1,
+      "gradient_symbol_residual": 4.449557262054371e-16,
+      "curlgrad_residual": 4.440892098500626e-16,
+      "magnetic_square_residual": 3.554447978966673e-15,
+      "maxwell_eigen_residual": 2.1316282072803006e-14,
+      "dirac_square_residual": 3.552713678800501e-15,
+      "massive": [
+        {
+          "m": 0.0,
+          "max_group_speed": 0.9999999963674033,
+          "energy_error": 7.105427357601002e-15
+        },
+        {
+          "m": 0.17,
+          "max_group_speed": 0.9949875651462085,
+          "energy_error": 7.105427357601002e-15
+        },
+        {
+          "m": 1.0,
+          "max_group_speed": 0.9292691088638534,
+          "energy_error": 7.105427357601002e-15
+        }
+      ],
+      "small_axis_relative_error": 3.31981220291766e-10
+    }
+  ],
+  "scope": "8-component vectorlike Dirac, 4 positive energy branches, one momentum node, not one irreducible Dirac species. Noncompact quadratic Maxwell curl, no dynamical gauge, no physical speed derivation."
+}

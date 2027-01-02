@@ -1,0 +1,259 @@
+{
+  "matrix_controls": [
+    {
+      "target_rank": 1,
+      "archive_rank_cap": 1,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 1,
+      "archive_rank_cap": 2,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 3,
+      "archive_rank_cap": 1,
+      "fidelity": 0.3333333333333333,
+      "exact_fraction": "1/3"
+    },
+    {
+      "target_rank": 3,
+      "archive_rank_cap": 3,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 3,
+      "archive_rank_cap": 6,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 4,
+      "archive_rank_cap": 1,
+      "fidelity": 0.25,
+      "exact_fraction": "1/4"
+    },
+    {
+      "target_rank": 4,
+      "archive_rank_cap": 2,
+      "fidelity": 0.5000000000000001,
+      "exact_fraction": "1/2"
+    },
+    {
+      "target_rank": 4,
+      "archive_rank_cap": 4,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 4,
+      "archive_rank_cap": 8,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 9,
+      "archive_rank_cap": 1,
+      "fidelity": 0.1111111111111111,
+      "exact_fraction": "1/9"
+    },
+    {
+      "target_rank": 9,
+      "archive_rank_cap": 4,
+      "fidelity": 0.4444444444444444,
+      "exact_fraction": "4/9"
+    },
+    {
+      "target_rank": 9,
+      "archive_rank_cap": 9,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 9,
+      "archive_rank_cap": 18,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 27,
+      "archive_rank_cap": 1,
+      "fidelity": 0.03703703703703704,
+      "exact_fraction": "1/27"
+    },
+    {
+      "target_rank": 27,
+      "archive_rank_cap": 13,
+      "fidelity": 0.4814814814814817,
+      "exact_fraction": "13/27"
+    },
+    {
+      "target_rank": 27,
+      "archive_rank_cap": 27,
+      "fidelity": 0.9999999999999996,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 27,
+      "archive_rank_cap": 54,
+      "fidelity": 0.9999999999999996,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 64,
+      "archive_rank_cap": 1,
+      "fidelity": 0.015625,
+      "exact_fraction": "1/64"
+    },
+    {
+      "target_rank": 64,
+      "archive_rank_cap": 32,
+      "fidelity": 0.5000000000000001,
+      "exact_fraction": "1/2"
+    },
+    {
+      "target_rank": 64,
+      "archive_rank_cap": 64,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    },
+    {
+      "target_rank": 64,
+      "archive_rank_cap": 128,
+      "fidelity": 1.0,
+      "exact_fraction": "1"
+    }
+  ],
+  "memoryless_depolarizing": [
+    {
+      "q": 2,
+      "ticks": 1,
+      "exact_required_archive": "4",
+      "minimum_archive_at_fidelity_99_percent": "4"
+    },
+    {
+      "q": 2,
+      "ticks": 2,
+      "exact_required_archive": "16",
+      "minimum_archive_at_fidelity_99_percent": "16"
+    },
+    {
+      "q": 2,
+      "ticks": 4,
+      "exact_required_archive": "256",
+      "minimum_archive_at_fidelity_99_percent": "254"
+    },
+    {
+      "q": 2,
+      "ticks": 8,
+      "exact_required_archive": "65536",
+      "minimum_archive_at_fidelity_99_percent": "64881"
+    },
+    {
+      "q": 2,
+      "ticks": 16,
+      "exact_required_archive": "4294967296",
+      "minimum_archive_at_fidelity_99_percent": "4252017624"
+    },
+    {
+      "q": 2,
+      "ticks": 32,
+      "exact_required_archive": "18446744073709551616",
+      "minimum_archive_at_fidelity_99_percent": "18262276632972456100"
+    },
+    {
+      "q": 2,
+      "ticks": 64,
+      "exact_required_archive": "340282366920938463463374607431768211456",
+      "minimum_archive_at_fidelity_99_percent": "336879543251729078828740861357450529342"
+    },
+    {
+      "q": 3,
+      "ticks": 1,
+      "exact_required_archive": "9",
+      "minimum_archive_at_fidelity_99_percent": "9"
+    },
+    {
+      "q": 3,
+      "ticks": 2,
+      "exact_required_archive": "81",
+      "minimum_archive_at_fidelity_99_percent": "81"
+    },
+    {
+      "q": 3,
+      "ticks": 4,
+      "exact_required_archive": "6561",
+      "minimum_archive_at_fidelity_99_percent": "6496"
+    },
+    {
+      "q": 3,
+      "ticks": 8,
+      "exact_required_archive": "43046721",
+      "minimum_archive_at_fidelity_99_percent": "42616254"
+    },
+    {
+      "q": 3,
+      "ticks": 16,
+      "exact_required_archive": "1853020188851841",
+      "minimum_archive_at_fidelity_99_percent": "1834489986963323"
+    },
+    {
+      "q": 3,
+      "ticks": 32,
+      "exact_required_archive": "3433683820292512484657849089281",
+      "minimum_archive_at_fidelity_99_percent": "3399346982089587359811270598389"
+    },
+    {
+      "q": 3,
+      "ticks": 64,
+      "exact_required_archive": "11790184577738583171520872861412518665678211592275841109096961",
+      "minimum_archive_at_fidelity_99_percent": "11672282731961197339805664132798393479021429476353082698005992"
+    },
+    {
+      "q": 5,
+      "ticks": 1,
+      "exact_required_archive": "25",
+      "minimum_archive_at_fidelity_99_percent": "25"
+    },
+    {
+      "q": 5,
+      "ticks": 2,
+      "exact_required_archive": "625",
+      "minimum_archive_at_fidelity_99_percent": "619"
+    },
+    {
+      "q": 5,
+      "ticks": 4,
+      "exact_required_archive": "390625",
+      "minimum_archive_at_fidelity_99_percent": "386719"
+    },
+    {
+      "q": 5,
+      "ticks": 8,
+      "exact_required_archive": "152587890625",
+      "minimum_archive_at_fidelity_99_percent": "151062011719"
+    },
+    {
+      "q": 5,
+      "ticks": 16,
+      "exact_required_archive": "23283064365386962890625",
+      "minimum_archive_at_fidelity_99_percent": "23050233721733093261719"
+    },
+    {
+      "q": 5,
+      "ticks": 32,
+      "exact_required_archive": "542101086242752217003726400434970855712890625",
+      "minimum_archive_at_fidelity_99_percent": "536680075380324694833689136430621147155761719"
+    },
+    {
+      "q": 5,
+      "ticks": 64,
+      "exact_required_archive": "293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+      "minimum_archive_at_fidelity_99_percent": "290934851828516158222262292962505805260119725301091661573416047303908271715044975280761719"
+    }
+  ],
+  "scope": "Pure global process with all persistent degrees counted. Rank lower bound, not thermal heat or entropy-production law."
+}

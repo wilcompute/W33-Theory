@@ -1,0 +1,270 @@
+{
+  "scope": "exact rational supported fixture; no smooth/free CY or physical quantum instanton amplitude assumed",
+  "seed": 1,
+  "tear_length": 9,
+  "standard_basis": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "trace": [
+    "138",
+    "70",
+    "15",
+    "18",
+    "20",
+    "32",
+    "3",
+    "12",
+    "13"
+  ],
+  "trace_rank": 7,
+  "separator_characteristic": "(lambda - 4)**7*(lambda - 3)**2",
+  "local_factors": [
+    {
+      "separator": "3",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "socle_dimension": 1,
+      "actual_trace_rank": 2,
+      "scalar_trace_rank_upper": 2
+    },
+    {
+      "separator": "4",
+      "dimension": 7,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "socle_dimension": 3,
+      "actual_trace_rank": 5,
+      "scalar_trace_rank_upper": 5
+    }
+  ],
+  "deck_charts": [
+    {
+      "point": 4,
+      "length": 2,
+      "weights": [
+        1,
+        1,
+        0
+      ],
+      "socle_weights": [
+        0,
+        1,
+        0
+      ],
+      "socle_by_character": [
+        [],
+        [
+          "z5"
+        ],
+        []
+      ],
+      "physical_ten_sector_lengths": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "point": 5,
+      "length": 7,
+      "weights": [
+        3,
+        2,
+        2
+      ],
+      "socle_weights": [
+        1,
+        1,
+        1
+      ],
+      "socle_by_character": [
+        [
+          "z3*z4"
+        ],
+        [
+          "z4**2"
+        ],
+        [
+          "z1 - 5*z4"
+        ]
+      ],
+      "physical_ten_sector_lengths": [
+        3,
+        2,
+        2
+      ]
+    }
+  ],
+  "cubic_linear_relation_rank": 8,
+  "allowed_trace_dimension": 1,
+  "up_matrix": [
+    [
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "3",
+      "0",
+      "0"
+    ]
+  ],
+  "up_rank": 2,
+  "ten_basis": [
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ]
+  ],
+  "up_left_null": [
+    "0",
+    "1",
+    "0"
+  ],
+  "up_right_null": [
+    "0",
+    "0",
+    "1"
+  ]
+}

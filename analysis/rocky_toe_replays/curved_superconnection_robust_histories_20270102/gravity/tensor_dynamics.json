@@ -1,0 +1,640 @@
+{
+  "cases": [
+    {
+      "exact_kinetic_closure": true,
+      "inverse_kinetic_coefficients": 12,
+      "max_raw_manhattan_range": 0,
+      "momenta": 939,
+      "minimum_effective_metric": 1.0,
+      "minimum_physical_mass": 0.9999999999999996,
+      "minimum_omega_squared": 0.14644660940672624,
+      "maximum_omega_squared": 3.0,
+      "maximum_scalar_bracket_defect": 4.374013848774379e-15,
+      "maximum_polarization_dispersion_residual": 2.220446049250313e-15,
+      "maximum_full_TT_update_residual": 2.020064446043164e-15,
+      "maximum_finite_wavelength_cone_difference": 0,
+      "long_wave": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0
+        }
+      ],
+      "optical_free_lapse_weights": {
+        "weights": {
+          "000": 3.0,
+          "001": 0.0,
+          "010": 0.0,
+          "011": 0.0,
+          "100": 0.0,
+          "101": 0.0,
+          "110": 0.0,
+          "111": 3.0
+        },
+        "sum_weights": 6.0,
+        "uniform_expected": 6.0,
+        "minimum_weight": 0.0
+      },
+      "name": "Euclidean"
+    },
+    {
+      "exact_kinetic_closure": true,
+      "inverse_kinetic_coefficients": 96,
+      "max_raw_manhattan_range": 3,
+      "momenta": 939,
+      "minimum_effective_metric": 0.2752584185085232,
+      "minimum_physical_mass": 0.7919929288149463,
+      "minimum_omega_squared": 0.29289321881345254,
+      "maximum_omega_squared": 3.5156250000000018,
+      "maximum_scalar_bracket_defect": 3.1205054044956074e-15,
+      "maximum_polarization_dispersion_residual": 3.9968028886505635e-15,
+      "maximum_full_TT_update_residual": 3.555423151044058e-15,
+      "maximum_finite_wavelength_cone_difference": 0.7778506996759429,
+      "long_wave": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0000000000000002
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0000000000000004
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0000000000000002
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0000000000000002
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 0.9809698831278217
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 0.9987961816680493
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 0.9999247046740514
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 0.9999952938206504
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 0.9623019116038125
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 0.9975938125146748
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 0.9998494150174886
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 0.9999905876634488
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 0.8564658580879604
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 0.9902699923018988
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 0.9993887782407553
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 0.9999617865124297
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 0.999637854651831
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 0.9999985508214236
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 0.9999999943306139
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 0.9999999999778522
+        }
+      ],
+      "optical_free_lapse_weights": {
+        "weights": {
+          "000": 1.5,
+          "001": -0.25,
+          "010": -0.25,
+          "011": -0.25,
+          "100": -0.25,
+          "101": -0.25,
+          "110": -0.25,
+          "111": 1.5
+        },
+        "sum_weights": 1.5,
+        "uniform_expected": 1.5,
+        "minimum_weight": -0.25
+      },
+      "name": "native"
+    },
+    {
+      "exact_kinetic_closure": true,
+      "inverse_kinetic_coefficients": 96,
+      "max_raw_manhattan_range": 3,
+      "momenta": 939,
+      "minimum_effective_metric": 0.7978818959912453,
+      "minimum_physical_mass": 0.5299640837357862,
+      "minimum_omega_squared": 0.07476424720296626,
+      "maximum_omega_squared": 3.211223694466096,
+      "maximum_scalar_bracket_defect": 6.720321934904689e-15,
+      "maximum_polarization_dispersion_residual": 2.220446049250313e-15,
+      "maximum_full_TT_update_residual": 1.9015190819991518e-15,
+      "maximum_finite_wavelength_cone_difference": 0.9074074074074079,
+      "long_wave": [
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0000000000000004
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0000000000000002
+        },
+        {
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0000000000000002
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.012263853095404
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0007757940361464
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0000485236545007
+        },
+        {
+          "direction": [
+            1,
+            1,
+            0
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0000030328711365
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0318241637790138
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0020067932728294
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.000125493889733
+        },
+        {
+          "direction": [
+            1,
+            1,
+            1
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0000078436388122
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.1562953381417984
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.010341862845212
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.000648637391023
+        },
+        {
+          "direction": [
+            1,
+            2,
+            3
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0000405487154633
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 16,
+          "normalized_speed_ratio": 1.0031807076362147
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 64,
+          "normalized_speed_ratio": 1.0002016564916651
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 256,
+          "normalized_speed_ratio": 1.0000126148049886
+        },
+        {
+          "direction": [
+            1,
+            -1,
+            1
+          ],
+          "size": 1024,
+          "normalized_speed_ratio": 1.0000007884693751
+        }
+      ],
+      "optical_free_lapse_weights": {
+        "weights": {
+          "000": 5.0,
+          "001": 0.2,
+          "010": 0.1,
+          "011": 0.3,
+          "100": 0.3,
+          "101": 0.1,
+          "110": 0.2,
+          "111": 5.0
+        },
+        "sum_weights": 11.2,
+        "uniform_expected": 11.2,
+        "minimum_weight": 0.1
+      },
+      "name": "sheared"
+    }
+  ]
+}

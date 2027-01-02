@@ -1,0 +1,301 @@
+{
+  "rows": [
+    {
+      "S": 4,
+      "p": 1.5,
+      "physical_states": 149,
+      "neutral_states": 9,
+      "primitive_t": 0.125,
+      "local_charge_ratio": 0.5,
+      "magnetic_electric_ratio": 4.0,
+      "gap_scale": 0.03125,
+      "second_order_error": 1.4210854715202004e-14,
+      "ring_fourth_error_relative": 3.4106051316484795e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        3.3273647256142453,
+        6.124784289425399,
+        9.410006398724224,
+        10.032659131463241
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        8.090301646471303,
+        14.700795704386046,
+        19.945667765232226,
+        24.122886729098962
+      ],
+      "max_scaled_sw_difference": 14.090227597635721,
+      "max_scaled_rotor_difference": 15.265562149883795,
+      "ritz": 7.62497742406519e-15,
+      "charge_probability": 0.42003441111760265
+    },
+    {
+      "S": 7,
+      "p": 1.5,
+      "physical_states": 263,
+      "neutral_states": 15,
+      "primitive_t": 0.05399492471560389,
+      "local_charge_ratio": 0.3779644730092272,
+      "magnetic_electric_ratio": 7.0,
+      "gap_scale": 0.007713560673657699,
+      "second_order_error": 0.0,
+      "ring_fourth_error_relative": 1.1600697726695514e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        4.384556948341638,
+        8.377674109152737,
+        12.00267840985623,
+        14.318759204173476
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        7.292517366701018,
+        13.789182729857522,
+        19.4953230914754,
+        24.37120139715223
+      ],
+      "max_scaled_sw_difference": 10.052442192978754,
+      "max_scaled_rotor_difference": 10.97946207717356,
+      "ritz": 3.249307421601861e-15,
+      "charge_probability": 0.28519751885556766
+    },
+    {
+      "S": 12,
+      "p": 1.5,
+      "physical_states": 453,
+      "neutral_states": 25,
+      "primitive_t": 0.024056261216234408,
+      "local_charge_ratio": 0.28867513459481287,
+      "magnetic_electric_ratio": 12.0,
+      "gap_scale": 0.002004688434686201,
+      "second_order_error": 2.842170943040401e-14,
+      "ring_fourth_error_relative": 2.9897919190431565e-17,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        5.177841819694434,
+        10.016776427684398,
+        14.481711063946232,
+        18.476754210543604
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        6.841623196981021,
+        13.20509755190826,
+        19.078026845377796,
+        24.43616756443245
+      ],
+      "max_scaled_sw_difference": 5.959413353888845,
+      "max_scaled_rotor_difference": 6.821467070803433,
+      "ritz": 8.852448591753332e-15,
+      "charge_probability": 0.17746494859773132
+    },
+    {
+      "S": 20,
+      "p": 1.5,
+      "physical_states": 757,
+      "neutral_states": 41,
+      "primitive_t": 0.011180339887498949,
+      "local_charge_ratio": 0.22360679774997896,
+      "magnetic_electric_ratio": 20.0,
+      "gap_scale": 0.0005590169943749475,
+      "second_order_error": 2.2737367544323206e-13,
+      "ring_fourth_error_relative": 3.9597048240454025e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        5.650695734236393,
+        11.030553488244129,
+        16.12248648044454,
+        20.90318004406712
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        6.59435878815661,
+        12.873857762564764,
+        18.827555954333196,
+        24.44036830525532
+      ],
+      "max_scaled_sw_difference": 3.5371882611881986,
+      "max_scaled_rotor_difference": 4.395041237279916,
+      "ritz": 3.3418009955921314e-14,
+      "charge_probability": 0.10720521313196843
+    },
+    {
+      "S": 40,
+      "p": 1.5,
+      "physical_states": 1517,
+      "neutral_states": 81,
+      "primitive_t": 0.003952847075210474,
+      "local_charge_ratio": 0.15811388300841894,
+      "magnetic_electric_ratio": 39.99999999999999,
+      "gap_scale": 9.882117688026184e-05,
+      "second_order_error": 9.094947017729282e-13,
+      "ring_fourth_error_relative": 4.155216721960791e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        5.984005607500933,
+        11.78339179435221,
+        17.390925434188013,
+        22.797953610087234
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        6.41900495426938,
+        12.64513783485075,
+        18.672116317051746,
+        24.492447458376187
+      ],
+      "max_scaled_sw_difference": 1.6944938482889533,
+      "max_scaled_rotor_difference": 2.5002676712598024,
+      "ritz": 4.031522757044698e-15,
+      "charge_probability": 0.052573367422820205
+    },
+    {
+      "S": 64,
+      "p": 1.5,
+      "physical_states": 2429,
+      "neutral_states": 129,
+      "primitive_t": 0.001953125,
+      "local_charge_ratio": 0.125,
+      "magnetic_electric_ratio": 64.0,
+      "gap_scale": 3.0517578125e-05,
+      "second_order_error": 3.637978807091713e-12,
+      "ring_fourth_error_relative": 5.166360436106578e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        6.0991073415762,
+        12.057418912218964,
+        17.870627378464178,
+        23.53383030514715
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        6.359541172591889,
+        12.575728576973233,
+        18.644542487210856,
+        24.56142128233023
+      ],
+      "max_scaled_sw_difference": 1.0275909771830811,
+      "max_scaled_rotor_difference": 1.7643909761998877,
+      "ritz": 4.579058273165616e-15,
+      "charge_probability": 0.03238274075222413
+    },
+    {
+      "S": 96,
+      "p": 1.5,
+      "physical_states": 3645,
+      "neutral_states": 193,
+      "primitive_t": 0.0010631465897496433,
+      "local_charge_ratio": 0.10206207261596575,
+      "magnetic_electric_ratio": 96.0,
+      "gap_scale": 1.107444364322545e-05,
+      "second_order_error": 7.275957614183426e-12,
+      "ring_fourth_error_relative": 4.1242541476931603e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        6.161343104534889,
+        12.210857018232316,
+        18.145744883156063,
+        23.96291774888426
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        6.330226398577628,
+        12.547703726841442,
+        18.649742924298216,
+        24.633379820162013
+      ],
+      "max_scaled_sw_difference": 0.670462071277754,
+      "max_scaled_rotor_difference": 1.3353035324627776,
+      "ritz": 2.5626777463239192e-14,
+      "charge_probability": 0.021370367388188198
+    },
+    {
+      "S": 128,
+      "p": 1.5,
+      "physical_states": 4861,
+      "neutral_states": 257,
+      "primitive_t": 0.0006905339660024879,
+      "local_charge_ratio": 0.08838834764831845,
+      "magnetic_electric_ratio": 128.00000000000003,
+      "gap_scale": 5.394796609394437e-06,
+      "second_order_error": 1.4551915228366852e-11,
+      "ring_fourth_error_relative": 5.246769507253236e-16,
+      "predicted_gap": [
+        0.0,
+        6.324555320336759,
+        12.649110640673518,
+        18.973665961010276,
+        25.298221281347036
+      ],
+      "exact_gap_scaled": [
+        0.0,
+        6.192701460056672,
+        12.290134519110827,
+        18.29023187215033,
+        24.190747201785626
+      ],
+      "effective_gap_scaled": [
+        0.0,
+        6.317477176116509,
+        12.539242955558247,
+        18.66328510366667,
+        24.687420048114394
+      ],
+      "max_scaled_sw_difference": 0.4966728463287673,
+      "max_scaled_rotor_difference": 1.1074740795614098,
+      "ritz": 2.0407638010288934e-14,
+      "charge_probability": 0.01593701379107566
+    }
+  ],
+  "scope": "Exact charged single-square finite-spin quantum control in p=3/2 joint scaling; finite-volume low band approaches oscillator. 3D analytic doubled-cubic model uses 3/7 fixed Gauss density, this motif has zero local count."
+}

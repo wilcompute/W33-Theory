@@ -1,0 +1,256 @@
+{
+  "momentum_scan": {
+    "cases": 939,
+    "zero_scalar_or_rank_failures": [],
+    "max_cube_vertex_null": 4.440892098500626e-16,
+    "max_regge_vertex_null": 9.108956218844687e-16,
+    "max_scalar_vertex_null": 3.776260708449144e-15,
+    "min_scalar_norm": 0.41421356237309254,
+    "minimum_positive_curvature": 0.07322330470336295,
+    "minimum_dewitt_kinetic": 0.3468593090757571,
+    "max_scalar_preservation_defect": 1.0,
+    "samples": [
+      {
+        "n": 4,
+        "p": [
+          1,
+          0,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.25,
+        "maximum_R_curvature_positive": 0.4999999999999998,
+        "kinetic_minimum": 0.5833333333333335,
+        "kinetic_maximum": 1.1666666666666663,
+        "scalar_preservation_defect": 6.817027414084868e-16
+      },
+      {
+        "n": 4,
+        "p": [
+          1,
+          1,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.9999999999999999,
+        "maximum_R_curvature_positive": 1.1111111111111107,
+        "kinetic_minimum": 0.9851851851851852,
+        "kinetic_maximum": 1.2500000000000002,
+        "scalar_preservation_defect": 0.22633788171946828
+      },
+      {
+        "n": 4,
+        "p": [
+          1,
+          1,
+          1
+        ],
+        "minimum_R_curvature_positive": 1.4999999999999993,
+        "maximum_R_curvature_positive": 1.5000000000000004,
+        "kinetic_minimum": 0.8888888888888887,
+        "kinetic_maximum": 0.888888888888889,
+        "scalar_preservation_defect": 0.9428090415820634
+      },
+      {
+        "n": 4,
+        "p": [
+          2,
+          0,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.5000000000000001,
+        "maximum_R_curvature_positive": 1.0000000000000002,
+        "kinetic_minimum": 0.6666666666666666,
+        "kinetic_maximum": 0.8333333333333334,
+        "scalar_preservation_defect": null
+      },
+      {
+        "n": 4,
+        "p": [
+          2,
+          2,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.8000000000000004,
+        "maximum_R_curvature_positive": 1.9999999999999996,
+        "kinetic_minimum": 0.5999999999999999,
+        "kinetic_maximum": 0.9999999999999998,
+        "scalar_preservation_defect": 1.0
+      },
+      {
+        "n": 4,
+        "p": [
+          2,
+          2,
+          2
+        ],
+        "minimum_R_curvature_positive": 0.9999999999999998,
+        "maximum_R_curvature_positive": 1.0000000000000004,
+        "kinetic_minimum": 0.8333333333333333,
+        "kinetic_maximum": 0.8333333333333335,
+        "scalar_preservation_defect": 1.0
+      }
+    ],
+    "worst_curvature": [
+      {
+        "n": 8,
+        "p": [
+          0,
+          7,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.07322330470336295,
+        "maximum_R_curvature_positive": 0.14644660940672638,
+        "kinetic_minimum": 0.524407768234452,
+        "kinetic_maximum": 1.4023689270621817,
+        "scalar_preservation_defect": 2.1764431063491886e-15
+      },
+      {
+        "n": 8,
+        "p": [
+          7,
+          0,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.07322330470336295,
+        "maximum_R_curvature_positive": 0.1464466094067264,
+        "kinetic_minimum": 0.5244077682344518,
+        "kinetic_maximum": 1.4023689270621822,
+        "scalar_preservation_defect": 2.2478750281285922e-15
+      },
+      {
+        "n": 8,
+        "p": [
+          0,
+          0,
+          7
+        ],
+        "minimum_R_curvature_positive": 0.07322330470336315,
+        "maximum_R_curvature_positive": 0.14644660940672635,
+        "kinetic_minimum": 0.5244077682344539,
+        "kinetic_maximum": 1.4023689270621822,
+        "scalar_preservation_defect": 1.1183081309822925e-15
+      },
+      {
+        "n": 8,
+        "p": [
+          0,
+          0,
+          1
+        ],
+        "minimum_R_curvature_positive": 0.07322330470336329,
+        "maximum_R_curvature_positive": 0.14644660940672605,
+        "kinetic_minimum": 0.5244077682344559,
+        "kinetic_maximum": 1.4023689270621824,
+        "scalar_preservation_defect": 2.942764961893053e-15
+      },
+      {
+        "n": 8,
+        "p": [
+          1,
+          0,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.07322330470336352,
+        "maximum_R_curvature_positive": 0.14644660940672607,
+        "kinetic_minimum": 0.5244077682344574,
+        "kinetic_maximum": 1.4023689270621829,
+        "scalar_preservation_defect": 4.034129443358773e-15
+      }
+    ],
+    "worst_kinetic": [
+      {
+        "n": 8,
+        "p": [
+          0,
+          7,
+          1
+        ],
+        "minimum_R_curvature_positive": 0.09365428102031065,
+        "maximum_R_curvature_positive": 0.36639622531852534,
+        "kinetic_minimum": 0.3468593090757571,
+        "kinetic_maximum": 1.2364740242575745,
+        "scalar_preservation_defect": 0.046980325372525784
+      },
+      {
+        "n": 8,
+        "p": [
+          0,
+          1,
+          7
+        ],
+        "minimum_R_curvature_positive": 0.09365428102031062,
+        "maximum_R_curvature_positive": 0.3663962253185252,
+        "kinetic_minimum": 0.3468593090757572,
+        "kinetic_maximum": 1.2364740242575742,
+        "scalar_preservation_defect": 0.04698032537252626
+      },
+      {
+        "n": 8,
+        "p": [
+          1,
+          0,
+          7
+        ],
+        "minimum_R_curvature_positive": 0.09365428102031065,
+        "maximum_R_curvature_positive": 0.36639622531852495,
+        "kinetic_minimum": 0.3468593090757575,
+        "kinetic_maximum": 1.2364740242575747,
+        "scalar_preservation_defect": 0.04698032537252509
+      },
+      {
+        "n": 8,
+        "p": [
+          1,
+          7,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.09365428102031062,
+        "maximum_R_curvature_positive": 0.36639622531852595,
+        "kinetic_minimum": 0.3468593090757575,
+        "kinetic_maximum": 1.2364740242575736,
+        "scalar_preservation_defect": 0.04698032537252696
+      },
+      {
+        "n": 8,
+        "p": [
+          7,
+          1,
+          0
+        ],
+        "minimum_R_curvature_positive": 0.09365428102031062,
+        "maximum_R_curvature_positive": 0.366396225318526,
+        "kinetic_minimum": 0.3468593090757576,
+        "kinetic_maximum": 1.2364740242575745,
+        "scalar_preservation_defect": 0.0469803253725268
+      }
+    ]
+  },
+  "raw_shift_failures": {
+    "cases": 876,
+    "singular_shift_cases": 126,
+    "inconsistent_count": 63,
+    "negative_count": 72,
+    "min_reduced_kinetic": -3.4054578187628546,
+    "max_singular_cross": 0.9428090415820635,
+    "inconsistent_example": {
+      "n": 3,
+      "p": [
+        0,
+        1,
+        2
+      ],
+      "residual": 0.627495019900557
+    },
+    "negative_example": {
+      "n": 8,
+      "p": [
+        4,
+        5,
+        0
+      ],
+      "eigenvalues": [
+        -3.4054578187628546,
+        0.6862362605005418
+      ]
+    }
+  }
+}

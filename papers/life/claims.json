@@ -22510,5 +22510,166 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13208_refit.py",
   "kill": "the same search with other points and another outcome"
+ },
+ {
+  "id": "L3217",
+  "claim": "An arbitrary approximate hybrid-memory competitor to a stabilizer comb has squared Choi fidelity bounded by the integer Bell and flag packing formula even without a stabilizer restriction",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/outside/robust_memory.py",
+  "kill": "A violating completely positive memory instrument"
+ },
+ {
+  "id": "L3218",
+  "claim": "A four-slot causal qutrit history has successive optimal live memory costs (3,1),(3,3),(1,3) and an event-ready Bell plus secret classical flag witness",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/outside/four_slot_witness.py",
+  "kill": "A failed causal rank or joint operational score bound"
+ },
+ {
+  "id": "L3219",
+  "claim": "A pure globally retained history with live dimension fd and archive K requires fdK at least eta times the stabilizer prefix rank for squared fidelity eta",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/outside/robust_archive.py",
+  "kill": "A higher fidelity rank-limited competitor"
+ },
+ {
+  "id": "L3220",
+  "claim": "A curved excitation connection on a graded configuration complex can be made exactly nilpotent by a two-cell homotopy correction when curvature annihilates the vacuum cohomology",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/mass/curved_supercharge.py",
+  "kill": "A failed supercharge square or vacuum cohomology in the stated complex"
+ },
+ {
+  "id": "L3221",
+  "claim": "Nonflat paired excitation blocks have both inverse-gap stiff levels and surviving gap-scale parity partners in the fixed-curvature limit",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/mass/curved_supercharge.py",
+  "kill": "A counterexample to the singular-value scaling or parity pairing"
+ },
+ {
+  "id": "L3222",
+  "claim": "A product of two filled ternary flux triangles has a unique zero vacuum with noncommuting excitation holonomies and an actual compact angle Gauss quotient",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/mass/filled_flux_complex.py",
+  "kill": "A failed gauge projection or nonflat nilpotent construction"
+ },
+ {
+  "id": "L3223",
+  "claim": "Config-dependent dimer gaps enter an exact similarity-dressed joint differential, and conditional matter energy undergoes genuine reciprocal transfer under its Hermitian parent",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/mass/variable_flux_dimer.py",
+  "kill": "A failed nilpotence, total-energy conservation or conditional energy commutator"
+ },
+ {
+  "id": "L3224",
+  "claim": "The pure generated square-ring spin extension has a unique classical occupation minimizer with central and axial polarizations satisfying a cubic relation",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gauge/spinwave.py",
+  "kill": "A failed supporting tangent or Gauss minimizer"
+ },
+ {
+  "id": "L3225",
+  "claim": "The cubic spin-wave extension has exactly two acoustic transverse branches and three optical branches, with an exact single-pole axial electric response",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gauge/spinwave.py",
+  "kill": "A failed constrained Hessian rank, spectrum, or residue identity"
+ },
+ {
+  "id": "L3226",
+  "claim": "The local Freudenthal cube optical constraint annihilates every infinitesimal vertex displacement at all lattice momenta",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gravity/optical_constraint.py",
+  "kill": "A failed centered phase gauge identity"
+ },
+ {
+  "id": "L3227",
+  "claim": "The actual flat Regge spatial Hessian admits a finite-range optical-decoupling lift into a staggered six-variable tensor Hessian",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gravity/regge_symbol.py",
+  "kill": "A nonzero Laurent coefficient in the transformed difference"
+ },
+ {
+  "id": "L3228",
+  "claim": "A static covariant finite-range hopping stencil advances compact orthogonal clock wavepackets at maximal speed with a uniform polynomial accuracy bound independent of payload dimension",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/clock/packet_clock.py",
+  "kill": "A violation of the finite-difference packet error bound"
+ },
+ {
+  "id": "L3229",
+  "claim": "The same bounded-velocity stencil gives a finite-range commuting gradient and curl, two Maxwell polarizations and a common Dirac dispersion with one momentum node",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/clock/common_cone.py",
+  "kill": "A failed polarization, group speed or Clifford dispersion identity"
+ },
+ {
+  "id": "L3230",
+  "claim": "The entire finite ambient tear algebra has an exact local cup map with total barred radical dimension one, exposing which light directions are unobstructed against lepton classes",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/flavor/cup_sector.py",
+  "kill": "A failed annihilator representation or cup rank"
+ },
+ {
+  "id": "L3231",
+  "claim": "The non-Gorenstein deck-character socle of the tear algebra forces two nontrivial up-label directions to be radical for every invariant scalar multiplication trace on the fixed tear",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/flavor/tear_structure.py",
+  "kill": "A deck-correct trace pairing removing either protected radical"
+ },
+ {
+  "id": "L3232",
+  "claim": "Any combination of local tear derivations and multiplications on the old up-sector inputs followed by a scalar multiplication pairing preserves the relevant socle obstruction, even at arbitrary operator order",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/flavor/tear_derivations.py",
+  "kill": "A local derivation that sends the socle outside its annihilator or produces a nonzero old-null pairing"
+ },
+ {
+  "id": "L3233",
+  "claim": "The supplied high-order staggered linear ADM regulator has four independent first-class constraints and two TT modes sharing the clock and Maxwell cone",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/clock/spin2_cone.py",
+  "kill": "A failed constraint bracket or extra physical pole"
+ },
+ {
+  "id": "L3234",
+  "claim": "Higher spin charged exchange generates a nonconstant electric occupation stiffness at second order and the same unnormalized fourth-order Wilson ring coefficient",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gauge/charged_spin.py",
+  "kill": "A failed microscopic spin-ladder virtual coefficient"
+ },
+ {
+  "id": "L3235",
+  "claim": "A fixed-volume double scaling of the charged spin extension separates charge and harmonic photon scales while suppressing higher-order microscopic errors",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gauge/charged_spin.py",
+  "kill": "A failed asymptotic scale comparison or finite motif convergence"
+ },
+ {
+  "id": "L3236",
+  "claim": "The reduced native Regge scalar with the optical mode constrained can be preserved by a finite-range intercell inverse-DeWitt kinetic symbol, leaving two physical tensor pairs",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gravity/tensor_dynamics.py",
+  "kill": "A failed scalar constraint bracket or negative reduced kinetic mode"
+ },
+ {
+  "id": "L3237",
+  "claim": "The full sheared-metric vertex-lumped lapse couples to the optical edge, making naive optical elimination incompatible with exact first-class lapse variation",
+  "status": "exact computed falsifier",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gravity/tensor_dynamics.py",
+  "kill": "A vanishing optical lapse coupling in the stated nonzero test"
+ },
+ {
+  "id": "L3238",
+  "claim": "Optimal rotation mismatch of two face frames is exactly their induced-metric Bures cost, and normal-only transport can leave a nonzero spherical holonomy twist",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/gravity/transport_shape.py",
+  "kill": "A failed Procrustes metric identity or twist-area relation"
+ },
+ {
+  "id": "L3239",
+  "claim": "Autonomous programmed packet clock implements a finite store dephase control uncompute process with the actual live ranks and retained archive tracked",
+  "status": "computed conditional",
+  "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/clock/packet_clock.py",
+  "kill": "A failed live-memory or coherent archive comparator"
  }
 ]

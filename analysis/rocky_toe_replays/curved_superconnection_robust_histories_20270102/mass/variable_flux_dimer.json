@@ -1,0 +1,641 @@
+{
+  "cases": [
+    {
+      "t": 0.08,
+      "g": 0.0002,
+      "theta": 0.0,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.0015256805475520486,
+          0.0010786552315146228,
+          0.0010786552315146228
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ]
+      ],
+      "minimum_positive_total": 0.0008190582159878002,
+      "maximum_positive_total": 0.0030572232336499774,
+      "nilpotence": 1.1973883477443713e-18,
+      "similarity_residual": 4.045147165693398e-17,
+      "parity_pairing_error": 3.903127820947816e-18,
+      "conditional_energy_commutator": 3.3288203033956196e-07,
+      "conditional_energy_initial": 0.0015256805475520488,
+      "conditional_energy_final": 0.0015256805474876771,
+      "total_energy_error": 8.673617379884035e-19,
+      "probability_different_conditional_gap": 1.439999999868387e-10,
+      "max_current_state_energy_change": 9.986460908868386e-09,
+      "max_current_state_initial_conditional_energy": 0.001051133621470064,
+      "max_current_state_total_energy_error": 4.336808689942018e-19,
+      "degree_one_transport_norm_ratio": 1.2065902503594546
+    },
+    {
+      "t": 0.08,
+      "g": 0.0002,
+      "theta": 0.8,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.0015256805475520486,
+          0.0010786552315146228,
+          0.0010786552315146228
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ]
+      ],
+      "minimum_positive_total": 0.0009924863963805073,
+      "maximum_positive_total": 0.004240395299700684,
+      "nilpotence": 1.4042933041991385e-18,
+      "similarity_residual": 3.917285768113005e-17,
+      "parity_pairing_error": 5.204170427930421e-18,
+      "conditional_energy_commutator": 9.016254815399656e-07,
+      "conditional_energy_initial": 0.0015256805475520488,
+      "conditional_energy_final": 0.0015256805474876771,
+      "total_energy_error": 4.336808689942018e-19,
+      "probability_different_conditional_gap": 1.439999999906514e-10,
+      "max_current_state_energy_change": 2.704876442076974e-08,
+      "max_current_state_initial_conditional_energy": 0.0010365469195578439,
+      "max_current_state_total_energy_error": 8.673617379884035e-19,
+      "degree_one_transport_norm_ratio": 1.0995533550389152
+    },
+    {
+      "t": 0.08,
+      "g": 0.002,
+      "theta": 0.0,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.0015256805475520486,
+          0.0010786552315146228,
+          0.0010786552315146228
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ]
+      ],
+      "minimum_positive_total": 0.000915122059410176,
+      "maximum_positive_total": 0.018560884443641873,
+      "nilpotence": 9.628433830162084e-18,
+      "similarity_residual": 3.2781114976760373e-16,
+      "parity_pairing_error": 2.7755575615628914e-17,
+      "conditional_energy_commutator": 2.7457066843888655e-06,
+      "conditional_energy_initial": 0.0015256805475520488,
+      "conditional_energy_final": 0.0015256805411148842,
+      "total_energy_error": 0.0,
+      "probability_different_conditional_gap": 1.4399999907133021e-08,
+      "max_current_state_energy_change": 8.237120001841278e-08,
+      "max_current_state_initial_conditional_energy": 0.001067011517976081,
+      "max_current_state_total_energy_error": 1.734723475976807e-18,
+      "degree_one_transport_norm_ratio": 1.2065902503594543
+    },
+    {
+      "t": 0.08,
+      "g": 0.002,
+      "theta": 0.8,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.0015256805475520486,
+          0.0010786552315146228,
+          0.0010786552315146228
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ],
+        [
+          0.0010786552315146228,
+          0.0006314290280865321,
+          0.0006314290280865321
+        ]
+      ],
+      "minimum_positive_total": 0.002251078018854314,
+      "maximum_positive_total": 0.10115324619944974,
+      "nilpotence": 2.5167495554444658e-17,
+      "similarity_residual": 3.1849480921452217e-16,
+      "parity_pairing_error": 1.457167719820518e-16,
+      "conditional_energy_commutator": 3.522405171504063e-05,
+      "conditional_energy_initial": 0.0015256805475520488,
+      "conditional_energy_final": 0.0015256805411148842,
+      "total_energy_error": 1.734723475976807e-18,
+      "probability_different_conditional_gap": 1.439999991506416e-08,
+      "max_current_state_energy_change": 1.0567202569102506e-06,
+      "max_current_state_initial_conditional_energy": 0.0010737609748749741,
+      "max_current_state_total_energy_error": 0.0,
+      "degree_one_transport_norm_ratio": 1.0995533550389145
+    },
+    {
+      "t": 0.035,
+      "g": 0.0002,
+      "theta": 0.0,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.00012846589852829305,
+          9.080950481525849e-05,
+          9.080950481525849e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ]
+      ],
+      "minimum_positive_total": 7.722908348863906e-05,
+      "maximum_positive_total": 0.0018389714806689068,
+      "nilpotence": 1.0561089157095869e-18,
+      "similarity_residual": 1.0132560264348305e-16,
+      "parity_pairing_error": 2.6020852139652106e-18,
+      "conditional_energy_commutator": 2.301038964064024e-08,
+      "conditional_energy_initial": 0.00012846589852829305,
+      "conditional_energy_final": 0.00012846589852287053,
+      "total_energy_error": 1.0842021724855044e-19,
+      "probability_different_conditional_gap": 1.4399999999075002e-10,
+      "max_current_state_energy_change": 6.903116891993208e-10,
+      "max_current_state_initial_conditional_energy": 8.98762277810644e-05,
+      "max_current_state_total_energy_error": 0.0,
+      "degree_one_transport_norm_ratio": 1.2066428335165587
+    },
+    {
+      "t": 0.035,
+      "g": 0.0002,
+      "theta": 0.8,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.00012846589852829305,
+          9.080950481525849e-05,
+          9.080950481525849e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ]
+      ],
+      "minimum_positive_total": 0.0002020193672915376,
+      "maximum_positive_total": 0.011532663206623895,
+      "nilpotence": 1.9058588420349975e-18,
+      "similarity_residual": 9.514117591876443e-17,
+      "parity_pairing_error": 1.5612511283791264e-17,
+      "conditional_energy_commutator": 3.4270352098617243e-07,
+      "conditional_energy_initial": 0.00012846589852829305,
+      "conditional_energy_final": 0.00012846589852287053,
+      "total_energy_error": 0.0,
+      "probability_different_conditional_gap": 1.4399999999149022e-10,
+      "max_current_state_energy_change": 1.0281105460843622e-08,
+      "max_current_state_initial_conditional_energy": 9.047040264589492e-05,
+      "max_current_state_total_energy_error": 8.673617379884035e-19,
+      "degree_one_transport_norm_ratio": 1.099592998158854
+    },
+    {
+      "t": 0.035,
+      "g": 0.002,
+      "theta": 0.0,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.00012846589852829305,
+          9.080950481525849e-05,
+          9.080950481525849e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ]
+      ],
+      "minimum_positive_total": 7.815227412637002e-05,
+      "maximum_positive_total": 0.017563519822165318,
+      "nilpotence": 4.2017664588869474e-18,
+      "similarity_residual": 3.2263366008962595e-16,
+      "parity_pairing_error": 2.0816681711721685e-17,
+      "conditional_energy_commutator": 2.2433781280013073e-07,
+      "conditional_energy_initial": 0.00012846589852829305,
+      "conditional_energy_final": 0.000128465897986041,
+      "total_energy_error": 3.469446951953614e-18,
+      "probability_different_conditional_gap": 1.4399999909115792e-08,
+      "max_current_state_energy_change": 6.73013434534435e-09,
+      "max_current_state_initial_conditional_energy": 9.005848088840634e-05,
+      "max_current_state_total_energy_error": 1.734723475976807e-18,
+      "degree_one_transport_norm_ratio": 1.2066428335165587
+    },
+    {
+      "t": 0.035,
+      "g": 0.002,
+      "theta": 0.8,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          0.00012846589852829305,
+          9.080950481525849e-05,
+          9.080950481525849e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ],
+        [
+          9.080950481525849e-05,
+          5.315248116130035e-05,
+          5.315248116130035e-05
+        ]
+      ],
+      "minimum_positive_total": 0.0004214425888023744,
+      "maximum_positive_total": 0.9301248736696557,
+      "nilpotence": 3.645766621058491e-17,
+      "similarity_residual": 8.809386291610995e-16,
+      "parity_pairing_error": 9.992007221626409e-16,
+      "conditional_energy_commutator": 2.9615841834676516e-05,
+      "conditional_energy_initial": 0.00012846589852829305,
+      "conditional_energy_final": 0.000128465897986041,
+      "total_energy_error": 0.0,
+      "probability_different_conditional_gap": 1.4399999913974384e-08,
+      "max_current_state_energy_change": 8.88362566698353e-07,
+      "max_current_state_initial_conditional_energy": 9.07758181369841e-05,
+      "max_current_state_total_energy_error": 5.551115123125783e-17,
+      "degree_one_transport_norm_ratio": 1.099592998158854
+    },
+    {
+      "t": 0.015,
+      "g": 0.0002,
+      "theta": 0.0,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          1.0122717778412354e-05,
+          7.155463202187891e-06,
+          7.155463202187891e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ]
+      ],
+      "minimum_positive_total": 6.159866435105554e-06,
+      "maximum_positive_total": 0.0017544136175656482,
+      "nilpotence": 5.1024652404552715e-19,
+      "similarity_residual": 1.4181842833951834e-16,
+      "parity_pairing_error": 2.8189256484623115e-18,
+      "conditional_energy_commutator": 1.766610168144145e-09,
+      "conditional_energy_initial": 1.0122717778412354e-05,
+      "conditional_energy_final": 1.0122717777985068e-05,
+      "total_energy_error": 4.336808689942018e-19,
+      "probability_different_conditional_gap": 1.4399999999091512e-10,
+      "max_current_state_energy_change": 5.2998305042160486e-11,
+      "max_current_state_initial_conditional_energy": 7.096687659942795e-06,
+      "max_current_state_total_energy_error": 1.0842021724855044e-19,
+      "degree_one_transport_norm_ratio": 1.206644797667365
+    },
+    {
+      "t": 0.015,
+      "g": 0.0002,
+      "theta": 0.8,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          1.0122717778412354e-05,
+          7.155463202187891e-06,
+          7.155463202187891e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ]
+      ],
+      "minimum_positive_total": 3.471625247913657e-05,
+      "maximum_positive_total": 0.1173950171631629,
+      "nilpotence": 3.528861115657773e-18,
+      "similarity_residual": 3.0004497670021537e-16,
+      "parity_pairing_error": 1.1102230246251565e-16,
+      "conditional_energy_commutator": 2.950611509380246e-07,
+      "conditional_energy_initial": 1.0122717778412354e-05,
+      "conditional_energy_final": 1.0122717777985066e-05,
+      "total_energy_error": 0.0,
+      "probability_different_conditional_gap": 1.43999999991395e-10,
+      "max_current_state_energy_change": 8.851816557123798e-09,
+      "max_current_state_initial_conditional_energy": 7.153390831446832e-06,
+      "max_current_state_total_energy_error": 0.0,
+      "degree_one_transport_norm_ratio": 1.0995944790593843
+    },
+    {
+      "t": 0.015,
+      "g": 0.002,
+      "theta": 0.0,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          1.0122717778412354e-05,
+          7.155463202187891e-06,
+          7.155463202187891e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ]
+      ],
+      "minimum_positive_total": 6.165725511401e-06,
+      "maximum_positive_total": 0.01747912302714119,
+      "nilpotence": 6.507313722525464e-18,
+      "similarity_residual": 2.816637196595816e-15,
+      "parity_pairing_error": 2.7755575615628914e-17,
+      "conditional_energy_commutator": 1.76285442628294e-08,
+      "conditional_energy_initial": 1.0122717778412354e-05,
+      "conditional_energy_final": 1.0122717735683889e-05,
+      "total_energy_error": 0.0,
+      "probability_different_conditional_gap": 1.4399999909267167e-08,
+      "max_current_state_energy_change": 5.288563248675207e-10,
+      "max_current_state_initial_conditional_energy": 7.097927028117175e-06,
+      "max_current_state_total_energy_error": 0.0,
+      "degree_one_transport_norm_ratio": 1.2066447976673647
+    },
+    {
+      "t": 0.015,
+      "g": 0.002,
+      "theta": 0.8,
+      "conditional_target": [
+        [
+          2.9999999999999973,
+          2.1206147584281827,
+          2.120614758428183
+        ],
+        [
+          2.1206147584281827,
+          1.2412295168563665,
+          1.241229516856366
+        ],
+        [
+          2.1206147584281823,
+          1.2412295168563658,
+          1.2412295168563665
+        ]
+      ],
+      "conditional_dimer_gaps": [
+        [
+          1.0122717778412354e-05,
+          7.155463202187891e-06,
+          7.155463202187891e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ],
+        [
+          7.155463202187891e-06,
+          4.18820694631337e-06,
+          4.18820694631337e-06
+        ]
+      ],
+      "minimum_positive_total": 4.136316172302164e-05,
+      "maximum_positive_total": 11.523865621400407,
+      "nilpotence": 1.1729403411000554e-16,
+      "similarity_residual": 2.9084174153796414e-15,
+      "parity_pairing_error": 1.1546319456101628e-14,
+      "conditional_energy_commutator": 2.9137712132935207e-05,
+      "conditional_energy_initial": 1.0122717778412354e-05,
+      "conditional_energy_final": 1.0122717735683887e-05,
+      "total_energy_error": 3.469446951953614e-18,
+      "probability_different_conditional_gap": 1.4399999913865411e-08,
+      "max_current_state_energy_change": 8.568542150690161e-07,
+      "max_current_state_initial_conditional_energy": 7.155255363892307e-06,
+      "max_current_state_total_energy_error": 8.881784197001252e-16,
+      "degree_one_transport_norm_ratio": 1.099594479059385
+    }
+  ],
+  "scope": "Supplied twisted hopping target and physically paired dimer branch, finite exact joint positive cochain parent; no full many-body reciprocal fermion gauge field or continuum prediction."
+}

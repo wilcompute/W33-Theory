@@ -1,0 +1,150 @@
+{
+  "exact_integer_checks": 2400,
+  "strict_improvements_over_dimension_product": 255,
+  "controls": [
+    {
+      "D": 3,
+      "C": 3,
+      "d": 3,
+      "f": 1,
+      "bound": 0.3333333333333333,
+      "uniform_score": 0.33333333333333354,
+      "fidelity": 0.33333333333333354,
+      "max_branch_error": 6.661338147750939e-16,
+      "trace_lower": 0.42264973081037427
+    },
+    {
+      "D": 3,
+      "C": 3,
+      "d": 5,
+      "f": 2,
+      "bound": 0.8888888888888888,
+      "uniform_score": 0.8888888888888893,
+      "fidelity": 0.8888888888888893,
+      "max_branch_error": 6.661338147750939e-16,
+      "trace_lower": 0.057190958417936644
+    },
+    {
+      "D": 3,
+      "C": 3,
+      "d": 2,
+      "f": 3,
+      "bound": 0.6666666666666666,
+      "uniform_score": 0.6666666666666667,
+      "fidelity": 0.6666666666666666,
+      "max_branch_error": 1.1102230246251565e-16,
+      "trace_lower": 0.18350341907227397
+    },
+    {
+      "D": 3,
+      "C": 3,
+      "d": 9,
+      "f": 1,
+      "bound": 1.0,
+      "uniform_score": 1.0000000000000007,
+      "fidelity": 1.0,
+      "max_branch_error": 6.661338147750939e-16,
+      "trace_lower": 0.0
+    },
+    {
+      "D": 2,
+      "C": 4,
+      "d": 3,
+      "f": 2,
+      "bound": 0.75,
+      "uniform_score": 0.7499999999999998,
+      "fidelity": 0.7499999999999997,
+      "max_branch_error": 3.3306690738754696e-16,
+      "trace_lower": 0.1339745962155614
+    },
+    {
+      "D": 2,
+      "C": 4,
+      "d": 2,
+      "f": 2,
+      "bound": 0.5,
+      "uniform_score": 0.49999999999999983,
+      "fidelity": 0.4999999999999999,
+      "max_branch_error": 3.3306690738754696e-16,
+      "trace_lower": 0.2928932188134524
+    },
+    {
+      "D": 3,
+      "C": 2,
+      "d": 2,
+      "f": 1,
+      "bound": 0.3333333333333333,
+      "uniform_score": 0.33333333333333337,
+      "fidelity": 0.3333333333333334,
+      "max_branch_error": 1.1102230246251565e-16,
+      "trace_lower": 0.42264973081037427
+    },
+    {
+      "D": 3,
+      "C": 2,
+      "d": 4,
+      "f": 1,
+      "bound": 0.6666666666666666,
+      "uniform_score": 0.6666666666666671,
+      "fidelity": 0.6666666666666671,
+      "max_branch_error": 6.661338147750939e-16,
+      "trace_lower": 0.18350341907227397
+    },
+    {
+      "D": 3,
+      "C": 2,
+      "d": 4,
+      "f": 2,
+      "bound": 1.0,
+      "uniform_score": 1.0000000000000007,
+      "fidelity": 1.0,
+      "max_branch_error": 6.661338147750939e-16,
+      "trace_lower": 0.0
+    },
+    {
+      "D": 2,
+      "C": 2,
+      "d": 1,
+      "f": 1,
+      "bound": 0.25,
+      "uniform_score": 0.24999999999999994,
+      "fidelity": 0.24999999999999994,
+      "max_branch_error": 1.1102230246251565e-16,
+      "trace_lower": 0.5
+    },
+    {
+      "D": 1,
+      "C": 9,
+      "d": 3,
+      "f": 1,
+      "bound": 0.3333333333333333,
+      "uniform_score": 0.3333333333333333,
+      "fidelity": 0.3333333333333333,
+      "max_branch_error": 0.0,
+      "trace_lower": 0.42264973081037427
+    },
+    {
+      "D": 1,
+      "C": 9,
+      "d": 4,
+      "f": 2,
+      "bound": 0.8888888888888888,
+      "uniform_score": 0.8888888888888891,
+      "fidelity": 0.8888888888888888,
+      "max_branch_error": 0.0,
+      "trace_lower": 0.057190958417936644
+    },
+    {
+      "D": 1,
+      "C": 9,
+      "d": 3,
+      "f": 3,
+      "bound": 1.0,
+      "uniform_score": 1.0000000000000002,
+      "fidelity": 1.0,
+      "max_branch_error": 0.0,
+      "trace_lower": 0.0
+    }
+  ],
+  "scope": "Fidelity upper bound for normalized causal Choi state under any hybrid memory; equality for freely prepared canonical Bell+flag state task. Causal approximate target may have stricter bounds."
+}

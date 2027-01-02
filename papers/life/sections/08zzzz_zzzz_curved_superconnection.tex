@@ -1,0 +1,123 @@
+\section{Curved gauge superconnection, tensor geometry and robust temporal histories}
+\label{sec:curved_superconnection}
+We test whether the reciprocal vacuum mismatch found in the previous pass admits an actual joint nilpotent differential, and whether its physical costs can be removed. In parallel we examine generated magnetic response, gravitational tensor geometry, charged matter sources and local autonomous clocks. The following statements specify exact finite or controlled asymptotic models, not an experimentally established theory of everything.
+
+\subsection{Robust temporal resource limits: a practical four-slot test}
+The preceding exact hybrid-memory result permits simultaneous cutwise compression of a stabilizer comb. A target cut needs coherent Bell dimension \(D=q^e\) and a uniform distinguishable classical label of cardinality \(C=q^c\). Exact reproduction by \(d\) coherent levels and \(f\) classical values requires \(f\lfloor d/D\rfloor\ge C\). We now extend this to an operational bound against arbitrary imperfect nonstabilizer competitors.
+
+Let \(s=\lfloor d/D\rfloor\) and \(r=d\bmod D\). Define the rational bound
+\[
+ B=\frac{\min(C,fs)+(r/D)\min(f,\max(0,C-fs))}{C}.
+\]
+If \(J\) is the target normalized Choi state and \(J'\) any causal competitor with the stated hybrid memory resources, then its squared Uhlmann fidelity satisfies
+\[
+ F(J,J')\le B,\qquad \tfrac12\|J-J'\|_1\ge1-\sqrt B .
+\]
+Use the fixed target's local decoders to obtain the earlier label, later label, and Bell-factor success event. For any classical flag \(j\), the future decoder defines a trace-nonincreasing CP map \(\Lambda_{\alpha j}\) from memory to the Bell factor, conditioned on the later label. Its Bell test effect is \((\mathrm{id}\otimes\Lambda_{\alpha j}^*)(\Phi_D)\); its trace equals \(\operatorname{tr}\Lambda_{\alpha j}^*(I)/D\). Therefore the joint success conditional on \((\alpha,j)\) is at most \(h_{\alpha j}=\min(1,\operatorname{tr}\Lambda_{\alpha j}^*(I)/D)\). Each flag has total budget \(\sum_\alpha h_{\alpha j}\le d/D\). Assign every earlier label to its best flag: the integer allocation is bounded by filling \(s\) full labels per flag then one partial label worth \(r/D\). This is precisely \(CB\). For the competing possibly biased label marginal \(p_\alpha\), individual joint success probabilities are at most \(p_\alpha\max_j h_{\alpha j}\). Fidelity monotonicity under the fixed Bell/flag measurement and Cauchy--Schwarz prove the stated inequality. \C{L3217} Orthogonal block packing and truncated Bell preparation attain it for the canonical state-preparation task. An arbitrary causal approximate comb may have additional restrictions. The exact integer allocations and actual CPTP decoders were verified.
+
+A concrete four-slot temporal qutrit test illustrates why this matters. First the engine accepts one half of a Bell qutrit pair, retaining it internally while returning a fixed output. Second it accepts an independently and secretly randomized classical ternary input, and again returns a fixed output. Third it releases the earlier quantum state, and fourth it releases the earlier classical label. The exact causal stabilizer filtration has successive internal costs \((3,1),(3,3),(1,3)\). Record Bell projection success on the untouched external reference and third output, jointly with equality between the fourth output and second input. The ideal score is unity. With one internal qutrit and no classical side memory, it cannot exceed \(1/3\); with a qutrit and two classical values, or two coherent levels and three classical values, it cannot exceed \(2/3\). \C{L3218} This certifies operational temporal storage for the specified intervention test, not the ontology of a universal photon. Any hidden coherent or classical records count toward the memory budget.
+
+Lastly, for a pure globally closed history let the target prefix Choi rank be \(q^a\), the live hybrid memory physical dimension at most \(fd\), and the retained archive dimension \(K\). A rank-limited competitor to a uniform rank-\(q^a\) target has squared fidelity at most \(fdK/q^a\), capped at unity, by measuring its support. Thus fidelity at least \(\eta\) requires
+\[
+ fdK\ge\eta q^a .
+\]
+For the canonical extracted live hybrid prefix with Bell exponent \(e\), the archive alone obeys \(K\ge\eta q^{a-e}\). \C{L3219} Even a memoryless fully depolarizing qutrit process needs almost \(3^{2k}\) retained levels after \(k\) slots at 99 percent fidelity, if the closed world starts pure and retains every record. Approximate accuracy therefore does not erase the distinction between operational temporal memory and a physical archive. The result is not a universal thermodynamic entropy law.
+
+
+\subsection{Curvature in a joint nilpotent gauge differential}
+The preceding positive reciprocal electric link frustrated the different conditional supersymmetric matter vacua. An exact joint supercharge is possible if curvature is allowed to act on paired excitations rather than on the vacuum cohomology. Let \(q\) be a matter differential with \(q^2=0\), and \(h\) its contracting homotopy, satisfying
+\[
+ qh+hq=I-P_{\rm vac},\quad h^2=0.
+\]
+In a configuration cochain complex let \(d\) be an odd covariant differential raising geometric degree, not assumed flat. When it preserves the matter contraction and its curvature acts trivially on vacuum cohomology, the total differential can be corrected by the curvature interaction \(-d^2h\) with the appropriate matter grading. In the acyclic matter pair with \(q\) of amplitude \(r\), the exact block form (in consistent degree convention) is simply
+\[
+ {\cal D}=\begin{pmatrix}d&-d^2/r\\r I&-d\end{pmatrix},
+ \qquad {\cal D}^2=0.
+\]
+This is a direct matrix identity regardless of the higher powers of the nonflat connection. Its Hermitian positive parent is \(H=\{{\cal D},{\cal D}^\dagger\}/2\). \C{L3220} This resembles a representation up to homotopy rather than an ordinary flat gauge representation. The correction is an actual higher-cell interaction and is supplied by the contraction identity; it is not obtained simply by decorating ordinary electric links.
+
+The correction also carries a cost. For a triangular or square gauge block with two consecutive components \(d_0,d_1\), the middle differential factors exactly as
+\[
+ \begin{pmatrix}-d_0&rI\\-d_1d_0/r&d_1\end{pmatrix}
+ =\begin{pmatrix}I\\d_1/r\end{pmatrix}
+  \begin{pmatrix}-d_0&rI\end{pmatrix}.
+\]
+If curvature has full rank on the color block, its nonzero squared singular values divide into stiff inverse-\(r^2\) and soft \(r^2\) groups at small \(r\). In the positive parent, the matter scale is \(\epsilon=r^2/2\), so nonzero curvature at fixed connection strength requires inverse-soft-scale stiffness while the soft supersymmetric pairs persist. \C{L3221} Exact parity pairing remains a problem for a model of observed matter without light bosonic partners. In any physical sector reducing the supercharge, its adjoint and total parity, the normalized operator \((D+D^\dagger)/\sqrt{2E}\) pairs all positive levels; a Gauss projection preserving that algebra cannot remove just one partner. This total grading is not yet physical Bose--Fermi statistics.
+
+To demonstrate a full finite gauge configuration complex, use the physical Gauss quotient of two joined ternary loops (729 raw angle states, nine independent configurations). Fill their configuration triangles with higher cochains. On the resulting contractible product, the vacuum line has trivial transport and a single zero-energy state; the two excitation color rotations need not commute. This gives a nonflat positive joint supercharge with exactly matched parity, not the previous trivial pure gauge conjugation on all matter states. \C{L3222} Filling the configuration cells and retaining form ancillas are extra resources, not a derived spatial gauge theory.
+
+For nonuniform conditional dimer gaps, let \(R\) be an invertible positive matrix of local matter amplitudes. An exact construction requiring no commutation of \(R\) and \(d\) is
+\[
+ {\cal D}=\begin{pmatrix}d&-d^2R^{-1}\\R&-RdR^{-1}\end{pmatrix}
+ =S\begin{pmatrix}0&0\\R&0\end{pmatrix}S^{-1},
+ \quad S=\begin{pmatrix}I&dR^{-1}\\0&I\end{pmatrix}.
+\]
+The nilpotence is now immediate. Using actual flux-twisted finite hopping targets to supply \(R\), exact finite evolution transfers conditional matter energy while the total Hamiltonian energy remains fixed. \C{L3223} This is genuine coupled dynamics in the finite cochain model. It still needs an origin for the color connection, the higher-cell rules and the soft-partner breaking, before it can be identified with a local relativistic gauge theory.
+
+\subsection{Controlled transverse modes in the generated magnetic interaction}
+Use the square-ring interaction generated in the prior charged model, extending each binary link to a spin-\(S\) multiplet. In the stated pure kinetic spin extension the Hamiltonian is proportional to \(-K/S^3\) times the sum of four-link ladder products and their adjoints. For uniform Gauss count, the exact classical minimum has central polarization \(c=-0.1220934899\) and common axial polarization \(a=-0.1463177517\), with \(c=-1-6a\) and
+\[
+ 38a^3+9a^2-20a-3=0 .
+\]
+A supporting tangent argument establishes the occupation minimum, not just a stationary ansatz. \C{L3224} The curvature of the ring amplitude with respect to occupation provides its own positive electric quadratic form.
+
+At each nonzero momentum the seven edge types and two Gauss rows leave five physical harmonic modes. The lattice curl has precisely two acoustic and three optical branches. Along a coordinate axis write \(p=1-c^2\), \(u=1-a^2\); each transverse mode is governed by
+\[
+ E(k)=2K[(p/u)(1+a^2)+4+2a^2(1+\cos k)],\quad
+ B(k)=8Ku^2\sin^2(k/2),\quad \omega(k)=\sqrt{E(k)B(k)}.
+\]
+Its electric probe variance is \(\omega/E\), and its static susceptibility is \(2/E\). Thus the tested harmonic speed is about \(4.4259K\), with susceptibility tending to \(0.195548/K\) and residue linear in \(|k|\). \C{L3225} This is a sharp transverse pole in the controlled quadratic spin-wave extension; it is not proof of an infinite-volume spin-half Coulomb phase.
+
+
+A microscopic extension by symmetric hopping flavors gives a second distinct controlled route. For each spin-\(S\) link, the second-order pair of allowed exchanges is proportional to \(S^+S^-+S^-S^+=2[S(S+1)-m^2]\). With charge cost \(\Delta\) this gives a positive electric occupation term \(t^2 m^2/\Delta\) (constant for spin one-half), and the fourth-order alternating square retains coefficient \((5/2)t^4/\Delta^3\) times the unnormalized ladder product. \C{L3234} Thus electric and magnetic coefficients are both derived from the same primitive hopping. Take \(t/\Delta=S^{-p}\) at each fixed finite 3D graph, with \(4/3<p<2\). The bare charge mixing \(tS/\Delta\) vanishes, the magnetic-to-electric ratio grows as \((S^2t/\Delta)^2\), and the sixth-order remainder divided by the harmonic energy scale is \(O(S^{4-3p})\). The local variations of the fourth-order potential are also suppressed on the oscillator fluctuation scale. \C{L3235} The resulting fixed-volume large-spin quantum oscillator limit has leading speed \(\sqrt{10}(48/49)S^2t^3/\Delta^2\) in this graph normalization. It can then be refined in spatial volume; the order of limits matters. It does not prove the pure spin-half or a fixed-ratio thermodynamic limit.
+
+\subsection{An exact tensor subspace of the actual Regge Hessian}
+The scalar twist of the previous pass generates curvature but no independent linearized tensor at the flat reference. Reconsider the seven squared-length variations of the Freudenthal cube. In centered momentum variables a finite-range local optical relation has the row
+\[
+ C_i=\cos((k_j-k_k)/2),\quad
+ C_{ij}=-\cos(k_k/2),\quad C_{123}=1 .
+\]
+Here the first three labels are axial edges, the next three face diagonals, and the last the body diagonal. The row annihilates the actual vertex displacement symbol because of sine addition, at every finite momentum including the zone boundary. \C{L3226} One can therefore retain six independent metric coordinates without eliminating any geometric vertex gauge directions. Use an invertible local triangular lift with
+\[
+ h_i=e^{ik_i/2}g_{ii},\quad
+ h_{ij}=e^{i(k_i+k_j)/2}(g_{ii}+g_{jj})+2g_{ij},
+ \quad h_{123}=-\sum_{d\ne123}C_dh_d+b .
+\]
+Direct differentiation of genuine Regge dihedral angles and exact Laurent polynomial arithmetic show that the actual flat spatial Hessian in these coordinates factors into a staggered Fierz--Pauli tensor block and a decoupled algebraic optical block. \C{L3227} This is stronger than a naive midpoint metric projection, which mixed the optical direction. Combining the spatial tensor block with a compatible supplied curvature kinetic matrix can test two finite linear polarizations; it does not derive nonlinear refoliation or Einstein dynamics. In particular the full native sheared-metric lapse density has an optical contribution and the condition \(b=0\) must be enforced or derived rather than silently eliminated from the lapse-coupled action.
+
+
+After the optical holonomic condition is imposed, the vertex-lumped native scalar row is the reduced tensor Hessian contracted with an effective spectral metric \(b_{ii}=g_{ii}\), \(b_{ij}=g_{ij}\cos((k_i+k_j)/2)\), up to a pure gauge vector. For the native \(g=I-J/4\) it remains uniformly positive. A corresponding intercell inverse-DeWitt kinetic map preserves the scalar constraint, yielding two physical tensor pairs with exactly degenerate finite-frequency dispersion \(\omega^2=\det(b)\,\hat k^T b^{-1}\hat k/(4\det g)\). \C{L3236} It is essential that the optical constraint be justified independently: varying the full sheared-metric lapse before imposing it gives a nonzero optical-lapse cross term and, upon elimination, a lapse-squared term rather than an exact Lagrange multiplier. \C{L3237} This delineates the conditional tensor completion from a derivation of the actual full nonlinear lattice Hamiltonian.
+
+
+An independent face transport calculation makes the missing geometric information explicit. For oriented face frame matrices \(A,B\) of size \(3\times2\), minimizing \(\|B-RA\|_F^2\) over proper rotations gives
+\[
+ \operatorname{tr}(A^TA)+\operatorname{tr}(B^TB)
+ -2\operatorname{tr}\sqrt{(A^TA)^{1/2}(B^TB)(A^TA)^{1/2}}.
+\]
+This is the Bures--Procrustes induced-metric cost. Even with matching face shape, merely aligning normals can leave an in-plane twist equal in the controlled shear construction to the oriented spherical triangle area. \C{L3238} Thus the record needed for geometric transport is more than a normal direction or scalar area.
+
+\subsection{A genuinely local approximate autonomous clock}
+The previous exact static digit-clock theorem imposed a growing interaction-time budget even with coherent memory. An escape is to use a finite packet rather than an exactly localized digit. On a physical one-dimensional ring choose the unitary covariant nearest-neighbor transport \(T\), with identity transport inside each clock cell and the actual scheduled gate on its boundary. Use a static Hermitian finite-range polynomial in \(T,T^\dagger\). For range \(2r-1\), a binomial majority polynomial can define the dispersion derivative
+\[
+ h_r'(k)=2\Pr[\operatorname{Bin}(2r-1,(1+\cos k)/2)\ge r]-1 .
+\]
+Its magnitude never exceeds one, and the first derivative deficit near zero is order \(k^{2r}\). Choose discrete compact smooth packets by repeated convolution of a box of width \(b\). Exactly disjoint packets give orthogonal time labels; a physical cell length proportional to \(b\) supplies enough guard space that their relevant finite differences also stay inside each cell. At tick duration equal to that cell length divided by velocity \(v\), the ideal transported label executes precisely its programmed boundary gate. The actual static finite-range polynomial differs on the whole encoded clock-payload subspace by at most a constant times \(b^{-2r}\) per tick. After \(n\) ticks the norm error is bounded by \(O(n/b^{2r})\), independent of payload size and of the monodromy of the supplied noncommuting gates. \C{L3228} This is an autonomous approximate program on actual local degrees of freedom, escaping the exact site-by-site winding obstruction by encoding time in a spatial packet. The clock graph, initial packet, program gates and overall speed remain inputs. The finite 40-label full-cycle controls attain errors about 1.14e-7 at range five and 2.54e-10 at range nine. An explicit 21,870-dimensional clock/payload store--dephase--control--uncompute process retains the archive rather than discarding it, with live ranks three, three, one through the tested stages. \C{L3239}
+
+The same bounded-velocity stencil can be used in physical field comparators. Define \(d_r(k)=2h_r(k/2)\), with a periodic complex gradient obtained from \(d_r\sin(k/2)+i d_r\cos(k/2)\). Its components commute, its curl annihilates its gradient, and the curl-square equals \(|D|^2I-DD^\dagger\). The Maxwell frequency is \(v\sqrt{\sum_i d_r(k_i)^2}\) with exactly two transverse modes for each nonzero momentum. A supplied eight-component Clifford representation implements the corresponding finite-range Dirac Hamiltonian with periodic sine and cosine companions, giving
+\[
+ E^2=m^2+v^2\sum_i d_r(k_i)^2.
+\]
+There is only the desired momentum node at zero mass and the group velocity magnitude is everywhere at most \(v\). \C{L3229} Higher-order stencils improve the common cone without auxiliary speed tuning. This separable ansatz requires six anticommuting Hermitian generators by the independent odd/even momentum functions; a complex Clifford representation therefore has dimension at least eight. It uses an enlarged vectorlike spinor with internal multiplicity, not a proof of a single interacting Weyl species, observed light speed, or autonomy of the field dynamics itself.
+
+The high-order common-cone construction also extends the previously supplied linear staggered gravitational regulator: replace its commuting difference symbols by the same higher-order half-staggered stencil. Exact bracket identities retain four first-class constraints per nonzero mode, and two transverse-traceless canonical pairs, sharing the Maxwell frequency. \C{L3233} This explicit linear model is a comparator, not the nonlinear gravitational dynamics derived from the native Regge action.
+
+\subsection{Exact algebraic obstructions to a small native mass source}
+In the rational two-cubics seven-term monad comparator examined previously, the ambient tear is finite. Instead of checking just one sufficient residue witness, compute the entire tear algebra on an affine chart containing its length-nine scheme. Cancelling the monad's left line gives an almost complete-intersection Koszul description. On the exact comparison, the first Koszul homology is the annihilator of the remaining generator in an auxiliary finite complete-intersection quotient. This produces necessary and sufficient local cup coordinates. The nine ambient ten classes span the entire tear algebra; the barred classes have character-sector residue ranks \((3,2,3)\), with one universal locally unobstructed direction in the middle sector. Neither lepton nor the other barred sector has such a direction. \C{L3230} The two light up-null directions have vanishing local cup products with every lepton-bar class in this exact member, but not all other matter directions. These are ambient cohomological conditions, not an evaluated physical charged-instanton amplitude.
+
+More strongly, the length-nine tear splits into local pieces of lengths two and seven. The length-seven algebra has a three-dimensional socle, with one copy of each ternary character. Any invariant scalar trace in the required degree annihilates the two nontrivial character socle vectors even after arbitrary multiplication by any element of the algebra. They are exactly the missing two up-pairing directions. Thus no source that factors through the same fixed tear algebra multiplication and a deck-compatible scalar trace can lift the active up pairing to rank three. \C{L3231} This obstruction is independent of perturbing scalar trace coefficients. A genuinely new nonmultiplicative pairing, altered monad/geometry, or different physical insertion mechanism is required. The statement does not exclude all possible quantum corrected Yukawa couplings; the rational fixture's full physical Calabi--Yau metric and gauge-deformation realization are not derived.
+
+The obstruction persists under a larger local operator class: any derivation of a finite local Artin algebra preserves its maximal ideal and its socle, as does multiplication by an algebra element in the relevant ideals. Thus applying combinations of local multiplications and derivations to the old two inputs and then multiplying still annihilates the socle nulls against the opposing maximal-ideal sector. This is verified for the actual deck-character derivations; their dimensions are \((4,3,3)\). \C{L3232} It is not a prohibition on nonlocal quantum corrections or operations introducing new geometry.
+
+Parallel Pass 13208 arrived during this analysis and corrects the earlier wrapped-string mass-source proposal: in its GLSM argument the relevant wrapped-sphere field has no zero modes, and the corrections considered there vanish. The independent tear-socle obstruction is algebraic and complements that physical argument rather than replacing it. Superpartner-loop sources can leave the old scalar multiplication algebra and therefore merit independent tests; the observed mass and CP hierarchy still needs a derived source.
+
+
