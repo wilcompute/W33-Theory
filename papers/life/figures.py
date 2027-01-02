@@ -608,3 +608,14 @@ b36.axvline(np.exp(-2 * np.pi), color="#888888", lw=1, ls="--"); b36.text(np.exp
 for x, t in ((a36, "second knob q"), (b36, "size of the tiny source (bottom = 1)")):
     x.axhline(1, color="#444444", lw=1); x.set_xlabel(t); x.set_ylabel("computed / measured"); x.legend(fontsize=8, frameon=False, loc="lower left" if x is a36 else "upper left"); x.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(os.path.join(H, "fig_ninth.pdf")); fig.savefig(os.path.join(H, "fig_ninth.png"), dpi=110)
+
+# pass 13207: points or a line; twelve numbers
+w37 = json.load(open(D8 + "/toe_pass13207_whole.json")); c37 = json.load(open(D8 + "/toe_pass13207_control.json")); m37 = {x["support"]: max(x["lifted"]) for x in c37["safe"] + c37["others"]}; f37 = json.load(open(D8 + "/toe_pass13207_fit.json"))[0]
+fig, (a37, b37) = plt.subplots(1, 2, figsize=(10, 4.4), gridspec_kw=dict(width_ratios=[1, 1.15])); j37 = np.random.default_rng(0)
+for t, g, lab, col, mk in (("points", "safe", "proton safe (24)", "#1f77e0", "o"), ("points", "others", "other, torn at points (32)", "#a8a8a2", "o"), ("line", "others", "other, torn along a line (5)", "#eda100", "D")):
+    q37 = [x for x in w37 if x["tear"] == t and x["group"] == g]; a37.semilogy([x["missing"][2] + .25 * (j37.random() - .5) for x in q37], [max(m37[x["support"]], 1e-15) for x in q37], mk, ms=8, color=col, markeredgecolor="white", label=lab)
+a37.set_xlabel("size of the tear (missing polynomials of degree 7)"); a37.set_ylabel("largest coupling of three lifted waves"); a37.legend(fontsize=8, frameon=False, loc="center left")
+n37 = dict(ut="up / top", ct="charm / top", db="down / bottom", sb="strange / bottom", etau="electron / tau", mutau="muon / tau", btau="bottom / tau", Vus="mixing 1-2", Vcb="mixing 2-3", Vub="mixing up-bottom", Vtd="mixing top-down", J="matter antimatter J"); g37 = dict(ut=7e-6, ct=.003, db=9e-4, sb=.018, etau=2.8e-4, mutau=.059, btau=.8, Vus=.225, Vcb=.04, Vub=.0035, Vtd=.0086, J=3e-5); y37 = np.arange(12)[::-1]
+b37.axvspan(.5, 2, color="#eeeeea", lw=0); b37.axvline(1, color="#444444", lw=1); b37.semilogx([abs(f37["numbers"][k]) / g37[k] for k in n37], y37, "D", ms=7, color="#1f77e0", markeredgecolor="white"); b37.set_xlim(.2, 5); b37.set_xticks([.25, .5, 1, 2, 4]); b37.set_xticklabels(["1/4", "1/2", "1", "2", "4"]); b37.minorticks_off(); b37.set_yticks(y37); b37.set_yticklabels(list(n37.values())); b37.set_xlabel("computed / measured")
+for x in (a37, b37): x.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(os.path.join(H, "fig_torn.pdf")); fig.savefig(os.path.join(H, "fig_torn.png"), dpi=110)

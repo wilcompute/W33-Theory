@@ -22223,5 +22223,54 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13206_twoloop.py",
   "kill": "an independent two loop code with a different gap"
+ },
+ {
+  "id": "L3176",
+  "claim": "In the two cubics model every matter wave can be continued from the hidden space to the surrounding projective space and only the down type Higgs cannot",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13207_who.py",
+  "kill": "a member in which a matter wave fails to lift"
+ },
+ {
+  "id": "L3177",
+  "claim": "If the field is torn on the surrounding space only at points then three waves that can be continued have no coupling because local cohomology of a point starts in degree five while a line leaves room for a coupling",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13207_whole.py",
+  "kill": "an error in the exact sequence"
+ },
+ {
+  "id": "L3178",
+  "claim": "In 61 of 61 variants the rule holds as all 24 safe ones lift and are torn at nine points while 32 others fail to lift and the last 5 are torn along a line",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13207_whole.py",
+  "kill": "one variant that breaks the rule"
+ },
+ {
+  "id": "L3179",
+  "claim": "The sum of string contributions over all lines vanishes for three matter particles by the residue theorem if the waves can be switched on together on the surrounding space while masses are not covered by the argument",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/toe_pass13207_lines.py",
+  "kill": "a computed non zero sum for three matter particles"
+ },
+ {
+  "id": "L3180",
+  "claim": "One source of one absolute size near two hundred thousandths of the top coupling brings up and down masses and the top to down mixing and the matter antimatter number near their measured values together",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13207_onesource.py",
+  "kill": "the same draws with another outcome"
+ },
+ {
+  "id": "L3181",
+  "claim": "With harmonic waves along the field and inherited lengths the eight numbers of the best world of 13205 stay within a factor of five of the measured ones",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13207_fibre.py",
+  "kill": "the same with the Yang Mills lengths"
+ },
+ {
+  "id": "L3182",
+  "claim": "With the gluino to wino ratio that unification itself gives the force gap at scalar partners of ten to one hundred million GeV is below one tenth of a unit",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13207_gap.py",
+  "kill": "an independent two loop code with a different gap"
  }
 ]
