@@ -1,0 +1,90 @@
+\section{Does a copying world have gravity?}
+\label{sec:copyworld}
+This section leaves strings behind. It asks one question and gives it a fair exam. Suppose the world is nothing but small memories that copy each other. Is gravity forced to appear?
+
+We wrote the exam questions down and published them \emph{before} we computed anything. That way we could not move the goal afterwards. The result is two passes and two failures on that list, a third failure that we found later, and one lesson that we did not expect.
+
+\subsection{The smallest copying world}
+Picture a huge three-dimensional chess board. In each cell sits one bit: black or white. At every tick some cells look at a random neighbour and copy its colour. That is all.
+
+Now put in one thing that never forgets: a ball of cells that stay black for ever. What happens around it?
+
+To find the colour of a far cell, ask where its colour came from. It was copied from a neighbour, which copied it from another neighbour, and so on. This line of ancestors wanders about like a drunken sailor. If it ends on the ball, the cell is black. If it wanders off for ever, the cell is black or white with equal chance. So the \emph{lean} towards black, which we call $u$, is the chance that the wandering line hits the ball. In three dimensions this chance falls as one over the distance. That is exactly the shape of Newton's gravity field. Our computer world shows it (Figure~\ref{fig:copyworld}, left).
+
+\subsection{Clocks and rulers made of copies}
+The parallel work in this project found how to read time and length in such a world (the reports of 1 and 2 January 2027). We use their result and give them the credit. Two neighbours agree with chance $q=(1+u)/2$ and disagree with chance $p=(1-u)/2$.
+\begin{itemize}
+\item \emph{Clock.} A disagreement is an event: something can change. If all agree, nothing ever happens. Let the local clock run at the rate $p/q$.
+\item \emph{Ruler.} A length is confirmed by two matches, so lengths are scaled by $(2q)^2$.
+\end{itemize}
+With these two rules the space around one ball is exactly the space that Einstein's theory gives around one mass. Near the ball clocks run slow. On the ball itself all bits agree for ever, so the clock stands still. In Einstein's theory that place is called a horizon, the edge of a black hole. In the copying world a horizon is simply a place whose memory never changes.
+
+But one ball at rest is an easy test, because there is only one curve to match. So we asked harder questions.
+
+\subsection{Exam 1: two bodies}
+Put two bodies near each other. In Einstein's theory their total mass is a little less than the sum of the two, because they are bound. And there is a further small correction, because the binding energy itself has weight:
+\[ M = m_1+m_2-\frac{m_1m_2}{r}+\frac{m_1m_2(m_1+m_2)}{2r^2}+\dots \]
+In the copying world we let a body send out its bit until the bit is confirmed. Near another heavy body most bits already agree, so fewer attempts are needed. The body then works less and looks lighter from far away.
+
+The result is the formula above, with both corrections exactly right. Another natural rule, two rigid balls of fixed size, gets Newton's term right but only half of the last term. So the exam could have been failed. \C{L3267} (The mathematics of this solution is known as the data of Brill and Lindquist from 1963. New is only the reading with copies.)
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.98\textwidth]{fig_copyworld.pdf}
+\caption{Left: the lean of the bits around a perfect memory, for copying and for exchanging. Middle: five rules for what a moving body does to the cells around it. Nature demands zero. Right: how long it takes until half of the pull has arrived. The dashed line is the age of the universe.}
+\label{fig:copyworld}
+\end{figure}
+
+\subsection{Exam 2: a moving body}
+This exam kills most simple theories of gravity. If only $u$ exists, a body that moves through the cells can be told from a body at rest. There would be a wind of space. Physicists measure this wind with a number called $\alpha_1$. Theories with only $u$ give $-8$. Observations say that it is zero to better than one part in ten thousand.
+
+What should a moving ball do to the cells? We gave it one rule: it carries the cells at its surface along, far cells stay, and the cells in between are \emph{distorted as little as possible}. The distortion is measured with the local clocks and rulers from above. Nothing else was put in.
+
+The answer is $\alpha_1=0$, exactly. Two more things came out without being asked for. No cell is created or destroyed. And the energy of the motion is $\tfrac12mv^2$ with the same $m$ that pulls on other bodies, so heavy and sluggish are the same thing. If we leave out the clock, or the ruler, or both, the test fails (Figure~\ref{fig:copyworld}, middle). \C{L3268} (Here too the equation is known: it is the momentum equation of Einstein's theory. We found it by the rule of least distortion, and we chose that rule; the copying did not force it.)
+
+\subsection{A loose end tied up}
+The parallel work had found that for several bodies something is left over in Einstein's equations, and asked whether a source is missing. Nothing is missing. The left over part is the rate at which space begins to distort because the bodies start to \emph{fall}. We checked this exactly. Its flow through any closed surface around one body is the pull of Newton, $m_1m_2/r^2$, whatever the size of the surface. \C{L3269}
+
+\subsection{Exam 3: does such a world shake?}
+Now the bad news. Copies make patches: a cell and its neighbour tend to agree. So black and white clouds of every size appear by chance, and each cloud pulls like a mass.
+
+We took cells of the smallest sensible size, the Planck length, and one copy in the time that light needs for one cell. Then a ball of ten centimetres would feel random pulls larger than the gravity of the Earth. This is plainly not our world. To save the idea one would need more than a billion billion independent bits in each cell. \C{L3270}
+
+\emph{This exam is failed.} A world of single bits that overwrite each other does not work.
+
+\subsection{An attempt to repair it, and a second failure}
+After the failure we tried one change. Copying destroys something: the old colour of the cell is lost. What if nothing is ever overwritten, and neighbours only \emph{exchange} their bits? Then no information is lost. The average around a ball stays exactly the same, so the first two exams are still passed. And the clouds disappear. In the computer world far cells become independent, and the shaking drops to about one part in twenty-five thousand of what the best space experiment could have seen. That is a pretty result: a world that forgets shakes, and a world that never forgets is quiet.
+
+But then we asked one more question, which we should have asked first. \emph{How fast does the pull arrive?} Copied or exchanged, the news travels as a random walk, and random walks are slow. With Planck steps the pull of a body would have reached about twenty \emph{micrometres} since the beginning of the universe.
+
+Can longer steps help? Let the news fly straight for a while at the speed of light before it turns. But while it flies straight, it thins out like light from a lamp, as one over the distance \emph{squared}, and that is the wrong law. Gravity has been tested down to 0.052 millimetres (arXiv:2002.11761), so the straight pieces cannot be longer than that. Even then the Sun's pull would need about a hundred billion years to reach us (Figure~\ref{fig:copyworld}, right). \C{L3271}
+
+So this is not a matter of better numbers. \emph{No} crowd of little messengers that wander at random, at the speed of light or slower, can carry gravity. That closes the simple copying world and also our repair.
+
+\subsection{The lesson: something must travel as a wave}
+There is one well known way to have both, the right shape and the right speed. A \emph{wave} that is fed steadily settles to exactly one over the distance, and it does so directly behind its front, which moves with light. Waves can do this because they add with signs: crests and troughs cancel. Chances never cancel. They are never negative.
+
+So if the lean $u$ is real, it should not be a chance. It should be an \emph{amplitude}, the kind of quantity that quantum theory and light are made of. This is an argument about what does not work. It is not yet a working quantum world.
+
+\subsection{Exam 4: gravitational waves}
+Two stars that circle each other lose energy by sending out ripples of space. One pair of pulsars shows the loss predicted by Einstein within about one part in eight thousand (arXiv:2112.06795). In our copying world the ruler is the same in all directions. It can make space bigger or smaller, but it cannot stretch it in one direction and squeeze it in another. So there are no ripples, and the loss is zero. \emph{This exam is failed too}, as we expected.
+
+If we \emph{add} rulers that depend on direction, and give them the same price for distortion as in Exam~2, two kinds of ripples appear. Then a small surprise: the price of distortion fixes two things at once. It fixes the energy of a moving black hole and the speed of the ripples. The ripples run with the speed of light exactly when a black hole is as sluggish as it is heavy. But we put the directions in by hand. The copies did not give them to us. \C{L3272}
+
+\subsection{What we have and what we do not have}
+\begin{center}
+\begin{tabular}{p{.31\textwidth}p{.13\textwidth}p{.44\textwidth}}
+\hline
+Exam & Result & Remark \\
+\hline
+Two bodies at rest & passed & one of two natural rules works \\
+A moving body & passed & needs the rule of least distortion \\
+Random shaking & failed & exchanging instead of copying would help \\
+Speed of the pull & failed & found later, not on our first list; also kills the repair \\
+Gravitational waves & failed & directions must be added \\
+\hline
+\end{tabular}
+\end{center}
+There is one more open bill. A ball that never forgets must turn white bits into black ones all the time. For a mass like the Earth this is about $10^{75}$ bits per second. We do not know who pays for that. \C{L3273}
+
+So the answer to the question at the top is: \emph{the shape of gravity appears, but the machine that makes it cannot be a crowd of copied bits.} What survives is a short list of demands for the next attempt. The lean must be an amplitude. Nothing may be overwritten. Rulers must know directions. And the rule of least distortion should follow from something deeper.
