@@ -15,6 +15,14 @@ At half filling this is \(1-1/(2r)\). \C{L3071} Every finite independent-layer a
 \]
 For \(\beta=0.999\) the bound is \(e^{-250}\), below \(10^{-108}\). \C{L3073} The bound is conditional on the independent-layer and fixed-external-source model, not an exclusion of other microscopic gravitational rules. A limit at fixed physical coupling must also control weak-source validity.
 
+Even allowing every layer its own filling \(p_i\) and rate \(J_i>0\) cannot remove this obstruction. Let \(P=\prod_i p_i\), \(a_i=(1-p_i)/(p_iJ_i)\), and \(w_i=a_i/\sum_j a_j\) on the same host. The heterogeneous connected trees and triples give
+\[
+ \beta=1-\frac14\sum_i\frac{w_i^2}{1-p_i},
+ \qquad
+ \log P\leq -\sum_i(1-p_i)\leq -\frac1{4(1-\beta)}.
+\]
+The last inequality follows from weighted Cauchy--Schwarz, with optimal rates \(J_i\propto 1/p_i\) at fixed fillings. Thus the identical-layer bound survives arbitrary independent rate optimization. Thirty-six full quantum resolvent tests and 1,024 exact rational checks verify the heterogeneous coefficients and optimum. \C{L3098}
+
 Try to restore readiness by a local layer lock: two positions, one record per layer, cost \(K(1-Z_jZ_{j+1})\) and exchange \(-JX_j\). The leading all-layer transition is \(J^r/K^{r-1}\). For \(g=J/K<1\), the actual open-chain parity gap obeys
 \[
  2K(1-g^2)g^r\leq \Delta\leq 2Kg^r.

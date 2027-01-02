@@ -79,3 +79,12 @@ The code evaluates the scaled inverse, not ordinary smallest-singular-value canc
 
 ## Replay and boundaries
 product_beta.py, general_filling.py, locking.py each emit corresponding JSON and independently test the finite states and exact identities. NumPy/SciPy. The central achievement is a concrete reciprocal nonlinear static beta law with a parameter-free readiness tradeoff; the scalar and tensor dynamical closure, relativistic energy localization, physical clock-rate normalization, source self-stress, and actual Newton constant remain unproved. Prior Life arity/phaseclock/layer_force and one-clock cubic response are the input, not claimed newly derived.
+
+## 5. Heterogeneous independent layers: optimizing all clocks still cannot escape
+Allow different fillings p_i and independent positive elementary swap strengths J_i on the same host. Let P=prod p_i and a_i=(1-p_i)/(p_i J_i), w_i=a_i/sum a_j. The first monopole is -2 epsilon P G sum a_i. The same connected-diagram classification gives the readout-centered star coefficient sum_{i<j} w_i w_j and the one-layer triple coefficient sum_i w_i^2(1-2p_i)/(4(1-p_i)). Consequently
+
+    beta = 1 - (1/4) sum_i w_i^2/(1-p_i).
+    1/(4(1-beta)) <= sum_i(1-p_i), by weighted Cauchy-Schwarz.
+    log P <= -sum_i(1-p_i) <= -1/(4(1-beta)).
+
+This extends the identical-layer readiness obstruction to **arbitrary unequal positive swap rates and unequal fixed fillings**. At fixed fillings, the optimal rates satisfy J_i proportional to 1/p_i so that w_i=(1-p_i)/sum(1-p_i). Even this optimal allocation cannot beat the bound. The exact coefficient is verified by 36 finite heterogeneous quantum resolvent and ordered-diagram comparisons and the bound and optimal-rate identity by 1,024 rational tests across depths 1..64. Replay heterogeneous.py. Assumptions and far-field order of limits as above; independent layers with common spatial Green function, not arbitrary correlated clocks.
