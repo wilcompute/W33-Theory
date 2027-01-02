@@ -1,0 +1,103 @@
+{
+ "p": {
+  "rank": 4,
+  "torsion": [
+   1,
+   1,
+   1,
+   3
+  ],
+  "terms": {
+   "z2^2z5^2": {
+    "rank": [
+     4,
+     4
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": false
+   }
+  }
+ },
+ "q: the five others small": {
+  "rank": 1,
+  "torsion": [
+   1
+  ],
+  "terms": {
+   "z2z4^3": {
+    "rank": [
+     1,
+     2
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": true
+   },
+   "z2^2z5^2": {
+    "rank": [
+     1,
+     2
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": true
+   },
+   "z5^4": {
+    "rank": [
+     1,
+     2
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": true
+   },
+   "z4^3z5": {
+    "rank": [
+     1,
+     2
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": true
+   },
+   "z2z5^3": {
+    "rank": [
+     1,
+     2
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": true
+   }
+  }
+ },
+ "one knob": {
+  "rank": 3,
+  "torsion": [
+   1,
+   1,
+   3
+  ],
+  "terms": {
+   "z2z4^3": {
+    "rank": [
+     3,
+     3
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": false
+   },
+   "z2^2z5^2": {
+    "rank": [
+     3,
+     3
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": false
+   },
+   "z1z3z5^2": {
+    "rank": [
+     3,
+     4
+    ],
+    "forbidden_by_discrete": false,
+    "forbidden_by_continuous": true
+   }
+  }
+ }
+}

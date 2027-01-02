@@ -21922,5 +21922,54 @@
   "status": "computed falsifier",
   "evidence": "analysis/rocky_toe_replays/exchange_selected_clock_memory_20270102/flavor/joint_ruler.py",
   "kill": "A tested fixture with improved ratio or lifted rank"
+ },
+ {
+  "id": "L3133",
+  "claim": "With one term of the Higgs polynomial divided by 30 and two terms multiplied by 100 the typical mass ratios of charm and strange and the leptons and bottom over tau come close to the measured ones while the lightest coloured partner keeps at least a third of its usual relative mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_two.py",
+  "kill": "the same cells with the true lengths"
+ },
+ {
+  "id": "L3134",
+  "claim": "There is a single member in which eight measured mass ratios and mixings all fit within the factor given in the text while the coloured partners stay heavy",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_evolve.py",
+  "kill": "a recomputation of this member with other values"
+ },
+ {
+  "id": "L3135",
+  "claim": "When the second knob goes to one million charm over top goes to zero while the space stays smooth and freely folded and the field stays whole so the light charm quark is not an effect of the ruler",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_limit.py",
+  "kill": "a health number that falls with the knob"
+ },
+ {
+  "id": "L3136",
+  "claim": "Lengths measured on the hidden space with its own volume change most mass ratios at the two knob point by a factor below two",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_ruler.py",
+  "kill": "the same members with the Ricci flat shape and the field lengths"
+ },
+ {
+  "id": "L3137",
+  "claim": "The remaining slow proton channel has a strength of about seven times the product of the top and bottom couplings over the heavy scale at the two knob point and zero for the massless down quark",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_proton.py",
+  "kill": "a calculation with the true lengths"
+ },
+ {
+  "id": "L3138",
+  "claim": "With fermion partners near 2000 GeV and scalar partners near ten million GeV the three forces meet within 0.3 units and the slow proton decay is below its limit in one loop estimates",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_split.py",
+  "kill": "a two loop calculation that fails"
+ },
+ {
+  "id": "L3139",
+  "claim": "No diagonal symmetry forbids the term made small by the first knob while a phase of the third coordinate forbids all five terms made small by the second",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13205_charges.py",
+  "kill": "a diagonal symmetry for the first term"
  }
 ]

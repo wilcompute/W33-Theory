@@ -582,3 +582,17 @@ w34 = [x for x in p34 if x["power"] == [0, 0, 1, 0, 0, 1, 0]][0]["rows"]; b34.lo
 b34.set_ylim(1e-5, 100); b34.set_xlabel("knob"); b34.set_ylabel("lightest coloured partner, relative"); b34.legend(fontsize=8, frameon=False, loc="upper left")
 for x in (a34, b34): x.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(os.path.join(H, "fig_oneknob.pdf")); fig.savefig(os.path.join(H, "fig_oneknob.png"), dpi=110)
+# pass 13205: two knobs
+d35 = json.load(open(D8 + "/toe_pass13205_two.json")); e35 = json.load(open(D8 + "/toe_pass13205_limit.json")); m35 = dict(ct=.003, sb=.018, mutau=.059, etau=2.8e-4, btau=.8, Vcb=.04, Vub=.0035, Vus=.225)
+n35 = ["charm / top", "strange / bottom", "muon / tau", "electron / tau", "bottom / tau", "mixing 2-3", "mixing 1-3", "mixing 1-2"]
+fig, (a35, b35) = plt.subplots(1, 2, figsize=(10, 4.3), gridspec_kw=dict(width_ratios=[1.35, 1]))
+c35 = {(x["p"], x["q"]): x["median"] for x in d35["cells"]}; ev35 = d35["best"]; y35 = np.arange(8)[::-1]
+for lab, v, mk, col in (("knobs at 1", c35[1, 1], "o", "#a8a8a2"), ("two knobs, typical", c35[30, 100], "s", "#1f77e0"), ("best single member", ev35, "D", "#eda100")):
+    a35.semilogx([v[k] / m35[k] for k in m35], y35, mk, color=col, ms=7, label=lab, markeredgecolor="white")
+a35.axvline(1, color="#444444", lw=1); a35.set_yticks(y35); a35.set_yticklabels(n35); a35.set_xlabel("computed / measured"); a35.legend(fontsize=8, frameon=False, loc="upper center", bbox_to_anchor=(.5, 1.14), ncol=3)
+t35 = [x for x in e35 if x["p"] == 1]
+for k, lab, col in (("ct", "charm / top", "#1f77e0"), ("colour", "lightest coloured partner", "#eda100"), ("field", "health of the field", "#1baf7a"), ("smooth", "health of the space", "#4a3aa7")):
+    b35.loglog([x["q"] for x in t35], [x["median"][k] / t35[0]["median"][k] for x in t35], "-o", lw=2, ms=5, color=col, label=lab)
+b35.set_ylim(1e-7, 1e3); b35.set_xlabel("second knob q"); b35.set_ylabel("compared with q = 1"); b35.legend(fontsize=8, frameon=False, loc="lower left")
+for x in (a35, b35): x.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(os.path.join(H, "fig_twoknobs.pdf")); fig.savefig(os.path.join(H, "fig_twoknobs.png"), dpi=110)

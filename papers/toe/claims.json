@@ -2091,5 +2091,26 @@
   "status": "open",
   "evidence": "analysis/toe_pass13204_price.py",
   "kill": "a knob with ordered leptons and heavy partners"
+ },
+ {
+  "id": "I232",
+  "claim": "Two strengths in the Higgs polynomial order the charged masses while all coloured partners stay heavy and a single member fits eight measured ratios and mixings with stand-in lengths",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_evolve.py",
+  "kill": "a recomputation of this member with other values"
+ },
+ {
+  "id": "I233",
+  "claim": "The light charm quark of this family does not depend on the choice of lengths because charm is massless at a healthy limit",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13205_limit.py",
+  "kill": "a health number that falls with the knob"
+ },
+ {
+  "id": "I234",
+  "claim": "What sets the two strengths is not known and the up and down quarks are still massless at this order",
+  "status": "open",
+  "evidence": "analysis/toe_pass13205_charges.py",
+  "kill": "a dynamical reason for the two strengths"
  }
 ]

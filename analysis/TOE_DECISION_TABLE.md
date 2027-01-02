@@ -335,6 +335,7 @@
 | All ways to charm in recipe R (13202) | closed by two independent searches; loops need partners near 1e10 GeV, which fails for the forces, bottom and tau; recipe must be changed |
 | SU(5) on two cubics / Z3 (13203) | exact spectrum, heavy top and charm, sixteen members without cubic baryon or lepton violation, stable; now the leading candidate; sizes, dimension five decays and selection open |
 | one knob for the masses of that model (13204) | slow proton decay mostly closed with a reason, masses and mixings ordered near 30 to 100 with stand-in lengths; but a coloured partner becomes light; three-term member excluded (V_tb = 0) |
+| two knobs for that model (13205) | masses ordered with heavy coloured partners, one member fits eight numbers, charm zero real, split superpartners satisfy forces and proton; origin of knobs, true metric, up and down masses, CP open |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |
