@@ -21486,196 +21486,196 @@
   "id": "L3070",
   "claim": "The actual product-readiness source has a binomial connected two-point expansion and multinomial ordered three-point expansion for independent fixed-activity layers",
   "status": "exact and computed",
-  "evidence": "undefined/nonlinear/product_beta.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/nonlinear/product_beta.py",
   "kill": "A discrepant full quantum resolvent coefficient"
  },
  {
   "id": "L3071",
   "claim": "Half-filled independent layers give conditional static beta equal to 1-1/(2r) after monopole renormalization",
   "status": "exact conditional and computed",
-  "evidence": "undefined/nonlinear/product_beta.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/nonlinear/product_beta.py",
   "kill": "A different leading renormalized far-field coefficient in the stated model"
  },
  {
   "id": "L3072",
   "claim": "General fixed filling ordered third cumulants include the finite-size subtraction K(s+t)/n; conditional static beta is 1-1/[4r(1-p)]",
   "status": "exact conditional and computed",
-  "evidence": "undefined/nonlinear/general_filling.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/nonlinear/general_filling.py",
   "kill": "A contradictory finite ordered response or asymptotic coefficient"
  },
  {
   "id": "L3073",
   "claim": "The independent-layer readiness is at most exp[-1/(4(1-beta))] at the conditional static beta",
   "status": "exact bound",
-  "evidence": "undefined/nonlinear/general_filling.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/nonlinear/general_filling.py",
   "kill": "A violation for any p in (0,1) and positive integer r"
  },
  {
   "id": "L3074",
   "claim": "Local open-chain layer locking restores order-one joint readiness but the parity gap is bounded between 2K(1-g^2)g^r and 2Kg^r",
   "status": "exact and computed",
-  "evidence": "undefined/nonlinear/locking.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/nonlinear/locking.py",
   "kill": "A violated singular-value bound or shortest-history coefficient"
  },
  {
   "id": "L3075",
   "claim": "Two-trion CAR exchange has negative square-loop sign and repulsion 6t^2/K with hopping 6t^3/K^2",
   "status": "exact and computed",
-  "evidence": "undefined/mass/charged_trion.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/mass/charged_trion.py",
   "kill": "A discrepant CAR Schur entry or loop sign"
  },
  {
   "id": "L3076",
   "claim": "Native local trion probes identify high-residue poles but their translated identical dispersions cannot give distinct relativistic masses with one common speed",
   "status": "computed falsifier",
-  "evidence": "undefined/mass/charged_trion.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/mass/charged_trion.py",
   "kill": "Equal curvature-speed products for unequal rest gaps"
  },
  {
   "id": "L3077",
   "claim": "A single net charge on the closed ring violates Gauss neutrality; a static opposite source costs minimum electric string energy Kd",
   "status": "exact and computed",
-  "evidence": "undefined/mass/charged_trion.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/mass/charged_trion.py",
   "kill": "A lower admissible electric configuration"
  },
  {
   "id": "L3078",
   "claim": "Deconfining the simple free comparator collapses distinct occupation into the lowest internal flavor",
   "status": "computed falsifier",
-  "evidence": "undefined/mass/charged_trion.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/mass/charged_trion.py",
   "kill": "A higher flavor occupied in the stated ground filling"
  },
  {
   "id": "L3079",
   "claim": "Whitney subdivision preserves injected field energy but interior mass coupling has rank three and generates a frequency dependent boundary correction",
   "status": "exact and computed",
-  "evidence": "undefined/gravity/refinement.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gravity/refinement.py",
   "kill": "A nonzero curvature cross block or vanishing generic mass cross block"
  },
  {
   "id": "L3080",
   "claim": "The isolated Gauss-reduced Whitney mass coupling vanishes only at the centroid; gluing can restore rank two even there",
   "status": "exact and computed",
-  "evidence": "undefined/gravity/refinement.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gravity/refinement.py",
   "kill": "A counterexample to the isolated rank test or glued computed rank"
  },
  {
   "id": "L3081",
   "claim": "Symmetric bipyramid 2-to-3 Whitney magnetic boundary defect cannot vanish for any positive height",
   "status": "exact and computed",
-  "evidence": "undefined/gravity/refinement.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gravity/refinement.py",
   "kill": "Simultaneous zeros of the two nontrivial eigenvalues"
  },
  {
   "id": "L3082",
   "claim": "Increasing global recolor rate with Nt_N divergent drives defect density to 1/e even with coupled matter",
   "status": "exact asymptotic bound",
-  "evidence": "undefined/eligibility/clock_tradeoff.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/eligibility/clock_tradeoff.py",
   "kill": "A violation of the concentration or energy comparison bound"
  },
  {
   "id": "L3083",
   "claim": "Conservative slot swaps supply a local tag graph Laplacian in the zero-recolor sector",
   "status": "exact and computed",
-  "evidence": "undefined/eligibility/clock_tradeoff.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/eligibility/clock_tradeoff.py",
   "kill": "A failed tag intertwining identity"
  },
  {
   "id": "L3084",
   "claim": "A local vacancy-mediated exchange has leading splitting 4t^3/D^2 with no dependence on global label count",
   "status": "exact and computed",
-  "evidence": "undefined/eligibility/clock_tradeoff.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/eligibility/clock_tradeoff.py",
   "kill": "A different exact six-state parity splitting"
  },
  {
   "id": "L3085",
   "claim": "Doubled degree-seven cubic curl has two degenerate acoustic branches and three optical branches with exact Laurent polynomial identity",
   "status": "exact and computed",
-  "evidence": "undefined/gauge/odd_cubic.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gauge/odd_cubic.py",
   "kill": "A Laurent identity or momentum spectrum failure"
  },
  {
   "id": "L3086",
   "claim": "Even periodic doubled cubic lattice admits all-square pi flux with a simple staggered CAR matter symbol",
   "status": "exact and computed",
-  "evidence": "undefined/gauge/odd_cubic.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gauge/odd_cubic.py",
   "kill": "A failed plaquette or anticommutation identity"
  },
  {
   "id": "L3087",
   "claim": "Compact spin-half thin-torus transverse and winding gaps do not establish a volume-uniform photon pole",
   "status": "computed control",
-  "evidence": "undefined/gauge/odd_spin.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gauge/odd_spin.py",
   "kill": "A demonstrated fixed-coupling thermodynamic acoustic limit"
  },
  {
   "id": "L3088",
   "claim": "One terminal sign flip restores even-wire shortest virtual amplitude 2/14^(N-1) without changing local star energies",
   "status": "exact and computed",
-  "evidence": "undefined/gauge/even_flux_path.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gauge/even_flux_path.py",
   "kill": "A different shortest-history CAR amplitude"
  },
  {
   "id": "L3089",
   "claim": "The doubled degree-(2d+1) construction has d-1 acoustic branches for arbitrary dimension d and does not select three dimensions",
   "status": "exact and computed",
-  "evidence": "undefined/gauge/dimension.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/gauge/dimension.py",
   "kill": "A different spectrum in the tested family"
  },
  {
   "id": "L3090",
   "claim": "Every continuous periodic Hermitian logarithm of the native gapped Dirac tick has infinite range, with optimal exponent arcosh(sec a)",
   "status": "exact and computed",
-  "evidence": "undefined/outside/clock_locality.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/outside/clock_locality.py",
   "kill": "A finite range continuous periodic logarithm"
  },
  {
   "id": "L3091",
   "claim": "Every noninteger fractional tick has infinite range in the original two channels, but a cyclic memory dilation realizes exact local subdivisions",
   "status": "exact and computed",
-  "evidence": "undefined/outside/clock_locality.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/outside/clock_locality.py",
   "kill": "A strictly local fractional root without additional channels or a failed dilation"
  },
  {
   "id": "L3092",
   "claim": "Seven quartic coefficients have two primitive diagonal-coordinate invariants; knobs B and C are coordinate changes whereas A changes both",
   "status": "exact and computed",
-  "evidence": "undefined/flavor/knob_audit.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/flavor/knob_audit.py",
   "kill": "A changed invariant for B or C"
  },
  {
   "id": "L3093",
   "claim": "Transporting the kinetic ruler with the coordinate change preserves charm/top in 64 tests; fixed ruler can mimic hierarchy",
   "status": "computed conditional",
-  "evidence": "undefined/flavor/covariant_transport.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/flavor/covariant_transport.py",
   "kill": "A covariantly transported ratio change"
  },
  {
   "id": "L3094",
   "claim": "None of the 331 frozen parallel rows matches all seven targets within a factor of three",
   "status": "computed audit",
-  "evidence": "undefined/flavor/knob_audit.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/flavor/knob_audit.py",
   "kill": "A qualifying row in the frozen data"
  },
  {
   "id": "L3095",
   "claim": "The surviving four tested proton tensors are decomposable; the first three annihilate the right-down null but not the right-up null",
   "status": "exact computed conditional",
-  "evidence": "undefined/flavor/proton_and_price.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/flavor/proton_and_price.py",
   "kill": "A different tensor flatten rank or contraction"
  },
  {
   "id": "L3096",
   "claim": "Fourteen explicit frame directions annihilate the neutrino coupling map leaving at most nineteen polynomial change classes; three lepton coupling directions survive six tests",
   "status": "exact computed conditional",
-  "evidence": "undefined/flavor/neutrino_gauge.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/flavor/neutrino_gauge.py",
   "kill": "A nonzero gauge tangent or deficient projected rank"
  },
  {
   "id": "L3097",
   "claim": "Asymmetric tetraquadric box through six finds no anomaly-passing candidate with simultaneously positive Higgs cohomology upper bounds in the tested patterns",
   "status": "exact bounded census",
-  "evidence": "undefined/flavor/asymmetric_tetra.py",
+  "evidence": "analysis/rocky_toe_replays/nonlinear_clock_and_covariant_matter_20270102/flavor/asymmetric_tetra.py",
   "kill": "A qualifying candidate in the enumerated box"
  }
 ]
