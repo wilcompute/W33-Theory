@@ -20299,1138 +20299,1187 @@
   "evidence": "analysis/toe_pass13203_law.py",
   "kill": "a replay with another factor"
  },
-{
+ {
   "id": "L2901",
   "claim": "Four anonymous binary records with a tetrahedral edge reference have a nine-dimensional simultaneous-invariant sector of two ternary counts, one each of spins zero, one, two",
   "status": "exact finite representation certificate",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/tetra_ladders.py",
   "kill": "A noninvariant orbit or a different Casimir multiplicity"
-},
-{
+ },
+ {
   "id": "L2902",
   "claim": "Unit-strength Boolean raising and Fano incidence give three selected chiral light gaps 1, 0.0524941588 and 0.0005002454 without an adjustable continuous mass ratio",
   "status": "exact graph and conditional spectral theorem",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/tetra_ladders.py",
   "kill": "A discrepancy of the integer compression or selected singular spectra"
-},
-{
+ },
+ {
   "id": "L2903",
   "claim": "In each selected spin j ladder the product of chiral singular gaps is h to power 2j+1 and the small gap has leading coefficient inverse factorial of 2j times the appropriate exchange power",
   "status": "conditional asymptotic theorem",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/tetra_ladders.py",
   "kill": "A different triangular determinant or heavy-limit singular product"
-},
-{
+ },
+ {
   "id": "L2904",
   "claim": "Serial local exchange stages produce arbitrarily separated chiral gaps with fixed maximum microscopic degree thirteen and exactly three selected small singular pairs",
   "status": "conditional exact construction and asymptotic theorem",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/serial_ladders.py",
   "kill": "A growth of local degree or failure of the weighted-chain reduction"
-},
-{
+ },
+ {
   "id": "L2905",
   "claim": "The serial ladder light gaps have the rigorous prefactor interval 8/9 to one after dividing out the geometric product, with common endpoint-normalization limit 8/9",
   "status": "conditional analytic theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/serial_ladders.py",
   "kill": "An inverse-chain norm outside the geometric-series bound"
-},
-{
+ },
+ {
   "id": "L2906",
   "claim": "Positive nilpotent ladder composition imposes the scale-free mass ratio lower bound inverse binomial of the summed ladder lengths",
   "status": "conditional binomial theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/pascal_mass.py",
   "kill": "A nonnegative inverse polynomial exceeding the binomial tensor comparison"
-},
-{
+ },
+ {
   "id": "L2907",
   "claim": "The original one-parameter ladder and all fixed-degree serial Fano ladders have scale-free ratio lower bounds above the measured charged-lepton comparator, ruling out the stated direct common-scale tree-level assignment",
   "status": "conditional physical falsifier",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/pascal_mass.py",
   "kill": "A model ratio below the proved bound or a corrected empirical comparator within it"
-},
-{
+ },
+ {
   "id": "L2908",
   "claim": "Symmetry-preserving backward raising-block terms change the determinant to the stated product and close the native light gaps at explicit reverse-step amplitudes",
   "status": "exact symbolic perturbation obstruction",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/pascal_mass.py",
   "kill": "A failed ladder determinant or closure threshold"
-},
-{
+ },
+ {
   "id": "L2909",
   "claim": "A finite integer reference budget with flag reversal and one-unit charge moves admits precisely the forward ladder and matching, excluding reversed offdiagonal grade moves",
   "status": "conditional exact graph certificate",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/charge_budget.py",
   "kill": "An admitted reverse transition satisfying the supplied locality and conserved charge"
-},
-{
+ },
+ {
   "id": "L2910",
   "claim": "The nilpotent chiral ladder has complex mass determinant and light Schur winding equal to its chain length and the supplied five-parameter Dirac positive branch carries the corresponding local second Chern charge",
   "status": "conditional exact homotopy theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/topological_mass.py",
   "kill": "A nonzero additional zero on the enclosing sphere or wrong complex winding"
-},
-{
+ },
+ {
   "id": "L2911",
   "claim": "A squared-difference Wilson mass preserves the common order-p-squared kinetic coefficient for the three selected native masses and removes additional corner zeros of the massless comparator",
   "status": "conditional finite-range propagation comparator",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/topological_mass.py",
   "kill": "A corner zero or failure of the monotone minimum and small-momentum identity"
-},
-{
+ },
+ {
   "id": "L2912",
   "claim": "The two ternary tetrahedral record counts are the single spin-one qutrit adjoint operator ladder with scalar vector quadrupole ranks one three five",
   "status": "exact operator correspondence",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/temporal_ladder.py",
   "kill": "A failed temporal vectorization intertwiner or Casimir decomposition"
-},
-{
+ },
+ {
   "id": "L2913",
   "claim": "The nilpotent qutrit operator-amplitude map is trace preserving but not Hermiticity preserving, while a supplied nine-term coherent combination of qutrit conjugations realizes its block amplitude",
   "status": "exact operational obstruction and conditional construction",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/hierarchy/temporal_ladder.py",
   "kill": "A Hermitian Choi counterexample or failure of the coherent conjugation identity"
-},
-{
+ },
+ {
   "id": "L2914",
   "claim": "Actual moving-blank two-tick exchange words extract record-only A5 and pure record-independent conditional shifts without independent transport ports",
   "status": "exact native word certificate",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/native_words.py",
   "kill": "A failed phase-register factorization"
-},
-{
+ },
+ {
   "id": "L2915",
   "claim": "Native localized exchange controls simultaneously generate compact symplectic blocks of dimensions one three three four five with total Lie dimension 136",
   "status": "exact finite Lie-algebra certificate",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/native_control.py",
   "kill": "A rank or invariant-form certificate mismatch"
-},
-{
+ },
+ {
   "id": "L2916",
   "claim": "Complementary native exchange operators have a polar normalization yielding common Clifford propagation on the scaled lattice with all original onsite chord gaps",
   "status": "conditional exact Hamiltonian construction",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/common_cone.py",
   "kill": "A failed normalized Clifford relation or differing squared dispersion"
-},
-{
+ },
+ {
   "id": "L2917",
   "claim": "Every fixed-length native two-tick exchange word pairs zero nodes with either zero or pi quasienergy nodes on the full momentum torus",
   "status": "exact native fixed-word obstruction",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/mass/common_cone.py",
   "kill": "A fixed native word violating the momentum-shift parity identity"
-},
-{
+ },
+ {
   "id": "L2918",
   "claim": "One fixed massive incidence auxiliary band has strictly positive all-length closed nonbacktracking orbit energy and dominates the earlier native collapse terms",
   "status": "conditional spectral theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/finite_selector.py",
   "kill": "A negative combined loop coefficient or violated rational dominance bound"
-},
-{
+ },
+ {
   "id": "L2919",
   "claim": "A finite 175-orbital-per-sheet native and auxiliary selector has locally rank-three periodic static ground and near-ground sequences over all permutation covers, without imposing hard flatness or connectedness",
   "status": "conditional thermodynamic theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/finite_selector.py",
   "kill": "A counterexample to the extensive defect and nonzero-relation lower bound"
-},
-{
+ },
+ {
   "id": "L2920",
   "claim": "For the supplied finite selector with nonnegative intensive permutation-switch kinetic, the normalized defect and closure cost is at most 4J plus vanishing error in the near-ground state",
   "status": "conditional intensive-rate bound",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/finite_selector.py",
   "kill": "A violated trial kinetic or cost bound"
-},
-{
+ },
+ {
   "id": "L2921",
   "claim": "Connected flat prime kernels sharing a nonzero reference can be connected by at most four p physical swaps through subextensive route-defect and energy barriers",
   "status": "conditional constructive theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/eligibility/local_excursions.py",
   "kill": "A path exceeding the swap bound or losing reference-connectedness"
-},
-{
+ },
+ {
   "id": "L2922",
   "claim": "On a spin-half Gauss star the fermionic hopping is a signed simplicial boundary with nonzero energy magnitude t square root of degree, unlike the unsigned bosonic comparator",
   "status": "exact finite statistics theorem",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/junction_statistics.py",
   "kill": "A star CAR spectrum outside the exact boundary singular values"
-},
-{
+ },
+ {
   "id": "L2923",
   "claim": "The actual 9792-state light Gauss box contains 6540 distinct negative six-hop CAR cycles returning all matter and link bits, with the stated boson comparison energy",
   "status": "exact finite cycle and spectrum certificate",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/junction_statistics.py",
   "kill": "A wrong history sign or trace-six difference"
-},
-{
+ },
+ {
   "id": "L2924",
   "claim": "An external matter hopping twist is exactly screened by link electric rephasing at zero ring, with positive relative static stiffness bounded by the supplied ring scale at nonzero ring",
   "status": "conditional nonperturbative response theorem",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/relative_gauge_response.py",
   "kill": "A phase-twisted static energy violating the unitary equivalence or bound"
-},
-{
+ },
+ {
   "id": "L2925",
   "claim": "In the supplied gapped staggered light ice sector the fourth-order plaquette coefficient is positive 2t to the fourth over the charge gap cubed, with scalar diagonal terms",
   "status": "conditional exact perturbative theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/staggered_ring.py",
   "kill": "A nonconstant diagonal correction or inconsistent virtual denominator"
-},
-{
+ },
+ {
   "id": "L2926",
   "claim": "For the native gapped light plus heavy spin-half system all mixed fourth-order terms are scalar on fixed-divergence reference ice and the two ring coefficients add",
   "status": "conditional exact perturbative theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gauge/mixed_staggered.py",
   "kill": "A nonzero mixed offdiagonal or nonscalar connected correction"
-},
-{
+ },
+ {
   "id": "L2927",
   "claim": "The specified active cubic rank-one normal brackets generate the full skew algebra SO(r) and weak closure of all normals kills pure nonzero active states",
   "status": "exact algebraic closure theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/closure.py",
   "kill": "An independent active wedge omitted or a nonzero pure state satisfying all moment constraints"
-},
-{
+ },
+ {
   "id": "L2928",
   "claim": "Hurwitz conjugation compensates local clock order preserving the product and braid coherence, but on the cubic overlap graph conjugated projectors have infinite orbit and unbounded support",
   "status": "conditional exact algebraic theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/braid_transport.py",
   "kill": "A failed braid conjugation identity or finite support orbit contrary to the exact witness"
-},
-{
+ },
+ {
   "id": "L2929",
   "claim": "The full eight-component Hodge-Dirac smeared normal commutator gives a first-order shift and spin connection, whereas the coexact six-component Hermitian smearing leaks",
   "status": "conditional continuum theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/dirac_shift.py",
   "kill": "An inconsistent Clifford normal bracket or different finite leakage norm"
-},
-{
+ },
+ {
   "id": "L2930",
   "claim": "The curl Poisson structure yields exact finite Gauss preservation and local lapse-lapse Poynting shift, with the continuum fixed-metric shear defect canceled by the dynamical metric variation",
   "status": "conditional exact continuum and finite Gauss theorem",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/gravity/maxwell_shift.py",
   "kill": "A Gauss violation or residual stress after the stated continuum variation"
-},
-{
+ },
+ {
   "id": "L2931",
   "claim": "The E8 Spin6 times Spin10 root-bracket scalar grading is Z4, not a scalar continuous U1 on these multiplets, and every tested physical cubic triple is neutral under the deck Wilson",
   "status": "exact finite algebra and conditional physical discriminator",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/current_algebra.py",
   "kill": "A nonzero continuous grading or charged allowed root triple"
-},
-{
+ },
+ {
   "id": "L2932",
   "claim": "Among 650 anomaly-compatible hidden Spin11 quintic Wilson residues only the Spin9 class rigorously permits the stated one-loop positive beta coefficient at computed massless spectrum",
   "status": "exact arithmetic and conditional field-theory discriminator",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/current_algebra.py",
   "kill": "A different residue class or a forbidden beta-sign calculation"
-},
-{
+ },
+ {
   "id": "L2933",
   "claim": "The new parallel SU5 bicubic admits a full-rank equivariant rank-four symplectic hidden band, repairing the formal mixed and pure torsion classes with the stated Spin11 Wilson line",
   "status": "conditional exact algebraic construction",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_hidden.py",
   "kill": "A map rank, pairing, or equivariant Chern mismatch"
-},
-{
+ },
+ {
   "id": "L2934",
   "claim": "The Spin9 hidden repair of the bicubic is the unique potentially asymptotically free class, with the stated unresolved zero to three coefficient interval",
   "status": "conditional cohomological beta bound",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_hidden.py",
   "kill": "A contradictory charged cohomology bound or different Wilson orbit"
-},
-{
+ },
+ {
   "id": "L2935",
   "claim": "The new A4 times A4 E8 root-bracket scalar grading is Z5; the actual deck and center charges allow the dimension-five proton-decay operators and heavy-triplet mediator vertices",
   "status": "exact finite algebra and conditional selection rule",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_selection.py",
   "kill": "An incorrect bracket lattice or nonneutral stated operator"
-},
-{
+ },
+ {
   "id": "L2936",
   "claim": "Uniform causal stabilizer supports have typical simultaneous coherent and total memory profile min(2x,1/2,1−x), requiring peak coherent dimension q to power n/2 plus sublinear exponent even with free classical memory",
   "status": "conditional asymptotic theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/outside/memory_profile.py",
   "kill": "A failure of the profile large-deviation proof or rank control"
-},
-{
+ },
+ {
   "id": "L2937",
   "claim": "Every normalized causal stabilizer-projector comb simultaneously realizes its individual cut-optimal hybrid memories by conditional expectation onto predictive Weyl algebras",
   "status": "conditional all-cut theorem and computed",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/outside/simultaneous.py",
   "kill": "A mismatch of the multi-cut preservation identity or explicit Choi control"
-},
-{
+ },
+ {
   "id": "L2938",
   "claim": "The actual parallel support-16960 bicubic at prime seven seed one has nonzero fixed-eigenspace resultants and full Jacobian and tear Macaulay ranks over the algebraic closure of the finite field",
   "status": "exact finite-characteristic geometry certificate",
   "evidence": "analysis/rocky_toe_replays/tetrahedral_mass_and_spatial_selection_20270101/flavor/bicubic_geom.py",
   "kill": "A zero eigenspace resultant or deficient ideal-rank block"
-},
-{
+ },
+ {
   "id": "L2939",
   "claim": "The parallel minimally positive reflected six-address coin pair has full spatial rank and rigorously nonzero global gaps in all record blocks, with anisotropic curvatures",
   "status": "parallel exact polynomial certificate",
   "evidence": "analysis/rocky_toe_replays/exchange_rank_20270101/cert.py",
   "kill": "A root below the certified corner minimum or failed interval coefficient test"
-},
-{
+ },
+ {
   "id": "L2940",
   "claim": "The parallel six-swap return trace reconstructs three matching products and the reflected onsite gap products using four probes, distinguishing full spatial rank from gap existence",
   "status": "parallel conditional exact identity",
   "evidence": "analysis/rocky_toe_replays/exchange_rank_20270101/echo.py",
   "kill": "A disagreement of the trace probes with direct word products"
-},
-{
+ },
+ {
   "id": "L2941",
   "claim": "A single occupation-triggered exchange sign preserves the nine-state directed ladder Jordan pattern 5+3+1 and permits a mass cross-ratio below the positive ordinary Pascal bound",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/flux.py",
   "kill": "An inconsistent signed incidence or nonzero small-power rank discrepancy"
-},
-{
+ },
+ {
   "id": "L2942",
   "claim": "The off-diagonal single pi flux has limiting signed-ladder mass ratio 1/48 from complementary minors, but the filled bare sea prefers the flat sign pattern",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/flux.py",
   "kill": "A different leading wedge norm or lower signed sea energy in the stated comparator"
-},
-{
+ },
+ {
   "id": "L2943",
   "claim": "When newly recorded labels carry tetrahedral displacements, the very same conditional exchange produces a closed-hop displacement difference spanning the scaled FCC lattice; without conditional exchange the displacements are exact coboundaries",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/spatial.py",
   "kill": "A nonzero control voltage or missing FCC generator"
-},
-{
+ },
+ {
   "id": "L2944",
   "claim": "Actual projected collision propagation has opposite signs of the squared-gap curvatures in different branches and hence no common relativistic dispersion",
   "status": "computed with rational isolation",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/spatial.py",
   "kill": "Contradictory isolated curvature signs"
-},
-{
+ },
+ {
   "id": "L2945",
   "claim": "The centered matching doublet already occurs in the 96-state record and duplicates the signed nine-state hierarchy; addressed native diamond products extract record-independent translations",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/native_dirac.py",
   "kill": "A failure of the matching-space reduction or translation identity"
-},
-{
+ },
+ {
   "id": "L2946",
   "claim": "Coherent assembly of compensated native hops with the matching doublet yields a conditional common quadratic cone and no massless corner duplicates on the lifted FCC torus",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/native_dirac.py",
   "kill": "A nonreciprocal zero of the Wilson stencil or failure of the squared dispersion"
-},
-{
+ },
+ {
   "id": "L2947",
   "claim": "The matching doublet cannot itself supply the required equivariant spatial spin frame because the tetrahedral Klein four subgroup fixes matching labels but not displacement vectors",
   "status": "exact representation obstruction",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/native_dirac.py",
   "kill": "A nonzero equivariant spatial-to-Pauli intertwiner"
-},
-{
+ },
+ {
   "id": "L2948",
   "claim": "The bare projected FCC sea selects the scalar exchange sector rather than the centered doublet on all sampled grids",
   "status": "computed falsifier",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/mass/native_dirac.py",
   "kill": "A lower doublet energy in a stated grid control"
-},
-{
+ },
+ {
   "id": "L2949",
   "claim": "The finite Gaussian-Pascal up operator has a scalar rank commutator and a nine-dimensional pair-parabolic invariant fiber with one chain of each length 1,3,5",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/qpasc.py",
   "kill": "A failed incidence commutator or block-spectrum comparison"
-},
-{
+ },
+ {
   "id": "L2950",
   "claim": "The positive Gaussian-Pascal mass ratio tends to q squared divided by the Gaussian binomial coefficient 4 choose 2, escaping the previous ordinary Pascal lower bound without negative edges",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/qpasc.py",
   "kill": "A contrary asymptotic leading inverse corner"
-},
-{
+ },
+ {
   "id": "L2951",
   "claim": "Unit ternary incidence gives gaps 1,0.0765073,0.000468819, with a cross-ratio about 0.080094; the two individual normalized charged-lepton ratios disagree",
   "status": "computed falsifier",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/qpasc.py",
   "kill": "A contrary direct singular-value calculation"
-},
-{
+ },
+ {
   "id": "L2952",
   "claim": "The rank-m generalization yields m+1 distinct selected ladder lengths and m(m+1)/2 symplectic chart coordinates, verified by 24 exact orbit commutators and integer coordinate spans",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/tower.py",
   "kill": "A deficient rank-one coordinate span or unequal chain multiplicity"
-},
-{
+ },
+ {
   "id": "L2953",
   "claim": "Rank-one symmetric chart moves on the ternary Lagrangian affine chart give 27 sites, degree eight, and adjacency spectrum 8,2,-1,-4 with multiplicities 1,12,8,6",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/qpasc.py",
   "kill": "A differing determinant-incidence test or character sum"
-},
-{
+ },
+ {
   "id": "L2954",
   "claim": "The symplectic marked-Lagrangian stabilizer has rank orbit counts 1,2,5,2,1, so central singleton multiplicity exceeds that of the ordinary pair stabilizer",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/parent.py",
   "kill": "A failed generator orbit census"
-},
-{
+ },
+ {
   "id": "L2955",
   "claim": "The 90-dimensional ternary primitive middle incidence kernel is not spanned by projections of the 90 nonisotropic lines; the projection misses fifteen directions",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/symplectic.py",
   "kill": "A different rank of the polar-compressed projector"
-},
-{
+ },
+ {
   "id": "L2956",
   "claim": "A positive symmetry-preserving polar contrast selector leaves exactly one singleton together with the length-three and length-five chains, with ternary parent gap 25/676",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/symplectic.py",
   "kill": "A second zero primitive contrast mode or different gap"
-},
-{
+ },
+ {
   "id": "L2957",
   "claim": "The bare overlap of adjacent GL-pair fibers has unequal scalar factors on the three chain lengths, while simultaneous symplectic transport gives exact isometries",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/transport.py",
   "kill": "A discrepancy in the compressed overlap or transported incidence"
-},
-{
+ },
+ {
   "id": "L2958",
   "claim": "In the repaired symplectic fibers the length-three bare overlap still has scalar 1/6 at q=3 while both other chains have scalar one, obstructing common normalization from bare transport",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/qpasc/symplectic.py",
   "kill": "A different adjacent overlap spectrum"
-},
-{
+ },
+ {
   "id": "L2959",
   "claim": "An unrestricted eight-register joint quantum matter-geometry Hamiltonian selects native rank-three local order at fixed sufficiently weak positive permutation kinetic coefficient, without an adiabatic projection",
   "status": "exact thermodynamic conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/eligibility/intensive_selector.py",
   "kill": "A violation of the bounded kinetic defect inequality"
-},
-{
+ },
+ {
   "id": "L2960",
   "claim": "The same model cannot have native local order at the certified strong kinetic coupling, and factorial entropy forbids local order for inverse temperature little-o of log N",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/eligibility/intensive_selector.py",
   "kill": "A contradiction of the kinetic energy bound or factorial probability bound"
-},
-{
+ },
+ {
   "id": "L2961",
   "claim": "Inverse temperature much larger than log N suffices for the fixed-weak-coupling local selection by the variational Gibbs energy bound",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/eligibility/intensive_selector.py",
   "kill": "An extensive excess energy despite the stated entropy condition"
-},
-{
+ },
+ {
   "id": "L2962",
   "claim": "An explicit coupled route Fock Hamiltonian has genuine matter-geometry entanglement, and its energy is bracketed by the bare compression and Slater-compressed comparator",
   "status": "computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/eligibility/joint_route.py",
   "kill": "A violated variational inequality or pure reduced geometry in the stated control"
-},
-{
+ },
+ {
   "id": "L2963",
   "claim": "Alternating CAR cycles have exactly Lucas-many legal partial histories and central-binomial leading Wilson coefficients of alternating sign",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gauge/winding_cycles.py",
   "kill": "A failed actual CAR history recurrence or determinant expansion"
-},
-{
+ },
+ {
   "id": "L2964",
   "claim": "Frozen staggered cycles have an all-coupling exponential flux-sensitivity upper bound; separately conserved species cannot generate a harmonic winding history below shortest winding length",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gauge/winding_cycles.py",
   "kill": "A winding history of lower length or violated determinant estimate"
-},
-{
+ },
+ {
   "id": "L2965",
   "claim": "Pure ice at fixed winding and odd transverse width admits an orthogonal momentum sheet-twist trial with gap upper bound inversely proportional to length",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gauge/sheet_twist.py",
   "kill": "A failure of sheet translation anticommutation or the twist variational bound"
-},
-{
+ },
+ {
   "id": "L2966",
   "claim": "Joint matter and ring probes obey a full frequency-dependent Ward identity and a Cauchy bound distinguishing relative response from common gauge response",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gauge/joint_response.py",
   "kill": "A current matrix element violating the common gauge commutator"
-},
-{
+ },
+ {
   "id": "L2967",
   "claim": "The fourth-order pure-ring velocity bound stays parametrically smaller than the primitive gapped carrier speed scale in the controlled perturbative limit",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gauge/winding_cycles.py",
   "kill": "A violation of the local interaction path bound"
-},
-{
+ },
+ {
   "id": "L2968",
   "claim": "Independent curl-Poisson energy smearings generate the full general linear active shift algebra, not just spatial shifts",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gravity/dynamic_metric.py",
   "kill": "A missing rank-one path commutator on a connected active complex"
-},
-{
+ },
+ {
   "id": "L2969",
   "claim": "Even one scalar lapse interpolated from vertices forces at least 163 stress directions at 27 cells, exceeding the six-component local metric count 162",
   "status": "exact modular rank certificate",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gravity/correlated_lapses.py",
   "kill": "A rank deficiency modulo either stated prime"
-},
-{
+ },
+ {
   "id": "L2970",
   "claim": "Canonical reciprocal local metric-matter evolution can preserve both Gauss laws but violates strong finite refoliation in all tested positive-lapse counterexamples",
   "status": "exact and computed falsifier",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gravity/local_metric.py",
   "kill": "A contrary integer bracket computation"
-},
-{
+ },
+ {
   "id": "L2971",
   "claim": "An inverse-linked full Hodge metric permits exact congruence compensation but reduces the single matter pair to radial motion; two Hodge tensors retain the flat curl spectrum at nonlocal storage cost",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/gravity/two_hodge.py",
   "kill": "A failure of moment preservation or of the specified reduction"
-},
-{
+ },
+ {
   "id": "L2972",
   "claim": "A stabilizer temporal cut carrying e coherent qudits has exact optimal normalized Choi trace-distance max(0,1-D/q^e) to all causal implementations constrained to coherent dimension D at that cut",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/outside/temporal_falsifier.py",
   "kill": "A lower Schmidt-number distance or noncausal achieving channel"
-},
-{
+ },
+ {
   "id": "L2973",
   "claim": "For two coherent qutrit records the native W33 axis and context games have tight one-qutrit acceptance ceilings 11/20 and 2/5, respectively",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/outside/temporal_falsifier.py",
   "kill": "A larger one-qutrit fidelity or incorrect projective axis count"
-},
-{
+ },
+ {
   "id": "L2974",
   "claim": "The explicit support-16960 prime-seven bicubic and monad lift over the rationals with common denominator four and exact composition; the finite-field algebraic-closure regularity minors certify a smooth free untorn characteristic-zero lift",
   "status": "exact characteristic-zero certificate",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/lift.py",
   "kill": "A nonzero composition or failed reduction modulo seven"
-},
-{
+ },
+ {
   "id": "L2975",
   "claim": "The actual lifted visible monad preserves the exact spectrum and stability tests, producing three families and one Higgs pair under the stated Wilson projection",
   "status": "exact characteristic-zero cohomology",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/rational_spectrum.py",
   "kill": "A missing exact rank or incompatible higher-row cohomology"
-},
-{
+ },
+ {
   "id": "L2976",
   "claim": "The rational lifted holomorphic up matrix has rank two and entries diag(3,5,0) in the supplied monomial basis, not physical normalized masses",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/rational_up.py",
   "kill": "A failure of the apolar descended trace or matrix rank"
-},
-{
+ },
+ {
   "id": "L2977",
   "claim": "The hidden monad higher differential has full rank in all three characters, resolving the uncertain vector multiplicity and permitting positive one-loop Spin9 coefficient three in the stated spectrum",
   "status": "exact finite-field differential and rank lift",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/hidden_differential.py",
   "kill": "A failed chain identity or deficient target rank"
-},
-{
+ },
+ {
   "id": "L2978",
   "claim": "For the rational visible monad all 27 QQ triple Massey associators lie in the same row-zero quotient span as Qd; Ud classes already vanish",
   "status": "exact algebraic elimination",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/rational_massey.py",
   "kill": "A nonzero associator class outside the Qd span"
-},
-{
+ },
+ {
   "id": "L2979",
   "claim": "The rational incoming higher differential reduces both Qd and QQ triple associator spans to one common line; the specified lepton annihilator therefore kills the holomorphic QQQL tree contribution",
   "status": "exact conditional algebraic elimination",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/visible_differential.py",
   "kill": "A nonzero pairing with the annihilator or independent surviving class"
-},
-{
+ },
+ {
   "id": "L2980",
   "claim": "The exact rational visible cubic selection gives rank-two down, rank-three charged lepton, and no cubic R-parity violating couplings in the specified lepton annihilator",
   "status": "exact characteristic-zero conditional",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/visible_differential.py",
   "kill": "A nonzero forbidden lepton pairing or unexpected cubic rank"
-},
-{
+ },
+ {
   "id": "L2981",
   "claim": "A right-handed uude Massey class survives rather than sharing the QQQL cancellation, demonstrating an unprotected holomorphic dimension-five direction in the actual candidate",
   "status": "exact characteristic-zero obstruction",
   "evidence": "analysis/rocky_toe_replays/joint_mass_and_geometry_20270101/flavor/visible_differential.py",
   "kill": "A vanishing deck-character-two surviving associator or nonperfect stated dual pairing"
-},
-{
+ },
+ {
   "id": "L2982",
   "claim": "The uniform fixed-activity quantum SWAP ground state has an exact one-density intertwiner with the weighted graph Laplacian and covariance k(n-k)/(n(n-1)) on zero-sum sources",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/clockforce.py",
   "kill": "A discrepancy in the actual quantum sector covariance or intertwiner"
-},
-{
+ },
+ {
   "id": "L2983",
   "claim": "Conditioning every internal excitation energy on the local active clock gives an exact weak-source universal mass-product interaction proportional to the inverse graph Laplacian, without prescribing a Gaussian gravitational potential",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/clockforce.py",
   "kill": "A discrepancy in the second-order resolvent or pair energy coefficient"
-},
-{
+ },
+ {
   "id": "L2984",
   "claim": "The third clock response coefficient is proportional to k(n-k)(n-2k), and complement symmetry makes the centered half-filled energy even in source strength",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/clockforce.py",
   "kill": "A nonzero odd coefficient in a complement-symmetric sector"
-},
-{
+ },
+ {
   "id": "L2985",
   "claim": "The actual fourth-order many-clock response reduces exactly to the two-label exclusion resolvent, including connected and normalization terms",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/fourth.py",
   "kill": "A disagreement with the full many-clock fourth-order coefficient"
-},
-{
+ },
+ {
   "id": "L2986",
   "claim": "For moving CAR particles with noncommuting local energy densities, the clock-induced second-order effective operator is the common inverse-Laplacian energy-energy kernel, verified by full tensor-product Feshbach elimination",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/energy_exchange.py",
   "kill": "A nonzero operator residual or failed low-spectrum convergence"
-},
-{
+ },
+ {
   "id": "L2987",
   "claim": "Changing the microscopic local energy density by a neighboring divergence preserves total matter energy but changes the finite-scale clock-mediated interaction",
   "status": "exact and computed falsifier",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/energy_exchange.py",
   "kill": "Equality of both induced operators for the stated counterexample"
-},
-{
+ },
+ {
   "id": "L2988",
   "claim": "A finite-range locally number-conserving density has a quadratic f-sum bound, incompatible with both an inverse-Laplacian static susceptibility and only a linear-speed spectral cone in the same density channel",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/dynamic.py",
   "kill": "A violating local commutator or spectral moment inequality"
-},
-{
+ },
+ {
   "id": "L2989",
   "claim": "Without a conserved activity restriction positive sources select the fully inactive clock, whereas a nonzero centered source energetically selects half activity at sufficiently weak coupling",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/budget.py",
   "kill": "A lower-energy different-budget sector in the certified weak-source interval"
-},
-{
+ },
+ {
   "id": "L2990",
   "claim": "The native FCC collision displacements have covolume sixteen and second moment sixteen times identity, canceling in the infinite-volume Green normalization",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/fcc_green.py",
   "kill": "A different primitive determinant or failed discrete Green identity"
-},
-{
+ },
+ {
   "id": "L2991",
   "claim": "The direct positive Gaussian-Pascal three-chain charged-lepton assignment is impossible for every prime-power q and every common matching/extension ratio within the stated broad measurement intervals",
   "status": "exact rational falsifier",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/ratio_no_go.py",
   "kill": "A failed Sylvester sign certificate or nonmonotone inverse norm"
-},
-{
+ },
+ {
   "id": "L2992",
   "claim": "Requiring universal zero-energy virtual-mediator elimination to preserve a symmetric locally normalized lapse law uniquely selects the geometric mean of the endpoint clock rates",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/schur_clock.py",
   "kill": "A different positive endpoint law satisfying the functional equation"
-},
-{
+ },
+ {
   "id": "L2993",
   "claim": "The full clock-dressed exchange energy obeys a normalized spectral source identity; selectively clocking matching or raising alone leads to species-dependent and even opposite-sign mass response",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/clock_mass.py",
   "kill": "A source-to-gap Ward violation or equal selective-clock ratios in the supplied hierarchy"
-},
-{
+ },
+ {
   "id": "L2994",
   "claim": "Actual canonical face subdivision and diagonal flips preserve Poisson incidence, both Gauss laws and transformed energy, but resetting Hodge geometry can change the energy",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/subdivision.py",
   "kill": "A failed integral canonical map or contradictory diagonal-reset energy test"
-},
-{
+ },
+ {
   "id": "L2995",
   "claim": "Requiring all elementary subdivision ancestries to transport arbitrary clock rates diagonally with a shared ancillary pair forces only a single common rate; transported nondiagonal clocks repair local covariance",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gravity/transported_clock.py",
   "kill": "A second independent rate satisfying all constraints or failed transported clock adjoint"
-},
-{
+ },
+ {
   "id": "L2996",
   "claim": "The same six tetrahedral edge addresses admit a physical binary-tetrahedral spinor lift via octahedral coherent rays, repairing the ordinary matching representation obstruction",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/spin_lift.py",
   "kill": "A failed physical spinor intertwiner or inconsistent central sign"
-},
-{
+ },
+ {
   "id": "L2997",
   "claim": "For two fermions on the unit-modulus octahedral link graph, the spinorial Berry flux saturates a trace-square bound and minimizes the static energy globally over all link phases",
   "status": "exact global static certificate",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/spin_lift.py",
   "kill": "A phase choice exceeding four square-root-two in the top-two eigenvalue sum"
-},
-{
+ },
+ {
   "id": "L2998",
   "claim": "The equality set of the octahedral trace bound forces three mutually unbiased qubit bases and admits opposite Berry orientations",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/spin_lift.py",
   "kill": "A saturating Gram not of the specified mutually unbiased-ray type"
-},
-{
+ },
+ {
   "id": "L2999",
   "claim": "For equal primitive intra-band strength and total eight fermions, the signed count and octahedral phase bands select occupancy six plus two and the off-diagonal pi orientation class",
   "status": "exact rational sector certificate",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/joint_vacuum.py",
   "kill": "A competing allocation or sign with lower certified ground energy"
-},
-{
+ },
+ {
   "id": "L3000",
   "claim": "A nonzero reciprocal interband transfer below half the sign-sector gap preserves the signed-flux selection, and the bounded quantum phase kinetic perturbation yields concentration near the selected flux class",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/reciprocal.py",
   "kill": "A violation of the fixed-particle Ky Fan or variational bound"
-},
-{
+ },
+ {
   "id": "L3001",
   "claim": "Unit interband transfer generates true count-edge occupation fluctuations while sampled phase optimization still prefers the desired sign sector; no global unit-contact theorem is asserted",
   "status": "computed comparator",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/mass/reciprocal.py",
   "kill": "A contrary phase-optimized stated control or zero occupation variance"
-},
-{
+ },
+ {
   "id": "L3002",
   "claim": "A normalized complementary singleton-pair exchange parent selects F=3 at fixed resource count without a prescribed rank, while unnormalized hopping can favor larger ranks",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/rank_selector.py",
   "kill": "A higher-rank energy-per-record violating the normalized bound"
-},
-{
+ },
+ {
   "id": "L3003",
   "claim": "A shared flag-orbital parent counts actual complementary triples and still selects F=3 through the uniform per-physical-orbital spectral deficit",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/flag_parent.py",
   "kill": "A violation of the contraction/concavity energy comparison"
-},
-{
+ },
+ {
   "id": "L3004",
   "claim": "Equal unit positive port-discrepancy interactions select active rank two at global half filling; cyclic port coherence keeps maximum degree three and gives uniform penalty per bad port",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/bounded_ports.py",
   "kill": "A higher-rank sector with too many low port eigenvalues or violated global energy bound"
-},
-{
+ },
+ {
   "id": "L3005",
   "claim": "Quotienting all permutation registers by simultaneous relabeling still leaves factorial entropy preventing native cover order at inverse temperature little-o of log N",
   "status": "exact combinatorial bound",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/eligibility/entropy_limits.py",
   "kill": "A Burnside orbit count contradicting the factorial event bound"
-},
-{
+ },
+ {
   "id": "L3006",
   "claim": "Paired detuned mediator paths produce an exact slow charge-one odd-length transfer and suppress even-length paths by interference without constituent binding",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_cone.py",
   "kill": "A wrong induced endpoint sign, residue, or odd-path leading band coefficient"
-},
-{
+ },
+ {
   "id": "L3007",
   "claim": "Actual finite-spin reciprocal particle-hole paired backtracking gives a generated electric stiffness whose quadratic electric-field coefficient does not depend on retained occupation",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_quantum_link.py",
   "kill": "A different partner spectrum or occupation-dependent leading stiffness"
-},
-{
+ },
+ {
   "id": "L3008",
   "claim": "In the full reciprocal CAR Gauss path, even lengths have exact projective reflection/particle-hole double degeneracy and zero endpoint mixing at all couplings, whereas odd paths have the certified transfer",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_path_gauge.py",
   "kill": "A failed symmetry commutator or lower-order odd transfer"
-},
-{
+ },
+ {
   "id": "L3009",
   "claim": "Odd geometric paths both retain the transfer and inherit pi flux from the fine square background; chosen growing-spin scaling can match the formal slow matter and quadratic Maxwell velocity but at substantial scale cost",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/paired_cone.py",
   "kill": "A mismatched coarse flux parity or failed homogenized speed diagnostic"
-},
-{
+ },
+ {
   "id": "L3010",
   "claim": "Actual finite-spin one- and two-plaquette circulation models have rigorously bracketed low spectra converging in the supplied large-spin weak-rotor scaling, rather than merely a Gaussian ansatz",
   "status": "exact spectral bracket and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/gauge/spin_oscillator.py",
   "kill": "A target eigenvalue outside the lower/upper truncation bracket"
-},
-{
+ },
+ {
   "id": "L3011",
   "claim": "Every exported timing/eligibility label record obeys a sharp corrected entanglement-fidelity bound even with adaptive branch-dependent recovery",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/outside/eligibility.py",
   "kill": "A higher-fidelity instrument at the same exported label distribution"
-},
-{
+ },
+ {
   "id": "L3012",
   "claim": "One static permutation-invariant equality pulse saturates the label-readout tradeoff; perfect one-query discrimination of all d labels is impossible for d greater than four",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/outside/eligibility.py",
   "kill": "A higher-dimensional perfect one-query discrimination control"
-},
-{
+ },
+ {
   "id": "L3013",
   "claim": "A single static H27 syndrome-swap Hamiltonian corrects the stated known-site shift family while coherently recording the syndrome and preserving arbitrary reference entanglement",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/outside/eligibility.py",
   "kill": "A failed corrected logical intertwiner or nonunit reference fidelity"
-},
-{
+ },
+ {
   "id": "L3014",
   "claim": "Across the known exact-spectrum bicubic support census at prime 101, 763 valid same-candidate computations have no simultaneous vanishing of the Ud cubic and right-handed Massey span; the relevant incoming source vanishes",
   "status": "exact modular census",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/full_scan.json",
   "kill": "A valid same-candidate sample with both ranks zero or nonzero incoming source"
-},
-{
+ },
+ {
   "id": "L3015",
   "claim": "The leading support optional-term neighborhood and nonzero mandatory coefficient screens at primes seven and eleven yield no safe right-handed escape among valid evaluated members",
   "status": "exact modular finite census",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/tune_scan.json",
   "kill": "A valid scanned coefficient tuple with both ranks zero"
-},
-{
+ },
+ {
   "id": "L3016",
   "claim": "The actual exact rational bicubic ambient polynomial quotient metric has distinct orthogonal up and down light Q directions, persisting for every diagonal monomial metric; it cannot produce the observed light-family mixing",
   "status": "exact algebraic comparator",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/fs_comparator.py",
   "kill": "A nonzero off-diagonal light overlap in the stated metric family"
-},
-{
+ },
+ {
   "id": "L3017",
   "claim": "Holomorphic rank-two matrices cannot determine their nonzero physical masses without a kinetic metric; every positive target form with the same kernel admits a positive right metric realization",
   "status": "exact algebraic no-go",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/fs_comparator.py",
   "kill": "A counterexample to the constructive positive metric completion"
-},
-{
+ },
+ {
   "id": "L3018",
   "claim": "The exact hidden higher differential kills all tested hidden spinor-spinor-vector holomorphic cubic cup channels, leaving a conditional gauge-only Spin9 infrared fixed-point candidate and holomorphic threshold relation",
   "status": "exact algebraic and conditional RG",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/flavor/hidden_rg.py",
   "kill": "A surviving stated hidden cup target or inconsistent one/two-loop index"
-},
-{
+ },
+ {
   "id": "L3019",
   "claim": "The autonomously selected combined eight-fermion band has a fixed-number Fermi gap above two rather than its small chiral singular values; at zero common chemical potential the count phase instead favors flat flux",
   "status": "exact and computed fixed-band falsifier",
   "evidence": "analysis/rocky_toe_replays/autonomous_clock_mass_rank_20270101/clockforce/fermi_gate.py",
   "kill": "A small occupied-vacuum particle-hole gap or signed minimum at zero chemical potential"
-},
-{
+ },
+ {
   "id": "L3020",
   "claim": "The exact fixed-activity clock response of any r-site readiness product obeys a normalized arity Ward identity, with finite correction (n-1)/(n-r) per participating clock",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/arity.py",
   "kill": "A failed subset expectation or full quantum derivative identity"
-},
-{
+ },
+ {
   "id": "L3021",
   "claim": "One-clock internal gating and two-clock spatial gating yield a reciprocal full Feshbach cross operator and weak relative spatial rate twice the temporal rate in the large-count limit",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/arity.py",
   "kill": "A nonzero mixed operator discrepancy or different weak pair readiness derivative"
-},
-{
+ },
+ {
   "id": "L3022",
   "claim": "In the stated common-cone weak metric interpretation the arity law yields gamma=n/(n-2) tending to one, while fixed-lapse-only coupling gives half the GR weak light deflection",
   "status": "exact conditional and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/lensing.py",
   "kill": "A contradictory eikonal ray or rate-to-metric coefficient"
-},
-{
+ },
+ {
   "id": "L3023",
   "claim": "At half activity exact complement symmetry eliminates the quadratic single-clock source response; interpreting readiness as lapse with a fixed external linear source gives conditional beta one-half, not full GR",
   "status": "exact and computed falsifier",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/lensing.py",
   "kill": "A nonzero even part of the exact finite half-clock density response"
-},
-{
+ },
+ {
   "id": "L3024",
   "claim": "For independent clock layers the exact mixed readiness resolvent decomposes over only commonly excited layers, and the leading normalized Newton coupling is proportional to the intersection size of the participating layer sets",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/layer_force.py",
   "kill": "A disagreement with full independent-layer tensor resolvent"
-},
-{
+ },
+ {
   "id": "L3025",
   "claim": "Requiring different subsets of independent clock layers to suppress different rest energies cannot yield a common nonzero monopole coupling for every same and different species",
   "status": "exact conditional obstruction",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/layer_force.py",
   "kill": "An unequal pair of layer sets with equal nonzero intersection and both self sizes"
-},
-{
+ },
+ {
   "id": "L3026",
   "claim": "The phase coordinate of an actual easy-plane collective spin has a harmonic inverse-Laplacian static susceptibility and linear infrared pole, evading the conserved-density obstruction by changing the nonconserved clock observable",
   "status": "exact harmonic and finite quantum control",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/easy_plane.py",
   "kill": "A failed uniform rotation Ward identity or nonconvergent stated finite-spin control"
-},
-{
+ },
+ {
   "id": "L3027",
   "claim": "Finite phase readiness correlations change the normalized two-site rate, and holding phase force and wave speed fixed in the large-spin scaling does not force relative angle fluctuations to vanish",
   "status": "exact harmonic bound and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/easy_plane.py",
   "kill": "A violation of the angle-variance inequality or the parity response"
-},
-{
+ },
+ {
   "id": "L3028",
   "claim": "Local shift-invariant derivative phase readout has bounded static susceptibility, while relative-phase locking screens a two-clock monopole; the unpinned relative zero mode therefore remains a physical constraint issue",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/phase_response.py",
   "kill": "A nonzero zero-momentum derivative form factor or incorrect relative lock spectrum"
-},
-{
+ },
+ {
   "id": "L3029",
   "claim": "A uniform common speed at one clock density does not imply a shared gravitational clock response: virtual odd path and induced Maxwell velocities have generally different activity exponents",
   "status": "exact leading-order and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/phaseclock/gauge_arity.py",
   "kill": "A contrary determinant/residue derivative or weak-loop exponent"
-},
-{
+ },
+ {
   "id": "L3030",
   "claim": "Identical 24-orbital cells in a shared phase and strong local Z3 neutrality select an extra neutral three-charge defect when the global charge is 8N+3 without assigning a separate probe species",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/mass/light_vacuum.py",
   "kill": "A lower certified energy allocation or different neutrality sector"
-},
-{
+ },
+ {
   "id": "L3031",
   "claim": "At fixed small positive gauge-preserving identity hopping and sufficiently many cells the shared signed and spinorial phase remains globally selected in the actual many-fermion ground state with one defect",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/mass/light_vacuum.py",
   "kill": "A violation of the uniform background-hole or phase exclusion bound"
-},
-{
+ },
+ {
   "id": "L3032",
   "claim": "The existing neutral chiral flag bilinear connects the three occupied negative light modes of the defect to positive partners with unit matrix element, giving exact internal lines 2g in flavor-independent transported trion sectors",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/mass/light_vacuum.py",
   "kill": "A nonzero unequal kinetic energy correction or failed chiral transition identity"
-},
-{
+ },
+ {
   "id": "L3033",
   "claim": "Actual reciprocal CAR trion transport has a third-order effective hopping 6t³/K² with matching internal spectral shifts, rather than three independently postulated probe species",
   "status": "exact leading-order and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/mass/trion.py",
   "kill": "A Gauss violation or incompatible third-order path coefficient"
-},
-{
+ },
+ {
   "id": "L3034",
   "claim": "Signed Gaussian-Pascal weighted incidence at filling six can select a particular off-diagonal flux orientation, but unfitted light ratios still do not identify charged leptons",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/mass/gaussian_sign.py",
   "kill": "A different certified sign minimum or observed-ratio agreement in the stated unit controls"
-},
-{
+ },
+ {
   "id": "L3035",
   "claim": "Arbitrary primitive triple records with possible repeated addresses select disjoint rank-two groups from bounded-degree local port exchange at fixed global half filling, without imposing complete cells",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/dynamic_triples.py",
   "kill": "A zero matter energy at nonzero duplicate defect or failed bounded degree construction"
-},
-{
+ },
+ {
   "id": "L3036",
   "claim": "The singleton-cycle dimer leaf spectrum bounds full matter energy below by (3-sqrt5)/2 times the number of duplicated address slots",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/dynamic_triples.py",
   "kill": "A duplicate configuration below the bound"
-},
-{
+ },
+ {
   "id": "L3037",
   "claim": "At fixed positive intensive single-slot recolor kinetic strength and bounded local edge rewiring, joint full Fock and address quantum ground states have subextensive duplicate defects",
   "status": "exact thermodynamic conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/dynamic_triples.py",
   "kill": "A failure of the defect-level block adjacency inequality"
-},
-{
+ },
+ {
   "id": "L3038",
   "claim": "Physical distinguishable labels give a finite-temperature defect-density bound with only extensive entropy difference, unlike quotienting them away into anonymous partition records",
   "status": "exact combinatorial conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/dynamic_triples.py",
   "kill": "A contradictory label-count or Gibbs variational bound"
-},
-{
+ },
+ {
   "id": "L3039",
   "claim": "Restricting replacement labels to nearest neighbors at fixed kinetic rate prevents exactly zero defect density in the thermodynamic ground state, via a local variational block",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/locality_and_defects.py",
   "kill": "A violation of the local adjacency or variational energy inequality"
-},
-{
+ },
+ {
   "id": "L3040",
   "claim": "A sole duplicate address has exact dimer-leaf excitation gap 2-sqrt2, independent of the vacancy distance; exact Slater overlaps distinguish vacancy from duplicate movement",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/locality_and_defects.py",
   "kill": "A different one-defect graph spectrum or overlap"
-},
-{
+ },
+ {
   "id": "L3041",
   "claim": "Virtual recolors in the full Fock sector generate cross-triple swaps at second order and same-triple swaps only at third order, with exact energy denominators and geometric counts",
   "status": "exact finite-order conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/eligibility/virtual_exchange.py",
   "kill": "A lower-order history or failed resolvent coefficient"
-},
-{
+ },
+ {
   "id": "L3042",
   "claim": "Actual three-dimensional Pachner 2-to-3 and 1-to-4 transports preserve integer curl canonical structure and both Gauss identities, adding distinct Maxwell pair counts not identified with gravitons",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gravity/pachner.py",
   "kill": "A failed chain transport or inconsistent canonical/Casimir count"
-},
-{
+ },
+ {
   "id": "L3043",
   "claim": "Moving incidence covariantly transports local energy projectors and currents; naive bare clock swaps in new coordinates can introduce false energy changes",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gravity/energy_transport.py",
   "kill": "A failure of transported energy identity or no reset defect"
-},
-{
+ },
+ {
   "id": "L3044",
   "claim": "Moving canonical geometry frames require the conjugate momentum shift to preserve the symplectic form; omitting it can yield false acceleration",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gravity/energy_transport.py",
   "kill": "A discrepancy in the canonical shear example"
-},
-{
+ },
+ {
   "id": "L3045",
   "claim": "Three Maxwell field configurations can have identical scalar energy histories and distinct transverse-tensor stress, hence scalar records do not determine spin-two sourcing",
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gravity/tensor_source.py",
   "kill": "A failure of the scalar-history matching or independent TT projections"
-},
-{
+ },
+ {
   "id": "L3046",
   "claim": "A reciprocal tensor comparator obeys total local energy continuity and the supplied scalar constraint propagation; matter-only sourcing misses metric work",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gravity/tensor_source.py",
   "kill": "A failed total continuity identity or absent matter-only defect"
-},
-{
+ },
+ {
   "id": "L3047",
   "claim": "At spin one-half the native 12:16 alternating detunings balance second and fourth-order local charge shifts; paired star splitting first occurs at sixth order in the stated native model",
   "status": "exact finite-order conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gauge/star_balance.py",
   "kill": "A different rational expansion or lower-order occupation splitting"
-},
-{
+ },
+ {
   "id": "L3048",
   "claim": "Full reciprocal alternating odd charge paths retain a calculable suppressed transfer using native integer detunings, now verified at spin one-half through order-nine paths",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gauge/alternating_path.py",
   "kill": "A Gauss-sector inconsistency or wrong lowest virtual coefficient"
-},
-{
+ },
+ {
   "id": "L3049",
   "claim": "Completing mediator tails by local dead-end paired orbitals makes the induced light second and fourth-order contribution occupancy-independent in actual CAR history controls",
   "status": "exact finite-order conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gauge/completed_star.py",
   "kill": "A contrary full two-hop and four-hop path count"
-},
-{
+ },
+ {
   "id": "L3050",
   "claim": "Finite spin-half narrow magnetic tube has two degenerate visible transverse poles but their energy does not follow a shrinking acoustic wavevector in tested lengths",
   "status": "computed finite-geometry falsifier",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gauge/ice_tube.py",
   "kill": "A different visible pole or acoustic scaling in the tested control"
-},
-{
+ },
+ {
   "id": "L3051",
   "claim": "The actual reciprocal narrow tube long-string hopping is suppressed by its charge energy and restricted path availability despite proximity of bare velocity scales",
   "status": "computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gauge/reciprocal_tube.py",
   "kill": "A transferred occupation contradicting the stated Schur control"
-},
-{
+ },
+ {
   "id": "L3052",
   "claim": "All holomorphic geometric automorphisms of the smooth bicubic deck quotient act on its holomorphic volume form by a ninth root of unity; conventional geometric Z4 R-symmetry is therefore unavailable",
   "status": "exact algebraic topology and resultant theorem",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/flavor/geometric_R.py",
   "kill": "A violative deck-normalizer resultant character"
-},
-{
+ },
+ {
   "id": "L3053",
   "claim": "Exhaustive diagonal order-three and order-nine R charge screens allowing the stated Yukawa rank bounds cannot forbid the dangerous quartic operators",
   "status": "exact finite necessary-condition census",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/flavor/geometric_R9.json",
   "kill": "A permitted screened charge family forbidding both quartics"
-},
-{
+ },
+ {
   "id": "L3054",
   "claim": "Higher-Picard charge patterns can forbid dangerous operators while allowing nontrivial Yukawa ranks, but same-charge Higgs pairs with allowed up coupling make any opened down coupling also allow QQQL by non-R charge conservation",
   "status": "exact charge combinatorics",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/flavor/line_charge_escape.py",
   "kill": "A forbidden QQQL product despite the stated Higgs charge identity"
-},
-{
+ },
+ {
   "id": "L3055",
   "claim": "An exhaustive symmetric-ray tetraquadric line-bundle test finds one candidate protected charge architecture but its required down-Higgs cohomology vanishes",
   "status": "exact finite enumeration",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/flavor/tetra_checks.py",
   "kill": "A second valid architecture or nonzero required cohomology"
-},
-{
+ },
+ {
   "id": "L3056",
   "claim": "The actual bicubic geometric Yukawa light-family overlap requires substantial non-diagonal kinetic deformation relative to the ambient quotient comparator",
   "status": "exact algebraic bound and computed",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/flavor/kinetic_hidden.py",
   "kill": "A smaller deformation yielding the stated overlap"
-},
-{
+ },
+ {
   "id": "L3057",
   "claim": "The hidden symplectic monad massless cohomology persists in an open family, so ordinary tangent-moduli mass terms do not remove its hidden thresholds",
   "status": "exact rank-open obstruction",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/flavor/kinetic_hidden.py",
   "kill": "A maximal-rank open deformation decreasing one of the stated cohomologies"
-},
-{
+ },
+ {
   "id": "L3058",
   "claim": "Autonomous continuous-time H27 syndrome correction has an exact full coset Fourier renewal kernel yielding leading logical and silent failure order coefficients",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/outside/continuous_clock.py",
   "kill": "A discrepancy in the exact fault count or transform"
-},
-{
+ },
+ {
   "id": "L3059",
   "claim": "Real correction tick Fano factor obeys a decoder-independent floor one-half, tends toward Poisson under strong protection and vanishes in tick rate when the errors are eliminated",
   "status": "exact and computed conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/outside/continuous_clock.py",
   "kill": "A violation of the renewal variance identity or nonzero zero-error tick rate"
-},
-{
+ },
+ {
   "id": "L3060",
   "claim": "The full correction record consumes positive classical label entropy and arbitrary-length exact recording demands exponentially growing distinguishable memory states",
   "status": "exact conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/outside/continuous_clock.py",
   "kill": "A lossless lower-dimensional record with all allowed nonzero syndrome strings"
-},
-{
+ },
+ {
   "id": "L3061",
   "claim": "The tested signed Gaussian-Pascal and tetrahedral excitation spectra fail an affine common-offset mass-ratio comparison, so an unexplained shared chemical shift does not repair their observed hierarchy",
   "status": "exact/computed finite comparator",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/mass/ratio_controls.py",
   "kill": "A simultaneous ratio match in one of the enumerated shifted spectra"
-},
-{
+ },
+ {
   "id": "L3062",
   "claim": "Odd coordination with half-charge background admits an exact particle-hole-related finite spin-half local star compensation through order twelve, without selecting a separate fitted onsite mass",
   "status": "exact local conditional",
   "evidence": "analysis/rocky_toe_replays/clock_arity_light_vacuum_20270102/gauge/star_balance.py",
   "kill": "A differing odd-degree occupation spectrum or coefficient"
-}
+ },
+ {
+  "id": "L3063",
+  "claim": "In the sixteen safe models the fourth order coupling of three quark doublets and a lepton doublet is zero on all states computed and the coupling of two up quarks with a lepton and a down quark has one direction that avoids the massless down quark",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13204_slow.py",
+  "kill": "a nonzero coupling of the first kind"
+ },
+ {
+  "id": "L3064",
+  "claim": "In the sixteen safe models all light matter can be written inside a subsheaf of rank four and only the down type Higgs needs the fifth direction so three matter couplings vanish",
+  "status": "theorem and computed",
+  "evidence": "analysis/toe_pass13204_mix.py",
+  "kill": "a light matter state that needs the fifth direction"
+ },
+ {
+  "id": "L3065",
+  "claim": "The three leptons couple to three independent changes of the field that act as right handed neutrinos",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13204_nu.py",
+  "kill": "a member with lower rank"
+ },
+ {
+  "id": "L3066",
+  "claim": "With stand-in lengths and one knob between 30 and 100 seven measured mass ratios and mixings lie within about two sample spreads of the typical values while at knob 1 they do not",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13204_fit.py",
+  "kill": "the same table with the true lengths"
+ },
+ {
+  "id": "L3067",
+  "claim": "Charm over top depends on four of the seven terms and falls as one over the knob",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13204_charm.py",
+  "kill": "a sample with another power"
+ },
+ {
+  "id": "L3068",
+  "claim": "In the knobs tried in full the one that orders all masses makes a coloured partner light and the two that keep the partners heavy leave the light leptons too heavy",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13204_price.py",
+  "kill": "a knob with ordered leptons and heavy partners"
+ },
+ {
+  "id": "L3069",
+  "claim": "One member with all seven terms is smooth and freely folded and has a field that is whole everywhere at the prime 32003",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13204_closure.py",
+  "kill": "a failure of one of the full rank tests"
+ }
 ]

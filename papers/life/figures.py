@@ -571,3 +571,14 @@ M = [r["M"] for r in law["rows"]]; b33.semilogy(M, [r["total"] for r in law["row
 b33.set_xlabel("blank bits"); b33.set_ylabel("chance to be back at the start"); b33.legend(fontsize=8, frameon=False, loc="lower left")
 for x in (a33, b33): x.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(os.path.join(H, "fig_newmodel.pdf")); fig.savefig(os.path.join(H, "fig_newmodel.png"), dpi=110)
+# pass 13204: one knob for the masses and its price
+f34 = json.load(open(D8 + "/toe_pass13204_fit.json")); l34 = json.load(open(D8 + "/toe_pass13204_light.json")); p34 = json.load(open(D8 + "/toe_pass13204_price.json"))
+fig, (a34, b34) = plt.subplots(1, 2, figsize=(10, 4.1)); t34 = [r for r in f34["table"] if r["knob"] == "A" and r["flat"] == 0 and r["k"] >= 1]
+for key, name, col in (("ct", "charm / top", "#1f77e0"), ("Vus", "mixing 1-2", "#1baf7a"), ("Vcb", "mixing 2-3", "#eda100"), ("etau", "electron / tau", "#4a3aa7")):
+    a34.loglog([r["k"] for r in t34], [r["median"][key] for r in t34], "-o", ms=5, lw=2, color=col, label=name); a34.plot([130, 190], [f34["measured"][key]] * 2, color=col, lw=4, solid_capstyle="butt")
+a34.text(157, .5, "measured", ha="center", fontsize=8, color="#444444"); a34.set_xlabel("knob"); a34.set_ylabel("typical ratio"); a34.legend(fontsize=8, frameon=False, loc="lower left")
+v34 = [r for r in l34 if r["knob"] == "all"]; b34.loglog([r["k"] for r in v34], [r["low"][1] / v34[0]["low"][1] for r in v34], "-o", lw=2, ms=5, color="#1f77e0", label="all optional terms (orders all masses)")
+w34 = [x for x in p34 if x["power"] == [0, 0, 1, 0, 0, 1, 0]][0]["rows"]; b34.loglog([r["k"] for r in w34], [r["low"][1] / w34[0]["low"][1] for r in w34], "-s", lw=2, ms=5, color="#eda100", label="two terms with z3 (orders charm only)")
+b34.set_ylim(1e-5, 100); b34.set_xlabel("knob"); b34.set_ylabel("lightest coloured partner, relative"); b34.legend(fontsize=8, frameon=False, loc="upper left")
+for x in (a34, b34): x.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(os.path.join(H, "fig_oneknob.pdf")); fig.savefig(os.path.join(H, "fig_oneknob.png"), dpi=110)
