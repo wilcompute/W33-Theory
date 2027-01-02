@@ -45,7 +45,7 @@ def slab(p,L,m=-1):
             A[4*i+4:4*i+8,4*i:4*i+4]=H.conj().T
     return A
 def wall(t,L,p):
-    A=slab(p,L);a,v=np.linalg.eigh(A);ids=np.argsort(abs(a))[:4];R=[]
+    A=slab(p,L);a,v=np.linalg.eigh(A);ids=np.argsort(abs(a))[:4];ids=ids[np.argsort(a[ids])];R=[]
     for n in ids:
         r,u=root(a[n],t);w=np.kron(u,v[:,n]);H=lift(A,t)
         prob0=(abs(v[:,n])**2).reshape(L,4).sum(axis=1)
