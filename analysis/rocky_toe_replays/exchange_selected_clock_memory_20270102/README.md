@@ -9,3 +9,5 @@ Research base: 5b611a46c, Life 0.220; latest completed parallel Pass13204 at d1b
 - outside: exact lower bound on clock channels for inhomogeneous encoded fractional walks and operational payload-only coherence ambiguity.
 
 Run python verify.py (NumPy, SciPy, SymPy), optional directory/script names. Each script has a matching frozen JSON, plus frozen input fixtures when needed. Results distinguish exact mathematics, finite numerical controls, harmonic/ordered comparators and unresolved physical hypotheses. No empirical TOE is claimed.
+
+Supplement: `clock/filling_parent.md` and `filling_parent.py` establish that a positive frustration-free parent selecting the exact half-filled Dicke clock must contain a term acting on at least half the sites plus one. This sharp result is separate from the concurrently rendered Life 0.221 section. The replay wrapper automatically includes it.

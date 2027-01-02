@@ -1,0 +1,1903 @@
+{
+  "exact_support_cases": [
+    {
+      "n": 2,
+      "minimal_support": 2,
+      "nearby_sector_selector_expectation": "1",
+      "min_polarized_local_support_weight": "1/2"
+    },
+    {
+      "n": 4,
+      "minimal_support": 3,
+      "nearby_sector_selector_expectation": "1/4",
+      "min_polarized_local_support_weight": "1/6"
+    },
+    {
+      "n": 6,
+      "minimal_support": 4,
+      "nearby_sector_selector_expectation": "1/15",
+      "min_polarized_local_support_weight": "1/20"
+    },
+    {
+      "n": 8,
+      "minimal_support": 5,
+      "nearby_sector_selector_expectation": "1/56",
+      "min_polarized_local_support_weight": "1/70"
+    },
+    {
+      "n": 10,
+      "minimal_support": 6,
+      "nearby_sector_selector_expectation": "1/210",
+      "min_polarized_local_support_weight": "1/252"
+    },
+    {
+      "n": 12,
+      "minimal_support": 7,
+      "nearby_sector_selector_expectation": "1/792",
+      "min_polarized_local_support_weight": "1/924"
+    },
+    {
+      "n": 14,
+      "minimal_support": 8,
+      "nearby_sector_selector_expectation": "1/3003",
+      "min_polarized_local_support_weight": "1/3432"
+    },
+    {
+      "n": 16,
+      "minimal_support": 9,
+      "nearby_sector_selector_expectation": "1/11440",
+      "min_polarized_local_support_weight": "1/12870"
+    },
+    {
+      "n": 18,
+      "minimal_support": 10,
+      "nearby_sector_selector_expectation": "1/43758",
+      "min_polarized_local_support_weight": "1/48620"
+    },
+    {
+      "n": 20,
+      "minimal_support": 11,
+      "nearby_sector_selector_expectation": "1/167960",
+      "min_polarized_local_support_weight": "1/184756"
+    },
+    {
+      "n": 22,
+      "minimal_support": 12,
+      "nearby_sector_selector_expectation": "1/646646",
+      "min_polarized_local_support_weight": "1/705432"
+    },
+    {
+      "n": 24,
+      "minimal_support": 13,
+      "nearby_sector_selector_expectation": "1/2496144",
+      "min_polarized_local_support_weight": "1/2704156"
+    },
+    {
+      "n": 26,
+      "minimal_support": 14,
+      "nearby_sector_selector_expectation": "1/9657700",
+      "min_polarized_local_support_weight": "1/10400600"
+    },
+    {
+      "n": 28,
+      "minimal_support": 15,
+      "nearby_sector_selector_expectation": "1/37442160",
+      "min_polarized_local_support_weight": "1/40116600"
+    },
+    {
+      "n": 30,
+      "minimal_support": 16,
+      "nearby_sector_selector_expectation": "1/145422675",
+      "min_polarized_local_support_weight": "1/155117520"
+    },
+    {
+      "n": 32,
+      "minimal_support": 17,
+      "nearby_sector_selector_expectation": "1/565722720",
+      "min_polarized_local_support_weight": "1/601080390"
+    },
+    {
+      "n": 34,
+      "minimal_support": 18,
+      "nearby_sector_selector_expectation": "1/2203961430",
+      "min_polarized_local_support_weight": "1/2333606220"
+    },
+    {
+      "n": 36,
+      "minimal_support": 19,
+      "nearby_sector_selector_expectation": "1/8597496600",
+      "min_polarized_local_support_weight": "1/9075135300"
+    },
+    {
+      "n": 38,
+      "minimal_support": 20,
+      "nearby_sector_selector_expectation": "1/33578000610",
+      "min_polarized_local_support_weight": "1/35345263800"
+    },
+    {
+      "n": 40,
+      "minimal_support": 21,
+      "nearby_sector_selector_expectation": "1/131282408400",
+      "min_polarized_local_support_weight": "1/137846528820"
+    },
+    {
+      "n": 42,
+      "minimal_support": 22,
+      "nearby_sector_selector_expectation": "1/513791607420",
+      "min_polarized_local_support_weight": "1/538257874440"
+    },
+    {
+      "n": 44,
+      "minimal_support": 23,
+      "nearby_sector_selector_expectation": "1/2012616400080",
+      "min_polarized_local_support_weight": "1/2104098963720"
+    },
+    {
+      "n": 46,
+      "minimal_support": 24,
+      "nearby_sector_selector_expectation": "1/7890371113950",
+      "min_polarized_local_support_weight": "1/8233430727600"
+    },
+    {
+      "n": 48,
+      "minimal_support": 25,
+      "nearby_sector_selector_expectation": "1/30957699535776",
+      "min_polarized_local_support_weight": "1/32247603683100"
+    },
+    {
+      "n": 50,
+      "minimal_support": 26,
+      "nearby_sector_selector_expectation": "1/121548660036300",
+      "min_polarized_local_support_weight": "1/126410606437752"
+    },
+    {
+      "n": 52,
+      "minimal_support": 27,
+      "nearby_sector_selector_expectation": "1/477551179875952",
+      "min_polarized_local_support_weight": "1/495918532948104"
+    },
+    {
+      "n": 54,
+      "minimal_support": 28,
+      "nearby_sector_selector_expectation": "1/1877405874732108",
+      "min_polarized_local_support_weight": "1/1946939425648112"
+    },
+    {
+      "n": 56,
+      "minimal_support": 29,
+      "nearby_sector_selector_expectation": "1/7384942649010080",
+      "min_polarized_local_support_weight": "1/7648690600760440"
+    },
+    {
+      "n": 58,
+      "minimal_support": 30,
+      "nearby_sector_selector_expectation": "1/29065024282889672",
+      "min_polarized_local_support_weight": "1/30067266499541040"
+    },
+    {
+      "n": 60,
+      "minimal_support": 31,
+      "nearby_sector_selector_expectation": "1/114449595062769120",
+      "min_polarized_local_support_weight": "1/118264581564861424"
+    },
+    {
+      "n": 62,
+      "minimal_support": 32,
+      "nearby_sector_selector_expectation": "1/450883717216034179",
+      "min_polarized_local_support_weight": "1/465428353255261088"
+    },
+    {
+      "n": 64,
+      "minimal_support": 33,
+      "nearby_sector_selector_expectation": "1/1777090076065542336",
+      "min_polarized_local_support_weight": "1/1832624140942590534"
+    },
+    {
+      "n": 66,
+      "minimal_support": 34,
+      "nearby_sector_selector_expectation": "1/7007092303604022630",
+      "min_polarized_local_support_weight": "1/7219428434016265740"
+    },
+    {
+      "n": 68,
+      "minimal_support": 35,
+      "nearby_sector_selector_expectation": "1/27640097433090845976",
+      "min_polarized_local_support_weight": "1/28453041475240576740"
+    },
+    {
+      "n": 70,
+      "minimal_support": 36,
+      "nearby_sector_selector_expectation": "1/109069992321755544170",
+      "min_polarized_local_support_weight": "1/112186277816662845432"
+    },
+    {
+      "n": 72,
+      "minimal_support": 37,
+      "nearby_sector_selector_expectation": "1/430552741890976325712",
+      "min_polarized_local_support_weight": "1/442512540276836779204"
+    },
+    {
+      "n": 74,
+      "minimal_support": 38,
+      "nearby_sector_selector_expectation": "1/1700179760011004467468",
+      "min_polarized_local_support_weight": "1/1746130564335626209832"
+    },
+    {
+      "n": 76,
+      "minimal_support": 39,
+      "nearby_sector_selector_expectation": "1/6715886785906254653200",
+      "min_polarized_local_support_weight": "1/6892620648693261354600"
+    },
+    {
+      "n": 78,
+      "minimal_support": 40,
+      "nearby_sector_selector_expectation": "1/26536589497469056215210",
+      "min_polarized_local_support_weight": "1/27217014869199032015600"
+    },
+    {
+      "n": 80,
+      "minimal_support": 41,
+      "nearby_sector_selector_expectation": "1/104885081691059684352800",
+      "min_polarized_local_support_weight": "1/107507208733336176461620"
+    },
+    {
+      "n": 82,
+      "minimal_support": 42,
+      "nearby_sector_selector_expectation": "1/414670662257153823494820",
+      "min_polarized_local_support_weight": "1/424784580848791721628840"
+    },
+    {
+      "n": 84,
+      "minimal_support": 43,
+      "nearby_sector_selector_expectation": "1/1639866056299986646288080",
+      "min_polarized_local_support_weight": "1/1678910486211891090247320"
+    },
+    {
+      "n": 86,
+      "minimal_support": 44,
+      "nearby_sector_selector_expectation": "1/6486699605818670121410100",
+      "min_polarized_local_support_weight": "1/6637553085023755473070800"
+    },
+    {
+      "n": 88,
+      "minimal_support": 45,
+      "nearby_sector_selector_expectation": "1/25665205262091854495873760",
+      "min_polarized_local_support_weight": "1/26248505381684851188961800"
+    },
+    {
+      "n": 90,
+      "minimal_support": 46,
+      "nearby_sector_selector_expectation": "1/101570303433476163296417400",
+      "min_polarized_local_support_weight": "1/103827421287553411369671120"
+    },
+    {
+      "n": 92,
+      "minimal_support": 47,
+      "nearby_sector_selector_expectation": "1/402055120730525975942130720",
+      "min_polarized_local_support_weight": "1/410795449442059149332177040"
+    },
+    {
+      "n": 94,
+      "minimal_support": 48,
+      "nearby_sector_selector_expectation": "1/1591832366587979203662186030",
+      "min_polarized_local_support_weight": "1/1625701140345170250548615520"
+    },
+    {
+      "n": 96,
+      "minimal_support": 49,
+      "nearby_sector_selector_expectation": "1/6303739115624129542943611200",
+      "min_polarized_local_support_weight": "1/6435067013866298908421603100"
+    },
+    {
+      "n": 98,
+      "minimal_support": 50,
+      "nearby_sector_selector_expectation": "1/24968060013801239764675820028",
+      "min_polarized_local_support_weight": "1/25477612258980856902730428600"
+    },
+    {
+      "n": 100,
+      "minimal_support": 51,
+      "nearby_sector_selector_expectation": "1/98913082887808032681188722800",
+      "min_polarized_local_support_weight": "1/100891344545564193334812497256"
+    },
+    {
+      "n": 102,
+      "minimal_support": 52,
+      "nearby_sector_selector_expectation": "1/391924069196230135646771623956",
+      "min_polarized_local_support_weight": "1/399608854866744452032002440112"
+    },
+    {
+      "n": 104,
+      "minimal_support": 53,
+      "nearby_sector_selector_expectation": "1/1553196681180176549407405710624",
+      "min_polarized_local_support_weight": "1/1583065848125949175357548128136"
+    },
+    {
+      "n": 106,
+      "minimal_support": 54,
+      "nearby_sector_selector_expectation": "1/6156367187156469015279353831640",
+      "min_polarized_local_support_weight": "1/6272525058612251449529907677520"
+    },
+    {
+      "n": 108,
+      "minimal_support": 55,
+      "nearby_sector_selector_expectation": "1/24405824773509487458170913508896",
+      "min_polarized_local_support_weight": "1/24857784491537440929618523018320"
+    },
+    {
+      "n": 110,
+      "minimal_support": 56,
+      "nearby_sector_selector_expectation": "1/96767803913485037904586393178460",
+      "min_polarized_local_support_weight": "1/98527218530093856775578873054432"
+    },
+    {
+      "n": 112,
+      "minimal_support": 57,
+      "nearby_sector_selector_expectation": "1/383737587959312915862780874001472",
+      "min_polarized_local_support_weight": "1/390590044887157789360330532465784"
+    },
+    {
+      "n": 114,
+      "minimal_support": 58,
+      "nearby_sector_selector_expectation": "1/1521954312836166558541977592021848",
+      "min_polarized_local_support_weight": "1/1548655265692941410446222812934512"
+    },
+    {
+      "n": 116,
+      "minimal_support": 59,
+      "nearby_sector_selector_expectation": "1/6037130696769093633942902491100640",
+      "min_polarized_local_support_weight": "1/6141219157058215937976400809912720"
+    },
+    {
+      "n": 118,
+      "minimal_support": 60,
+      "nearby_sector_selector_expectation": "1/23950754712527042158107963158659608",
+      "min_polarized_local_support_weight": "1/24356699707654619143838606602026720"
+    },
+    {
+      "n": 120,
+      "minimal_support": 61,
+      "nearby_sector_selector_expectation": "1/95031057875767202561206366742333760",
+      "min_polarized_local_support_weight": "1/96614908840363322603893139521372656"
+    },
+    {
+      "n": 122,
+      "minimal_support": 62,
+      "nearby_sector_selector_expectation": "1/377109805473676194679711931680196496",
+      "min_polarized_local_support_weight": "1/383291933432261050330199012527412832"
+    },
+    {
+      "n": 124,
+      "minimal_support": 63,
+      "nearby_sector_selector_expectation": "1/1496663740068828863194110429868945344",
+      "min_polarized_local_support_weight": "1/1520803477811874490019821888415218656"
+    },
+    {
+      "n": 126,
+      "minimal_support": 64,
+      "nearby_sector_selector_expectation": "1/5940638585202634726639929251621947875",
+      "min_polarized_local_support_weight": "1/6034934435761406706427864636568328000"
+    },
+    {
+      "n": 128,
+      "minimal_support": 65,
+      "nearby_sector_selector_expectation": "1/23582666872052266206656578733667004800",
+      "min_polarized_local_support_weight": "1/23951146041928082866135587776380551750"
+    }
+  ],
+  "approximate_positive_energy_bounds": [
+    {
+      "n": 2,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 4,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 4,
+      "support": 2,
+      "polarized_energy_multiplier": "6"
+    },
+    {
+      "n": 6,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 6,
+      "support": 2,
+      "polarized_energy_multiplier": "5"
+    },
+    {
+      "n": 8,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 8,
+      "support": 2,
+      "polarized_energy_multiplier": "14/3"
+    },
+    {
+      "n": 8,
+      "support": 4,
+      "polarized_energy_multiplier": "70"
+    },
+    {
+      "n": 10,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 10,
+      "support": 2,
+      "polarized_energy_multiplier": "9/2"
+    },
+    {
+      "n": 10,
+      "support": 4,
+      "polarized_energy_multiplier": "42"
+    },
+    {
+      "n": 12,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 12,
+      "support": 2,
+      "polarized_energy_multiplier": "22/5"
+    },
+    {
+      "n": 12,
+      "support": 4,
+      "polarized_energy_multiplier": "33"
+    },
+    {
+      "n": 14,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 14,
+      "support": 2,
+      "polarized_energy_multiplier": "13/3"
+    },
+    {
+      "n": 14,
+      "support": 4,
+      "polarized_energy_multiplier": "143/5"
+    },
+    {
+      "n": 16,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 16,
+      "support": 2,
+      "polarized_energy_multiplier": "30/7"
+    },
+    {
+      "n": 16,
+      "support": 4,
+      "polarized_energy_multiplier": "26"
+    },
+    {
+      "n": 16,
+      "support": 8,
+      "polarized_energy_multiplier": "12870"
+    },
+    {
+      "n": 18,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 18,
+      "support": 2,
+      "polarized_energy_multiplier": "17/4"
+    },
+    {
+      "n": 18,
+      "support": 4,
+      "polarized_energy_multiplier": "170/7"
+    },
+    {
+      "n": 18,
+      "support": 8,
+      "polarized_energy_multiplier": "4862"
+    },
+    {
+      "n": 20,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 20,
+      "support": 2,
+      "polarized_energy_multiplier": "38/9"
+    },
+    {
+      "n": 20,
+      "support": 4,
+      "polarized_energy_multiplier": "323/14"
+    },
+    {
+      "n": 20,
+      "support": 8,
+      "polarized_energy_multiplier": "8398/3"
+    },
+    {
+      "n": 22,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 22,
+      "support": 2,
+      "polarized_energy_multiplier": "21/5"
+    },
+    {
+      "n": 22,
+      "support": 4,
+      "polarized_energy_multiplier": "133/6"
+    },
+    {
+      "n": 22,
+      "support": 8,
+      "polarized_energy_multiplier": "1938"
+    },
+    {
+      "n": 24,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 24,
+      "support": 2,
+      "polarized_energy_multiplier": "46/11"
+    },
+    {
+      "n": 24,
+      "support": 4,
+      "polarized_energy_multiplier": "322/15"
+    },
+    {
+      "n": 24,
+      "support": 8,
+      "polarized_energy_multiplier": "7429/5"
+    },
+    {
+      "n": 26,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 26,
+      "support": 2,
+      "polarized_energy_multiplier": "25/6"
+    },
+    {
+      "n": 26,
+      "support": 4,
+      "polarized_energy_multiplier": "230/11"
+    },
+    {
+      "n": 26,
+      "support": 8,
+      "polarized_energy_multiplier": "10925/9"
+    },
+    {
+      "n": 28,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 28,
+      "support": 2,
+      "polarized_energy_multiplier": "54/13"
+    },
+    {
+      "n": 28,
+      "support": 4,
+      "polarized_energy_multiplier": "225/11"
+    },
+    {
+      "n": 28,
+      "support": 8,
+      "polarized_energy_multiplier": "1035"
+    },
+    {
+      "n": 30,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 30,
+      "support": 2,
+      "polarized_energy_multiplier": "29/7"
+    },
+    {
+      "n": 30,
+      "support": 4,
+      "polarized_energy_multiplier": "261/13"
+    },
+    {
+      "n": 30,
+      "support": 8,
+      "polarized_energy_multiplier": "10005/11"
+    },
+    {
+      "n": 32,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 32,
+      "support": 2,
+      "polarized_energy_multiplier": "62/15"
+    },
+    {
+      "n": 32,
+      "support": 4,
+      "polarized_energy_multiplier": "1798/91"
+    },
+    {
+      "n": 32,
+      "support": 8,
+      "polarized_energy_multiplier": "8990/11"
+    },
+    {
+      "n": 32,
+      "support": 16,
+      "polarized_energy_multiplier": "601080390"
+    },
+    {
+      "n": 34,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 34,
+      "support": 2,
+      "polarized_energy_multiplier": "33/8"
+    },
+    {
+      "n": 34,
+      "support": 4,
+      "polarized_energy_multiplier": "682/35"
+    },
+    {
+      "n": 34,
+      "support": 8,
+      "polarized_energy_multiplier": "48546/65"
+    },
+    {
+      "n": 34,
+      "support": 16,
+      "polarized_energy_multiplier": "129644790"
+    },
+    {
+      "n": 36,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 36,
+      "support": 2,
+      "polarized_energy_multiplier": "70/17"
+    },
+    {
+      "n": 36,
+      "support": 4,
+      "polarized_energy_multiplier": "77/4"
+    },
+    {
+      "n": 36,
+      "support": 8,
+      "polarized_energy_multiplier": "8990/13"
+    },
+    {
+      "n": 36,
+      "support": 16,
+      "polarized_energy_multiplier": "47763870"
+    },
+    {
+      "n": 38,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 38,
+      "support": 2,
+      "polarized_energy_multiplier": "37/9"
+    },
+    {
+      "n": 38,
+      "support": 4,
+      "polarized_energy_multiplier": "1295/68"
+    },
+    {
+      "n": 38,
+      "support": 8,
+      "polarized_energy_multiplier": "25234/39"
+    },
+    {
+      "n": 38,
+      "support": 16,
+      "polarized_energy_multiplier": "22951470"
+    },
+    {
+      "n": 40,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 40,
+      "support": 2,
+      "polarized_energy_multiplier": "78/19"
+    },
+    {
+      "n": 40,
+      "support": 4,
+      "polarized_energy_multiplier": "962/51"
+    },
+    {
+      "n": 40,
+      "support": 8,
+      "polarized_energy_multiplier": "1221/2"
+    },
+    {
+      "n": 40,
+      "support": 16,
+      "polarized_energy_multiplier": "12972570"
+    },
+    {
+      "n": 42,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 42,
+      "support": 2,
+      "polarized_energy_multiplier": "41/10"
+    },
+    {
+      "n": 42,
+      "support": 4,
+      "polarized_energy_multiplier": "1066/57"
+    },
+    {
+      "n": 42,
+      "support": 8,
+      "polarized_energy_multiplier": "19721/34"
+    },
+    {
+      "n": 42,
+      "support": 16,
+      "polarized_energy_multiplier": "8182698"
+    },
+    {
+      "n": 44,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 44,
+      "support": 2,
+      "polarized_energy_multiplier": "86/21"
+    },
+    {
+      "n": 44,
+      "support": 4,
+      "polarized_energy_multiplier": "1763/95"
+    },
+    {
+      "n": 44,
+      "support": 8,
+      "polarized_energy_multiplier": "848003/1530"
+    },
+    {
+      "n": 44,
+      "support": 16,
+      "polarized_energy_multiplier": "117285338/21"
+    },
+    {
+      "n": 46,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 46,
+      "support": 2,
+      "polarized_energy_multiplier": "45/11"
+    },
+    {
+      "n": 46,
+      "support": 4,
+      "polarized_energy_multiplier": "129/7"
+    },
+    {
+      "n": 46,
+      "support": 8,
+      "polarized_energy_multiplier": "343785/646"
+    },
+    {
+      "n": 46,
+      "support": 16,
+      "polarized_energy_multiplier": "4044322"
+    },
+    {
+      "n": 48,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 48,
+      "support": 2,
+      "polarized_energy_multiplier": "94/23"
+    },
+    {
+      "n": 48,
+      "support": 4,
+      "polarized_energy_multiplier": "1410/77"
+    },
+    {
+      "n": 48,
+      "support": 8,
+      "polarized_energy_multiplier": "165722/323"
+    },
+    {
+      "n": 48,
+      "support": 16,
+      "polarized_energy_multiplier": "3065857"
+    },
+    {
+      "n": 50,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 50,
+      "support": 2,
+      "polarized_energy_multiplier": "49/12"
+    },
+    {
+      "n": 50,
+      "support": 4,
+      "polarized_energy_multiplier": "4606/253"
+    },
+    {
+      "n": 50,
+      "support": 8,
+      "polarized_energy_multiplier": "28294/57"
+    },
+    {
+      "n": 50,
+      "support": 16,
+      "polarized_energy_multiplier": "450680979/187"
+    },
+    {
+      "n": 52,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 52,
+      "support": 2,
+      "polarized_energy_multiplier": "102/25"
+    },
+    {
+      "n": 52,
+      "support": 4,
+      "polarized_energy_multiplier": "833/46"
+    },
+    {
+      "n": 52,
+      "support": 8,
+      "polarized_energy_multiplier": "100674/209"
+    },
+    {
+      "n": 52,
+      "support": 16,
+      "polarized_energy_multiplier": "21460999/11"
+    },
+    {
+      "n": 54,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 54,
+      "support": 2,
+      "polarized_energy_multiplier": "53/13"
+    },
+    {
+      "n": 54,
+      "support": 4,
+      "polarized_energy_multiplier": "901/50"
+    },
+    {
+      "n": 54,
+      "support": 8,
+      "polarized_energy_multiplier": "592858/1265"
+    },
+    {
+      "n": 54,
+      "support": 16,
+      "polarized_energy_multiplier": "30741431/19"
+    },
+    {
+      "n": 56,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 56,
+      "support": 2,
+      "polarized_energy_multiplier": "110/27"
+    },
+    {
+      "n": 56,
+      "support": 4,
+      "polarized_energy_multiplier": "1166/65"
+    },
+    {
+      "n": 56,
+      "support": 8,
+      "polarized_energy_multiplier": "31535/69"
+    },
+    {
+      "n": 56,
+      "support": 16,
+      "polarized_energy_multiplier": "338155741/247"
+    },
+    {
+      "n": 58,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 58,
+      "support": 2,
+      "polarized_energy_multiplier": "57/14"
+    },
+    {
+      "n": 58,
+      "support": 4,
+      "polarized_energy_multiplier": "2090/117"
+    },
+    {
+      "n": 58,
+      "support": 8,
+      "polarized_energy_multiplier": "51357/115"
+    },
+    {
+      "n": 58,
+      "support": 16,
+      "polarized_energy_multiplier": "1178243"
+    },
+    {
+      "n": 60,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 60,
+      "support": 2,
+      "polarized_energy_multiplier": "118/29"
+    },
+    {
+      "n": 60,
+      "support": 4,
+      "polarized_energy_multiplier": "1121/63"
+    },
+    {
+      "n": 60,
+      "support": 8,
+      "polarized_energy_multiplier": "653543/1495"
+    },
+    {
+      "n": 60,
+      "support": 16,
+      "polarized_energy_multiplier": "1028783"
+    },
+    {
+      "n": 62,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 62,
+      "support": 2,
+      "polarized_energy_multiplier": "61/15"
+    },
+    {
+      "n": 62,
+      "support": 4,
+      "polarized_energy_multiplier": "3599/203"
+    },
+    {
+      "n": 62,
+      "support": 8,
+      "polarized_energy_multiplier": "752191/1755"
+    },
+    {
+      "n": 62,
+      "support": 16,
+      "polarized_energy_multiplier": "62755763/69"
+    },
+    {
+      "n": 64,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 64,
+      "support": 2,
+      "polarized_energy_multiplier": "126/31"
+    },
+    {
+      "n": 64,
+      "support": 4,
+      "polarized_energy_multiplier": "2562/145"
+    },
+    {
+      "n": 64,
+      "support": 8,
+      "polarized_energy_multiplier": "136762/325"
+    },
+    {
+      "n": 64,
+      "support": 16,
+      "polarized_energy_multiplier": "18693206/23"
+    },
+    {
+      "n": 66,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 66,
+      "support": 2,
+      "polarized_energy_multiplier": "65/16"
+    },
+    {
+      "n": 66,
+      "support": 4,
+      "polarized_energy_multiplier": "546/31"
+    },
+    {
+      "n": 66,
+      "support": 8,
+      "polarized_energy_multiplier": "35990/87"
+    },
+    {
+      "n": 66,
+      "support": 16,
+      "polarized_energy_multiplier": "84310174/115"
+    },
+    {
+      "n": 68,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 68,
+      "support": 2,
+      "polarized_energy_multiplier": "134/33"
+    },
+    {
+      "n": 68,
+      "support": 4,
+      "polarized_energy_multiplier": "4355/248"
+    },
+    {
+      "n": 68,
+      "support": 8,
+      "polarized_energy_multiplier": "106262/261"
+    },
+    {
+      "n": 68,
+      "support": 16,
+      "polarized_energy_multiplier": "76680294/115"
+    },
+    {
+      "n": 70,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 70,
+      "support": 2,
+      "polarized_energy_multiplier": "69/17"
+    },
+    {
+      "n": 70,
+      "support": 4,
+      "polarized_energy_multiplier": "1541/88"
+    },
+    {
+      "n": 70,
+      "support": 8,
+      "polarized_energy_multiplier": "360594/899"
+    },
+    {
+      "n": 70,
+      "support": 16,
+      "polarized_energy_multiplier": "9163054/15"
+    },
+    {
+      "n": 72,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 72,
+      "support": 2,
+      "polarized_energy_multiplier": "142/35"
+    },
+    {
+      "n": 72,
+      "support": 4,
+      "polarized_energy_multiplier": "3266/187"
+    },
+    {
+      "n": 72,
+      "support": 8,
+      "polarized_energy_multiplier": "1422343/3596"
+    },
+    {
+      "n": 72,
+      "support": 16,
+      "polarized_energy_multiplier": "650576834/1155"
+    },
+    {
+      "n": 74,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 74,
+      "support": 2,
+      "polarized_energy_multiplier": "73/18"
+    },
+    {
+      "n": 74,
+      "support": 4,
+      "polarized_energy_multiplier": "10366/595"
+    },
+    {
+      "n": 74,
+      "support": 8,
+      "polarized_energy_multiplier": "7987003/20460"
+    },
+    {
+      "n": 74,
+      "support": 16,
+      "polarized_energy_multiplier": "2499584678/4785"
+    },
+    {
+      "n": 76,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 76,
+      "support": 2,
+      "polarized_energy_multiplier": "150/37"
+    },
+    {
+      "n": 76,
+      "support": 4,
+      "polarized_energy_multiplier": "365/21"
+    },
+    {
+      "n": 76,
+      "support": 8,
+      "polarized_energy_multiplier": "8940675/23188"
+    },
+    {
+      "n": 76,
+      "support": 16,
+      "polarized_energy_multiplier": "42365842/87"
+    },
+    {
+      "n": 78,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 78,
+      "support": 2,
+      "polarized_energy_multiplier": "77/19"
+    },
+    {
+      "n": 78,
+      "support": 4,
+      "polarized_energy_multiplier": "1925/111"
+    },
+    {
+      "n": 78,
+      "support": 8,
+      "polarized_energy_multiplier": "25915/68"
+    },
+    {
+      "n": 78,
+      "support": 16,
+      "polarized_energy_multiplier": "1229998462/2697"
+    },
+    {
+      "n": 80,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 80,
+      "support": 2,
+      "polarized_energy_multiplier": "158/39"
+    },
+    {
+      "n": 80,
+      "support": 4,
+      "polarized_energy_multiplier": "12166/703"
+    },
+    {
+      "n": 80,
+      "support": 8,
+      "polarized_energy_multiplier": "57670/153"
+    },
+    {
+      "n": 80,
+      "support": 16,
+      "polarized_energy_multiplier": "6940705607/16182"
+    },
+    {
+      "n": 82,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 82,
+      "support": 2,
+      "polarized_energy_multiplier": "81/20"
+    },
+    {
+      "n": 82,
+      "support": 4,
+      "polarized_energy_multiplier": "4266/247"
+    },
+    {
+      "n": 82,
+      "support": 8,
+      "polarized_energy_multiplier": "234630/629"
+    },
+    {
+      "n": 82,
+      "support": 16,
+      "polarized_energy_multiplier": "9464598555/23374"
+    },
+    {
+      "n": 84,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 84,
+      "support": 2,
+      "polarized_energy_multiplier": "166/41"
+    },
+    {
+      "n": 84,
+      "support": 4,
+      "polarized_energy_multiplier": "2241/130"
+    },
+    {
+      "n": 84,
+      "support": 8,
+      "polarized_energy_multiplier": "1298286/3515"
+    },
+    {
+      "n": 84,
+      "support": 16,
+      "polarized_energy_multiplier": "11724801195/30566"
+    },
+    {
+      "n": 86,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 86,
+      "support": 2,
+      "polarized_energy_multiplier": "85/21"
+    },
+    {
+      "n": 86,
+      "support": 4,
+      "polarized_energy_multiplier": "1411/82"
+    },
+    {
+      "n": 86,
+      "support": 8,
+      "polarized_energy_multiplier": "3344070/9139"
+    },
+    {
+      "n": 86,
+      "support": 16,
+      "polarized_energy_multiplier": "4587965685/12586"
+    },
+    {
+      "n": 88,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 88,
+      "support": 2,
+      "polarized_energy_multiplier": "174/43"
+    },
+    {
+      "n": 88,
+      "support": 4,
+      "polarized_energy_multiplier": "4930/287"
+    },
+    {
+      "n": 88,
+      "support": 8,
+      "polarized_energy_multiplier": "3314439/9139"
+    },
+    {
+      "n": 88,
+      "support": 16,
+      "polarized_energy_multiplier": "21539745/62"
+    },
+    {
+      "n": 90,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 90,
+      "support": 2,
+      "polarized_energy_multiplier": "89/22"
+    },
+    {
+      "n": 90,
+      "support": 4,
+      "polarized_energy_multiplier": "5162/301"
+    },
+    {
+      "n": 90,
+      "support": 8,
+      "polarized_energy_multiplier": "3641791/10127"
+    },
+    {
+      "n": 90,
+      "support": 16,
+      "polarized_energy_multiplier": "761562765/2294"
+    },
+    {
+      "n": 92,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 92,
+      "support": 2,
+      "polarized_energy_multiplier": "182/45"
+    },
+    {
+      "n": 92,
+      "support": 4,
+      "polarized_energy_multiplier": "8099/473"
+    },
+    {
+      "n": 92,
+      "support": 8,
+      "polarized_energy_multiplier": "43877/123"
+    },
+    {
+      "n": 92,
+      "support": 16,
+      "polarized_energy_multiplier": "13860442323/43586"
+    },
+    {
+      "n": 94,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 94,
+      "support": 2,
+      "polarized_energy_multiplier": "93/23"
+    },
+    {
+      "n": 94,
+      "support": 4,
+      "polarized_energy_multiplier": "2821/165"
+    },
+    {
+      "n": 94,
+      "support": 8,
+      "polarized_energy_multiplier": "3120429/8815"
+    },
+    {
+      "n": 94,
+      "support": 16,
+      "polarized_energy_multiplier": "4721689143/15466"
+    },
+    {
+      "n": 96,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 96,
+      "support": 2,
+      "polarized_energy_multiplier": "190/47"
+    },
+    {
+      "n": 96,
+      "support": 4,
+      "polarized_energy_multiplier": "1178/69"
+    },
+    {
+      "n": 96,
+      "support": 8,
+      "polarized_energy_multiplier": "6814730/19393"
+    },
+    {
+      "n": 96,
+      "support": 16,
+      "polarized_energy_multiplier": "119536434/407"
+    },
+    {
+      "n": 98,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 98,
+      "support": 2,
+      "polarized_energy_multiplier": "97/24"
+    },
+    {
+      "n": 98,
+      "support": 4,
+      "polarized_energy_multiplier": "18430/1081"
+    },
+    {
+      "n": 98,
+      "support": 8,
+      "polarized_energy_multiplier": "1485458/4257"
+    },
+    {
+      "n": 98,
+      "support": 16,
+      "polarized_energy_multiplier": "1288337122/4551"
+    },
+    {
+      "n": 100,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 100,
+      "support": 2,
+      "polarized_energy_multiplier": "198/49"
+    },
+    {
+      "n": 100,
+      "support": 4,
+      "polarized_energy_multiplier": "3201/188"
+    },
+    {
+      "n": 100,
+      "support": 8,
+      "polarized_energy_multiplier": "342798/989"
+    },
+    {
+      "n": 100,
+      "support": 16,
+      "polarized_energy_multiplier": "2902639058/10619"
+    },
+    {
+      "n": 102,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 102,
+      "support": 2,
+      "polarized_energy_multiplier": "101/25"
+    },
+    {
+      "n": 102,
+      "support": 4,
+      "polarized_energy_multiplier": "3333/196"
+    },
+    {
+      "n": 102,
+      "support": 8,
+      "polarized_energy_multiplier": "372286/1081"
+    },
+    {
+      "n": 102,
+      "support": 16,
+      "polarized_energy_multiplier": "17245090874/65231"
+    },
+    {
+      "n": 104,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 104,
+      "support": 2,
+      "polarized_energy_multiplier": "206/51"
+    },
+    {
+      "n": 104,
+      "support": 4,
+      "polarized_energy_multiplier": "20806/1225"
+    },
+    {
+      "n": 104,
+      "support": 8,
+      "polarized_energy_multiplier": "11100001/32430"
+    },
+    {
+      "n": 104,
+      "support": 16,
+      "polarized_energy_multiplier": "16704492414/65231"
+    },
+    {
+      "n": 106,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 106,
+      "support": 2,
+      "polarized_energy_multiplier": "105/26"
+    },
+    {
+      "n": 106,
+      "support": 4,
+      "polarized_energy_multiplier": "1442/85"
+    },
+    {
+      "n": 106,
+      "support": 8,
+      "polarized_energy_multiplier": "5149485/15134"
+    },
+    {
+      "n": 106,
+      "support": 16,
+      "polarized_energy_multiplier": "437945494/1763"
+    },
+    {
+      "n": 108,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 108,
+      "support": 2,
+      "polarized_energy_multiplier": "214/53"
+    },
+    {
+      "n": 108,
+      "support": 4,
+      "polarized_energy_multiplier": "3745/221"
+    },
+    {
+      "n": 108,
+      "support": 8,
+      "polarized_energy_multiplier": "1113121/3290"
+    },
+    {
+      "n": 108,
+      "support": 16,
+      "polarized_energy_multiplier": "127191884186/527137"
+    },
+    {
+      "n": 110,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 110,
+      "support": 2,
+      "polarized_energy_multiplier": "109/27"
+    },
+    {
+      "n": 110,
+      "support": 4,
+      "polarized_energy_multiplier": "11663/689"
+    },
+    {
+      "n": 110,
+      "support": 8,
+      "polarized_energy_multiplier": "1201289/3570"
+    },
+    {
+      "n": 110,
+      "support": 16,
+      "polarized_energy_multiplier": "447223076654/1905803"
+    },
+    {
+      "n": 112,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 112,
+      "support": 2,
+      "polarized_energy_multiplier": "222/55"
+    },
+    {
+      "n": 112,
+      "support": 4,
+      "polarized_energy_multiplier": "8066/477"
+    },
+    {
+      "n": 112,
+      "support": 8,
+      "polarized_energy_multiplier": "2589186/7735"
+    },
+    {
+      "n": 112,
+      "support": 16,
+      "polarized_energy_multiplier": "435454048321/1905803"
+    },
+    {
+      "n": 114,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 114,
+      "support": 2,
+      "polarized_energy_multiplier": "113/28"
+    },
+    {
+      "n": 114,
+      "support": 4,
+      "polarized_energy_multiplier": "8362/495"
+    },
+    {
+      "n": 114,
+      "support": 8,
+      "polarized_energy_multiplier": "97526006/292825"
+    },
+    {
+      "n": 114,
+      "support": 16,
+      "polarized_energy_multiplier": "507281520209/2277667"
+    },
+    {
+      "n": 116,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 116,
+      "support": 2,
+      "polarized_energy_multiplier": "230/57"
+    },
+    {
+      "n": 116,
+      "support": 4,
+      "polarized_energy_multiplier": "2599/154"
+    },
+    {
+      "n": 116,
+      "support": 8,
+      "polarized_energy_multiplier": "104817670/316251"
+    },
+    {
+      "n": 116,
+      "support": 16,
+      "polarized_energy_multiplier": "507281520209/2334255"
+    },
+    {
+      "n": 118,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 118,
+      "support": 2,
+      "polarized_energy_multiplier": "117/29"
+    },
+    {
+      "n": 118,
+      "support": 4,
+      "polarized_energy_multiplier": "4485/266"
+    },
+    {
+      "n": 118,
+      "support": 8,
+      "polarized_energy_multiplier": "192326/583"
+    },
+    {
+      "n": 118,
+      "support": 16,
+      "polarized_energy_multiplier": "65293661017/307615"
+    },
+    {
+      "n": 120,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 120,
+      "support": 2,
+      "polarized_energy_multiplier": "238/59"
+    },
+    {
+      "n": 120,
+      "support": 4,
+      "polarized_energy_multiplier": "9282/551"
+    },
+    {
+      "n": 120,
+      "support": 8,
+      "polarized_energy_multiplier": "574379/1749"
+    },
+    {
+      "n": 120,
+      "support": 16,
+      "polarized_energy_multiplier": "48763003/235"
+    },
+    {
+      "n": 122,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 122,
+      "support": 2,
+      "polarized_energy_multiplier": "121/30"
+    },
+    {
+      "n": 122,
+      "support": 4,
+      "polarized_energy_multiplier": "28798/1711"
+    },
+    {
+      "n": 122,
+      "support": 8,
+      "polarized_energy_multiplier": "55913/171"
+    },
+    {
+      "n": 122,
+      "support": 16,
+      "polarized_energy_multiplier": "17700970089/87185"
+    },
+    {
+      "n": 124,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 124,
+      "support": 2,
+      "polarized_energy_multiplier": "246/61"
+    },
+    {
+      "n": 124,
+      "support": 4,
+      "polarized_energy_multiplier": "4961/295"
+    },
+    {
+      "n": 124,
+      "support": 8,
+      "polarized_energy_multiplier": "897039/2755"
+    },
+    {
+      "n": 124,
+      "support": 16,
+      "polarized_energy_multiplier": "52000046087/261555"
+    },
+    {
+      "n": 126,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 126,
+      "support": 2,
+      "polarized_energy_multiplier": "125/31"
+    },
+    {
+      "n": 126,
+      "support": 4,
+      "polarized_energy_multiplier": "1025/61"
+    },
+    {
+      "n": 126,
+      "support": 8,
+      "polarized_energy_multiplier": "10542125/32509"
+    },
+    {
+      "n": 126,
+      "support": 16,
+      "polarized_energy_multiplier": "216847565/1113"
+    },
+    {
+      "n": 128,
+      "support": 1,
+      "polarized_energy_multiplier": "2"
+    },
+    {
+      "n": 128,
+      "support": 2,
+      "polarized_energy_multiplier": "254/63"
+    },
+    {
+      "n": 128,
+      "support": 4,
+      "polarized_energy_multiplier": "31750/1891"
+    },
+    {
+      "n": 128,
+      "support": 8,
+      "polarized_energy_multiplier": "31502350/97527"
+    },
+    {
+      "n": 128,
+      "support": 16,
+      "polarized_energy_multiplier": "1488629230/7791"
+    }
+  ],
+  "full_parent_exact": [
+    {
+      "n": 2,
+      "dimension": 4,
+      "selector_support": 2,
+      "ground_rank": 1,
+      "finite_gap": 1.0,
+      "dicke_residual": 0.0
+    },
+    {
+      "n": 4,
+      "dimension": 16,
+      "selector_support": 3,
+      "ground_rank": 1,
+      "finite_gap": 0.12061475842818316,
+      "dicke_residual": 1.1102230246251565e-16
+    },
+    {
+      "n": 6,
+      "dimension": 64,
+      "selector_support": 4,
+      "ground_rank": 1,
+      "finite_gap": 0.024330421258805735,
+      "dicke_residual": 5.551115123125783e-17
+    },
+    {
+      "n": 8,
+      "dimension": 256,
+      "selector_support": 5,
+      "ground_rank": 1,
+      "finite_gap": 0.0058746084618886045,
+      "dicke_residual": 2.7755575615628914e-17
+    },
+    {
+      "n": 10,
+      "dimension": 1024,
+      "selector_support": 6,
+      "ground_rank": 1,
+      "finite_gap": 0.001515320814322585,
+      "dicke_residual": 2.7755575615628914e-17
+    }
+  ],
+  "scope": "Positive frustration-free local Hamiltonian, exact half-filled Dicke target; non-frustration-free or correlated targets not excluded."
+}
