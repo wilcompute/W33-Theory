@@ -22671,5 +22671,145 @@
   "status": "computed conditional",
   "evidence": "analysis/rocky_toe_replays/curved_superconnection_robust_histories_20270102/clock/packet_clock.py",
   "kill": "A failed live-memory or coherent archive comparator"
+ },
+ {
+  "id": "L3240",
+  "claim": "A local two-endpoint dimer with the same symmetric spin-S ladder on its two weak legs retains Gauss constraints and generates cubic matter scale proportional to S squared times t cubed over Delta squared",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/mass/collective_dimer.py",
+  "kill": "A failed local conserved charge or ladder Schur coefficient"
+ },
+ {
+  "id": "L3241",
+  "claim": "The unit-strength tetrahedral adjacency coupled to anticommuting pair and self records gives exact bright norm square root ten, with unique gapped selector",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/mass/tetra_bright.py",
+  "kill": "A failed tetrahedral block identity or selector gap"
+ },
+ {
+  "id": "L3242",
+  "claim": "The collective enhanced Wilson dimer has the same leading velocity as the generated charged-spin photon in the specified joint limit with one momentum node and uniform dark-sector separation",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/mass/tetra_bright.py",
+  "kill": "A violated common-scale ratio or analytic dark gap"
+ },
+ {
+  "id": "L3243",
+  "claim": "The finite binary native ring Hamiltonian on growing fixed-width tubes has no shrinking dominant transverse acoustic pole in the tested sizes",
+  "status": "computed falsifier",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gauge/native_binary.py",
+  "kill": "A contrary reproduced tube spectrum or susceptibility"
+ },
+ {
+  "id": "L3244",
+  "claim": "The ordered outward Wilson surface products on a spin-half cube are 426 distinct rank-one projectors and their average has norm one-ninetieth",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gauge/cube_phase.py",
+  "kill": "A failed exact operator ordering census"
+ },
+ {
+  "id": "L3245",
+  "claim": "The canonical compact link-phase measurement on the binary cube has a strictly positive operational nonzero monopole-label probability floor independent of the divergence sector",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gauge/cube_phase.py",
+  "kill": "A violated positive operator or certified lower bound"
+ },
+ {
+  "id": "L3246",
+  "claim": "Reciprocal charged cube controls separate virtual neutral response and intrinsic finite-link phase-label noise at finite exchange coupling",
+  "status": "computed conditional",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gauge/charged_cube.py",
+  "kill": "A failed spectral or charge-sector control"
+ },
+ {
+  "id": "L3247",
+  "claim": "The native body diagonal is eliminated by exact nonlinear zero-deficit Regge stationarity at unit lapse and reconstructs the local optical relation",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gravity/nonlinear_optical.py",
+  "kill": "A failed local implicit-function or embedding reconstruction"
+ },
+ {
+  "id": "L3248",
+  "claim": "Positive cube-local endpoint lapse redistribution in the specified family is incompatible with a positive effective tensor metric at the Brillouin corner",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gravity/lapse_quadrature.py",
+  "kill": "A fraction satisfying the two contrary inequalities"
+ },
+ {
+  "id": "L3249",
+  "claim": "No finite common scalar smoothing even signed with any finite Hessian-null correction simultaneously preserves the original scalar and makes all native edge lapse weights nonnegative",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gravity/lapse_quadrature.py",
+  "kill": "A compact kernel defeating the projected support argument"
+ },
+ {
+  "id": "L3250",
+  "claim": "An exponentially decaying common lapse kernel restores strict positive edge weights and preserves every reduced scalar mode, at the cost of noncompact support",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/gravity/lapse_quadrature.py",
+  "kill": "A failed convolution lower bound or positive Fourier multiplier"
+ },
+ {
+  "id": "L3251",
+  "claim": "The positive radiative resolvent kernel is strictly totally positive on distinct ordered spectra and can raise the rank of an inherited rank-one chirality-changing source",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/flavor/radiative.py",
+  "kill": "A nonpositive ordered minor under the stated hypotheses"
+ },
+ {
+  "id": "L3252",
+  "claim": "For equal heavy reference masses the leading null-to-null radiative Yukawa term requires both left and right mixing, with coefficient one twelfth",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/flavor/radiative.py",
+  "kill": "A failed resolvent series or one-sided null test"
+ },
+ {
+  "id": "L3253",
+  "claim": "Two degree-neutral native Hermitian tear response channels jointly lift the original up rank through the inherited tree Yukawa, with exact nonzero determinant and oriented CP comparator",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/flavor/radiative.py",
+  "kill": "A vanishing mixed null moment or determinant certificate"
+ },
+ {
+  "id": "L3254",
+  "claim": "Four conjugate qutrit MUB measurements implement an exact local-optical joint Bell and secret-flag verification score without a full Bell analyzer",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/optics/optical_witness.py",
+  "kill": "A failed projector sum or score calibration"
+ },
+ {
+  "id": "L3255",
+  "claim": "Fixed deterministic passive linear optics cannot compress two independent input photons into one nine-mode photon plus an independent dump photon under the stated encoding",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/optics/optical_witness.py",
+  "kill": "A passive one-particle support counterexample"
+ },
+ {
+  "id": "L3256",
+  "claim": "The event-ready optical witness counts loss and derives calibrated confidence bounds with vacuum and other distinguishable modes included in the resource model",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/optics/optical_witness.py",
+  "kill": "A failed detector correction or memory capacity comparator"
+ },
+ {
+  "id": "L3257",
+  "claim": "Three orthogonal spin measurements in a rotationally invariant state have uniform one- and two-record statistics but an exact chirality-dependent triple outcome",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/outside/triple_odds.py",
+  "kill": "A failed isotropic tensor or chiral triangle prediction"
+ },
+ {
+  "id": "L3258",
+  "claim": "In total spin one half the symmetrized orthogonal triple reference rate is exactly (3q−1)/4 rather than q cubed and cannot reproduce the proposed nonlinear odds metric",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/outside/triple_odds.py",
+  "kill": "A failed projected Pauli identity"
+ },
+ {
+  "id": "L3259",
+  "claim": "Shared iid forward counts cancel from the odds spatial ratio but the time needed for the first forward tick diverges at the horizon-like rare-event endpoint",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/outside/triple_odds.py",
+  "kill": "A failed conditional binomial variance or stopping bound"
  }
 ]

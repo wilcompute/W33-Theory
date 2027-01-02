@@ -1,0 +1,222 @@
+{
+  "MUB": {
+    "max_overlap_residual": 2.220446049250313e-16,
+    "identity_residual": 4.440952331546174e-16,
+    "random_state_checks": 100,
+    "random_state_residual": 1.942890293094024e-16,
+    "setting_dependent_calibration_residual": 2.220446049250313e-16
+  },
+  "rails": {
+    "two_photons_six_memory_modes_dimension": 9,
+    "single_photon_nine_modes_dimension": 9,
+    "symmetric_fock_isometry_residual": 2.220446049250313e-16,
+    "fixed_dump_common_plane_rank": 6,
+    "alpha_dependent_dump_constraint_ranks": [
+      5,
+      5,
+      5
+    ]
+  },
+  "bounds": [
+    {
+      "d": 3,
+      "f": 1,
+      "b": 0.3333333333333333,
+      "exact": "1/3"
+    },
+    {
+      "d": 4,
+      "f": 1,
+      "b": 0.4444444444444444,
+      "exact": "4/9"
+    },
+    {
+      "d": 3,
+      "f": 2,
+      "b": 0.6666666666666666,
+      "exact": "2/3"
+    },
+    {
+      "d": 4,
+      "f": 2,
+      "b": 0.7777777777777778,
+      "exact": "7/9"
+    },
+    {
+      "d": 3,
+      "f": 3,
+      "b": 1.0,
+      "exact": "1"
+    },
+    {
+      "d": 2,
+      "f": 3,
+      "b": 0.6666666666666666,
+      "exact": "2/3"
+    },
+    {
+      "d": 5,
+      "f": 2,
+      "b": 0.8888888888888888,
+      "exact": "8/9"
+    },
+    {
+      "d": 9,
+      "f": 1,
+      "b": 1.0,
+      "exact": "1"
+    }
+  ],
+  "budgets": [
+    {
+      "name": "target components",
+      "loop_transmission": 0.98,
+      "switch_transmission": 0.98,
+      "per_detector_efficiency": 0.95,
+      "reference_survival": 0.9603999999999999,
+      "quantum_memory_survival": 0.9223681599999999,
+      "flag_memory_survival": 0.9223681599999999,
+      "Bell_fidelity": 0.9822222222222222,
+      "flag_correctness": 0.99,
+      "pre_analyzer_joint": 0.7945215974174503,
+      "analyzer_efficiency": 0.8573749999999999,
+      "raw_joint": 0.6812029545857864,
+      "thresholds": [
+        {
+          "model": "bare qutrit",
+          "bound": 0.3333333333333333,
+          "N_raw_at_mean_1e_minus_6": 102,
+          "N_detector_corrected_at_mean_1e_minus_6": 79
+        },
+        {
+          "model": "qutrit plus bit",
+          "bound": 0.6666666666666666,
+          "N_raw_at_mean_1e_minus_6": 58118,
+          "N_detector_corrected_at_mean_1e_minus_6": 1022
+        },
+        {
+          "model": "d5+bit",
+          "bound": 0.8888888888888888,
+          "N_raw_at_mean_1e_minus_6": null,
+          "N_detector_corrected_at_mean_1e_minus_6": null
+        }
+      ]
+    },
+    {
+      "name": "moderate components",
+      "loop_transmission": 0.95,
+      "switch_transmission": 0.95,
+      "per_detector_efficiency": 0.9,
+      "reference_survival": 0.9025,
+      "quantum_memory_survival": 0.81450625,
+      "flag_memory_survival": 0.81450625,
+      "Bell_fidelity": 0.9555555555555555,
+      "flag_correctness": 0.98,
+      "pre_analyzer_joint": 0.5606838804334507,
+      "analyzer_efficiency": 0.7290000000000001,
+      "raw_joint": 0.40873854883598565,
+      "thresholds": [
+        {
+          "model": "bare qutrit",
+          "bound": 0.3333333333333333,
+          "N_raw_at_mean_1e_minus_6": 2160,
+          "N_detector_corrected_at_mean_1e_minus_6": 448
+        },
+        {
+          "model": "qutrit plus bit",
+          "bound": 0.6666666666666666,
+          "N_raw_at_mean_1e_minus_6": null,
+          "N_detector_corrected_at_mean_1e_minus_6": null
+        },
+        {
+          "model": "d5+bit",
+          "bound": 0.8888888888888888,
+          "N_raw_at_mean_1e_minus_6": null,
+          "N_detector_corrected_at_mean_1e_minus_6": null
+        }
+      ]
+    },
+    {
+      "name": "high efficiency target",
+      "loop_transmission": 0.995,
+      "switch_transmission": 0.995,
+      "per_detector_efficiency": 0.98,
+      "reference_survival": 0.990025,
+      "quantum_memory_survival": 0.9801495006250001,
+      "flag_memory_survival": 0.9801495006250001,
+      "Bell_fidelity": 0.9955555555555555,
+      "flag_correctness": 0.995,
+      "pre_analyzer_joint": 0.9421485594587167,
+      "analyzer_efficiency": 0.9411919999999999,
+      "raw_joint": 0.8867426869740684,
+      "thresholds": [
+        {
+          "model": "bare qutrit",
+          "bound": 0.3333333333333333,
+          "N_raw_at_mean_1e_minus_6": 41,
+          "N_detector_corrected_at_mean_1e_minus_6": 38
+        },
+        {
+          "model": "qutrit plus bit",
+          "bound": 0.6666666666666666,
+          "N_raw_at_mean_1e_minus_6": 254,
+          "N_detector_corrected_at_mean_1e_minus_6": 183
+        },
+        {
+          "model": "d5+bit",
+          "bound": 0.8888888888888888,
+          "N_raw_at_mean_1e_minus_6": null,
+          "N_detector_corrected_at_mean_1e_minus_6": 4888
+        }
+      ]
+    }
+  ],
+  "mode_resolved_controls": [
+    {
+      "mode_survival": [
+        0.97,
+        0.95,
+        0.93
+      ],
+      "static_phases": [
+        0.0,
+        0.11,
+        -0.23
+      ],
+      "fidelity_exact": 0.9311251981952569,
+      "fidelity_closed": 0.9311251981952565,
+      "phase_standard_deviation": 0.04,
+      "drift_expected": 0.9489174052414017,
+      "drift_monte_carlo": 0.9489140000197833
+    },
+    {
+      "mode_survival": [
+        0.99,
+        0.7,
+        0.8
+      ],
+      "static_phases": [
+        0.0,
+        0.11,
+        -0.23
+      ],
+      "fidelity_exact": 0.8098747227503529,
+      "fidelity_closed": 0.8098747227503527,
+      "phase_standard_deviation": 0.15,
+      "drift_expected": 0.8135045709988112,
+      "drift_monte_carlo": 0.8134333102817065
+    }
+  ],
+  "cheating_control": {
+    "product_state_Bell_fidelity": 0.3333333333333333,
+    "match_probabilities": [
+      1.0,
+      0.33333333333333354,
+      0.33333333333333354,
+      0.33333333333333354
+    ],
+    "postselected_on_Z": 1,
+    "all_attempt_score": 0.25
+  },
+  "scope": "Trusted source, trusted local qutrit analyzers and causal access; untrusted memory. Detector efficiencies illustrative. No comparison to standard QED ontology, no hardware execution."
+}

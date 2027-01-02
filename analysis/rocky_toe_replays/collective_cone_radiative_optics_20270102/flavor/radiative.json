@@ -1,0 +1,577 @@
+{
+  "scope": "rational fat-tear chart coordinates, supplied local Euclidean Hermitian metric, one same-character coherent degree-mixed channel, positive heavy loop comparator; not derived global HYM soft masses",
+  "up": [
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "5",
+      "0"
+    ]
+  ],
+  "channels": {
+    "balanced": {
+      "0": [
+        [
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "249104434/455625",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "68"
+        ]
+      ],
+      "1": [
+        [
+          "10",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "20971787/36450",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1261604/729"
+        ]
+      ],
+      "2": [
+        [
+          "10",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "132559/2500",
+          "65241/500"
+        ],
+        [
+          "0",
+          "65241/500",
+          "1698343/2500"
+        ]
+      ]
+    },
+    "minimal": {
+      "0": [
+        [
+          "3",
+          "6281/270",
+          "0"
+        ],
+        [
+          "6281/270",
+          "480585293/911250",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "27"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1153/50",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "404083/729"
+        ]
+      ],
+      "2": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1167/50",
+          "1483/250"
+        ],
+        [
+          "0",
+          "1483/250",
+          "63517/1250"
+        ]
+      ]
+    },
+    "oriented": {
+      "0": [
+        [
+          "3",
+          "3/10 - 620*I/27",
+          "0"
+        ],
+        [
+          "3/10 + 620*I/27",
+          "480585293/911250",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "27"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1153/50",
+          "-I"
+        ],
+        [
+          "0",
+          "I",
+          "404083/729"
+        ]
+      ],
+      "2": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1167/50",
+          "1483/250"
+        ],
+        [
+          "0",
+          "1483/250",
+          "63517/1250"
+        ]
+      ]
+    },
+    "single_degree": {
+      "0": [
+        [
+          "2",
+          "620/27",
+          "0"
+        ],
+        [
+          "620/27",
+          "384400/729",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "26"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1103/50",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "385129/729"
+        ]
+      ],
+      "2": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "85/4",
+          "19/20"
+        ],
+        [
+          "0",
+          "19/20",
+          "2581/100"
+        ]
+      ]
+    },
+    "single_linear": {
+      "0": [
+        [
+          "1",
+          "3/10",
+          "0"
+        ],
+        [
+          "3/10",
+          "117/1250",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "1": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "26"
+        ]
+      ],
+      "2": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "209/100",
+          "2491/500"
+        ],
+        [
+          "0",
+          "2491/500",
+          "62509/2500"
+        ]
+      ]
+    }
+  },
+  "mixed_moment": {
+    "balanced": "0",
+    "minimal": "-5",
+    "oriented": "-5*I",
+    "single_degree": "0",
+    "single_linear": "0"
+  },
+  "loop_kernel_minimum_minor": 1.537120551246108e-06,
+  "down_control": [
+    [
+      "1",
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "2",
+      "0"
+    ],
+    [
+      "2",
+      "2",
+      "1"
+    ]
+  ],
+  "controls": [
+    {
+      "channel": "balanced",
+      "epsilon": 0.1,
+      "det_response": [
+        0.0,
+        0.0
+      ],
+      "up_smallest": 0.0,
+      "down_smallest": 0.0006415807025461148,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.01,
+        1.0269271999999998,
+        1.7054335999999999
+      ]
+    },
+    {
+      "channel": "balanced",
+      "epsilon": 0.03,
+      "det_response": [
+        0.0,
+        0.0
+      ],
+      "up_smallest": 0.0,
+      "down_smallest": 8.531613916589943e-05,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.003,
+        1.0080781600000002,
+        1.21163008
+      ]
+    },
+    {
+      "channel": "balanced",
+      "epsilon": 0.01,
+      "det_response": [
+        0.0,
+        0.0
+      ],
+      "up_smallest": 0.0,
+      "down_smallest": 1.0827780314170055e-05,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.001,
+        1.0026927200000002,
+        1.07054336
+      ]
+    },
+    {
+      "channel": "balanced",
+      "epsilon": 0.003,
+      "det_response": [
+        0.0,
+        0.0
+      ],
+      "up_smallest": 0.0,
+      "down_smallest": 1.0239862767568886e-06,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.0003,
+        1.0008078160000002,
+        1.0211630079999998
+      ]
+    },
+    {
+      "channel": "minimal",
+      "epsilon": 0.1,
+      "det_response": [
+        -3.1738751108086e-08,
+        0.0
+      ],
+      "up_smallest": 5.652332863008385e-09,
+      "down_smallest": 3.514638241270554e-05,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.0221139026121275,
+        1.0520396973878723
+      ]
+    },
+    {
+      "channel": "minimal",
+      "epsilon": 0.03,
+      "det_response": [
+        -3.5788967286294004e-09,
+        0.0
+      ],
+      "up_smallest": 6.368510461763118e-10,
+      "down_smallest": 3.825527318447001e-06,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.0066341707836381,
+        1.0156119092163618
+      ]
+    },
+    {
+      "channel": "minimal",
+      "epsilon": 0.01,
+      "det_response": [
+        -4.2794427594121045e-10,
+        0.0
+      ],
+      "up_smallest": 7.61331098024182e-11,
+      "down_smallest": 4.522940686081526e-07,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.0022113902612129,
+        1.0052039697387871
+      ]
+    },
+    {
+      "channel": "minimal",
+      "epsilon": 0.003,
+      "det_response": [
+        -3.9564513327384093e-11,
+        0.0
+      ],
+      "up_smallest": 7.038110372111446e-12,
+      "down_smallest": 4.164361131246481e-08,
+      "cp_trace": 0.0,
+      "J": -0.0,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.000663417078364,
+        1.0015611909216362
+      ]
+    },
+    {
+      "channel": "oriented",
+      "epsilon": 0.1,
+      "det_response": [
+        0.0,
+        -3.1738751108086e-08
+      ],
+      "up_smallest": 5.652332863008385e-09,
+      "down_smallest": 3.642509205148733e-05,
+      "cp_trace": 66.0167470491325,
+      "J": 2.9490317004662037e-05,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.0221139026121275,
+        1.0520396973878723
+      ]
+    },
+    {
+      "channel": "oriented",
+      "epsilon": 0.03,
+      "det_response": [
+        0.0,
+        -3.5788967286294004e-09
+      ],
+      "up_smallest": 6.368510461763118e-10,
+      "down_smallest": 3.968946362271368e-06,
+      "cp_trace": 23.40909312746882,
+      "J": 1.0269798764983292e-05,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.0066341707836381,
+        1.0156119092163618
+      ]
+    },
+    {
+      "channel": "oriented",
+      "epsilon": 0.01,
+      "det_response": [
+        0.0,
+        -4.2794427594121045e-10
+      ],
+      "up_smallest": 7.61331098024182e-11,
+      "down_smallest": 4.694031436290268e-07,
+      "cp_trace": 8.242115826105248,
+      "J": 3.5941643679595344e-06,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.0022113902612129,
+        1.0052039697387871
+      ]
+    },
+    {
+      "channel": "oriented",
+      "epsilon": 0.003,
+      "det_response": [
+        0.0,
+        -3.9564513327384093e-11
+      ],
+      "up_smallest": 7.038110372111446e-12,
+      "down_smallest": 4.322390365946582e-08,
+      "cp_trace": 2.522782110083453,
+      "J": 1.0976706814341024e-06,
+      "heavy_squared_spectrum": [
+        1.0,
+        1.000663417078364,
+        1.0015611909216362
+      ]
+    }
+  ],
+  "exact_series": {
+    "balanced": {
+      "det_epsilon2": "0",
+      "down_control_det_epsilon2": "987205184783*lambda*(lambda + 2)*(lambda + 6)/1898437500000",
+      "CP_commutator_trace_epsilon_over_i": "0"
+    },
+    "minimal": {
+      "det_epsilon2": "-lambda*(lambda + 2)*(lambda + 6)/288000",
+      "down_control_det_epsilon2": "267812064929*lambda*(lambda + 2)*(lambda + 6)/12814453125000",
+      "CP_commutator_trace_epsilon_over_i": "0"
+    },
+    "oriented": {
+      "det_epsilon2": "-I*lambda*(lambda + 2)*(lambda + 6)/288000",
+      "down_control_det_epsilon2": "lambda*(1101932156591/51257812500000 + 1765543*I/607500000)*(lambda + 2)*(lambda + 6)",
+      "CP_commutator_trace_epsilon_over_i": "155*lambda*(lambda + 2)**11/64"
+    }
+  },
+  "historical_price_comparator": [
+    {
+      "gluino_ratio": 0.01,
+      "mu_ratio": 3,
+      "tanbeta": 5,
+      "delta10": 0.5037301083126896,
+      "delta5": 2.5906119856081182,
+      "minimum_scalar_GeV_real": 412516.1840091212,
+      "minimum_scalar_GeV_order_one_CP": 7462698.558040697,
+      "allowed_mixing": false
+    },
+    {
+      "gluino_ratio": 0.1,
+      "mu_ratio": 3,
+      "tanbeta": 5,
+      "delta10": 0.15929344682714167,
+      "delta5": 0.8192234408252999,
+      "minimum_scalar_GeV_real": 130449.07131499524,
+      "minimum_scalar_GeV_order_one_CP": 2359912.4934662874,
+      "allowed_mixing": true
+    },
+    {
+      "gluino_ratio": 0.3,
+      "mu_ratio": 10,
+      "tanbeta": 5,
+      "delta10": 0.050373010831268966,
+      "delta5": 0.25906119856081183,
+      "minimum_scalar_GeV_real": 41251.61840091212,
+      "minimum_scalar_GeV_order_one_CP": 746269.8558040698,
+      "allowed_mixing": true
+    },
+    {
+      "gluino_ratio": 0.3,
+      "mu_ratio": 10,
+      "tanbeta": 20,
+      "delta10": 0.10074602166253793,
+      "delta5": 0.03238264982010148,
+      "minimum_scalar_GeV_real": 20625.80920045606,
+      "minimum_scalar_GeV_order_one_CP": 373134.9279020349,
+      "allowed_mixing": true
+    }
+  ]
+}

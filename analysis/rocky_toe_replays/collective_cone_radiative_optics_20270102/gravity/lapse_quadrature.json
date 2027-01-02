@@ -1,0 +1,75 @@
+{
+  "projected_body_kernel": {
+    "0": "5/2",
+    "-1": "-1/2",
+    "1": "-1/2"
+  },
+  "strict_finite_common_smearing_plus_gauge_no_go": true,
+  "cube_weights": {
+    "100": "1/4 - f/2",
+    "101": "1/4 - f/2",
+    "010": "1/4 - f/2",
+    "011": "1/4 - f/2",
+    "110": "1/4 - f/2",
+    "001": "1/4 - f/2",
+    "000": "3*f/2",
+    "111": "3*f/2"
+  },
+  "nyquist_eigenvalues": [
+    "f-1/2 (twice)",
+    "13/4-2f"
+  ],
+  "infinite_geometric": [
+    {
+      "q": "1/2",
+      "checked": 1728,
+      "min_ratio": "5/8",
+      "max_ratio": "1",
+      "lower_bound": "0",
+      "min_normalized_fourier": 0.0013717421124828531
+    },
+    {
+      "q": "2/3",
+      "checked": 1728,
+      "min_ratio": "17/24",
+      "max_ratio": "6/7",
+      "lower_bound": "3/8",
+      "min_normalized_fourier": 6.4e-05
+    },
+    {
+      "q": "3/4",
+      "checked": 1728,
+      "min_ratio": "35/48",
+      "max_ratio": "21/26",
+      "lower_bound": "1/2",
+      "min_normalized_fourier": 8.499859752314087e-06
+    }
+  ],
+  "periodic": [
+    {
+      "n": 3,
+      "min_body_weight": 5.9046508237352375,
+      "min_fourier": 0.26315789473684204
+    },
+    {
+      "n": 4,
+      "min_body_weight": 2.2956759217114246,
+      "min_fourier": 0.20000000000000018
+    },
+    {
+      "n": 6,
+      "min_body_weight": 0.4630623423843118,
+      "min_fourier": 0.19999999999999973
+    },
+    {
+      "n": 8,
+      "min_body_weight": 0.11735534611341435,
+      "min_fourier": 0.20000000000000018
+    },
+    {
+      "n": 16,
+      "min_body_weight": 0.0008063767571195008,
+      "min_fourier": 0.20000000000000018
+    }
+  ]
+}
