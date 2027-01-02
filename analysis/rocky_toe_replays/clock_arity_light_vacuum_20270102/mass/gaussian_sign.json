@@ -1,0 +1,2717 @@
+{
+  "rows": [
+    {
+      "q": 1,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "5050037961740954881/100000000000000000000",
+      "margin": 0.05050037961740955,
+      "orientation_margin": 0.05062216640950731,
+      "mass_large_to_small": [
+        0.355140156981099,
+        0.3111078174659817,
+        0.07776577289518043
+      ],
+      "mid_large": 0.8760141914408717,
+      "small_large": 0.218972063188335,
+      "invariant_ratio": 0.28534247688938724,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2988*lambda**6 + 11454*lambda**5 - 24502*lambda**4 + 27124*lambda**3 - 12476*lambda**2 + 985*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2972*lambda**6 + 11182*lambda**5 - 22934*lambda**4 + 23444*lambda**3 - 9388*lambda**2 + 265*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2972*lambda**6 + 11182*lambda**5 - 22742*lambda**4 + 22036*lambda**3 - 6892*lambda**2 + 521*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2956*lambda**6 + 10910*lambda**5 - 21238*lambda**4 + 18804*lambda**3 - 4636*lambda**2 + 249*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2972*lambda**6 + 11182*lambda**5 - 22742*lambda**4 + 22036*lambda**3 - 6892*lambda**2 + 521*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2956*lambda**6 + 10910*lambda**5 - 21238*lambda**4 + 18804*lambda**3 - 4636*lambda**2 + 249*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2956*lambda**6 + 10910*lambda**5 - 21110*lambda**4 + 17972*lambda**3 - 3356*lambda**2 + 185*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2940*lambda**6 + 10638*lambda**5 - 19670*lambda**4 + 15444*lambda**3 - 2956*lambda**2 + 105*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2972*lambda**6 + 11182*lambda**5 - 22934*lambda**4 + 23444*lambda**3 - 9388*lambda**2 + 265*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2956*lambda**6 + 10910*lambda**5 - 21366*lambda**4 + 20020*lambda**3 - 7196*lambda**2 + 185*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2956*lambda**6 + 10910*lambda**5 - 21238*lambda**4 + 18804*lambda**3 - 4636*lambda**2 + 249*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2940*lambda**6 + 10638*lambda**5 - 19734*lambda**4 + 15828*lambda**3 - 2764*lambda**2 + 105*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2956*lambda**6 + 10910*lambda**5 - 21238*lambda**4 + 18804*lambda**3 - 4636*lambda**2 + 249*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2940*lambda**6 + 10638*lambda**5 - 19734*lambda**4 + 15828*lambda**3 - 2764*lambda**2 + 105*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2940*lambda**6 + 10638*lambda**5 - 19670*lambda**4 + 15444*lambda**3 - 2956*lambda**2 + 105*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 33*lambda**8 + 436*lambda**7 - 2924*lambda**6 + 10366*lambda**5 - 18230*lambda**4 + 13172*lambda**3 - 2940*lambda**2 + 153*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 1,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "exact_margin": "376776940853559183/12500000000000000000",
+      "margin": 0.030142155268284735,
+      "orientation_margin": -2.9541525e-13,
+      "mass_large_to_small": [
+        0.4052023220960876,
+        0.08402131506771154,
+        0.0007449081345180419
+      ],
+      "mid_large": 0.2073564500644376,
+      "small_large": 0.001838360971538061,
+      "invariant_ratio": 0.04275586459928871,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 945516*lambda**6 + 23874174*lambda**5 - 312850422*lambda**4 + 1740846900*lambda**3 - 1454941692*lambda**2 + 3996441*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 944220*lambda**6 + 23727726*lambda**5 - 307705302*lambda**4 + 1683027156*lambda**3 - 1398248172*lambda**2 + 122697*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 944220*lambda**6 + 23727726*lambda**5 - 306445590*lambda**4 + 1606604628*lambda**3 - 266606892*lambda**2 + 1802313*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 942924*lambda**6 + 23581278*lambda**5 - 301347126*lambda**4 + 1550604468*lambda**3 - 214252380*lambda**2 + 494649*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 944220*lambda**6 + 23727726*lambda**5 - 306445590*lambda**4 + 1606604628*lambda**3 - 266606892*lambda**2 + 1802313*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 942924*lambda**6 + 23581278*lambda**5 - 301347126*lambda**4 + 1550604468*lambda**3 - 214252380*lambda**2 + 494649*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 942924*lambda**6 + 23581278*lambda**5 - 300880566*lambda**4 + 1532828532*lambda**3 - 166663260*lambda**2 + 447993*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 941628*lambda**6 + 23434830*lambda**5 - 295828758*lambda**4 + 1480327572*lambda**3 - 179113932*lambda**2 + 26793*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 944220*lambda**6 + 23727726*lambda**5 - 307705302*lambda**4 + 1683027156*lambda**3 - 1398248172*lambda**2 + 122697*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 942924*lambda**6 + 23581278*lambda**5 - 302560182*lambda**4 + 1626887028*lambda**3 - 1347433308*lambda**2 + 447993*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 942924*lambda**6 + 23581278*lambda**5 - 301347126*lambda**4 + 1550604468*lambda**3 - 214252380*lambda**2 + 494649*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 941628*lambda**6 + 23434830*lambda**5 - 296248662*lambda**4 + 1496283924*lambda**3 - 164417292*lambda**2 + 26793*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 942924*lambda**6 + 23581278*lambda**5 - 301347126*lambda**4 + 1550604468*lambda**3 - 214252380*lambda**2 + 494649*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 941628*lambda**6 + 23434830*lambda**5 - 296248662*lambda**4 + 1496283924*lambda**3 - 164417292*lambda**2 + 26793*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 941628*lambda**6 + 23434830*lambda**5 - 295828758*lambda**4 + 1480327572*lambda**3 - 179113932*lambda**2 + 26793*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 225*lambda**8 + 20340*lambda**7 - 940332*lambda**6 + 23288382*lambda**5 - 290776950*lambda**4 + 1429506228*lambda**3 - 194084028*lambda**2 + 445401*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 2,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "2342815442429110849/100000000000000000000",
+      "margin": 0.02342815442429111,
+      "orientation_margin": 0.11347426222836902,
+      "mass_large_to_small": [
+        0.40329669784339184,
+        0.2989609203954106,
+        0.003142647477150907
+      ],
+      "mid_large": 0.7412927554182531,
+      "small_large": 0.0077923957571585665,
+      "invariant_ratio": 0.014180498215741605,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65469*lambda**6 + 674088*lambda**5 - 3639228*lambda**4 + 8846922*lambda**3 - 5933325*lambda**2 + 113655*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65325*lambda**6 + 667320*lambda**5 - 3539292*lambda**4 + 8345226*lambda**3 - 5457405*lambda**2 + 46119*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65397*lambda**6 + 669840*lambda**5 - 3541956*lambda**4 + 7825602*lambda**3 - 1804557*lambda**2 + 101271*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65253*lambda**6 + 663072*lambda**5 - 3442884*lambda**4 + 7339458*lambda**3 - 1362333*lambda**2 + 52743*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65181*lambda**6 + 662280*lambda**5 - 3470460*lambda**4 + 7825386*lambda**3 - 3288045*lambda**2 + 4503*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65037*lambda**6 + 655512*lambda**5 - 3373980*lambda**4 + 7385898*lambda**3 - 2946909*lambda**2 + 12999*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65109*lambda**6 + 658032*lambda**5 - 3383556*lambda**4 + 7115106*lambda**3 - 1492077*lambda**2 + 2487*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 64965*lambda**6 + 651264*lambda**5 - 3287940*lambda**4 + 6711906*lambda**3 - 1495677*lambda**2 + 9255*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65325*lambda**6 + 667320*lambda**5 - 3539292*lambda**4 + 8345226*lambda**3 - 5457405*lambda**2 + 46119*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65181*lambda**6 + 660552*lambda**5 - 3439356*lambda**4 + 7864266*lambda**3 - 5059245*lambda**2 + 35607*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65253*lambda**6 + 663072*lambda**5 - 3442884*lambda**4 + 7339458*lambda**3 - 1362333*lambda**2 + 52743*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65109*lambda**6 + 656304*lambda**5 - 3343812*lambda**4 + 6874050*lambda**3 - 966765*lambda**2 + 30135*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 65037*lambda**6 + 655512*lambda**5 - 3373980*lambda**4 + 7385898*lambda**3 - 2946909*lambda**2 + 12999*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 64893*lambda**6 + 648744*lambda**5 - 3277500*lambda**4 + 6967146*lambda**3 - 2621325*lambda**2 + 16311*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 64965*lambda**6 + 651264*lambda**5 - 3287940*lambda**4 + 6711906*lambda**3 - 1495677*lambda**2 + 9255*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 93*lambda**8 + 3450*lambda**7 - 64821*lambda**6 + 644496*lambda**5 - 3192324*lambda**4 + 6329442*lambda**3 - 1525197*lambda**2 + 21207*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 2,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "1478800977459647877/100000000000000000000",
+      "margin": 0.014788009774596479,
+      "orientation_margin": 0.0590414658733935,
+      "mass_large_to_small": [
+        0.2153072813447593,
+        0.0783211565550807,
+        4.1256022970486074e-05
+      ],
+      "mid_large": 0.3637645511378201,
+      "small_large": 0.00019161462033615646,
+      "invariant_ratio": 0.0014480644556403284,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36522093*lambda**6 + 3037587336*lambda**5 - 127132717500*lambda**4 + 2124230271402*lambda**3 - 2000759602941*lambda**2 + 660750327*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36510429*lambda**6 + 3033120024*lambda**5 - 126614859228*lambda**4 + 2106836681322*lambda**3 - 1983459919725*lambda**2 + 241254567*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36516261*lambda**6 + 3034723824*lambda**5 - 126574764228*lambda**4 + 2072728620066*lambda**3 - 108488074365*lambda**2 + 587523735*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36504597*lambda**6 + 3030256512*lambda**5 - 126057535812*lambda**4 + 2055421950114*lambda**3 - 91394354061*lambda**2 + 287700615*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36498765*lambda**6 + 3029912424*lambda**5 - 126285957756*lambda**4 + 2085257698122*lambda**3 - 1036754800605*lambda**2 + 6936471*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36487101*lambda**6 + 3025445112*lambda**5 - 125770618908*lambda**4 + 2068211788554*lambda**3 - 1020278969037*lambda**2 + 66131271*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36492933*lambda**6 + 3027048912*lambda**5 - 125796028932*lambda**4 + 2052122647746*lambda**3 - 384228836829*lambda**2 + 1734327*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36481269*lambda**6 + 3022581600*lambda**5 - 125281319940*lambda**4 + 2035299707202*lambda**3 - 386325569133*lambda**2 + 44552871*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36510429*lambda**6 + 3033120024*lambda**5 - 126614859228*lambda**4 + 2106836681322*lambda**3 - 1983459919725*lambda**2 + 241254567*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36498765*lambda**6 + 3028652712*lambda**5 - 126097000956*lambda**4 + 2089579140138*lambda**3 - 1966670419869*lambda**2 + 195893271*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36504597*lambda**6 + 3030256512*lambda**5 - 126057535812*lambda**4 + 2055421950114*lambda**3 - 91394354061*lambda**2 + 287700615*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36492933*lambda**6 + 3025789200*lambda**5 - 125540307396*lambda**4 + 2038251329058*lambda**3 - 74606743773*lambda**2 + 157938615*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36487101*lambda**6 + 3025445112*lambda**5 - 125770618908*lambda**4 + 2068211788554*lambda**3 - 1020278969037*lambda**2 + 66131271*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36475437*lambda**6 + 3020977800*lambda**5 - 125255280060*lambda**4 + 2051301927882*lambda**3 - 1003905174141*lambda**2 + 91313847*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36481269*lambda**6 + 3022581600*lambda**5 - 125281319940*lambda**4 + 2035299707202*lambda**3 - 386325569133*lambda**2 + 44552871*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 765*lambda**8 + 234234*lambda**7 - 36469605*lambda**6 + 3018114288*lambda**5 - 124766610948*lambda**4 + 2018612815554*lambda**3 - 388592362557*lambda**2 + 121383639*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 3,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "1641401805206417487/100000000000000000000",
+      "margin": 0.016414018052064175,
+      "orientation_margin": 0.12421071055534666,
+      "mass_large_to_small": [
+        0.4828518299761767,
+        0.1477626770013528,
+        0.0004761115261626367
+      ],
+      "mid_large": 0.30602074555385494,
+      "small_large": 0.000986040637323726,
+      "invariant_ratio": 0.01052914425904032,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 809572*lambda**6 + 18470670*lambda**5 - 209410286*lambda**4 + 970144708*lambda**3 - 782963924*lambda**2 + 4549945*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 808996*lambda**6 + 18407886*lambda**5 - 207353966*lambda**4 + 950605636*lambda**3 - 763824020*lambda**2 + 2955001*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 809380*lambda**6 + 18440526*lambda**5 - 207569774*lambda**4 + 918445636*lambda**3 - 222001940*lambda**2 + 4411513*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 808804*lambda**6 + 18377742*lambda**5 - 205518062*lambda**4 + 899104708*lambda**3 - 203299796*lambda**2 + 3060793*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 807844*lambda**6 + 18309966*lambda**5 - 204789614*lambda**4 + 926429764*lambda**3 - 564743444*lambda**2 + 318073*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 807268*lambda**6 + 18247182*lambda**5 - 202774766*lambda**4 + 908673988*lambda**3 - 549543380*lambda**2 + 921145*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 807652*lambda**6 + 18279822*lambda**5 - 203114990*lambda**4 + 888001732*lambda**3 - 269202260*lambda**2 + 345529*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 807076*lambda**6 + 18217038*lambda**5 - 201104750*lambda**4 + 870775876*lambda**3 - 267710996*lambda**2 + 861049*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 808996*lambda**6 + 18407886*lambda**5 - 207353966*lambda**4 + 950605636*lambda**3 - 763824020*lambda**2 + 2955001*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 808420*lambda**6 + 18345102*lambda**5 - 205297646*lambda**4 + 931398340*lambda**3 - 746066516*lambda**2 + 2410681*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 808804*lambda**6 + 18377742*lambda**5 - 205518062*lambda**4 + 899104708*lambda**3 - 203299796*lambda**2 + 3060793*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 808228*lambda**6 + 18314958*lambda**5 - 203466350*lambda**4 + 880095556*lambda**3 - 185537684*lambda**2 + 2318329*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 807268*lambda**6 + 18247182*lambda**5 - 202774766*lambda**4 + 908673988*lambda**3 - 549543380*lambda**2 + 921145*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 806692*lambda**6 + 18184398*lambda**5 - 200759918*lambda**4 + 891249988*lambda**3 - 534398612*lambda**2 + 1247737*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 807076*lambda**6 + 18217038*lambda**5 - 201104750*lambda**4 + 870775876*lambda**3 - 267710996*lambda**2 + 861049*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 217*lambda**8 + 18676*lambda**7 - 806500*lambda**6 + 18154254*lambda**5 - 199094510*lambda**4 + 853881796*lambda**3 - 266496212*lambda**2 + 1321273*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 3,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "707250223038175887/100000000000000000000",
+      "margin": 0.007072502230381759,
+      "orientation_margin": 0.04949548671661288,
+      "mass_large_to_small": [
+        0.4004774606517159,
+        0.02238530316096025,
+        6.011391687824769e-06
+      ],
+      "mid_large": 0.05589653691004629,
+      "small_large": 1.5010561837967479e-05,
+      "invariant_ratio": 0.004804267096255167,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526754532*lambda**6 + 102727580814*lambda**5 - 9687495887982*lambda**4 + 348771137602116*lambda**3 - 339214387720788*lambda**2 + 28543777209*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526707876*lambda**6 + 102683677518*lambda**5 - 9675304768494*lambda**4 + 347890054251972*lambda**3 - 338335205929236*lambda**2 + 18298072953*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526738980*lambda**6 + 102706227918*lambda**5 - 9675979165422*lambda**4 + 345878479256772*lambda**3 - 55396825300116*lambda**2 + 27672600825*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526692324*lambda**6 + 102662324622*lambda**5 - 9663791405166*lambda**4 + 344998615307844*lambda**3 - 54520435030356*lambda**2 + 19002376377*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526614564*lambda**6 + 102616026318*lambda**5 - 9660919603950*lambda**4 + 346864667906244*lambda**3 - 243401206263444*lambda**2 + 1757121273*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526567908*lambda**6 + 102572123022*lambda**5 - 9648758717550*lambda**4 + 345994559167044*lambda**3 - 242547148168020*lambda**2 + 5690735289*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526599012*lambda**6 + 102594673422*lambda**5 - 9650491272558*lambda**4 + 344755651201860*lambda**3 - 100639139215572*lambda**2 + 1974336057*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526552356*lambda**6 + 102550770126*lambda**5 - 9638333745390*lambda**4 + 343888938646212*lambda**3 - 100571514282900*lambda**2 + 5306647545*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526707876*lambda**6 + 102683677518*lambda**5 - 9675304768494*lambda**4 + 347890054251972*lambda**3 - 338335205929236*lambda**2 + 18298072953*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526661220*lambda**6 + 102639774222*lambda**5 - 9663113649006*lambda**4 + 347011147684164*lambda**3 - 337465094064084*lambda**2 + 14945512761*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526692324*lambda**6 + 102662324622*lambda**5 - 9663791405166*lambda**4 + 344998615307844*lambda**3 - 54520435030356*lambda**2 + 19002376377*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526645668*lambda**6 + 102618421326*lambda**5 - 9651603644910*lambda**4 + 344120928141252*lambda**3 - 53650212310548*lambda**2 + 14322919545*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526567908*lambda**6 + 102572123022*lambda**5 - 9648758717550*lambda**4 + 345994559167044*lambda**3 - 242547148168020*lambda**2 + 5690735289*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526521252*lambda**6 + 102528219726*lambda**5 - 9636597831150*lambda**4 + 345126627210180*lambda**3 - 241693452869652*lambda**2 + 7810364025*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526552356*lambda**6 + 102550770126*lambda**5 - 9638333745390*lambda**4 + 343888938646212*lambda**3 - 100571514282900*lambda**2 + 5306647545*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1881*lambda**8 + 1405044*lambda**7 - 526505700*lambda**6 + 102506866830*lambda**5 - 9626176218222*lambda**4 + 343024402872900*lambda**3 - 100505703335508*lambda**2 + 8276161977*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 4,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "1002686084469270759/100000000000000000000",
+      "margin": 0.010026860844692708,
+      "orientation_margin": 0.10117682521105893,
+      "mass_large_to_small": [
+        0.5643741750679792,
+        0.0811437189879101,
+        0.00011135262063124792
+      ],
+      "mid_large": 0.14377645642296852,
+      "small_large": 0.00019730282771679878,
+      "invariant_ratio": 0.00954460056869684,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6087429*lambda**6 + 261429576*lambda**5 - 5302147576*lambda**4 + 41180905654*lambda**3 - 36215731901*lambda**2 + 81559579*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6085829*lambda**6 + 261085576*lambda**5 - 5280563576*lambda**4 + 40838681654*lambda**3 - 35876907901*lambda**2 + 63717979*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6087029*lambda**6 + 261295576*lambda**5 - 5284757576*lambda**4 + 40146415654*lambda**3 - 12512787901*lambda**2 + 80649179*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6085429*lambda**6 + 260951576*lambda**5 - 5263189576*lambda**4 + 39805599654*lambda**3 - 12177051901*lambda**2 + 64503579*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6081029*lambda**6 + 260245576*lambda**5 - 5239427576*lambda**4 + 40397065654*lambda**3 - 29674707901*lambda**2 + 15633179*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6079429*lambda**6 + 259901576*lambda**5 - 5218099576*lambda**4 + 40077369654*lambda**3 - 29385291901*lambda**2 + 24927579*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6080629*lambda**6 + 260111576*lambda**5 - 5223317576*lambda**4 + 39580175654*lambda**3 - 15219763901*lambda**2 + 16002779*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6079029*lambda**6 + 259767576*lambda**5 - 5202005576*lambda**4 + 39264447654*lambda**3 - 15151035901*lambda**2 + 24433179*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6085829*lambda**6 + 261085576*lambda**5 - 5280563576*lambda**4 + 40838681654*lambda**3 - 35876907901*lambda**2 + 63717979*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6084229*lambda**6 + 260741576*lambda**5 - 5258979576*lambda**4 + 40499017654*lambda**3 - 35549923901*lambda**2 + 55156379*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6085429*lambda**6 + 260951576*lambda**5 - 5263189576*lambda**4 + 39805599654*lambda**3 - 12177051901*lambda**2 + 64503579*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6083829*lambda**6 + 260607576*lambda**5 - 5241621576*lambda**4 + 39467343654*lambda**3 - 11849955901*lambda**2 + 54437979*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6079429*lambda**6 + 259901576*lambda**5 - 5218099576*lambda**4 + 40077369654*lambda**3 - 29385291901*lambda**2 + 24927579*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6077829*lambda**6 + 259557576*lambda**5 - 5196771576*lambda**4 + 39760233654*lambda**3 - 29094915901*lambda**2 + 30701979*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6079029*lambda**6 + 259767576*lambda**5 - 5202005576*lambda**4 + 39264447654*lambda**3 - 15151035901*lambda**2 + 24433179*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 429*lambda**8 + 72526*lambda**7 - 6077429*lambda**6 + 259423576*lambda**5 - 5180693576*lambda**4 + 38951279654*lambda**3 - 15083267901*lambda**2 + 31263579*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 4,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "47401234866415649/12500000000000000000",
+      "margin": 0.0037920987893132517,
+      "orientation_margin": 0.03682386038269911,
+      "mass_large_to_small": [
+        0.5291817905677896,
+        0.01034085633469186,
+        1.3892435513816625e-06
+      ],
+      "mid_large": 0.01954121725087434,
+      "small_large": 2.6252671126326233e-06,
+      "invariant_ratio": 0.006874961523949625,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4187011989*lambda**6 + 1571601235176*lambda**5 - 272999006941176*lambda**4 + 17438893083356214*lambda**3 - 17167985485553421*lambda**2 + 523989258939*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186882389*lambda**6 + 1571355643176*lambda**5 - 272864543053176*lambda**4 + 17421666660428214*lambda**3 - 17150777399081421*lambda**2 + 408107289339*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186979589*lambda**6 + 1571504845176*lambda**5 - 272887363183176*lambda**4 + 17379284556578214*lambda**3 - 4847264857073421*lambda**2 + 518135356539*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186849989*lambda**6 + 1571259253176*lambda**5 - 272752910959176*lambda**4 + 17362067091602214*lambda**3 - 4830076751033421*lambda**2 + 413287530939*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186493589*lambda**6 + 1570758835176*lambda**5 - 272615536093176*lambda**4 + 17402384454908214*lambda**3 - 14061311602193421*lambda**2 + 98952580539*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186363989*lambda**6 + 1570513243176*lambda**5 - 272481258829176*lambda**4 + 17385301359212214*lambda**3 - 14044423202633421*lambda**2 + 159616914939*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186461189*lambda**6 + 1570662445176*lambda**5 - 272512290415176*lambda**4 + 17355624990530214*lambda**3 - 6655357341713421*lambda**2 + 101496758139*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186331589*lambda**6 + 1570416853176*lambda**5 - 272378024815176*lambda**4 + 17338567648946214*lambda**3 - 6651337984985421*lambda**2 + 156399076539*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186882389*lambda**6 + 1571355643176*lambda**5 - 272864543053176*lambda**4 + 17421666660428214*lambda**3 - 17150777399081421*lambda**2 + 408107289339*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186752789*lambda**6 + 1571110051176*lambda**5 - 272730079165176*lambda**4 + 17404457033660214*lambda**3 - 17133646994849421*lambda**2 + 353111399739*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186849989*lambda**6 + 1571259253176*lambda**5 - 272752910959176*lambda**4 + 17362067091602214*lambda**3 - 4830076751033421*lambda**2 + 413287530939*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186720389*lambda**6 + 1571013661176*lambda**5 - 272618458735176*lambda**4 + 17344866422786214*lambda**3 - 4812945332033421*lambda**2 + 348330585339*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186363989*lambda**6 + 1570513243176*lambda**5 - 272481258829176*lambda**4 + 17385301359212214*lambda**3 - 14044423202633421*lambda**2 + 159616914939*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186234389*lambda**6 + 1570267651176*lambda**5 - 272346981565176*lambda**4 + 17368235059676214*lambda**3 - 14027528504513421*lambda**2 + 197186529339*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186331589*lambda**6 + 1570416853176*lambda**5 - 272378024815176*lambda**4 + 17338567648946214*lambda**3 - 6651337984985421*lambda**2 + 156399076539*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3789*lambda**8 + 5660046*lambda**7 - 4186201989*lambda**6 + 1570171261176*lambda**5 - 272243759215176*lambda**4 + 17321527103522214*lambda**3 - 6647324926817421*lambda**2 + 200803794939*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "314001141882117139/50000000000000000000",
+      "margin": 0.006280022837642343,
+      "orientation_margin": 0.07872709704497685,
+      "mass_large_to_small": [
+        0.6318056978364319,
+        0.04992125261987046,
+        3.432819286504995e-05
+      ],
+      "mid_large": 0.07901361572208322,
+      "small_large": 5.433346515013096e-05,
+      "invariant_ratio": 0.008702890746086968,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32156220*lambda**6 + 2322605550*lambda**5 - 75390540582*lambda**4 + 894381337092*lambda**3 - 822134283756*lambda**2 + 852816489*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32152620*lambda**6 + 2321248350*lambda**5 - 75244315782*lambda**4 + 890853977892*lambda**3 - 818626468956*lambda**2 + 727489689*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32155500*lambda**6 + 2322161310*lambda**5 - 75284805702*lambda**4 + 882891123492*lambda**3 - 342707695836*lambda**2 + 848590809*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32151900*lambda**6 + 2320804110*lambda**5 - 75138624102*lambda**4 + 879370633092*lambda**3 - 339214785036*lambda**2 + 731342409*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32138220*lambda**6 + 2316683550*lambda**5 - 74857056582*lambda**4 + 886284397092*lambda**3 - 719555793756*lambda**2 + 259878489*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32134620*lambda**6 + 2315326350*lambda**5 - 74711911782*lambda**4 + 882928757892*lambda**3 - 716420578956*lambda**2 + 336511689*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32137500*lambda**6 + 2316239310*lambda**5 - 74757801702*lambda**4 + 876815943492*lambda**3 - 397826485836*lambda**2 + 262132809*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32133900*lambda**6 + 2314882110*lambda**5 - 74612700102*lambda**4 + 873480133092*lambda**3 - 396727935036*lambda**2 + 333884409*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32152620*lambda**6 + 2321248350*lambda**5 - 75244315782*lambda**4 + 890853977892*lambda**3 - 818626468956*lambda**2 + 727489689*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32149020*lambda**6 + 2319891150*lambda**5 - 75098090982*lambda**4 + 887339578692*lambda**3 - 815184750156*lambda**2 + 655298889*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32151900*lambda**6 + 2320804110*lambda**5 - 75138624102*lambda**4 + 879370633092*lambda**3 - 339214785036*lambda**2 + 731342409*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32148300*lambda**6 + 2319446910*lambda**5 - 74992442502*lambda**4 + 875863102692*lambda**3 - 335772418236*lambda**2 + 651678009*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32134620*lambda**6 + 2315326350*lambda**5 - 74711911782*lambda**4 + 882928757892*lambda**3 - 716420578956*lambda**2 + 336511689*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32131020*lambda**6 + 2313969150*lambda**5 - 74566766982*lambda**4 + 879586078692*lambda**3 - 713273700156*lambda**2 + 388520889*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32133900*lambda**6 + 2314882110*lambda**5 - 74612700102*lambda**4 + 873480133092*lambda**3 - 396727935036*lambda**2 + 333884409*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 753*lambda**8 + 222180*lambda**7 - 32130300*lambda**6 + 2313524910*lambda**5 - 74467598502*lambda**4 + 870157282692*lambda**3 - 395628088236*lambda**2 + 391380009*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "224564284613668999/100000000000000000000",
+      "margin": 0.00224564284613669,
+      "orientation_margin": 0.02756913549192255,
+      "mass_large_to_small": [
+        0.6152122304054035,
+        0.005969410783254828,
+        4.262329124565845e-07
+      ],
+      "mid_large": 0.009703010584365648,
+      "small_large": 6.928225600711997e-07,
+      "invariant_ratio": 0.00735883407579624,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22667095164*lambda**6 + 14464939067694*lambda**5 - 4082389854688998*lambda**4 + 410337568995222468*lambda**3 - 406275153197779116*lambda**2 + 5531767661097*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22666803564*lambda**6 + 14463961332894*lambda**5 - 4081458672662598*lambda**4 + 410149980145060068*lambda**3 - 406087676841356316*lambda**2 + 4714056817497*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22667036844*lambda**6 + 14464617549534*lambda**5 - 4081704186565638*lambda**4 + 409667928789150948*lambda**3 - 154484227644841116*lambda**2 + 5504349971097*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22666745244*lambda**6 + 14463639814734*lambda**5 - 4080773036032038*lambda**4 + 409480384249358148*lambda**3 - 154296848317735116*lambda**2 + 4739389567497*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665637164*lambda**6 + 14460680249694*lambda**5 - 4079030660596998*lambda**4 + 409945083504618468*lambda**3 - 355610028468025116*lambda**2 + 1679409443097*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665345564*lambda**6 + 14459702514894*lambda**5 - 4078100265890598*lambda**4 + 409758602413696068*lambda**3 - 355424977844522316*lambda**2 + 2180459599497*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665578844*lambda**6 + 14460358731534*lambda**5 - 4078387507753638*lambda**4 + 409394826204786948*lambda**3 - 187625903095567116*lambda**2 + 1694507033097*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665287244*lambda**6 + 14459380996734*lambda**5 - 4077457144540038*lambda**4 + 409208474454794148*lambda**3 - 187560332407621116*lambda**2 + 2163277069497*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22666803564*lambda**6 + 14463961332894*lambda**5 - 4081458672662598*lambda**4 + 410149980145060068*lambda**3 - 406087676841356316*lambda**2 + 4714056817497*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22666511964*lambda**6 + 14462983598094*lambda**5 - 4080527490636198*lambda**4 + 409962476325457668*lambda**3 - 405900634140789516*lambda**2 + 4244971269897*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22666745244*lambda**6 + 14463639814734*lambda**5 - 4080773036032038*lambda**4 + 409480384249358148*lambda**3 - 154296848317735116*lambda**2 + 4739389567497*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22666453644*lambda**6 + 14462662079934*lambda**5 - 4079841885498438*lambda**4 + 409292924740125348*lambda**3 - 154109800609813116*lambda**2 + 4221017787897*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665345564*lambda**6 + 14459702514894*lambda**5 - 4078100265890598*lambda**4 + 409758602413696068*lambda**3 - 355424977844522316*lambda**2 + 2180459599497*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665053964*lambda**6 + 14458724780094*lambda**5 - 4077169871184198*lambda**4 + 409572206353333668*lambda**3 - 355239850693515516*lambda**2 + 2519951691897*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22665287244*lambda**6 + 14459380996734*lambda**5 - 4077457144540038*lambda**4 + 409208474454794148*lambda**3 - 187560332407621116*lambda**2 + 2163277069497*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 6705*lambda**8 + 17618724*lambda**7 - 22664995644*lambda**6 + 14458403261934*lambda**5 - 4076526781326438*lambda**4 + 409022207735361348*lambda**3 - 187494753216619116*lambda**2 + 2538513489897*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 7,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "283453906209381839/100000000000000000000",
+      "margin": 0.0028345390620938184,
+      "orientation_margin": 0.04903943165057121,
+      "mass_large_to_small": [
+        0.7248317689028497,
+        0.023980749416050298,
+        5.472594252035185e-06
+      ],
+      "mid_large": 0.03308457278624673,
+      "small_large": 7.5501578253376535e-06,
+      "invariant_ratio": 0.006897710579718588,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447638004*lambda**6 + 73571423838*lambda**5 - 4938977418718*lambda**4 + 113568823529332*lambda**3 - 108736407886340*lambda**2 + 33436686505*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447625460*lambda**6 + 73559920990*lambda**5 - 4936047215582*lambda**4 + 113432573687156*lambda**3 - 108600461972740*lambda**2 + 30821902249*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447636212*lambda**6 + 73568576350*lambda**5 - 4937243289566*lambda**4 + 113089557698932*lambda**3 - 58126499620612*lambda**2 + 33389777321*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447623668*lambda**6 + 73557073502*lambda**5 - 4934313287134*lambda**4 + 112953388740468*lambda**3 - 57990726111748*lambda**2 + 30866714793*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447550196*lambda**6 + 73499333470*lambda**5 - 4923464730590*lambda**4 + 113259770804596*lambda**3 - 101236318738180*lambda**2 + 15695167913*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447537652*lambda**6 + 73487830622*lambda**5 - 4920544361950*lambda**4 + 113127484264308*lambda**3 - 101108820656644*lambda**2 + 17574748329*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447548404*lambda**6 + 73496485982*lambda**5 - 4921809277406*lambda**4 + 112843445748596*lambda**3 - 63214565352452*lambda**2 + 15726934697*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447535860*lambda**6 + 73484983134*lambda**5 - 4918889109470*lambda**4 + 112711397443956*lambda**3 - 63150180450052*lambda**2 + 17540884905*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447625460*lambda**6 + 73559920990*lambda**5 - 4936047215582*lambda**4 + 113432573687156*lambda**3 - 108600461972740*lambda**2 + 30821902249*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447612916*lambda**6 + 73548418142*lambda**5 - 4933117012446*lambda**4 + 113296481196916*lambda**3 - 108465471410180*lambda**2 + 29005117097*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447623668*lambda**6 + 73557073502*lambda**5 - 4934313287134*lambda**4 + 112953388740468*lambda**3 - 57990726111748*lambda**2 + 30866714793*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447611124*lambda**6 + 73545570654*lambda**5 - 4931383284702*lambda**4 + 112817377133940*lambda**3 - 57855728123140*lambda**2 + 28961820585*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447537652*lambda**6 + 73487830622*lambda**5 - 4920544361950*lambda**4 + 113127484264308*lambda**3 - 101108820656644*lambda**2 + 17574748329*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447525108*lambda**6 + 73476327774*lambda**5 - 4917623993310*lambda**4 + 112995355075956*lambda**3 - 100981019110660*lambda**2 + 18993512361*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447535860*lambda**6 + 73484983134*lambda**5 - 4918889109470*lambda**4 + 112711397443956*lambda**3 - 63150180450052*lambda**2 + 17540884905*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 1833*lambda**8 + 1305220*lambda**7 - 447523316*lambda**6 + 73473480286*lambda**5 - 4915968941534*lambda**4 + 112579506491252*lambda**3 - 63085626956292*lambda**2 + 19028891817*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 7,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "24286254359395453/25000000000000000000",
+      "margin": 0.0009714501743758182,
+      "orientation_margin": 0.01667640802267561,
+      "mass_large_to_small": [
+        0.7199358935657287,
+        0.0027459655635249662,
+        6.771336074273376e-08
+      ],
+      "mid_large": 0.0038141806625651524,
+      "small_large": 9.40547086871307e-08,
+      "invariant_ratio": 0.006465141322639714,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321739871988*lambda**6 + 471694508149086*lambda**5 - 279367899189455070*lambda**4 + 55977867228535223412*lambda**3 - 55699189106429126916*lambda**2 + 218404210297257*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321738855924*lambda**6 + 471686163215454*lambda**5 - 279348912552193758*lambda**4 + 55970248348947790452*lambda**3 - 55691572087073002500*lambda**2 + 201286148262057*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321739726836*lambda**6 + 471692438136414*lambda**5 - 279356572684817118*lambda**4 + 55949709580009070196*lambda**3 - 28924604069844010500*lambda**2 + 218097788474025*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321738710772*lambda**6 + 471684093202782*lambda**5 - 279337586193869022*lambda**4 + 55942091227588154484*lambda**3 - 28916988178123841796*lambda**2 + 201580342190505*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321732759540*lambda**6 + 471642238768734*lambda**5 - 279267838582485726*lambda**4 + 55962155680048201332*lambda**3 - 51860949027099915780*lambda**2 + 102461514056361*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321731743476*lambda**6 + 471633893835102*lambda**5 - 279248859114571998*lambda**4 + 55954562631620113524*lambda**3 - 51853387261905621252*lambda**2 + 114773623853481*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321732614388*lambda**6 + 471640168756062*lambda**5 - 279257028270873822*lambda**4 + 55937714621309593716*lambda**3 - 31776225608096879364*lambda**2 + 102671285259177*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321731598324*lambda**6 + 471631823822430*lambda**5 - 279238048949273310*lambda**4 + 55930123132434075252*lambda**3 - 31772381560326086148*lambda**2 + 114551624755881*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321738855924*lambda**6 + 471686163215454*lambda**5 - 279348912552193758*lambda**4 + 55970248348947790452*lambda**3 - 55691572087073002500*lambda**2 + 201286148262057*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321737839860*lambda**6 + 471677818281822*lambda**5 - 279329925914932446*lambda**4 + 55962630501746409588*lambda**3 - 55683961335775051524*lambda**2 + 189403758348201*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321738710772*lambda**6 + 471684093202782*lambda**5 - 279337586193869022*lambda**4 + 55942091227588154484*lambda**3 - 28916988178123841796*lambda**2 + 201580342190505*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321737694708*lambda**6 + 471675748269150*lambda**5 - 279318599702920926*lambda**4 + 55934473907553290868*lambda**3 - 28909377374592072708*lambda**2 + 189118698254505*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321731743476*lambda**6 + 471633893835102*lambda**5 - 279248859114571998*lambda**4 + 55954562631620113524*lambda**3 - 51853387261905621252*lambda**2 + 114773623853481*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321730727412*lambda**6 + 471625548901470*lambda**5 - 279229879646658270*lambda**4 + 55946970615578077812*lambda**3 - 51845823505681083396*lambda**2 + 124062317355177*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321731598324*lambda**6 + 471631823822430*lambda**5 - 279238048949273310*lambda**4 + 55930123132434075252*lambda**3 - 31772381560326086148*lambda**2 + 114551624755881*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 16425*lambda**8 + 104800644*lambda**7 - 321730582260*lambda**6 + 471623478888798*lambda**5 - 279219069627672798*lambda**4 + 55922532675944608884*lambda**3 - 31768536406427379972*lambda**2 + 124293450287529*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 8,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "202558016002568023/100000000000000000000",
+      "margin": 0.00202558016002568,
+      "orientation_margin": 0.039775915467988636,
+      "mass_large_to_small": [
+        0.7567689625196982,
+        0.01798545026762633,
+        2.59847754023799e-06
+      ],
+      "mid_large": 0.02376610452910611,
+      "small_large": 3.4336470824414307e-06,
+      "invariant_ratio": 0.006079105067924053,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315042077*lambda**6 + 302760849960*lambda**5 - 27199200539016*lambda**4 + 817098506189958*lambda**3 - 790348981465269*lambda**2 + 148227316515*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315021341*lambda**6 + 302733499176*lambda**5 - 27189279399816*lambda**4 + 816496936955526*lambda**3 - 789748340229045*lambda**2 + 139261505571*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315039485*lambda**6 + 302754818376*lambda**5 - 27193833930024*lambda**4 + 814936346774886*lambda**3 - 458109621569205*lambda**2 + 148102392483*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315018749*lambda**6 + 302727467592*lambda**5 - 27183913164072*lambda**4 + 814334997010278*lambda**3 - 457509445026741*lambda**2 + 139382178723*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314876189*lambda**6 + 302562945576*lambda**5 - 27138007110024*lambda**4 + 815744156247174*lambda**3 - 747615294568629*lambda**2 + 78247629603*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314855453*lambda**6 + 302535594792*lambda**5 - 27128109858696*lambda**4 + 815156633081478*lambda**3 - 747044393733045*lambda**2 + 85000038435*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314873597*lambda**6 + 302556913992*lambda**5 - 27132855491880*lambda**4 + 813833536124262*lambda**3 - 488951177629365*lambda**2 + 78337696419*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314852861*lambda**6 + 302529563208*lambda**5 - 27122958613800*lambda**4 + 813246662410086*lambda**3 - 488632280779701*lambda**2 + 84905720739*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315021341*lambda**6 + 302733499176*lambda**5 - 27189279399816*lambda**4 + 816496936955526*lambda**3 - 789748340229045*lambda**2 + 139261505571*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315000605*lambda**6 + 302706148392*lambda**5 - 27179358260616*lambda**4 + 815895797702790*lambda**3 - 789150520747701*lambda**2 + 132687467811*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1315018749*lambda**6 + 302727467592*lambda**5 - 27183913164072*lambda**4 + 814334997010278*lambda**3 - 457509445026741*lambda**2 + 139382178723*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314998013*lambda**6 + 302700116808*lambda**5 - 27173992398120*lambda**4 + 813734077227366*lambda**3 - 456911606509749*lambda**2 + 132570008739*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314855453*lambda**6 + 302535594792*lambda**5 - 27128109858696*lambda**4 + 815156633081478*lambda**3 - 747044393733045*lambda**2 + 85000038435*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314834717*lambda**6 + 302508244008*lambda**5 - 27118212607368*lambda**4 + 814569539897478*lambda**3 - 746472444817077*lambda**2 + 90274385187*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314852861*lambda**6 + 302529563208*lambda**5 - 27122958613800*lambda**4 + 813246662410086*lambda**3 - 488632280779701*lambda**2 + 84905720739*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 2637*lambda**8 + 2692566*lambda**7 - 1314832125*lambda**6 + 302502212424*lambda**5 - 27113061735720*lambda**4 + 812660218677606*lambda**3 - 488312712083637*lambda**2 + 90371916963*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 8,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "68817014809859373/100000000000000000000",
+      "margin": 0.0006881701480985937,
+      "orientation_margin": 0.013443763110515735,
+      "mass_large_to_small": [
+        0.753805577019275,
+        0.00204184814820591,
+        3.212878803053663e-08
+      ],
+      "mid_large": 0.002708719874798299,
+      "small_large": 4.2622115051975917e-08,
+      "invariant_ratio": 0.005809072656552702,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949180504557*lambda**6 + 1953852635774664*lambda**5 - 1554690605560983432*lambda**4 + 409936957120740177606*lambda**3 - 408385188985114746693*lambda**2 + 969566263535619*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949178824941*lambda**6 + 1953832764237768*lambda**5 - 1554626079185401224*lambda**4 + 409902892092881670342*lambda**3 - 408351129727370414661*lambda**2 + 910829871985923*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949180294605*lambda**6 + 1953848247148008*lambda**5 - 1554655503158074152*lambda**4 + 409809722378867807142*lambda**3 - 232363347983825624901*lambda**2 + 968749102637955*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949178614989*lambda**6 + 1953828375611112*lambda**5 - 1554590977054589736*lambda**4 + 409775658784420468134*lambda**3 - 232329291768406705221*lambda**2 + 911621897430147*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949167067629*lambda**6 + 1953708900955848*lambda**5 - 1554293828072755080*lambda**4 + 409867015527071325894*lambda**3 - 386321857825502242629*lambda**2 + 511684439285763*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949165388013*lambda**6 + 1953689029418952*lambda**5 - 1554229319111431560*lambda**4 + 409833042237527587014*lambda**3 - 386287993276584301125*lambda**2 + 555935973616899*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949166857677*lambda**6 + 1953704512329192*lambda**5 - 1554260136224799528*lambda**4 + 409754633928861711270*lambda**3 - 249400917516417869637*lambda**2 + 512277833341827*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949165178061*lambda**6 + 1953684640792296*lambda**5 - 1554195627535573800*lambda**4 + 409720664893839048102*lambda**3 - 249381909153488096325*lambda**2 + 555317444107395*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949178824941*lambda**6 + 1953832764237768*lambda**5 - 1554626079185401224*lambda**4 + 409902892092881670342*lambda**3 - 408351129727370414661*lambda**2 + 910829871985923*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949177145325*lambda**6 + 1953812892700872*lambda**5 - 1554561552809819016*lambda**4 + 409868829886133070534*lambda**3 - 408317088983159850309*lambda**2 + 867785904296451*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949178614989*lambda**6 + 1953828375611112*lambda**5 - 1554590977054589736*lambda**4 + 409775658784420468134*lambda**3 - 232329291768406705221*lambda**2 + 911621897430147*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949176935373*lambda**6 + 1953808504074216*lambda**5 - 1554526450951105320*lambda**4 + 409741598011083036582*lambda**3 - 232295250892772907333*lambda**2 + 867013367436675*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949165388013*lambda**6 + 1953689029418952*lambda**5 - 1554229319111431560*lambda**4 + 409833042237527587014*lambda**3 - 386287993276584301125*lambda**2 + 555935973616899*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949163708397*lambda**6 + 1953669157882056*lambda**5 - 1554164810150108040*lambda**4 + 409799071769093755590*lambda**3 - 386254121851210960197*lambda**2 + 590489942641155*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949165178061*lambda**6 + 1953684640792296*lambda**5 - 1554195627535573800*lambda**4 + 409720664893839048102*lambda**3 - 249381909153488096325*lambda**2 + 555317444107395*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 23661*lambda**8 + 216770454*lambda**7 - 949163498445*lambda**6 + 1953664769255400*lambda**5 - 1554131118846348072*lambda**4 + 409686698679926292390*lambda**3 - 249362896382574092613*lambda**2 + 591127960735107*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 9,
+      "lambda_": 1,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "29913319564196317/20000000000000000000",
+      "margin": 0.0014956659782098159,
+      "orientation_margin": 0.03282806276033172,
+      "mass_large_to_small": [
+        0.7823539265146924,
+        0.01398113712744054,
+        1.3388480256013862e-06
+      ],
+      "mid_large": 0.01787060389627632,
+      "small_large": 1.7113073510934096e-06,
+      "invariant_ratio": 0.005358578020875423,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445218124*lambda**6 + 1072579010526*lambda**5 - 124657079221526*lambda**4 + 4746952794653524*lambda**3 - 4623923029218716*lambda**2 + 558174856249*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445185724*lambda**6 + 1072519880526*lambda**5 - 124627648033526*lambda**4 + 4744693981025524*lambda**3 - 4621666724808716*lambda**2 + 531311983849*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445214524*lambda**6 + 1072567256526*lambda**5 - 124642433737526*lambda**4 + 4738704639569524*lambda**3 - 2854916263104716*lambda**2 + 557875692649*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445182124*lambda**6 + 1072508126526*lambda**5 - 124613003197526*lambda**4 + 4736446359245524*lambda**3 - 2852661081678716*lambda**2 + 531603148249*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444926524*lambda**6 + 1072093496526*lambda**5 - 124449171337526*lambda**4 + 4741903976849524*lambda**3 - 4422820632864716*lambda**2 + 321191244649*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444894124*lambda**6 + 1072034366526*lambda**5 - 124419792637526*lambda**4 + 4739688360845524*lambda**3 - 4420655290158716*lambda**2 + 342144940249*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444922924*lambda**6 + 1072081742526*lambda**5 - 124435050733526*lambda**4 + 4734516624965524*lambda**3 - 3006743178750716*lambda**2 + 321416961049*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444890524*lambda**6 + 1072022612526*lambda**5 - 124405672681526*lambda**4 + 4732302592025524*lambda**3 - 3005439762228716*lambda**2 + 341911224649*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445185724*lambda**6 + 1072519880526*lambda**5 - 124627648033526*lambda**4 + 4744693981025524*lambda**3 - 4621666724808716*lambda**2 + 531311983849*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445153324*lambda**6 + 1072460750526*lambda**5 - 124598216845526*lambda**4 + 4742436217157524*lambda**3 - 4619417827038716*lambda**2 + 510805991449*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445182124*lambda**6 + 1072508126526*lambda**5 - 124613003197526*lambda**4 + 4736446359245524*lambda**3 - 2852661081678716*lambda**2 + 531603148249*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3445149724*lambda**6 + 1072448996526*lambda**5 - 124583572657526*lambda**4 + 4734189128681524*lambda**3 - 2850412140492716*lambda**2 + 510521083849*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444894124*lambda**6 + 1072034366526*lambda**5 - 124419792637526*lambda**4 + 4739688360845524*lambda**3 - 4420655290158716*lambda**2 + 342144940249*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444861724*lambda**6 + 1071975236526*lambda**5 - 124390413937526*lambda**4 + 4737473794601524*lambda**3 - 4418486856492716*lambda**2 + 358957915849*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444890524*lambda**6 + 1072022612526*lambda**5 - 124405672681526*lambda**4 + 4732302592025524*lambda**3 - 3005439762228716*lambda**2 + 341911224649*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 3649*lambda**8 + 5141716*lambda**7 - 3444858124*lambda**6 + 1071963482526*lambda**5 - 124376294629526*lambda**4 + 4730089608845524*lambda**3 - 3004134187866716*lambda**2 + 359197888249*lambda - 1"
+        }
+      ]
+    },
+    {
+      "q": 9,
+      "lambda_": 3,
+      "signs": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "exact_margin": "50538792612577851/100000000000000000000",
+      "margin": 0.0005053879261257785,
+      "orientation_margin": 0.011052960974819346,
+      "mass_large_to_small": [
+        0.7804611256659806,
+        0.001578707807439325,
+        1.654692513811169e-08
+      ],
+      "mid_large": 0.0020227885227367183,
+      "small_large": 2.120147255763946e-08,
+      "invariant_ratio": 0.005181614084267152,
+      "polynomials": [
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493423493644*lambda**6 + 6951418062573726*lambda**5 - 7176105519704688726*lambda**4 + 2410653281311020145044*lambda**3 - 2403487778966141870556*lambda**2 + 3654249772725369*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493420869244*lambda**6 + 6951375061779726*lambda**5 - 7175913644440668726*lambda**4 + 2410524253188511285044*lambda**3 - 2403358766617759796556*lambda**2 + 3478191633660969*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493423202044*lambda**6 + 6951409505571726*lambda**5 - 7176009640449540726*lambda**4 + 2410167427817111077044*lambda**3 - 1465425219948086828556*lambda**2 + 3652291182713769*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493420577644*lambda**6 + 6951366504777726*lambda**5 - 7175817765657912726*lambda**4 + 2410038403182272353044*lambda**3 - 1465296214956265370556*lambda**2 + 3480102406521369*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493399874044*lambda**6 + 6951065067651726*lambda**5 - 7174752985117380726*lambda**4 + 2410389244292577637044*lambda**3 - 2299025751486286988556*lambda**2 + 2102463286745769*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493397249644*lambda**6 + 6951022066857726*lambda**5 - 7174561148117112726*lambda**4 + 2410260498671349793044*lambda**3 - 2298897335019314810556*lambda**2 + 2239823540313369*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493399582444*lambda**6 + 6951056510649726*lambda**5 - 7174660549599912726*lambda**4 + 2409954220366825369044*lambda**3 - 1548524298966823946556*lambda**2 + 2103948434414169*lambda - 1"
+        },
+        {
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493396958044*lambda**6 + 6951013509855726*lambda**5 - 7174468713072036726*lambda**4 + 2409825485120743021044*lambda**3 - 1548446719424569184556*lambda**2 + 2238290575493769*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493420869244*lambda**6 + 6951375061779726*lambda**5 - 7175913644440668726*lambda**4 + 2410524253188511285044*lambda**3 - 2403358766617759796556*lambda**2 + 3478191633660969*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493418244844*lambda**6 + 6951332060985726*lambda**5 - 7175721769176648726*lambda**4 + 2410395231953477785044*lambda**3 - 2403229802864342762556*lambda**2 + 3343840984276569*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493420577644*lambda**6 + 6951366504777726*lambda**5 - 7175817765657912726*lambda**4 + 2410038403182272353044*lambda**3 - 1465296214956265370556*lambda**2 + 3480102406521369*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493417953244*lambda**6 + 6951323503983726*lambda**5 - 7175625890866284726*lambda**4 + 2409909385434908989044*lambda**3 - 1465167250906658552556*lambda**2 + 3341968369608969*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493397249644*lambda**6 + 6951022066857726*lambda**5 - 7174561148117112726*lambda**4 + 2410260498671349793044*lambda**3 - 2298897335019314810556*lambda**2 + 2239823540313369*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493394625244*lambda**6 + 6950979066063726*lambda**5 - 7174369311116844726*lambda**4 + 2410131759937597309044*lambda**3 - 2298768898272554072556*lambda**2 + 2350016529960969*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493396958044*lambda**6 + 6951013509855726*lambda**5 - 7174468713072036726*lambda**4 + 2409825485120743021044*lambda**3 - 1548446719424569184556*lambda**2 + 2238290575493769*lambda - 1"
+        },
+        {
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "poly": "lambda**9 - 32769*lambda**8 + 414641556*lambda**7 - 2493394333644*lambda**6 + 6950970509061726*lambda**5 - 7174276876544160726*lambda**4 + 2409696756762136033044*lambda**3 - 1548369125724726182556*lambda**2 + 2351587652973369*lambda - 1"
+        }
+      ]
+    }
+  ],
+  "exact_polynomial_certificates": 256,
+  "comparison": "No empirical input to construction. All tested q>=2 favor the same single off-diagonal pi orientation at filling6. Neither predetermined lambda1/3 family matches measured charged-lepton ratios together.",
+  "scope": "signed phase on actual weighted orbit incidence; no derived microscopic CAR lift on finite subspaces, orientation is real not CP"
+}

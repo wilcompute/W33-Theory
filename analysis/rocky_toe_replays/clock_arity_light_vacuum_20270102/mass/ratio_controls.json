@@ -1,0 +1,146 @@
+{
+  "PDG_comparator": {
+    "mid_large": 0.0594635,
+    "small_large": 0.000287574,
+    "offset_invariant_shape": 0.05919294835292965
+  },
+  "rows": [
+    {
+      "q": 1,
+      "lambda_": 1,
+      "shape": 0.8412530426692971,
+      "shape_abs_error": 0.7820600943163675,
+      "offset_if_middle_matched": -0.3083239626971799,
+      "small_large_if_middle_matched": -4.92475292638628
+    },
+    {
+      "q": 1,
+      "lambda_": 3,
+      "shape": 0.2058966013690287,
+      "shape_abs_error": 0.14670365301609906,
+      "offset_if_middle_matched": -0.06371530162598776,
+      "small_large_if_middle_matched": -0.1844005473613113
+    },
+    {
+      "q": 2,
+      "lambda_": 1,
+      "shape": 0.73926097373627,
+      "shape_abs_error": 0.6800680253833403,
+      "offset_if_middle_matched": -0.2923645038796475,
+      "small_large_if_middle_matched": -2.6071949545775883
+    },
+    {
+      "q": 2,
+      "lambda_": 3,
+      "shape": 0.3636426157592406,
+      "shape_abs_error": 0.30444966740631096,
+      "offset_if_middle_matched": -0.0696604884880455,
+      "small_large_if_middle_matched": -0.47800044957780763
+    },
+    {
+      "q": 3,
+      "lambda_": 1,
+      "shape": 0.3053357784020645,
+      "shape_abs_error": 0.24614283004913484,
+      "offset_if_middle_matched": -0.12657734942723053,
+      "small_large_if_middle_matched": -0.35394406499946796
+    },
+    {
+      "q": 3,
+      "lambda_": 3,
+      "shape": 0.05588236517390642,
+      "shape_abs_error": 0.0033105831790232326,
+      "offset_if_middle_matched": 0.0015188015781450908,
+      "small_large_if_middle_matched": 0.003793102357158309
+    },
+    {
+      "q": 4,
+      "lambda_": 1,
+      "shape": 0.1436074877586678,
+      "shape_abs_error": 0.08441453940573815,
+      "offset_if_middle_matched": -0.050592459972319336,
+      "small_large_if_middle_matched": -0.09825399750220602
+    },
+    {
+      "q": 4,
+      "lambda_": 3,
+      "shape": 0.019538643277919328,
+      "shape_abs_error": 0.039654305075010325,
+      "offset_if_middle_matched": 0.02246180245927287,
+      "small_large_if_middle_matched": 0.040720479648029294
+    },
+    {
+      "q": 5,
+      "lambda_": 1,
+      "shape": 0.07896357262145426,
+      "shape_abs_error": 0.019770624268524606,
+      "offset_if_middle_matched": -0.013132796554491812,
+      "small_large_if_middle_matched": -0.02117187989725375
+    },
+    {
+      "q": 5,
+      "lambda_": 3,
+      "shape": 0.009702324483794864,
+      "shape_abs_error": 0.04949062386913479,
+      "offset_if_middle_matched": 0.03254872264867646,
+      "small_large_if_middle_matched": 0.05024870475462492
+    },
+    {
+      "q": 7,
+      "lambda_": 1,
+      "shape": 0.03307727236704819,
+      "shape_abs_error": 0.026115675985881465,
+      "offset_if_middle_matched": 0.0203291254237388,
+      "small_large_if_middle_matched": 0.027288868984955892
+    },
+    {
+      "q": 7,
+      "lambda_": 3,
+      "shape": 0.0038140869665893033,
+      "shape_abs_error": 0.05537886138634035,
+      "offset_if_middle_matched": 0.04259690340940596,
+      "small_large_if_middle_matched": 0.05586247738030833
+    },
+    {
+      "q": 8,
+      "lambda_": 1,
+      "shape": 0.023762752474929375,
+      "shape_abs_error": 0.03543019587800028,
+      "offset_if_middle_matched": 0.028722628983738265,
+      "small_large_if_middle_matched": 0.03656974533145316
+    },
+    {
+      "q": 8,
+      "lambda_": 3,
+      "shape": 0.0027086773681328055,
+      "shape_abs_error": 0.056484270984796844,
+      "offset_if_middle_matched": 0.04548687879830262,
+      "small_large_if_middle_matched": 0.05690897067277228
+    },
+    {
+      "q": 9,
+      "lambda_": 1,
+      "shape": 0.017868923168144802,
+      "shape_abs_error": 0.041324025184784854,
+      "offset_if_middle_matched": 0.03459766376091292,
+      "small_large_if_middle_matched": 0.04235134984836282
+    },
+    {
+      "q": 9,
+      "lambda_": 3,
+      "shape": 0.0020227673641498075,
+      "shape_abs_error": 0.057170180988779844,
+      "offset_if_middle_matched": 0.04766454288440663,
+      "small_large_if_middle_matched": 0.057557157375362315
+    }
+  ],
+  "closest_discrete_shape_control": {
+    "q": 3,
+    "lambda_": 3,
+    "shape": 0.05588236517390642,
+    "shape_abs_error": 0.0033105831790232326,
+    "offset_if_middle_matched": 0.0015188015781450908,
+    "small_large_if_middle_matched": 0.003793102357158309
+  },
+  "conclusion": "No tested predetermined signed Gaussian mass trio can fit both observed ratios even allowing a common offset and scale. Not a theorem for arbitrary adjustable lambda, arbitrary q or other matter dynamics."
+}

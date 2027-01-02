@@ -1,0 +1,617 @@
+{
+  "finite": [
+    {
+      "n": 4,
+      "k": 2,
+      "layers": 3,
+      "full_dimension": 216,
+      "controls": [
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.2083333333333334,
+          "layer_expansion": [
+            0.20833333333333331
+          ],
+          "residual": 8.326672684688674e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": -0.04166666666666668,
+          "layer_expansion": [
+            -0.04166666666666672
+          ],
+          "residual": 4.163336342344337e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.125,
+          "layer_expansion": [
+            -0.12500000000000003
+          ],
+          "residual": 2.7755575615628914e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 3.682464260210834e-17,
+          "layer_expansion": [],
+          "residual": 3.682464260210834e-17,
+          "normalized_monopole_overlap": 0
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            1
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": -5.696861081725124e-17,
+          "layer_expansion": [],
+          "residual": 5.696861081725124e-17,
+          "normalized_monopole_overlap": 0
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            1
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -1.8345386987368038e-17,
+          "layer_expansion": [],
+          "residual": 1.8345386987368038e-17,
+          "normalized_monopole_overlap": 0
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.10416666666666671,
+          "layer_expansion": [
+            0.10416666666666666
+          ],
+          "residual": 5.551115123125783e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": -0.020833333333333377,
+          "layer_expansion": [
+            -0.02083333333333336
+          ],
+          "residual": 1.734723475976807e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.0625,
+          "layer_expansion": [
+            -0.06250000000000001
+          ],
+          "residual": 1.3877787807814457e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.12905092592592599,
+          "layer_expansion": [
+            0.10416666666666666,
+            0.02488425925925926
+          ],
+          "residual": 5.551115123125783e-17,
+          "normalized_monopole_overlap": 2
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": -0.01909722222222223,
+          "layer_expansion": [
+            -0.02083333333333336,
+            0.001736111111111114
+          ],
+          "residual": 1.3877787807814457e-17,
+          "normalized_monopole_overlap": 2
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.05613425925925926,
+          "layer_expansion": [
+            -0.06250000000000001,
+            0.006365740740740746
+          ],
+          "residual": 6.938893903907228e-18,
+          "normalized_monopole_overlap": 2
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.05208333333333337,
+          "layer_expansion": [
+            0.05208333333333333
+          ],
+          "residual": 4.163336342344337e-17,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": -0.010416666666666685,
+          "layer_expansion": [
+            -0.01041666666666668
+          ],
+          "residual": 5.204170427930421e-18,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.031249999999999997,
+          "layer_expansion": [
+            -0.03125000000000001
+          ],
+          "residual": 1.0408340855860843e-17,
+          "normalized_monopole_overlap": 1
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "layers": 2,
+      "full_dimension": 400,
+      "controls": [
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.2916666666666675,
+          "layer_expansion": [
+            0.2916666666666668
+          ],
+          "residual": 7.216449660063518e-16,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": 0.04166666666666702,
+          "layer_expansion": [
+            0.041666666666666616
+          ],
+          "residual": 4.0245584642661925e-16,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.10833333333333386,
+          "layer_expansion": [
+            -0.1083333333333333
+          ],
+          "residual": 5.689893001203927e-16,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 5.012954915915639e-16,
+          "layer_expansion": [],
+          "residual": 5.012954915915639e-16,
+          "normalized_monopole_overlap": 0
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            1
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": 4.979310293613774e-16,
+          "layer_expansion": [],
+          "residual": 4.979310293613774e-16,
+          "normalized_monopole_overlap": 0
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            1
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": 1.7848723174729781e-16,
+          "layer_expansion": [],
+          "residual": 1.7848723174729781e-16,
+          "normalized_monopole_overlap": 0
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.14583333333333387,
+          "layer_expansion": [
+            0.1458333333333334
+          ],
+          "residual": 4.718447854656915e-16,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": 0.02083333333333362,
+          "layer_expansion": [
+            0.020833333333333308
+          ],
+          "residual": 3.122502256758253e-16,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.054166666666666946,
+          "layer_expansion": [
+            -0.05416666666666665
+          ],
+          "residual": 2.983724378680108e-16,
+          "normalized_monopole_overlap": 1
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 0,
+          "full_response": 0.17664880952380996,
+          "layer_expansion": [
+            0.1458333333333334,
+            0.030815476190476216
+          ],
+          "residual": 3.3306690738754696e-16,
+          "normalized_monopole_overlap": 2
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 1,
+          "full_response": 0.021720238095238254,
+          "layer_expansion": [
+            0.020833333333333308,
+            0.0008869047619047616
+          ],
+          "residual": 1.8388068845354155e-16,
+          "normalized_monopole_overlap": 2
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "x": 0,
+          "y": 2,
+          "full_response": -0.05113690476190498,
+          "layer_expansion": [
+            -0.05416666666666665,
+            0.0030297619047619023
+          ],
+          "residual": 2.3592239273284576e-16,
+          "normalized_monopole_overlap": 2
+        }
+      ]
+    }
+  ],
+  "cubic_heat_kernel": [
+    {
+      "r": 2,
+      "number_excited_layers": 1,
+      "scaled_green": 0.08577862908473169,
+      "continuum": 0.07957747154594766,
+      "ratio": 1.0779260438703875,
+      "quadrature_error": 2.5177943063781072e-11
+    },
+    {
+      "r": 2,
+      "number_excited_layers": 2,
+      "scaled_green": 0.0026133068506483145,
+      "continuum": 0.0020157209020749685,
+      "ratio": 1.2964626441875933,
+      "quadrature_error": 1.1484214552645737e-14
+    },
+    {
+      "r": 2,
+      "number_excited_layers": 3,
+      "scaled_green": 0.00015801012341788275,
+      "continuum": 0.00010290047948329726,
+      "ratio": 1.5355625572525233,
+      "quadrature_error": 3.1915174655794164e-13
+    },
+    {
+      "r": 4,
+      "number_excited_layers": 1,
+      "scaled_green": 0.08115546910117412,
+      "continuum": 0.07957747154594766,
+      "ratio": 1.0198297021075284,
+      "quadrature_error": 4.621997229392605e-12
+    },
+    {
+      "r": 4,
+      "number_excited_layers": 2,
+      "scaled_green": 0.0021200335794309367,
+      "continuum": 0.0020157209020749685,
+      "ratio": 1.0517495637657919,
+      "quadrature_error": 5.5603626931382784e-11
+    },
+    {
+      "r": 4,
+      "number_excited_layers": 3,
+      "scaled_green": 0.00011016247604061084,
+      "continuum": 0.00010290047948329726,
+      "ratio": 1.0705730099002342,
+      "quadrature_error": 1.4735075934996961e-13
+    },
+    {
+      "r": 8,
+      "number_excited_layers": 1,
+      "scaled_green": 0.07990437906748835,
+      "continuum": 0.07957747154594766,
+      "ratio": 1.0041080410723018,
+      "quadrature_error": 2.827635348090496e-11
+    },
+    {
+      "r": 8,
+      "number_excited_layers": 2,
+      "scaled_green": 0.002033492398298364,
+      "continuum": 0.0020157209020749685,
+      "ratio": 1.008816446862808,
+      "quadrature_error": 3.263839384164852e-11
+    },
+    {
+      "r": 8,
+      "number_excited_layers": 3,
+      "scaled_green": 0.00010400250716123823,
+      "continuum": 0.00010290047948329726,
+      "ratio": 1.0107096457030587,
+      "quadrature_error": 4.979909870201227e-13
+    },
+    {
+      "r": 16,
+      "number_excited_layers": 1,
+      "scaled_green": 0.07965608208950899,
+      "continuum": 0.07957747154594766,
+      "ratio": 1.0009878492245878,
+      "quadrature_error": 1.8068879725774423e-13
+    },
+    {
+      "r": 16,
+      "number_excited_layers": 2,
+      "scaled_green": 0.002019779967811698,
+      "continuum": 0.0020157209020749685,
+      "ratio": 1.002013704244745,
+      "quadrature_error": 9.713684217840074e-13
+    },
+    {
+      "r": 16,
+      "number_excited_layers": 3,
+      "scaled_green": 0.00010314470914318173,
+      "continuum": 0.00010290047948329726,
+      "ratio": 1.0023734550228613,
+      "quadrature_error": 1.1701096511073214e-13
+    },
+    {
+      "r": 32,
+      "number_excited_layers": 1,
+      "scaled_green": 0.07959695456607731,
+      "continuum": 0.07957747154594766,
+      "ratio": 1.0002448308516363,
+      "quadrature_error": 2.848160041146741e-10
+    },
+    {
+      "r": 32,
+      "number_excited_layers": 2,
+      "scaled_green": 0.002016712724575949,
+      "continuum": 0.0020157209020749685,
+      "ratio": 1.0004920435661304,
+      "quadrature_error": 1.4232575665614305e-12
+    },
+    {
+      "r": 32,
+      "number_excited_layers": 3,
+      "scaled_green": 0.00010295970053048308,
+      "continuum": 0.00010290047948329726,
+      "ratio": 1.0005755176990738,
+      "quadrature_error": 1.0965755597382524e-13
+    },
+    {
+      "r": 64,
+      "number_excited_layers": 1,
+      "scaled_green": 0.07958233198361583,
+      "continuum": 0.07957747154594766,
+      "ratio": 1.0000610780610864,
+      "quadrature_error": 1.8351140926298193e-08
+    },
+    {
+      "r": 64,
+      "number_excited_layers": 2,
+      "scaled_green": 0.002015967435054806,
+      "continuum": 0.0020157209020749685,
+      "ratio": 1.0001223051165387,
+      "quadrature_error": 9.272084200338438e-13
+    },
+    {
+      "r": 64,
+      "number_excited_layers": 3,
+      "scaled_green": 0.00010291517164597875,
+      "continuum": 0.00010290047948329726,
+      "ratio": 1.0001427803131264,
+      "quadrature_error": 1.1616304995944424e-13
+    }
+  ],
+  "scope": "Independent fixed-budget layers, mixed arity readout. Distinct layer subset masses have different monopole coupling, not universal equivalence."
+}

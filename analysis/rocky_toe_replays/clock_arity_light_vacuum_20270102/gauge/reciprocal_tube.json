@@ -1,0 +1,471 @@
+{
+  "scope": "Fixed finite spin-half effective ring and reciprocal odd path; generated charge potential and string hopping at stated orders. Finite open tube not bulk Coulomb proof.",
+  "controls": [
+    {
+      "N": 3,
+      "neutral_states": 341,
+      "charge_states": 57,
+      "allowed_string_transitions": 48,
+      "pure_ring_neutral": -7.0335263275414235,
+      "pure_ring_dipole": -4.550084536827169,
+      "magnetic_only_dipole_cost": 2.483441790714254,
+      "generated_single_charge_cost": 2.531267217630854,
+      "diagonal_charge_sector_gap": 7.545976225975962,
+      "controls": [
+        {
+          "string_availability_conditional_neutral": 0.9999996807829505,
+          "schur_transfer_probability_upper": 0.9999935487764159,
+          "t_over_J": 0.05,
+          "tau_over_lambda": 2970.934343434343,
+          "ground": -2972.3311823843787,
+          "gap": 0.46795598623748447,
+          "transferred_charge_probability": 0.4995738745814218,
+          "mean_string_E": 0.00042608522398735133,
+          "hopping_expectation": -0.9999994380314731,
+          "density_spectrum": {
+            "variance": 0.24999981841712796,
+            "f_sum": 1485.4663369313748,
+            "mean": 5941.8696634925345,
+            "visible_poles": [
+              {
+                "omega": 5941.872023739377,
+                "fraction": 0.9999990774469837,
+                "ritz_residual": 1.4335462072032295e-11
+              },
+              {
+                "omega": 2974.5661167007643,
+                "fraction": 1.5868614535455202e-07,
+                "ritz_residual": 0.12538830538018053
+              },
+              {
+                "omega": 2968.0113200849564,
+                "fraction": 1.2229502768407253e-07,
+                "ritz_residual": 0.3508479276005656
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.24999977425018113,
+            "f_sum": 1485.466402566574,
+            "mean": 5941.870975771482,
+            "visible_poles": [
+              {
+                "omega": 5941.872023739378,
+                "fraction": 0.9999995189478116,
+                "ritz_residual": 7.909683823711688e-12
+              },
+              {
+                "omega": 5943.271463625128,
+                "fraction": 9.701300790992129e-08,
+                "ritz_residual": 4.042399940158582e-05
+              },
+              {
+                "omega": 2974.566121249916,
+                "fraction": 7.06722431929058e-08,
+                "ritz_residual": 0.10380362103635087
+              }
+            ]
+          }
+        },
+        {
+          "string_availability_conditional_neutral": 0.999998721078501,
+          "schur_transfer_probability_upper": 0.9999741955803094,
+          "t_over_J": 0.1,
+          "tau_over_lambda": 1485.4671717171716,
+          "ground": -1486.8656808086696,
+          "gap": 0.4682308363753691,
+          "transferred_charge_probability": 0.49914750843287425,
+          "mean_string_E": 0.000852330115757353,
+          "hopping_expectation": -0.9999977505906046,
+          "density_spectrum": {
+            "variance": 0.249999273258128,
+            "f_sum": 742.7319151466804,
+            "mean": 2970.936297001946,
+            "visible_poles": [
+              {
+                "omega": 2970.941017182641,
+                "fraction": 0.9999963114152414,
+                "ritz_residual": 4.801829782211852e-11
+              },
+              {
+                "omega": 1489.1006016706456,
+                "fraction": 6.352594237282291e-07,
+                "ritz_residual": 0.1030266238906963
+              },
+              {
+                "omega": 1482.5457583822106,
+                "fraction": 4.888057932866466e-07,
+                "ritz_residual": 0.2886057743702891
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.24999909647801338,
+            "f_sum": 742.7320465541594,
+            "mean": 2970.9389234511905,
+            "visible_poles": [
+              {
+                "omega": 2970.9410171826403,
+                "fraction": 0.999998077865321,
+                "ritz_residual": 3.200850840077257e-11
+              },
+              {
+                "omega": 2972.340404727496,
+                "fraction": 3.87849944579794e-07,
+                "ritz_residual": 8.089864369261723e-05
+              },
+              {
+                "omega": 1489.100607423572,
+                "fraction": 2.835009690604706e-07,
+                "ritz_residual": 0.10303532071945454
+              }
+            ]
+          }
+        },
+        {
+          "string_availability_conditional_neutral": 0.9999971177952813,
+          "schur_transfer_probability_upper": 0.9999419418353114,
+          "t_over_J": 0.15,
+          "tau_over_lambda": 990.3114478114479,
+          "ground": -991.7116281864529,
+          "gap": 0.46850576362828633,
+          "transferred_charge_probability": 0.49872090098296157,
+          "mean_string_E": 0.0012787342340858426,
+          "hopping_expectation": -0.9999949353639246,
+          "density_spectrum": {
+            "variance": 0.24999836390570465,
+            "f_sum": 495.1532161221817,
+            "mean": 1980.6258264511903,
+            "visible_poles": [
+              {
+                "omega": 1980.6329062626473,
+                "fraction": 0.9999917043313106,
+                "ritz_residual": 1.1008597473390352e-10
+              },
+              {
+                "omega": 993.9465323136577,
+                "fraction": 1.430498602319416e-06,
+                "ritz_residual": 0.10289618288701441
+              },
+              {
+                "omega": 987.3916385560169,
+                "fraction": 1.0989456966358913e-06,
+                "ritz_residual": 0.2887673647126745
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.24999796589761392,
+            "f_sum": 495.1534134395986,
+            "mean": 1980.6297689733503,
+            "visible_poles": [
+              {
+                "omega": 1980.6329062626482,
+                "fraction": 0.9999956798458064,
+                "ritz_residual": 7.332511735005611e-11
+              },
+              {
+                "omega": 1982.032241617012,
+                "fraction": 8.722110034197864e-07,
+                "ritz_residual": 0.0001222212326167568
+              },
+              {
+                "omega": 993.946540926481,
+                "fraction": 6.39707239443895e-07,
+                "ritz_residual": 0.10289342650070715
+              }
+            ]
+          }
+        },
+        {
+          "string_availability_conditional_neutral": 0.9999948678265814,
+          "schur_transfer_probability_upper": 0.9998967899133822,
+          "t_over_J": 0.2,
+          "tau_over_lambda": 742.7335858585858,
+          "ground": -744.1354386626335,
+          "gap": 1.1072324854172848,
+          "transferred_charge_probability": 0.49829405165858803,
+          "mean_string_E": 0.001705297135252953,
+          "hopping_expectation": -0.9999909900238402,
+          "density_spectrum": {
+            "variance": 0.2499970897402565,
+            "f_sum": 371.3634469233418,
+            "mean": 1485.4710801201056,
+            "visible_poles": [
+              {
+                "omega": 1485.4805192691504,
+                "fraction": 0.9999852586024955,
+                "ritz_residual": 1.9962762233504945e-10
+              },
+              {
+                "omega": 746.3703244839455,
+                "fraction": 2.545182431509815e-06,
+                "ritz_residual": 0.10276601373240844
+              },
+              {
+                "omega": 739.8153881897626,
+                "fraction": 1.9521659007025216e-06,
+                "ritz_residual": 0.2889048775879613
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.2499963817206693,
+            "f_sum": 371.36371028893416,
+            "mean": 1485.476340629095,
+            "visible_poles": [
+              {
+                "omega": 1485.4805192691515,
+                "fraction": 0.9999923279587655,
+                "ritz_residual": 1.3280240235784226e-10
+              },
+              {
+                "omega": 1486.8798025823,
+                "fraction": 1.5498007961669922e-06,
+                "ritz_residual": 0.00016428231271582768
+              },
+              {
+                "omega": 746.370335940912,
+                "fraction": 1.1405161336180502e-06,
+                "ritz_residual": 0.10277059056807451
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "N": 5,
+      "neutral_states": 13825,
+      "charge_states": 1407,
+      "allowed_string_transitions": 768,
+      "pure_ring_neutral": -11.363410073832174,
+      "pure_ring_dipole": -7.972626781081656,
+      "magnetic_only_dipole_cost": 3.390783292750518,
+      "generated_single_charge_cost": 2.531267217630854,
+      "diagonal_charge_sector_gap": 8.453317728012227,
+      "controls": [
+        {
+          "string_availability_conditional_neutral": 0.024599582952525272,
+          "schur_transfer_probability_upper": 5.151536762513938e-07,
+          "t_over_J": 0.05,
+          "tau_over_lambda": 0.03868404093013468,
+          "ground": -11.363413809475649,
+          "gap": 0.6504646530078393,
+          "transferred_charge_probability": 3.875161150693721e-07,
+          "mean_string_E": -0.04556801717233338,
+          "hopping_expectation": -0.00019314325739706913,
+          "density_spectrum": {
+            "variance": 3.8751596490063265e-07,
+            "f_sum": 3.7357808372638505e-06,
+            "mean": 9.640327562302586,
+            "visible_poles": [
+              {
+                "omega": 8.45344600396308,
+                "fraction": 0.45458655600054976,
+                "ritz_residual": 0.022243534613068154
+              },
+              {
+                "omega": 9.740642816061525,
+                "fraction": 0.28250192397665175,
+                "ritz_residual": 0.21658986911259845
+              },
+              {
+                "omega": 11.525681393508142,
+                "fraction": 0.08387038333747558,
+                "ritz_residual": 0.6761362865494691
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.05395948024847278,
+            "f_sum": 0.0989525036338883,
+            "mean": 1.8338298141166576,
+            "visible_poles": [
+              {
+                "omega": 1.8889387103612718,
+                "fraction": 0.40332953892052187,
+                "ritz_residual": 0.00601536597952724
+              },
+              {
+                "omega": 1.6330017718726038,
+                "fraction": 0.2832726033700642,
+                "ritz_residual": 0.0009289686069571745
+              },
+              {
+                "omega": 1.5367698598808681,
+                "fraction": 0.21245991255584606,
+                "ritz_residual": 0.0002880469736367172
+              }
+            ]
+          }
+        },
+        {
+          "string_availability_conditional_neutral": 0.02460503672783821,
+          "schur_transfer_probability_upper": 2.061068361044974e-06,
+          "t_over_J": 0.1,
+          "tau_over_lambda": 0.07736808186026936,
+          "ground": -11.363425018054556,
+          "gap": 0.6504644289758108,
+          "transferred_charge_probability": 1.550406128114946e-06,
+          "mean_string_E": -0.045561600877411984,
+          "hopping_expectation": -0.00038637174993976924,
+          "density_spectrum": {
+            "variance": 1.5504037243557839e-06,
+            "f_sum": 1.4946420588917332e-05,
+            "mean": 9.640340999005144,
+            "visible_poles": [
+              {
+                "omega": 8.453626966616383,
+                "fraction": 0.45366633421281305,
+                "ritz_residual": 0.05108007482597481
+              },
+              {
+                "omega": 9.704989010093731,
+                "fraction": 0.27843873858734897,
+                "ritz_residual": 0.8206342796698654
+              },
+              {
+                "omega": 11.464157375042117,
+                "fraction": 0.0841598209583317,
+                "ritz_residual": 0.7642345551860898
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.053961227723179385,
+            "f_sum": 0.09896368986575779,
+            "mean": 1.8339777288508081,
+            "visible_poles": [
+              {
+                "omega": 1.8889122001762986,
+                "fraction": 0.4031952108738899,
+                "ritz_residual": 0.00641574588575906
+              },
+              {
+                "omega": 1.6329888941680213,
+                "fraction": 0.28322972909275856,
+                "ritz_residual": 0.0010053072822922592
+              },
+              {
+                "omega": 1.5367594361249182,
+                "fraction": 0.21257887003482204,
+                "ritz_residual": 0.00031340711981753434
+              }
+            ]
+          }
+        },
+        {
+          "string_availability_conditional_neutral": 0.024614130279181214,
+          "schur_transfer_probability_upper": 4.639105748330371e-06,
+          "t_over_J": 0.15,
+          "tau_over_lambda": 0.11605212279040404,
+          "ground": -11.36344370451609,
+          "gap": 1.0952698034922612,
+          "transferred_charge_probability": 3.489695588096166e-06,
+          "mean_string_E": -0.0455509036098967,
+          "hopping_expectation": -0.0005797708037808572,
+          "density_spectrum": {
+            "variance": 3.4896834101208686e-06,
+            "f_sum": 3.364181625533348e-05,
+            "mean": 9.640363408830906,
+            "visible_poles": [
+              {
+                "omega": 8.453175880061071,
+                "fraction": 0.4508622932693513,
+                "ritz_residual": 0.13850208733559868
+              },
+              {
+                "omega": 9.793500374685465,
+                "fraction": 0.1928864656404026,
+                "ritz_residual": 0.8135746147293483
+              },
+              {
+                "omega": 9.603419113415317,
+                "fraction": 0.12777633700852428,
+                "ritz_residual": 1.0625418148982138
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.0539641412679498,
+            "f_sum": 0.09898234439713814,
+            "mean": 1.8342243955232804,
+            "visible_poles": [
+              {
+                "omega": 1.8888659249308566,
+                "fraction": 0.40299892426467726,
+                "ritz_residual": 0.006660081207219024
+              },
+              {
+                "omega": 1.6329673784942462,
+                "fraction": 0.28315798538306974,
+                "ritz_residual": 0.0010514402151525167
+              },
+              {
+                "omega": 1.5367420325120575,
+                "fraction": 0.21277726650452822,
+                "ritz_residual": 0.0003286611753691293
+              }
+            ]
+          }
+        },
+        {
+          "string_availability_conditional_neutral": 0.02462686950102086,
+          "schur_transfer_probability_upper": 8.251537749311756e-06,
+          "t_over_J": 0.2,
+          "tau_over_lambda": 0.15473616372053872,
+          "ground": -11.363469877111388,
+          "gap": 0.6504635322332675,
+          "transferred_charge_probability": 6.20709556281772e-06,
+          "mean_string_E": -0.04553592020179559,
+          "hopping_expectation": -0.0007734259272613165,
+          "density_spectrum": {
+            "variance": 6.2070570347823925e-06,
+            "f_sum": 5.983848045320682e-05,
+            "mean": 9.640394814787559,
+            "visible_poles": [
+              {
+                "omega": 8.445410036614872,
+                "fraction": 0.40525277285494493,
+                "ritz_residual": 0.5974031925747543
+              },
+              {
+                "omega": 9.775882893143482,
+                "fraction": 0.23280538381187157,
+                "ritz_residual": 0.5244622448704934
+              },
+              {
+                "omega": 9.560113986472935,
+                "fraction": 0.08854967160357864,
+                "ritz_residual": 0.8556976051307882
+              }
+            ]
+          },
+          "field_spectrum": {
+            "variance": 0.05396822251455674,
+            "f_sum": 0.0990084834635157,
+            "mean": 1.834570027515921,
+            "visible_poles": [
+              {
+                "omega": 1.8888002911486097,
+                "fraction": 0.40273505348630034,
+                "ritz_residual": 0.006879314809528958
+              },
+              {
+                "omega": 1.6329372282794887,
+                "fraction": 0.28305718662705515,
+                "ritz_residual": 0.0010909408602069615
+              },
+              {
+                "omega": 1.5367176108037015,
+                "fraction": 0.21305537850587447,
+                "ritz_residual": 0.00034148375804442287
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

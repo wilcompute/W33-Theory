@@ -1,0 +1,192 @@
+{
+  "rows": [
+    {
+      "sites": 4,
+      "states": 192,
+      "gauss_checks": 768,
+      "negative_CAR_hop_signs": 0,
+      "max_chiral_line_residual": 3.5416114485542494e-14,
+      "third_order_hopping": "6t^3/K^2",
+      "controls": [
+        {
+          "t": 0.05,
+          "energies": [
+            -0.005166967578754748,
+            -0.005000684948360853,
+            -0.005000684948356802,
+            -0.004834375064494207
+          ],
+          "max_third_order_error": 1.0417311608725346e-06,
+          "error_over_t4": 0.16667698573960552,
+          "neutral_trion_weight_min": 0.9982226933096383
+        },
+        {
+          "t": 0.02,
+          "energies": [
+            -0.0008106805567603808,
+            -0.000800017738809195,
+            -0.0008000177387999335,
+            -0.0007893548087565774
+          ],
+          "max_third_order_error": 2.1475423244072568e-08,
+          "error_over_t4": 0.13422139527545354,
+          "neutral_trion_weight_min": 0.9997262250301253
+        },
+        {
+          "t": 0.01,
+          "energies": [
+            -0.0002013343244393808,
+            -0.00020000111050297032,
+            -0.00020000111050152451,
+            -0.00019866789481094268
+          ],
+          "max_third_order_error": 1.2281442760290941e-09,
+          "error_over_t4": 0.1228144276029094,
+          "neutral_trion_weight_min": 0.9999324444370876
+        },
+        {
+          "t": 0.005,
+          "energies": [
+            -5.016673238395015e-05,
+            -5.0000069435453375e-05,
+            -5.0000069433081066e-05,
+            -4.983340645807332e-05
+          ],
+          "max_third_order_error": 7.312473999395276e-11,
+          "error_over_t4": 0.11699958399032442,
+          "neutral_trion_weight_min": 0.9999832222161661
+        }
+      ]
+    },
+    {
+      "sites": 5,
+      "states": 375,
+      "gauss_checks": 1875,
+      "negative_CAR_hop_signs": 0,
+      "max_chiral_line_residual": 3.221815175757925e-14,
+      "third_order_hopping": "6t^3/K^2",
+      "controls": [
+        {
+          "t": 0.05,
+          "energies": [
+            -0.005166967578697092,
+            -0.005052072016046951,
+            -0.005052072016041806,
+            -0.004866139531955134,
+            -0.004866139531954072
+          ],
+          "max_third_order_error": 9.7569768429083e-07,
+          "error_over_t4": 0.15611162948653276,
+          "neutral_trion_weight_min": 0.998222693309718
+        },
+        {
+          "t": 0.02,
+          "energies": [
+            -0.0008106805567629654,
+            -0.0008033127427345206,
+            -0.0008033127427344641,
+            -0.0007913912558471143,
+            -0.0007913912558463469
+          ],
+          "max_third_order_error": 2.077045378051645e-08,
+          "error_over_t4": 0.12981533612822782,
+          "neutral_trion_weight_min": 0.999726225030126
+        },
+        {
+          "t": 0.01,
+          "energies": [
+            -0.00020133432444416197,
+            -0.0002004130964560756,
+            -0.00020041309645386367,
+            -0.00019892251649000696,
+            -0.0001989225164870137
+          ],
+          "max_third_order_error": 1.2058158402436688e-09,
+          "error_over_t4": 0.12058158402436688,
+          "neutral_trion_weight_min": 0.9999324444370883
+        },
+        {
+          "t": 0.005,
+          "energies": [
+            -5.016673238262815e-05,
+            -5.005157112235409e-05,
+            -5.0051571122300195e-05,
+            -4.98652362577682e-05,
+            -4.986523625713812e-05
+          ],
+          "max_third_order_error": 7.242349736824539e-11,
+          "error_over_t4": 0.11587759578919263,
+          "neutral_trion_weight_min": 0.9999832222161661
+        }
+      ]
+    },
+    {
+      "sites": 6,
+      "states": 648,
+      "gauss_checks": 3888,
+      "negative_CAR_hop_signs": 0,
+      "max_chiral_line_residual": 8.137934770502397e-14,
+      "third_order_hopping": "6t^3/K^2",
+      "controls": [
+        {
+          "t": 0.05,
+          "energies": [
+            -0.0051669675786963805,
+            -0.005083829669415039,
+            -0.005083829669412301,
+            -0.004917533413830243,
+            -0.004917533413827057,
+            -0.004834375064449595
+          ],
+          "max_third_order_error": 1.041731116260651e-06,
+          "error_over_t4": 0.16667697860170413,
+          "neutral_trion_weight_min": 0.9982226933097175
+        },
+        {
+          "t": 0.02,
+          "energies": [
+            -0.0008106805567609349,
+            -0.0008053491618006067,
+            -0.0008053491617983634,
+            -0.0007946862877992354,
+            -0.000794686287797122,
+            -0.0007893548087570263
+          ],
+          "max_third_order_error": 2.1475423693040688e-08,
+          "error_over_t4": 0.1342213980815043,
+          "neutral_trion_weight_min": 0.999726225030126
+        },
+        {
+          "t": 0.01,
+          "energies": [
+            -0.00020133432443552302,
+            -0.00020066771768754207,
+            -0.00020066771767952184,
+            -0.00019933450287296046,
+            -0.00019933450286584715,
+            -0.00019866789480772095
+          ],
+          "max_third_order_error": 1.2281410542952335e-09,
+          "error_over_t4": 0.12281410542952335,
+          "neutral_trion_weight_min": 0.9999324444370871
+        },
+        {
+          "t": 0.005,
+          "energies": [
+            -5.0166732383341846e-05,
+            -5.0083400915137204e-05,
+            -5.008340090438133e-05,
+            -4.991673795160179e-05,
+            -4.991673794786632e-05,
+            -4.9833406458578684e-05
+          ],
+          "max_third_order_error": 7.312524535413789e-11,
+          "error_over_t4": 0.11700039256662062,
+          "neutral_trion_weight_min": 0.9999832222161655
+        }
+      ]
+    }
+  ],
+  "operator_identity": "global flavor bilinear commutator [H,F_ab]=(epsilon_a-epsilon_b)F_ab; gauge and identity hopping commute",
+  "scope": "one each of three distinct fermionic modes; full electric ring Hilbert, exact Gauss, same transport across promoted modes; native FCC third-order coefficient follows same link histories, not a full 3D numerical spectrum"
+}

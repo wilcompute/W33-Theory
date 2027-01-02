@@ -1,0 +1,1170 @@
+{
+  "resolvent": {
+    "fock_dimension": 6,
+    "H": [
+      [
+        4,
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        3,
+        0,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1,
+        0,
+        2
+      ]
+    ],
+    "ground_phi": [
+      "1/2",
+      "0",
+      "1/2",
+      "-1/2",
+      "0",
+      "1/2"
+    ],
+    "R1": "3/2",
+    "R2": "5/2"
+  },
+  "path_counts": [
+    {
+      "N": 6,
+      "pairs": 15,
+      "histories": [
+        {
+          "i": 0,
+          "j": 1,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 6,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 15
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 6,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 15
+        },
+        {
+          "i": 0,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 6,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 15
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 12,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 4,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 6,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 15
+        },
+        {
+          "i": 3,
+          "j": 5,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 6,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 15
+        },
+        {
+          "i": 4,
+          "j": 5,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 6,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 15
+        }
+      ]
+    },
+    {
+      "N": 9,
+      "pairs": 36,
+      "histories": [
+        {
+          "i": 0,
+          "j": 1,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 0,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 4,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 3,
+          "j": 5,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 3,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 5,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 4,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 30,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 6,
+          "j": 7,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 6,
+          "j": 8,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        },
+        {
+          "i": 7,
+          "j": 8,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 12,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 30
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "pairs": 66,
+      "histories": [
+        {
+          "i": 0,
+          "j": 1,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 0,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 0,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 1,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 4,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 5,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 2,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 4,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 3,
+          "j": 5,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 3,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 3,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 5,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 4,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 4,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 6,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 7,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 8,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 5,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 6,
+          "j": 7,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 6,
+          "j": 8,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 6,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 6,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 7,
+          "j": 8,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 7,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 7,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 8,
+          "j": 9,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 8,
+          "j": 10,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 8,
+          "j": 11,
+          "same_triple": false,
+          "second_paths": 2,
+          "third_paths": 48,
+          "leading_order": 2,
+          "coefficient_without_t_powers": 3
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 9,
+          "j": 11,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        },
+        {
+          "i": 10,
+          "j": 11,
+          "same_triple": true,
+          "second_paths": 0,
+          "third_paths": 18,
+          "leading_order": 3,
+          "coefficient_without_t_powers": 45
+        }
+      ]
+    }
+  ],
+  "exchange_gap": [
+    {
+      "N": 6,
+      "base_laplacian_gap": 3.0,
+      "J_unit_effective_interchange_gap": 0.25
+    },
+    {
+      "N": 9,
+      "base_laplacian_gap": 5.999999999999997,
+      "J_unit_effective_interchange_gap": 0.2222222222222222
+    },
+    {
+      "N": 12,
+      "base_laplacian_gap": 8.999999999999991,
+      "J_unit_effective_interchange_gap": 0.1875
+    },
+    {
+      "N": 30,
+      "base_laplacian_gap": 26.999999999999964,
+      "J_unit_effective_interchange_gap": 0.09
+    },
+    {
+      "N": 60,
+      "base_laplacian_gap": 56.9999999999999,
+      "J_unit_effective_interchange_gap": 0.0475
+    },
+    {
+      "N": 120,
+      "base_laplacian_gap": 116.99999999999974,
+      "J_unit_effective_interchange_gap": 0.024375
+    }
+  ]
+}

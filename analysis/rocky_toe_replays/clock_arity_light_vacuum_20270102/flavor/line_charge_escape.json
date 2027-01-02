@@ -1,0 +1,423 @@
+[
+  {
+    "T": [
+      0,
+      0,
+      0
+    ],
+    "counts": {},
+    "patterns": []
+  },
+  {
+    "T": [
+      0,
+      0,
+      1
+    ],
+    "counts": {
+      "Higgs_up": 10,
+      "rank3_down_lepton_permitted": 3,
+      "cubic_0_quartic_0": 3
+    },
+    "patterns": [
+      {
+        "T": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "Hu": [
+          0,
+          1
+        ],
+        "Hd": [
+          2,
+          3
+        ],
+        "up_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "down_support": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "mu_allowed": false
+      },
+      {
+        "T": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "Hu": [
+          0,
+          1
+        ],
+        "Hd": [
+          2,
+          4
+        ],
+        "up_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "down_support": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "mu_allowed": false
+      },
+      {
+        "T": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "Hu": [
+          0,
+          1
+        ],
+        "Hd": [
+          3,
+          4
+        ],
+        "up_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            true,
+            false
+          ]
+        ],
+        "down_support": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "mu_allowed": false
+      }
+    ]
+  },
+  {
+    "T": [
+      0,
+      1,
+      2
+    ],
+    "counts": {
+      "Higgs_up": 30,
+      "rank3_down_lepton_permitted": 3,
+      "cubic_0_quartic_0": 3
+    },
+    "patterns": [
+      {
+        "T": [
+          0,
+          1,
+          2
+        ],
+        "D": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "Hu": [
+          0,
+          1
+        ],
+        "Hd": [
+          3,
+          4
+        ],
+        "up_support": [
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        "down_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "mu_allowed": false
+      },
+      {
+        "T": [
+          0,
+          1,
+          2
+        ],
+        "D": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "Hu": [
+          0,
+          2
+        ],
+        "Hd": [
+          3,
+          4
+        ],
+        "up_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "down_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "mu_allowed": false
+      },
+      {
+        "T": [
+          0,
+          1,
+          2
+        ],
+        "D": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "Hu": [
+          1,
+          2
+        ],
+        "Hd": [
+          3,
+          4
+        ],
+        "up_support": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ]
+        ],
+        "down_support": [
+          [
+            false,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "mu_allowed": false
+      }
+    ]
+  }
+]

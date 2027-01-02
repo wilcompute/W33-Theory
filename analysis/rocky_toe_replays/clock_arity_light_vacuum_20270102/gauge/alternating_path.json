@@ -1,0 +1,113 @@
+{
+  "scope": "Exact finite spin-half alternating mediator wire. Endpoints by themselves unbalanced; use coordination-completed degree-six local neighborhoods for the diagonal certificate.",
+  "cases": [
+    {
+      "N": 3,
+      "physical_states": 18,
+      "gaps_plus": [
+        16,
+        12
+      ],
+      "gaps_minus": [
+        12,
+        16
+      ],
+      "offdiagonal_coefficients": [
+        "0",
+        "0",
+        "-1/96"
+      ],
+      "leading_expected": "-1/96"
+    },
+    {
+      "N": 5,
+      "physical_states": 162,
+      "gaps_plus": [
+        16,
+        12,
+        16,
+        12
+      ],
+      "gaps_minus": [
+        12,
+        16,
+        12,
+        16
+      ],
+      "offdiagonal_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/18432"
+      ],
+      "leading_expected": "-1/18432"
+    },
+    {
+      "N": 7,
+      "physical_states": 1458,
+      "gaps_plus": [
+        16,
+        12,
+        16,
+        12,
+        16,
+        12
+      ],
+      "gaps_minus": [
+        12,
+        16,
+        12,
+        16,
+        12,
+        16
+      ],
+      "offdiagonal_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/3538944"
+      ],
+      "leading_expected": "-1/3538944"
+    },
+    {
+      "N": 9,
+      "physical_states": 13122,
+      "gaps_plus": [
+        16,
+        12,
+        16,
+        12,
+        16,
+        12,
+        16,
+        12
+      ],
+      "gaps_minus": [
+        12,
+        16,
+        12,
+        16,
+        12,
+        16,
+        12,
+        16
+      ],
+      "offdiagonal_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/679477248"
+      ],
+      "leading_expected": "-1/679477248"
+    }
+  ]
+}

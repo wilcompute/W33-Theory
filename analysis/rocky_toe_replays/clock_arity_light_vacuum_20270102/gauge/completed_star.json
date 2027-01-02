@@ -1,0 +1,143 @@
+{
+  "scope": "Exact fourth-order local light coordination completion on tree of mediator orbitals; heavy/mixed from prior independent native coefficient identities.",
+  "controls": [
+    {
+      "b": 0,
+      "n": 0,
+      "completed_coordination": true,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "-3/1792"
+      ],
+      "twohop_counts": [
+        21
+      ]
+    },
+    {
+      "b": 0,
+      "n": 0,
+      "completed_coordination": false,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "1/448",
+        "11/8064",
+        "29/16128",
+        "5/5376"
+      ],
+      "twohop_counts": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "b": 0,
+      "n": 1,
+      "completed_coordination": true,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "-3/1792"
+      ],
+      "twohop_counts": [
+        24
+      ]
+    },
+    {
+      "b": 0,
+      "n": 1,
+      "completed_coordination": false,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "1/448",
+        "17/10752",
+        "41/21504",
+        "5/5376",
+        "9/7168"
+      ],
+      "twohop_counts": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "b": 1,
+      "n": 0,
+      "completed_coordination": true,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "-3/1792"
+      ],
+      "twohop_counts": [
+        24
+      ]
+    },
+    {
+      "b": 1,
+      "n": 0,
+      "completed_coordination": false,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "1/448",
+        "17/10752",
+        "41/21504",
+        "5/5376",
+        "9/7168"
+      ],
+      "twohop_counts": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "b": 1,
+      "n": 1,
+      "completed_coordination": true,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "-3/1792"
+      ],
+      "twohop_counts": [
+        21
+      ]
+    },
+    {
+      "b": 1,
+      "n": 1,
+      "completed_coordination": false,
+      "tested_flux_patterns": 100,
+      "E2": "-1/4",
+      "distinct_E4": [
+        "1/448",
+        "11/8064",
+        "29/16128",
+        "5/5376"
+      ],
+      "twohop_counts": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "heavy_charge_cost": "139/941192",
+  "mixed_charge_cost": "9/301840",
+  "combined_charge_cost": "18377/103531120",
+  "charge_cost_over_heavy_ring": "18377/7260",
+  "coarse_path5_leading_hop": "-2/(12*16)^2 t^5/J^4",
+  "coarse_speed_to_ring_per_epsilon": 7.736808186026936
+}

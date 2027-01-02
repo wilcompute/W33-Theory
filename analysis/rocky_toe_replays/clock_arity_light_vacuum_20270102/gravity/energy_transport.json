@@ -1,0 +1,43 @@
+{
+  "localization_and_clock_swap": [
+    {
+      "L": 3,
+      "move": 23,
+      "localized_energy_and_current_checks": 516,
+      "max_projector_nonzero_entries": 5,
+      "clock_swap_checks": 51,
+      "naive_clock_swap_max_double_energy_defect": 39
+    },
+    {
+      "L": 3,
+      "move": 14,
+      "localized_energy_and_current_checks": 523,
+      "max_projector_nonzero_entries": 4,
+      "clock_swap_checks": 75,
+      "naive_clock_swap_max_double_energy_defect": 39
+    },
+    {
+      "L": 4,
+      "move": 23,
+      "localized_energy_and_current_checks": 1219,
+      "max_projector_nonzero_entries": 5,
+      "clock_swap_checks": 51,
+      "naive_clock_swap_max_double_energy_defect": 120
+    },
+    {
+      "L": 4,
+      "move": 14,
+      "localized_energy_and_current_checks": 1226,
+      "max_projector_nonzero_entries": 4,
+      "clock_swap_checks": 75,
+      "naive_clock_swap_max_double_energy_defect": 50
+    }
+  ],
+  "canonical_frame_connection": {
+    "exact_full_symplectic_pullback": true,
+    "corrected_q_acceleration": "-q",
+    "naive_spurious_q_acceleration_at_witness": 2,
+    "corrected_q_acceleration_at_witness": 0,
+    "scope": "canonical active-space local shear analogue of moving-frame transport, not elementary Pachner interpolation"
+  }
+}

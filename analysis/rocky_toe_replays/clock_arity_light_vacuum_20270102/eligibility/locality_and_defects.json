@@ -1,0 +1,106 @@
+{
+  "single_defect": {
+    "N": 6,
+    "defect_configurations": 6480,
+    "duplicate_slot_pairs": 9,
+    "compared_ground_state_overlaps": 81,
+    "energy_residual": 1.7763568394002505e-15,
+    "overlap_residual": 3.4416913763379853e-15,
+    "exact_gap": 0.5857864376269049,
+    "vacancy_relocation_overlap": 1.0,
+    "duplicate_relocation_overlap": 0.8901650429449554,
+    "nucleation_overlap": 0.9238795325112867,
+    "disjoint_duplicate_overlap": 0.8535533905932737
+  },
+  "nearest_label_kinetic": {
+    "N": 6,
+    "states": 14400,
+    "min_degree": 4,
+    "defect_trial_gap": 0.5857864376269052,
+    "Slater_overlap": 0.923879532511287,
+    "controls": [
+      {
+        "J": 0.005,
+        "finite_block_energy_lowering": 3.5814095064701235e-05,
+        "asymptotic_density_lower_bound": 4.451651093163637e-08,
+        "asymptotic_density_upper_bound": 0.006457858638117404,
+        "N6_two_configuration_variational_upper": 0.019964185904935303,
+        "N6_trial_defect_density": 1.0017512871846999e-05
+      },
+      {
+        "J": 0.01,
+        "finite_block_energy_lowering": 0.00014086729276979737,
+        "asymptotic_density_lower_bound": 1.7210193287233833e-07,
+        "asymptotic_density_upper_bound": 0.030869523357220846,
+        "N6_two_configuration_variational_upper": 0.03985913270723022,
+        "N6_trial_defect_density": 3.8738021900394435e-05
+      },
+      {
+        "J": 0.05,
+        "finite_block_energy_lowering": 0.0030975946263459564,
+        "asymptotic_density_lower_bound": 3.3187913828033885e-06,
+        "asymptotic_density_upper_bound": 11.907549192243238,
+        "N6_two_configuration_variational_upper": 0.1969024053736541,
+        "N6_trial_defect_density": 0.0007460686107891175
+      },
+      {
+        "J": 0.1,
+        "finite_block_energy_lowering": 0.01071626484064625,
+        "asymptotic_density_lower_bound": 9.902392620916652e-06,
+        "asymptotic_density_upper_bound": null,
+        "N6_two_configuration_variational_upper": 0.3892837351593539,
+        "N6_trial_defect_density": 0.0022125894118464043
+      },
+      {
+        "J": 0.5,
+        "finite_block_energy_lowering": 0.12474941537955186,
+        "asymptotic_density_lower_bound": 5.3209620421989e-05,
+        "asymptotic_density_upper_bound": null,
+        "N6_two_configuration_variational_upper": 1.8752505846204481,
+        "N6_trial_defect_density": 0.011328794268702369
+      },
+      {
+        "J": 1.0,
+        "finite_block_energy_lowering": 0.2961713695048085,
+        "asymptotic_density_lower_bound": 7.476596351269193e-05,
+        "asymptotic_density_upper_bound": null,
+        "N6_two_configuration_variational_upper": 3.703828630495192,
+        "N6_trial_defect_density": 0.015531745934162676
+      },
+      {
+        "J": 3.0,
+        "finite_block_energy_lowering": 1.0111892926919999,
+        "asymptotic_density_lower_bound": 9.659667027677642e-05,
+        "asymptotic_density_upper_bound": null,
+        "N6_two_configuration_variational_upper": 10.988810707308001,
+        "N6_trial_defect_density": 0.019578103850412976
+      }
+    ]
+  },
+  "connected_transport": [
+    {
+      "N": 6,
+      "one_particle_residual": 3.1086244689504383e-15,
+      "filled_rank_vacuum_energy": -1.9208489919662727e-16,
+      "first_propagating_particle_energy": 2.999999999999997
+    },
+    {
+      "N": 12,
+      "one_particle_residual": 4.440892098500626e-15,
+      "filled_rank_vacuum_energy": 1.9283896223480455e-15,
+      "first_propagating_particle_energy": 2.2679491924311215
+    },
+    {
+      "N": 30,
+      "one_particle_residual": 3.552713678800501e-15,
+      "filled_rank_vacuum_energy": -4.551208153882367e-15,
+      "first_propagating_particle_energy": 2.043704798532388
+    },
+    {
+      "N": 60,
+      "one_particle_residual": 5.329070518200751e-15,
+      "filled_rank_vacuum_energy": -4.89476723062598e-15,
+      "first_propagating_particle_energy": 2.010956209263453
+    }
+  ]
+}

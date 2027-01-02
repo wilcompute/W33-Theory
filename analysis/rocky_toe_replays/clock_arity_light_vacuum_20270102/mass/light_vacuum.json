@@ -1,0 +1,83 @@
+{
+  "cell_levels": [
+    -7.87961905433225,
+    -7.30693065651596,
+    -5.97478506095456,
+    -5.897099965673026,
+    -4.422642119613846,
+    -4.394941527874564,
+    -2.8284271247461907,
+    -2.82842712474619,
+    -0.40520232209608914,
+    -0.08402131506771118,
+    -0.0007449081345180533,
+    0.0007449081345181741,
+    0.08402131506771239,
+    0.40520232209608864,
+    1.4142135623730927,
+    1.414213562373095,
+    1.4142135623730951,
+    1.4142135623730956,
+    4.394941527874562,
+    4.422642119613845,
+    5.897099965673027,
+    5.974785060954564,
+    7.306930656515962,
+    7.87961905433225
+  ],
+  "total_cells_min": 256,
+  "total_count_rule": "8N+3",
+  "phase_deterioration_threshold": "1/50",
+  "exact_E8_positive_sum": [
+    "1038321815861414672699/25000000000000000000",
+    "4153287263445658690803/100000000000000000000"
+  ],
+  "exact_E11_positive_sum": [
+    "131321378686734078803/3125000000000000000",
+    "2101142058987745260853/50000000000000000000"
+  ],
+  "exact_bad_sign_margin": "602843105368244123/20000000000000000000",
+  "exact_allocation_margin": "38986253814388017041/50000000000000000000",
+  "exact_spread_bound": "214141897431554125417/100000000000000000000",
+  "defect_phase_improvement_bound": 0.7828005372622454,
+  "degree_max": 12,
+  "hopping": "1/32768",
+  "electric_penalty": 3,
+  "all_phase_exclusion_margin_lower_bound": 1.4174823928719587,
+  "all_phase_margin_slope": 0.014140625,
+  "edge_lambda2_lower": 2.4164736959647666,
+  "edge_lambda3_upper": -1.0022601335916714,
+  "Fermi_gap_near_minimum_lower": 2.011271373868678,
+  "spread_gain_upper": 0.725638420989947,
+  "background_hole_exclusion_margin_lower": 1.2838018981912311,
+  "duplicate_extra_flavor_exclusion_margin_lower": 2.273262946197553,
+  "exact_chiral_probe_lines": [
+    {
+      "occupied_mode": 9,
+      "empty_mode": 14,
+      "gap": 0.8104046441921777,
+      "matrix_element": 1.0000000000000009
+    },
+    {
+      "occupied_mode": 10,
+      "empty_mode": 13,
+      "gap": 0.1680426301354236,
+      "matrix_element": 1.0000000000000018
+    },
+    {
+      "occupied_mode": 11,
+      "empty_mode": 12,
+      "gap": 0.0014898162690362275,
+      "matrix_element": 1.0000000000000009
+    }
+  ],
+  "static_E0_finite_trion_density_bound": "1/64",
+  "static_density_phase_exclusion_margin_per_cell": 0.007456241605277415,
+  "neutral_probe_lowest_extra_mode_triple": [
+    9,
+    10,
+    11
+  ],
+  "exact_result": "shared optimal count sign + exact MUB, all lowest 8 modes filled in every cell, 3 distinct extra negative light modes; all moving neutral probe transitions preserve charge and kinetic spectrum",
+  "scope": "fixed total number, supplied common phase, co-moving flavor-preserving gauge hopping, graph degree bound, supplied compact Z3 Gauss and electric energy; no independent probe matter label, no physical mass fit"
+}

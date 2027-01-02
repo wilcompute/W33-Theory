@@ -1,0 +1,154 @@
+{
+  "weak_light_rays": [
+    {
+      "exponent": 1.0,
+      "potential": 0.001,
+      "deflection": 0.002004605674721031,
+      "linear": 0.001999900007499375,
+      "ratio": 1.0023529512495675,
+      "straight_path_delay": 0.010599808326012592,
+      "leading_delay": 0.010596684731221178,
+      "delay_ratio": 1.0002947709468237
+    },
+    {
+      "exponent": 1.0,
+      "potential": 0.0001,
+      "deflection": 0.00020003693764938168,
+      "linear": 0.0001999900007499375,
+      "ratio": 1.0002346962311524,
+      "straight_path_delay": 0.0010596996910544041,
+      "leading_delay": 0.0010596684731221178,
+      "delay_ratio": 1.0000294600934898
+    },
+    {
+      "exponent": 1.0,
+      "potential": 1e-05,
+      "deflection": 1.9999468654832396e-05,
+      "linear": 1.9999000074993752e-05,
+      "ratio": 1.0000234301633526,
+      "straight_path_delay": 0.00010596715947616532,
+      "leading_delay": 0.00010596684731221179,
+      "delay_ratio": 1.0000029458643098
+    },
+    {
+      "exponent": 2.0,
+      "potential": 0.001,
+      "deflection": 0.004018676134767454,
+      "linear": 0.00399980001499875,
+      "ratio": 1.0047192658877746,
+      "straight_path_delay": 0.021205871860095447,
+      "leading_delay": 0.021193369462442355,
+      "delay_ratio": 1.0005899202425197
+    },
+    {
+      "exponent": 2.0,
+      "potential": 0.0001,
+      "deflection": 0.0004001678028106152,
+      "linear": 0.000399980001499875,
+      "ratio": 1.0004695267514274,
+      "straight_path_delay": 0.002119461825976576,
+      "leading_delay": 0.0021193369462442356,
+      "delay_ratio": 1.0000589239632527
+    },
+    {
+      "exponent": 2.0,
+      "potential": 1e-05,
+      "deflection": 3.9999876744020985e-05,
+      "linear": 3.9998000149987504e-05,
+      "ratio": 1.000046917196521,
+      "straight_path_delay": 0.00021193494327982688,
+      "leading_delay": 0.00021193369462442358,
+      "delay_ratio": 1.0000058917266814
+    },
+    {
+      "exponent": 2.0526315789473686,
+      "potential": 0.001,
+      "deflection": 0.004124943555064716,
+      "linear": 0.004105057910130296,
+      "ratio": 1.004844181341595,
+      "straight_path_delay": 0.0217642592331075,
+      "leading_delay": 0.021751089711453998,
+      "delay_ratio": 1.00060546491363
+    },
+    {
+      "exponent": 2.0526315789473686,
+      "potential": 0.0001,
+      "deflection": 0.0004107036094759132,
+      "linear": 0.0004105057910130297,
+      "ratio": 1.0004818895791832,
+      "straight_path_delay": 0.002175240510424675,
+      "leading_delay": 0.0021751089711454,
+      "delay_ratio": 1.0000604747996629
+    },
+    {
+      "exponent": 2.0526315789473686,
+      "potential": 1e-05,
+      "deflection": 4.1052555670906104e-05,
+      "linear": 4.105057910130297e-05,
+      "ratio": 1.0000481496155817,
+      "straight_path_delay": 0.00021751221235180303,
+      "leading_delay": 0.00021751089711454,
+      "delay_ratio": 1.0000060467649228
+    }
+  ],
+  "static_lapse_second_order": {
+    "complement_checks": [
+      {
+        "e": 0.05,
+        "complement_residual": 7.771561172376096e-16
+      },
+      {
+        "e": 0.02,
+        "complement_residual": 1.1102230246251565e-15
+      },
+      {
+        "e": 0.01,
+        "complement_residual": 4.440892098500626e-16
+      }
+    ],
+    "single_layer_conditional_beta": 0.5,
+    "independent_source_product_not_dynamically_derived": [
+      {
+        "depth": 1,
+        "conditional_beta": 0.5,
+        "bare_probability": 0.5
+      },
+      {
+        "depth": 2,
+        "conditional_beta": 0.75,
+        "bare_probability": 0.25
+      },
+      {
+        "depth": 4,
+        "conditional_beta": 0.875,
+        "bare_probability": 0.0625
+      },
+      {
+        "depth": 8,
+        "conditional_beta": 0.9375,
+        "bare_probability": 0.00390625
+      },
+      {
+        "depth": 16,
+        "conditional_beta": 0.96875,
+        "bare_probability": 1.52587890625e-05
+      },
+      {
+        "depth": 32,
+        "conditional_beta": 0.984375,
+        "bare_probability": 2.3283064365386963e-10
+      },
+      {
+        "depth": 64,
+        "conditional_beta": 0.9921875,
+        "bare_probability": 5.421010862427522e-20
+      },
+      {
+        "depth": 128,
+        "conditional_beta": 0.99609375,
+        "bare_probability": 2.938735877055719e-39
+      }
+    ]
+  },
+  "scope": "Eikonal inference with unit background speed and assumed long-wave common cone; gamma=1 for dual active gating in infinite system. Simple fixed source half-clock has beta=1/2, not GR. Product correction requires independent distributed source, not actual coupled field; illustrative only."
+}

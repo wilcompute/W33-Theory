@@ -1,0 +1,296 @@
+{
+  "K": [
+    [
+      -3,
+      -1,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      -2,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  ],
+  "pairs": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "k": [
+        -2,
+        0,
+        0,
+        2
+      ],
+      "ambient": [
+        1,
+        3
+      ],
+      "shifted": [
+        3,
+        3
+      ],
+      "H1_upper": 3,
+      "H2_upper": 3
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "k": [
+        -3,
+        -2,
+        3,
+        2
+      ],
+      "ambient": [
+        2,
+        24
+      ],
+      "shifted": [
+        2,
+        24
+      ],
+      "H1_upper": 24,
+      "H2_upper": 24
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "k": [
+        -2,
+        -1,
+        2,
+        1
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 0,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "k": [
+        -2,
+        0,
+        1,
+        1
+      ],
+      "ambient": [
+        1,
+        4
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 4,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "k": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 0,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "k": [
+        2,
+        1,
+        -2,
+        -1
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 0,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "k": [
+        2,
+        2,
+        -3,
+        -1
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        2,
+        8
+      ],
+      "H1_upper": 8,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "k": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 0,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "k": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 0,
+      "H2_upper": 0
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "k": [
+        2,
+        1,
+        -1,
+        -2
+      ],
+      "ambient": [
+        null,
+        0
+      ],
+      "shifted": [
+        null,
+        0
+      ],
+      "H1_upper": 0,
+      "H2_upper": 0
+    }
+  ],
+  "singlet_upper_support": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "absent_positive_labels": [
+    2,
+    3
+  ],
+  "desired_Hd_absent": true,
+  "matching_pair_Hd_down_all_orders_forbidden_by_available_singlet_charge_upper_bound": true
+}

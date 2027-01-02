@@ -1,0 +1,54 @@
+{
+  "meshes": [
+    {
+      "L": 3,
+      "vertices": 27,
+      "tetrahedra": 162,
+      "admissible_combinatorial_23_moves": 324,
+      "tests": 48,
+      "move_types": {
+        "23": {
+          "tests": 24,
+          "rank_increment": 1,
+          "electric_casimir_increment": 0,
+          "magnetic_casimir_increment": 1,
+          "max_metric_nonidentity_entries": 40,
+          "max_naive_energy2_defect": 158
+        },
+        "14": {
+          "tests": 24,
+          "rank_increment": 3,
+          "electric_casimir_increment": 1,
+          "magnetic_casimir_increment": 3,
+          "max_metric_nonidentity_entries": 63,
+          "max_naive_energy2_defect": 121
+        }
+      }
+    },
+    {
+      "L": 4,
+      "vertices": 64,
+      "tetrahedra": 384,
+      "admissible_combinatorial_23_moves": 768,
+      "tests": 48,
+      "move_types": {
+        "23": {
+          "tests": 24,
+          "rank_increment": 1,
+          "electric_casimir_increment": 0,
+          "magnetic_casimir_increment": 1,
+          "max_metric_nonidentity_entries": 40,
+          "max_naive_energy2_defect": 44
+        },
+        "14": {
+          "tests": 24,
+          "rank_increment": 3,
+          "electric_casimir_increment": 1,
+          "magnetic_casimir_increment": 3,
+          "max_metric_nonidentity_entries": 63,
+          "max_naive_energy2_defect": 155
+        }
+      }
+    }
+  ]
+}

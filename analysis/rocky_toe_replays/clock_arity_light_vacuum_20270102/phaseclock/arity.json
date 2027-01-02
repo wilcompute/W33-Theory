@@ -1,0 +1,577 @@
+{
+  "cases": [
+    {
+      "n": 4,
+      "k": 1,
+      "sector_dimension": 4,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 4,
+          "static_error": 4.5102810375396984e-17,
+          "normalized_response_error": 0.0,
+          "fractional_per_endpoint": 1.0
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 1.8936916411360638e-07,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.005,
+          "one_error": 4.734275126094811e-08,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.1835787225300543e-08,
+          "pair_error": 0.0
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "sector_dimension": 6,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 4,
+          "static_error": 2.498001805406602e-16,
+          "normalized_response_error": 0.0,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 6,
+          "static_error": 1.5265566588595902e-16,
+          "normalized_response_error": 2.7755575615628914e-17,
+          "fractional_per_endpoint": 1.5
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 1.3333983155533469e-06,
+          "pair_error": 7.32953872463471e-07
+        },
+        {
+          "eps": 0.005,
+          "one_error": 3.3335286354907456e-07,
+          "pair_error": 1.8323997445085505e-07
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 8.333842106689193e-08,
+          "pair_error": 4.581008753584692e-08
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "sector_dimension": 4,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 4,
+          "static_error": 6.938893903907228e-17,
+          "normalized_response_error": 6.938893903907228e-18,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 6,
+          "static_error": 9.71445146547012e-17,
+          "normalized_response_error": 2.7755575615628914e-17,
+          "fractional_per_endpoint": 1.5
+        },
+        {
+          "arity": 3,
+          "projectors": 4,
+          "static_error": 8.326672684688674e-17,
+          "normalized_response_error": 4.5102810375396984e-17,
+          "fractional_per_endpoint": 3.0
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 2.0849536873368546e-07,
+          "pair_error": 2.2565298961330083e-07
+        },
+        {
+          "eps": 0.005,
+          "one_error": 5.212494656736677e-08,
+          "pair_error": 5.6413864121807045e-08
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.3031290477250046e-08,
+          "pair_error": 1.4103456166814077e-08
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "sector_dimension": 6,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 6,
+          "static_error": 3.903127820947816e-17,
+          "normalized_response_error": 0.0,
+          "fractional_per_endpoint": 1.0
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 9.90971770184479e-07,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.005,
+          "one_error": 2.477456284427637e-07,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 6.193661582221122e-08,
+          "pair_error": 0.0
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "sector_dimension": 20,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 6,
+          "static_error": 6.938893903907228e-16,
+          "normalized_response_error": 2.7755575615628914e-17,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 15,
+          "static_error": 5.412337245047638e-16,
+          "normalized_response_error": 1.43982048506075e-16,
+          "fractional_per_endpoint": 1.25
+        },
+        {
+          "arity": 3,
+          "projectors": 20,
+          "static_error": 2.914335439641036e-16,
+          "normalized_response_error": 1.0408340855860843e-16,
+          "fractional_per_endpoint": 1.6666666666666667
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 2.4359697903819644e-06,
+          "pair_error": 1.6574394831880834e-06
+        },
+        {
+          "eps": 0.005,
+          "one_error": 6.089933552999582e-07,
+          "pair_error": 4.143572102932591e-07
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.5224844396311e-07,
+          "pair_error": 1.0358919966257929e-07
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "k": 5,
+      "sector_dimension": 6,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 6,
+          "static_error": 1.8041124150158794e-16,
+          "normalized_response_error": 1.3877787807814457e-17,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 15,
+          "static_error": 2.914335439641036e-16,
+          "normalized_response_error": 5.551115123125783e-17,
+          "fractional_per_endpoint": 1.25
+        },
+        {
+          "arity": 3,
+          "projectors": 20,
+          "static_error": 2.983724378680108e-16,
+          "normalized_response_error": 8.326672684688674e-17,
+          "fractional_per_endpoint": 1.6666666666666667
+        },
+        {
+          "arity": 4,
+          "projectors": 15,
+          "static_error": 2.498001805406602e-16,
+          "normalized_response_error": 1.1102230246251565e-16,
+          "fractional_per_endpoint": 2.5
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 2.3946179985301352e-06,
+          "pair_error": 1.5838649905716706e-06
+        },
+        {
+          "eps": 0.005,
+          "one_error": 5.986588282602678e-07,
+          "pair_error": 3.959709046971738e-07
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.4966496394985818e-07,
+          "pair_error": 9.899299854149168e-08
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": 1,
+      "sector_dimension": 8,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 8,
+          "static_error": 4.163336342344337e-17,
+          "normalized_response_error": 0.0,
+          "fractional_per_endpoint": 1.0
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 1.950968043215595e-06,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.005,
+          "one_error": 4.877409870290839e-07,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.2193514863090282e-07,
+          "pair_error": 0.0
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "sector_dimension": 70,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 8,
+          "static_error": 7.216449660063518e-16,
+          "normalized_response_error": 8.326672684688674e-17,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 28,
+          "static_error": 4.440892098500626e-16,
+          "normalized_response_error": 2.914335439641036e-16,
+          "fractional_per_endpoint": 1.1666666666666667
+        },
+        {
+          "arity": 3,
+          "projectors": 56,
+          "static_error": 2.255140518769849e-16,
+          "normalized_response_error": 2.636779683484747e-16,
+          "fractional_per_endpoint": 1.4
+        },
+        {
+          "arity": 4,
+          "projectors": 70,
+          "static_error": 8.326672684688674e-17,
+          "normalized_response_error": 1.1102230246251565e-16,
+          "fractional_per_endpoint": 1.75
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 4.866227118982547e-06,
+          "pair_error": 1.3057177146169607e-06
+        },
+        {
+          "eps": 0.005,
+          "one_error": 1.2165764125826595e-06,
+          "pair_error": 3.264291039972722e-07
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 3.041453947028039e-07,
+          "pair_error": 8.160727590911243e-08
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": 7,
+      "sector_dimension": 8,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 8,
+          "static_error": 8.604228440844963e-16,
+          "normalized_response_error": 2.7755575615628914e-17,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 28,
+          "static_error": 8.881784197001252e-16,
+          "normalized_response_error": 6.38378239159465e-16,
+          "fractional_per_endpoint": 1.1666666666666667
+        },
+        {
+          "arity": 3,
+          "projectors": 56,
+          "static_error": 9.43689570931383e-16,
+          "normalized_response_error": 1.27675647831893e-15,
+          "fractional_per_endpoint": 1.4
+        },
+        {
+          "arity": 4,
+          "projectors": 70,
+          "static_error": 8.881784197001252e-16,
+          "normalized_response_error": 1.887379141862766e-15,
+          "fractional_per_endpoint": 1.75
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 7.044901554176253e-06,
+          "pair_error": 4.096401502479141e-06
+        },
+        {
+          "eps": 0.005,
+          "one_error": 1.7612807369227212e-06,
+          "pair_error": 1.0241557856227601e-06
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 4.403236057437532e-07,
+          "pair_error": 2.560424099407044e-07
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "k": 1,
+      "sector_dimension": 10,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 10,
+          "static_error": 6.661338147750939e-16,
+          "normalized_response_error": 2.7755575615628914e-17,
+          "fractional_per_endpoint": 1.0
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 2.4754103417512496e-05,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.005,
+          "one_error": 6.188529608652793e-06,
+          "pair_error": 0.0
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.5471326904603622e-06,
+          "pair_error": 0.0
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "sector_dimension": 252,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 10,
+          "static_error": 1.887379141862766e-15,
+          "normalized_response_error": 4.440892098500626e-16,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 45,
+          "static_error": 1.3322676295501878e-15,
+          "normalized_response_error": 6.106226635438361e-16,
+          "fractional_per_endpoint": 1.125
+        },
+        {
+          "arity": 3,
+          "projectors": 120,
+          "static_error": 6.938893903907228e-16,
+          "normalized_response_error": 4.996003610813204e-16,
+          "fractional_per_endpoint": 1.2857142857142858
+        },
+        {
+          "arity": 4,
+          "projectors": 210,
+          "static_error": 3.469446951953614e-16,
+          "normalized_response_error": 2.5153490401663703e-16,
+          "fractional_per_endpoint": 1.5
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 7.001045680343765e-05,
+          "pair_error": 3.713793732146309e-05
+        },
+        {
+          "eps": 0.005,
+          "one_error": 1.7504692332082072e-05,
+          "pair_error": 9.285485801313609e-06
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 4.3763029832222244e-06,
+          "pair_error": 2.321434050822635e-06
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "k": 9,
+      "sector_dimension": 10,
+      "arity_controls": [
+        {
+          "arity": 1,
+          "projectors": 10,
+          "static_error": 1.6653345369377348e-15,
+          "normalized_response_error": 1.1102230246251565e-16,
+          "fractional_per_endpoint": 1.0
+        },
+        {
+          "arity": 2,
+          "projectors": 45,
+          "static_error": 2.220446049250313e-15,
+          "normalized_response_error": 1.3877787807814457e-15,
+          "fractional_per_endpoint": 1.125
+        },
+        {
+          "arity": 3,
+          "projectors": 120,
+          "static_error": 2.55351295663786e-15,
+          "normalized_response_error": 2.6367796834847468e-15,
+          "fractional_per_endpoint": 1.2857142857142858
+        },
+        {
+          "arity": 4,
+          "projectors": 210,
+          "static_error": 2.609024107869118e-15,
+          "normalized_response_error": 3.941291737419306e-15,
+          "fractional_per_endpoint": 1.5
+        }
+      ],
+      "finite_difference": [
+        {
+          "eps": 0.01,
+          "one_error": 1.8479483937683394e-05,
+          "pair_error": 1.6573817479229036e-05
+        },
+        {
+          "eps": 0.005,
+          "one_error": 4.620604921068416e-06,
+          "pair_error": 4.143971136058577e-06
+        },
+        {
+          "eps": 0.0025,
+          "one_error": 1.15519719778856e-06,
+          "pair_error": 1.0360249828450518e-06
+        }
+      ]
+    }
+  ],
+  "moving_dirac_probe": {
+    "n": 6,
+    "k": 3,
+    "states": 240,
+    "reciprocal_cross_residual": 1.3877787807814457e-16,
+    "flat_band_error": 1.1102230246251565e-16,
+    "single_rate": 0.5,
+    "pair_rate": 0.2
+  },
+  "weak_metric": [
+    {
+      "clocks": 4,
+      "spatial_rate_exponent": 3.0,
+      "PPN_gamma": 2.0,
+      "light_bending_relative_to_GR": 1.5,
+      "shapiro_relative_to_GR": 1.5
+    },
+    {
+      "clocks": 8,
+      "spatial_rate_exponent": 2.3333333333333335,
+      "PPN_gamma": 1.3333333333333335,
+      "light_bending_relative_to_GR": 1.1666666666666667,
+      "shapiro_relative_to_GR": 1.1666666666666667
+    },
+    {
+      "clocks": 16,
+      "spatial_rate_exponent": 2.142857142857143,
+      "PPN_gamma": 1.1428571428571428,
+      "light_bending_relative_to_GR": 1.0714285714285714,
+      "shapiro_relative_to_GR": 1.0714285714285714
+    },
+    {
+      "clocks": 40,
+      "spatial_rate_exponent": 2.0526315789473686,
+      "PPN_gamma": 1.0526315789473686,
+      "light_bending_relative_to_GR": 1.0263157894736843,
+      "shapiro_relative_to_GR": 1.0263157894736843
+    },
+    {
+      "clocks": 130,
+      "spatial_rate_exponent": 2.015625,
+      "PPN_gamma": 1.015625,
+      "light_bending_relative_to_GR": 1.0078125,
+      "shapiro_relative_to_GR": 1.0078125
+    },
+    {
+      "clocks": 3280,
+      "spatial_rate_exponent": 2.000610128126907,
+      "PPN_gamma": 1.0006101281269069,
+      "light_bending_relative_to_GR": 1.0003050640634534,
+      "shapiro_relative_to_GR": 1.0003050640634534
+    },
+    {
+      "clocks": 1000000,
+      "spatial_rate_exponent": 2.000002000004,
+      "PPN_gamma": 1.0000020000040002,
+      "light_bending_relative_to_GR": 1.000001000002,
+      "shapiro_relative_to_GR": 1.000001000002
+    }
+  ],
+  "scope": "Exact activity arity response; PPN gamma inference assumes local rest internal one-clock and spatial two-clock Dirac eligibility, weak quasi-static clock background and long-wavelength limit. Not full field dynamics or all PPN coefficients."
+}

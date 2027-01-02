@@ -1,0 +1,323 @@
+{
+  "constants": {
+    "c": 0.3819660112501051,
+    "kinetic_coefficient": 5.82842712474619,
+    "threshold": 0.06553500679940963,
+    "J_example": 0.05,
+    "bound_at_example": 0.7809481201144572
+  },
+  "exhaustive_n6": {
+    "N": 6,
+    "states": 14400,
+    "transitions": 259200,
+    "perfect_matchings": 720,
+    "maximum_edge_toggles": 4,
+    "largest_operator_bound_residual": -7.165313992291142,
+    "minimum_energies_by_defect": [
+      {
+        "d": 0,
+        "min": 0.0,
+        "states": 720
+      },
+      {
+        "d": 1,
+        "min": 0.5857864376269037,
+        "states": 6480
+      },
+      {
+        "d": 2,
+        "min": 1.757359312880713,
+        "states": 6480
+      },
+      {
+        "d": 3,
+        "min": 5.9999999999999964,
+        "states": 720
+      }
+    ],
+    "quantum_effective_geometry": [
+      {
+        "J": 0.005,
+        "ground_shifted_energy": -4.316763763109113e-05,
+        "effective_geometry_gap": 7.312908749174639e-06,
+        "defect_expectation": 7.453440348510161e-05,
+        "perfect_matching_probability": 0.9999254666772603,
+        "proved_defect_upper": 0.020041352925201254,
+        "operator_residual": 7.113630211445267e-16
+      },
+      {
+        "J": 0.01,
+        "ground_shifted_energy": -0.00017466460466057247,
+        "effective_geometry_gap": 3.0072824229226394e-05,
+        "defect_expectation": 0.000305019837320883,
+        "perfect_matching_probability": 0.9996949979853438,
+        "proved_defect_upper": 0.04369148418324576,
+        "operator_residual": 1.122602628673401e-15
+      },
+      {
+        "J": 0.03,
+        "ground_shifted_energy": -0.0016468362504529301,
+        "effective_geometry_gap": 0.00030216670520807226,
+        "defect_expectation": 0.0030076066092220685,
+        "perfect_matching_probability": 0.9969940204879139,
+        "proved_defect_upper": 0.20484646744740426,
+        "operator_residual": 3.700041607835624e-16
+      },
+      {
+        "J": 0.05,
+        "ground_shifted_energy": -0.0047957623536941845,
+        "effective_geometry_gap": 0.0009355400425749135,
+        "defect_expectation": 0.009143946327186441,
+        "perfect_matching_probability": 0.9908701560851777,
+        "proved_defect_upper": 0.7809481201144572,
+        "operator_residual": 7.220401139245422e-16
+      },
+      {
+        "J": 0.06,
+        "ground_shifted_energy": -0.007071892995266492,
+        "effective_geometry_gap": 0.0014209429698978865,
+        "defect_expectation": 0.013763224378896356,
+        "perfect_matching_probability": 0.9862677093890214,
+        "proved_defect_upper": 2.6302481197872964,
+        "operator_residual": 2.3784352227420153e-16
+      },
+      {
+        "J": 0.1,
+        "ground_shifted_energy": -0.021587699254244454,
+        "effective_geometry_gap": 0.004836557809840044,
+        "defect_expectation": 0.04510059655383508,
+        "perfect_matching_probability": 0.9551923859848681,
+        "proved_defect_upper": null,
+        "operator_residual": 4.06248188707005e-16
+      },
+      {
+        "J": 0.3,
+        "ground_shifted_energy": -0.2600757758899302,
+        "effective_geometry_gap": 0.07173760622097367,
+        "defect_expectation": 0.4701032954200701,
+        "perfect_matching_probability": 0.5560346056192603,
+        "proved_defect_upper": null,
+        "operator_residual": 5.514895222364688e-16
+      },
+      {
+        "J": 1.0,
+        "ground_shifted_energy": -2.0131116033889094,
+        "effective_geometry_gap": 0.43841800035539435,
+        "defect_expectation": 1.0606456747554645,
+        "perfect_matching_probability": 0.15573796622999303,
+        "proved_defect_upper": null,
+        "operator_residual": 2.3205432961626633e-15
+      },
+      {
+        "J": 3.0,
+        "ground_shifted_energy": -7.816243613255552,
+        "effective_geometry_gap": 1.462753846431907,
+        "defect_expectation": 1.3128869348840264,
+        "perfect_matching_probability": 0.08011273420147269,
+        "proved_defect_upper": null,
+        "operator_residual": 3.44087288124277e-15
+      },
+      {
+        "J": 10.0,
+        "ground_shifted_energy": -28.706931865649164,
+        "effective_geometry_gap": 4.984065659729648,
+        "defect_expectation": 1.4346554209224844,
+        "perfect_matching_probability": 0.0586341126794494,
+        "proved_defect_upper": null,
+        "operator_residual": 1.0958778597825854e-14
+      }
+    ]
+  },
+  "larger_random": [
+    {
+      "N": 9,
+      "random_configurations": 80,
+      "minimum_energy_per_defect": 0.5857864376269031,
+      "max_edge_toggles": 6
+    },
+    {
+      "N": 12,
+      "random_configurations": 80,
+      "minimum_energy_per_defect": 0.5857864376269036,
+      "max_edge_toggles": 6
+    },
+    {
+      "N": 18,
+      "random_configurations": 80,
+      "minimum_energy_per_defect": 0.5857864376269029,
+      "max_edge_toggles": 6
+    },
+    {
+      "N": 30,
+      "random_configurations": 80,
+      "minimum_energy_per_defect": 0.5857864376269046,
+      "max_edge_toggles": 6
+    },
+    {
+      "N": 60,
+      "random_configurations": 80,
+      "minimum_energy_per_defect": 0.5975167454838627,
+      "max_edge_toggles": 6
+    },
+    {
+      "N": 120,
+      "random_configurations": 80,
+      "minimum_energy_per_defect": 0.612319276827168,
+      "max_edge_toggles": 5
+    }
+  ],
+  "coupled_CAR": {
+    "states": 1848,
+    "matter_ground_protected": 0.0,
+    "matter_ground_defect": 0.5857864376269047,
+    "conditional_slater_overlap": 0.9238795325112873,
+    "controls": [
+      {
+        "J": 0.005,
+        "energy": 0.0008322916684151069,
+        "recolor_probability": 1.7361021894801351e-06,
+        "geometry_purity": 0.9999996527806718,
+        "lower_static_compression": 0.0008321478449122032,
+        "upper_Slater_projection": 0.0008323214553720777,
+        "residual": 1.4789091820155408e-15
+      },
+      {
+        "J": 0.05,
+        "energy": 0.008229184142379905,
+        "recolor_probability": 0.00017352194520594576,
+        "geometry_purity": 0.9999653066917108,
+        "lower_static_compression": 0.008214808233082932,
+        "upper_Slater_projection": 0.008232162835457234,
+        "residual": 3.707107963369556e-15
+      },
+      {
+        "J": 0.5,
+        "energy": 0.07308576158903028,
+        "recolor_probability": 0.01651701125102365,
+        "geometry_purity": 0.9967972764405278,
+        "lower_static_compression": 0.07170909440199674,
+        "upper_Slater_projection": 0.07338353715676306,
+        "residual": 3.723609710700246e-15
+      },
+      {
+        "J": 1.0,
+        "energy": 0.12747020375003265,
+        "recolor_probability": 0.05780247890116157,
+        "geometry_purity": 0.989681863945046,
+        "lower_static_compression": 0.12256698436099656,
+        "upper_Slater_projection": 0.12865770351047162,
+        "residual": 4.241824205596935e-15
+      },
+      {
+        "J": 3.0,
+        "energy": 0.23598507480541775,
+        "recolor_probability": 0.23455633374838292,
+        "geometry_purity": 0.9744331601877255,
+        "lower_static_compression": 0.2134223932951137,
+        "upper_Slater_projection": 0.24592449459311494,
+        "residual": 4.661019086584383e-15
+      }
+    ]
+  },
+  "thermal": {
+    "labelled_bound": [
+      {
+        "J": 0.01,
+        "beta": 10.0,
+        "large_N_defect_density_upper": 0.7372347791693173
+      },
+      {
+        "J": 0.01,
+        "beta": 100.0,
+        "large_N_defect_density_upper": 0.07372347791693175
+      },
+      {
+        "J": 0.01,
+        "beta": 1000.0,
+        "large_N_defect_density_upper": 0.007372347791693174
+      },
+      {
+        "J": 0.03,
+        "beta": 10.0,
+        "large_N_defect_density_upper": 1
+      },
+      {
+        "J": 0.03,
+        "beta": 100.0,
+        "large_N_defect_density_upper": 0.1152169147034172
+      },
+      {
+        "J": 0.03,
+        "beta": 1000.0,
+        "large_N_defect_density_upper": 0.01152169147034172
+      },
+      {
+        "J": 0.05,
+        "beta": 10.0,
+        "large_N_defect_density_upper": 1
+      },
+      {
+        "J": 0.05,
+        "beta": 100.0,
+        "large_N_defect_density_upper": 0.26354889317129376
+      },
+      {
+        "J": 0.05,
+        "beta": 1000.0,
+        "large_N_defect_density_upper": 0.026354889317129374
+      }
+    ],
+    "gauge_partition_counts": [
+      {
+        "N": 3,
+        "anonymous_label_orbits": 1,
+        "perfect_matching_orbits": 1,
+        "distribution_by_duplicate_excess": {
+          "0": 1
+        }
+      },
+      {
+        "N": 6,
+        "anonymous_label_orbits": 34,
+        "perfect_matching_orbits": 1,
+        "distribution_by_duplicate_excess": {
+          "3": 6,
+          "2": 18,
+          "1": 9,
+          "0": 1
+        }
+      },
+      {
+        "N": 9,
+        "anonymous_label_orbits": 2971,
+        "perfect_matching_orbits": 1,
+        "distribution_by_duplicate_excess": {
+          "6": 36,
+          "5": 540,
+          "4": 1242,
+          "3": 882,
+          "2": 243,
+          "1": 27,
+          "0": 1
+        }
+      },
+      {
+        "N": 12,
+        "anonymous_label_orbits": 513559,
+        "perfect_matching_orbits": 1,
+        "distribution_by_duplicate_excess": {
+          "9": 216,
+          "8": 13608,
+          "7": 94284,
+          "6": 186876,
+          "5": 149580,
+          "4": 56808,
+          "3": 11025,
+          "2": 1107,
+          "1": 54,
+          "0": 1
+        }
+      }
+    ]
+  }
+}
