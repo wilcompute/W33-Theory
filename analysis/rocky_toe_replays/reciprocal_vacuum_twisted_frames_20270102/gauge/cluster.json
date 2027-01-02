@@ -1,0 +1,458 @@
+{
+  "cluster_coefficients": {
+    "edge": {
+      "0": [
+        "-1/2",
+        "0",
+        "1/8",
+        "0",
+        "-1/16"
+      ],
+      "1": [
+        "-1/2",
+        "0",
+        "1/8",
+        "0",
+        "-1/16"
+      ]
+    },
+    "adjacent": {
+      "00": [
+        "1/4",
+        "0",
+        "-3/8"
+      ],
+      "01": [
+        "-1/4",
+        "0",
+        "3/8"
+      ],
+      "10": [
+        "-1/4",
+        "0",
+        "3/8"
+      ],
+      "11": [
+        "1/4",
+        "0",
+        "-3/8"
+      ]
+    },
+    "star": {
+      "000": [
+        "-3/8"
+      ],
+      "001": [
+        "1/8"
+      ],
+      "010": [
+        "1/8"
+      ],
+      "011": [
+        "1/8"
+      ],
+      "100": [
+        "1/8"
+      ],
+      "101": [
+        "1/8"
+      ],
+      "110": [
+        "1/8"
+      ],
+      "111": [
+        "-3/8"
+      ]
+    },
+    "path": {
+      "000": [
+        "-5/32"
+      ],
+      "001": [
+        "7/32"
+      ],
+      "010": [
+        "-7/16"
+      ],
+      "011": [
+        "7/32"
+      ],
+      "100": [
+        "7/32"
+      ],
+      "101": [
+        "-7/16"
+      ],
+      "110": [
+        "7/32"
+      ],
+      "111": [
+        "-5/32"
+      ]
+    }
+  },
+  "native": [
+    {
+      "L": 3,
+      "case": 0,
+      "square_count": 405,
+      "applied_flips": 0,
+      "flippable": 81,
+      "adjacent_pairs": 1134,
+      "stars": 1890,
+      "paths": 6804,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 3,
+      "case": 1,
+      "square_count": 405,
+      "applied_flips": 0,
+      "flippable": 81,
+      "adjacent_pairs": 1134,
+      "stars": 1890,
+      "paths": 6804,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 3,
+      "case": 2,
+      "square_count": 405,
+      "applied_flips": 2147,
+      "flippable": 96,
+      "adjacent_pairs": 1134,
+      "stars": 1890,
+      "paths": 6804,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 3,
+      "case": 3,
+      "square_count": 405,
+      "applied_flips": 2162,
+      "flippable": 86,
+      "adjacent_pairs": 1134,
+      "stars": 1890,
+      "paths": 6804,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 4,
+      "case": 0,
+      "square_count": 672,
+      "applied_flips": 0,
+      "flippable": 96,
+      "adjacent_pairs": 2688,
+      "stars": 4480,
+      "paths": 16128,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 4,
+      "case": 1,
+      "square_count": 672,
+      "applied_flips": 0,
+      "flippable": 96,
+      "adjacent_pairs": 2688,
+      "stars": 4480,
+      "paths": 16128,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 4,
+      "case": 2,
+      "square_count": 672,
+      "applied_flips": 2202,
+      "flippable": 150,
+      "adjacent_pairs": 2688,
+      "stars": 4480,
+      "paths": 16128,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 4,
+      "case": 3,
+      "square_count": 672,
+      "applied_flips": 2206,
+      "flippable": 151,
+      "adjacent_pairs": 2688,
+      "stars": 4480,
+      "paths": 16128,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 5,
+      "case": 0,
+      "square_count": 1125,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 5250,
+      "stars": 8750,
+      "paths": 31500,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 5,
+      "case": 1,
+      "square_count": 1125,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 5250,
+      "stars": 8750,
+      "paths": 31500,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 5,
+      "case": 2,
+      "square_count": 1125,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 5250,
+      "stars": 8750,
+      "paths": 31500,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 5,
+      "case": 3,
+      "square_count": 1125,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 5250,
+      "stars": 8750,
+      "paths": 31500,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 6,
+      "case": 0,
+      "square_count": 1944,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 9072,
+      "stars": 15120,
+      "paths": 54432,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 6,
+      "case": 1,
+      "square_count": 1944,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 9072,
+      "stars": 15120,
+      "paths": 54432,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 6,
+      "case": 2,
+      "square_count": 1944,
+      "applied_flips": 0,
+      "flippable": 0,
+      "adjacent_pairs": 9072,
+      "stars": 15120,
+      "paths": 54432,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    },
+    {
+      "L": 6,
+      "case": 3,
+      "square_count": 1944,
+      "applied_flips": 634,
+      "flippable": 121,
+      "adjacent_pairs": 9072,
+      "stars": 15120,
+      "paths": 54432,
+      "energy_per_cell": [
+        "-7/2",
+        "-5/8",
+        "-199/16"
+      ]
+    }
+  ],
+  "finite": [
+    {
+      "graph": "K22",
+      "states": 16,
+      "neutral_states": 2,
+      "coefficients": [
+        "-2",
+        "-1/2",
+        "-1/2"
+      ],
+      "modular": [
+        {
+          "prime": 10007,
+          "diagonal": [
+            10005,
+            5003,
+            5003
+          ],
+          "sixth_nonzero_offdiag": 2
+        },
+        {
+          "prime": 10009,
+          "diagonal": [
+            10007,
+            5004,
+            5004
+          ],
+          "sixth_nonzero_offdiag": 2
+        }
+      ]
+    },
+    {
+      "graph": "K33",
+      "states": 265,
+      "neutral_states": 6,
+      "coefficients": [
+        "-9/2",
+        "-3/8",
+        "-15/4"
+      ],
+      "modular": [
+        {
+          "prime": 10007,
+          "diagonal": [
+            4999,
+            6254,
+            2498
+          ],
+          "sixth_nonzero_offdiag": 30
+        },
+        {
+          "prime": 10009,
+          "diagonal": [
+            5000,
+            3753,
+            7503
+          ],
+          "sixth_nonzero_offdiag": 30
+        }
+      ]
+    },
+    {
+      "graph": "cube",
+      "states": 1699,
+      "neutral_states": 9,
+      "coefficients": [
+        "-6",
+        "-1/2",
+        "-5"
+      ],
+      "modular": [
+        {
+          "prime": 10007,
+          "diagonal": [
+            10001,
+            5003,
+            10002
+          ],
+          "sixth_nonzero_offdiag": 48
+        },
+        {
+          "prime": 10009,
+          "diagonal": [
+            10003,
+            5004,
+            10004
+          ],
+          "sixth_nonzero_offdiag": 48
+        }
+      ]
+    },
+    {
+      "graph": "K44",
+      "states": 7343,
+      "neutral_states": 24,
+      "coefficients": [
+        "-8",
+        "2",
+        "-19"
+      ],
+      "modular": [
+        {
+          "prime": 10007,
+          "diagonal": [
+            9999,
+            2,
+            9988
+          ],
+          "sixth_nonzero_offdiag": 336
+        },
+        {
+          "prime": 10009,
+          "diagonal": [
+            10001,
+            2,
+            9990
+          ],
+          "sixth_nonzero_offdiag": 336
+        }
+      ]
+    }
+  ]
+}

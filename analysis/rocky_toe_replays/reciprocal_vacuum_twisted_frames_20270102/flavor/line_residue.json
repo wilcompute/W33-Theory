@@ -1,0 +1,774 @@
+{
+  "lines": 1053,
+  "deck_orbits": 351,
+  "degree6_unique_trace": true,
+  "degree7_surjective": true,
+  "cohomology": [
+    {
+      "degree": 0,
+      "ambient": [
+        1,
+        0,
+        0
+      ],
+      "eval_sector_rank": null,
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 1,
+          "deck_trace": 1,
+          "multiplicity": 1
+        },
+        "2,4": {
+          "dimension": 38,
+          "deck_trace": 2,
+          "multiplicity": 4
+        },
+        "3,4": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "4,8": {
+          "dimension": 6,
+          "deck_trace": 6,
+          "multiplicity": 6
+        },
+        "5,8": {
+          "dimension": 476,
+          "deck_trace": 8,
+          "multiplicity": 8
+        },
+        "6,8": {
+          "dimension": 6216,
+          "deck_trace": 6,
+          "multiplicity": 8
+        },
+        "7,8": {
+          "dimension": 18480,
+          "deck_trace": 12,
+          "multiplicity": 2
+        },
+        "8,8": {
+          "dimension": 13860,
+          "deck_trace": 9,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 1,
+      "ambient": [
+        5,
+        5,
+        5
+      ],
+      "eval_sector_rank": null,
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 15,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "2,4": {
+          "dimension": 21,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "3,4": {
+          "dimension": 252,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "4,4": {
+          "dimension": 126,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "5,8": {
+          "dimension": 12,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "6,8": {
+          "dimension": 903,
+          "deck_trace": 0,
+          "multiplicity": 7
+        },
+        "7,8": {
+          "dimension": 5040,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "8,8": {
+          "dimension": 5292,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 2,
+      "ambient": [
+        35,
+        35,
+        35
+      ],
+      "eval_sector_rank": null,
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 105,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "3,4": {
+          "dimension": 252,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "4,4": {
+          "dimension": 378,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "6,8": {
+          "dimension": 66,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "7,8": {
+          "dimension": 1008,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "8,8": {
+          "dimension": 1764,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 3,
+      "ambient": [
+        166,
+        162,
+        162
+      ],
+      "eval_sector_rank": null,
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 490,
+          "deck_trace": 4,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 3,
+          "deck_trace": 3,
+          "multiplicity": 3
+        },
+        "3,4": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "4,4": {
+          "dimension": 515,
+          "deck_trace": 2,
+          "multiplicity": 9
+        },
+        "5,4": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "6,8": {
+          "dimension": 3,
+          "deck_trace": 3,
+          "multiplicity": 3
+        },
+        "7,8": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "8,8": {
+          "dimension": 490,
+          "deck_trace": 4,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 4,
+      "ambient": [
+        588,
+        588,
+        588
+      ],
+      "eval_sector_rank": null,
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 1764,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 1008,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 66,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "4,4": {
+          "dimension": 378,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "5,4": {
+          "dimension": 252,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "8,8": {
+          "dimension": 105,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 5,
+      "ambient": [
+        1764,
+        1764,
+        1764
+      ],
+      "eval_sector_rank": null,
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 5292,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 5040,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 903,
+          "deck_trace": 0,
+          "multiplicity": 7
+        },
+        "3,0": {
+          "dimension": 12,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "4,4": {
+          "dimension": 126,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "5,4": {
+          "dimension": 252,
+          "deck_trace": 0,
+          "multiplicity": 4
+        },
+        "6,4": {
+          "dimension": 21,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "8,8": {
+          "dimension": 15,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 6,
+      "ambient": [
+        4626,
+        4617,
+        4617
+      ],
+      "eval_sector_rank": [
+        350,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 13860,
+          "deck_trace": 9,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 18480,
+          "deck_trace": 12,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 6216,
+          "deck_trace": 6,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 476,
+          "deck_trace": 8,
+          "multiplicity": 8
+        },
+        "4,0": {
+          "dimension": 6,
+          "deck_trace": 6,
+          "multiplicity": 6
+        },
+        "5,4": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "6,4": {
+          "dimension": 38,
+          "deck_trace": 2,
+          "multiplicity": 4
+        },
+        "8,8": {
+          "dimension": 1,
+          "deck_trace": 1,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 7,
+      "ambient": [
+        10890,
+        10890,
+        10890
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 32670,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 55440,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 28017,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 4368,
+          "deck_trace": 0,
+          "multiplicity": 10
+        },
+        "4,0": {
+          "dimension": 153,
+          "deck_trace": 0,
+          "multiplicity": 9
+        },
+        "6,4": {
+          "dimension": 21,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 8,
+      "ambient": [
+        23595,
+        23595,
+        23595
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 70785,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 144144,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 96726,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 24192,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 1890,
+          "deck_trace": 0,
+          "multiplicity": 14
+        },
+        "5,0": {
+          "dimension": 12,
+          "deck_trace": 0,
+          "multiplicity": 2
+        }
+      }
+    },
+    {
+      "degree": 9,
+      "ambient": [
+        47725,
+        47709,
+        47709
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 143143,
+          "deck_trace": 16,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 336336,
+          "deck_trace": 24,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 278201,
+          "deck_trace": 11,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 96460,
+          "deck_trace": 16,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 12978,
+          "deck_trace": 18,
+          "multiplicity": 17
+        },
+        "5,0": {
+          "dimension": 476,
+          "deck_trace": 8,
+          "multiplicity": 8
+        },
+        "6,0": {
+          "dimension": 3,
+          "deck_trace": 3,
+          "multiplicity": 3
+        }
+      }
+    },
+    {
+      "degree": 10,
+      "ambient": [
+        91091,
+        91091,
+        91091
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 273273,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 720720,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 700248,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 307692,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 60246,
+          "deck_trace": 0,
+          "multiplicity": 18
+        },
+        "5,0": {
+          "dimension": 4368,
+          "deck_trace": 0,
+          "multiplicity": 10
+        },
+        "6,0": {
+          "dimension": 66,
+          "deck_trace": 0,
+          "multiplicity": 4
+        }
+      }
+    },
+    {
+      "degree": 11,
+      "ambient": [
+        165620,
+        165620,
+        165620
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 496860,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 1441440,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 1591551,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 836640,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 214011,
+          "deck_trace": 0,
+          "multiplicity": 18
+        },
+        "5,0": {
+          "dimension": 24192,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "6,0": {
+          "dimension": 903,
+          "deck_trace": 0,
+          "multiplicity": 7
+        }
+      }
+    },
+    {
+      "degree": 12,
+      "ambient": [
+        288790,
+        288765,
+        288765
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 866320,
+          "deck_trace": 25,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 2722720,
+          "deck_trace": 40,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 3336354,
+          "deck_trace": 18,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 2018224,
+          "deck_trace": 28,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 629678,
+          "deck_trace": 38,
+          "multiplicity": 18
+        },
+        "5,0": {
+          "dimension": 96460,
+          "deck_trace": 16,
+          "multiplicity": 12
+        },
+        "6,0": {
+          "dimension": 6216,
+          "deck_trace": 6,
+          "multiplicity": 8
+        },
+        "7,0": {
+          "dimension": 112,
+          "deck_trace": 4,
+          "multiplicity": 2
+        },
+        "8,0": {
+          "dimension": 1,
+          "deck_trace": 1,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 13,
+      "ambient": [
+        485520,
+        485520,
+        485520
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 1456560,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 4900896,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 6548619,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 4435452,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 1612890,
+          "deck_trace": 0,
+          "multiplicity": 18
+        },
+        "5,0": {
+          "dimension": 307692,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "6,0": {
+          "dimension": 28017,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "7,0": {
+          "dimension": 1008,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "8,0": {
+          "dimension": 15,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    },
+    {
+      "degree": 14,
+      "ambient": [
+        790704,
+        790704,
+        790704
+      ],
+      "eval_sector_rank": [
+        351,
+        351,
+        351
+      ],
+      "koszul_T1": {
+        "0,0": {
+          "dimension": 2372112,
+          "deck_trace": 0,
+          "multiplicity": 1
+        },
+        "1,0": {
+          "dimension": 8465184,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "2,0": {
+          "dimension": 12169776,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "3,0": {
+          "dimension": 9046380,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "4,0": {
+          "dimension": 3715578,
+          "deck_trace": 0,
+          "multiplicity": 18
+        },
+        "5,0": {
+          "dimension": 836640,
+          "deck_trace": 0,
+          "multiplicity": 12
+        },
+        "6,0": {
+          "dimension": 96726,
+          "deck_trace": 0,
+          "multiplicity": 8
+        },
+        "7,0": {
+          "dimension": 5040,
+          "deck_trace": 0,
+          "multiplicity": 2
+        },
+        "8,0": {
+          "dimension": 105,
+          "deck_trace": 0,
+          "multiplicity": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "cases": [
+    {
+      "tag": "centroid",
+      "vertices": 5,
+      "edges": 10,
+      "faces": 10,
+      "cells": 4,
+      "closed_area_dimension": 18,
+      "vertex_dimension": 12,
+      "frame_defect_dimension": 6,
+      "internal_faces": 6,
+      "jump_rank": 6,
+      "shear_rank": 5,
+      "twist_rank": 6,
+      "normal_checks": 108,
+      "shape_matching_nonvertex_dimension": 1,
+      "scalar_gradient_rank": 4,
+      "vertex_plus_gradient_rank": 13,
+      "invariant_positive_penalty_rank": 5,
+      "quadratic_obstruction_rank": 0,
+      "quadratic_basis_obstructions": [
+        false
+      ],
+      "quadratic_mixed_obstructions": [],
+      "currents_count": 6,
+      "current_jump_rank": 5,
+      "current_shear_rank": 5,
+      "current_twist_rank": 5,
+      "currents_violating_shape": 6,
+      "currents_violating_jump": 6,
+      "first_shape_witness": {
+        "face": [
+          2,
+          3,
+          4
+        ],
+        "component": 0,
+        "cell_pair": [
+          0,
+          1
+        ],
+        "value": "422452/25921"
+      }
+    },
+    {
+      "tag": "offcenter",
+      "vertices": 5,
+      "edges": 10,
+      "faces": 10,
+      "cells": 4,
+      "closed_area_dimension": 18,
+      "vertex_dimension": 12,
+      "frame_defect_dimension": 6,
+      "internal_faces": 6,
+      "jump_rank": 6,
+      "shear_rank": 5,
+      "twist_rank": 6,
+      "normal_checks": 108,
+      "shape_matching_nonvertex_dimension": 1,
+      "scalar_gradient_rank": 4,
+      "vertex_plus_gradient_rank": 13,
+      "invariant_positive_penalty_rank": 5,
+      "quadratic_obstruction_rank": 0,
+      "quadratic_basis_obstructions": [
+        false
+      ],
+      "quadratic_mixed_obstructions": [],
+      "currents_count": 6,
+      "current_jump_rank": 6,
+      "current_shear_rank": 5,
+      "current_twist_rank": 6,
+      "currents_violating_shape": 6,
+      "currents_violating_jump": 6,
+      "first_shape_witness": {
+        "face": [
+          2,
+          3,
+          4
+        ],
+        "component": 0,
+        "cell_pair": [
+          0,
+          1
+        ],
+        "value": "189131905926863915142924400/5150796461455091255677729"
+      }
+    },
+    {
+      "tag": "asymmetric",
+      "vertices": 5,
+      "edges": 10,
+      "faces": 10,
+      "cells": 4,
+      "closed_area_dimension": 18,
+      "vertex_dimension": 12,
+      "frame_defect_dimension": 6,
+      "internal_faces": 6,
+      "jump_rank": 6,
+      "shear_rank": 5,
+      "twist_rank": 6,
+      "normal_checks": 108,
+      "shape_matching_nonvertex_dimension": 1,
+      "scalar_gradient_rank": 4,
+      "vertex_plus_gradient_rank": 13,
+      "invariant_positive_penalty_rank": 5,
+      "quadratic_obstruction_rank": 0,
+      "quadratic_basis_obstructions": [
+        false
+      ],
+      "quadratic_mixed_obstructions": [],
+      "currents_count": 6,
+      "current_jump_rank": 6,
+      "current_shear_rank": 5,
+      "current_twist_rank": 6,
+      "currents_violating_shape": 6,
+      "currents_violating_jump": 6,
+      "first_shape_witness": {
+        "face": [
+          2,
+          3,
+          4
+        ],
+        "component": 0,
+        "cell_pair": [
+          0,
+          1
+        ],
+        "value": "438454209629406826693840/18037772197997438346943"
+      }
+    },
+    {
+      "tag": "nested-2",
+      "vertices": 6,
+      "edges": 14,
+      "faces": 16,
+      "cells": 7,
+      "closed_area_dimension": 27,
+      "vertex_dimension": 15,
+      "frame_defect_dimension": 12,
+      "internal_faces": 12,
+      "jump_rank": 12,
+      "shear_rank": 10,
+      "twist_rank": 12,
+      "normal_checks": 324,
+      "shape_matching_nonvertex_dimension": 2,
+      "scalar_gradient_rank": 5,
+      "vertex_plus_gradient_rank": 17,
+      "invariant_positive_penalty_rank": 10,
+      "quadratic_obstruction_rank": 0,
+      "quadratic_basis_obstructions": [
+        false,
+        false
+      ],
+      "quadratic_mixed_obstructions": [
+        false
+      ],
+      "currents_count": 21,
+      "current_jump_rank": 12,
+      "current_shear_rank": 10,
+      "current_twist_rank": 12,
+      "currents_violating_shape": 21,
+      "currents_violating_jump": 21,
+      "first_shape_witness": {
+        "face": [
+          0,
+          3,
+          4
+        ],
+        "component": 0,
+        "cell_pair": [
+          0,
+          1
+        ],
+        "value": "-292452212764275743525473699140030399031846231228643575136/114652822371463853277251903711423988588072851650656276025"
+      }
+    },
+    {
+      "tag": "nested-3",
+      "vertices": 7,
+      "edges": 18,
+      "faces": 22,
+      "cells": 10,
+      "closed_area_dimension": 36,
+      "vertex_dimension": 18,
+      "frame_defect_dimension": 18,
+      "internal_faces": 18,
+      "jump_rank": 18,
+      "shear_rank": 15,
+      "twist_rank": 18,
+      "normal_checks": 648,
+      "shape_matching_nonvertex_dimension": 3,
+      "scalar_gradient_rank": 6,
+      "vertex_plus_gradient_rank": 21,
+      "invariant_positive_penalty_rank": 15,
+      "quadratic_obstruction_rank": 0,
+      "quadratic_basis_obstructions": [
+        false,
+        false,
+        false
+      ],
+      "quadratic_mixed_obstructions": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "tag": "nested-4",
+      "vertices": 8,
+      "edges": 22,
+      "faces": 28,
+      "cells": 13,
+      "closed_area_dimension": 45,
+      "vertex_dimension": 21,
+      "frame_defect_dimension": 24,
+      "internal_faces": 24,
+      "jump_rank": 24,
+      "shear_rank": 20,
+      "twist_rank": 24,
+      "normal_checks": 1080,
+      "shape_matching_nonvertex_dimension": 4,
+      "scalar_gradient_rank": 7,
+      "vertex_plus_gradient_rank": 25,
+      "invariant_positive_penalty_rank": 20,
+      "quadratic_obstruction_rank": 0,
+      "quadratic_basis_obstructions": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "quadratic_mixed_obstructions": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "tag": "bipyramid-2",
+      "vertices": 5,
+      "edges": 9,
+      "faces": 7,
+      "cells": 2,
+      "closed_area_dimension": 15,
+      "vertex_dimension": 12,
+      "frame_defect_dimension": 3,
+      "internal_faces": 1,
+      "jump_rank": 3,
+      "shear_rank": 2,
+      "twist_rank": 1,
+      "normal_checks": 15,
+      "shape_matching_nonvertex_dimension": 1,
+      "scalar_gradient_rank": 4,
+      "vertex_plus_gradient_rank": 13,
+      "invariant_positive_penalty_rank": 2,
+      "quadratic_obstruction_rank": null,
+      "quadratic_basis_obstructions": [],
+      "quadratic_mixed_obstructions": [],
+      "currents_count": 1,
+      "current_jump_rank": 1,
+      "current_shear_rank": 1,
+      "current_twist_rank": 0,
+      "currents_violating_shape": 1,
+      "currents_violating_jump": 1,
+      "first_shape_witness": {
+        "face": [
+          0,
+          1,
+          2
+        ],
+        "component": 1,
+        "cell_pair": [
+          0,
+          1
+        ],
+        "value": "416/21"
+      }
+    },
+    {
+      "tag": "bipyramid-3",
+      "vertices": 5,
+      "edges": 10,
+      "faces": 9,
+      "cells": 3,
+      "closed_area_dimension": 18,
+      "vertex_dimension": 12,
+      "frame_defect_dimension": 6,
+      "internal_faces": 3,
+      "jump_rank": 6,
+      "shear_rank": 5,
+      "twist_rank": 3,
+      "normal_checks": 54,
+      "shape_matching_nonvertex_dimension": 1,
+      "scalar_gradient_rank": 4,
+      "vertex_plus_gradient_rank": 13,
+      "invariant_positive_penalty_rank": 5,
+      "quadratic_obstruction_rank": null,
+      "quadratic_basis_obstructions": [],
+      "quadratic_mixed_obstructions": [],
+      "currents_count": 3,
+      "current_jump_rank": 2,
+      "current_shear_rank": 2,
+      "current_twist_rank": 0,
+      "currents_violating_shape": 3,
+      "currents_violating_jump": 3,
+      "first_shape_witness": {
+        "face": [
+          0,
+          3,
+          4
+        ],
+        "component": 0,
+        "cell_pair": [
+          0,
+          1
+        ],
+        "value": "-628563713/18437349"
+      }
+    }
+  ]
+}

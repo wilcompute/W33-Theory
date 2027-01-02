@@ -1,0 +1,212 @@
+{
+  "cases": [
+    {
+      "tag": "regular",
+      "quartic_coefficient": 2.0,
+      "rows": [
+        {
+          "height": 0.1,
+          "action_change": 0.00019802341394441718,
+          "curvature_per_height_squared": 3.4186318259797406,
+          "action_per_height_fourth": 1.9802341394441718,
+          "derivative_check_error": 7.292596028743525e-63
+        },
+        {
+          "height": 0.03,
+          "action_change": 1.618543556223025e-06,
+          "curvature_per_height_squared": 3.459950607103903,
+          "action_per_height_fourth": 1.9982019212629938,
+          "derivative_check_error": 1.0748982688200092e-62
+        },
+        {
+          "height": 0.01,
+          "action_change": 1.999800023746584e-08,
+          "curvature_per_height_squared": 3.4636398080400963,
+          "action_per_height_fourth": 1.9998000237465838,
+          "derivative_check_error": 5.424343074765285e-63
+        },
+        {
+          "height": 0.003,
+          "action_change": 1.6199854201558218e-10,
+          "curvature_per_height_squared": 3.4640600465107245,
+          "action_per_height_fourth": 1.9999820001923725,
+          "derivative_check_error": 1.508014852623478e-63
+        },
+        {
+          "height": 0.001,
+          "action_change": 1.999998000002375e-12,
+          "curvature_per_height_squared": 3.464096996342914,
+          "action_per_height_fourth": 1.999998000002375,
+          "derivative_check_error": 1.2856224430974812e-64
+        }
+      ]
+    },
+    {
+      "tag": "nested-1",
+      "quartic_coefficient": 0.08333333333333333,
+      "rows": [
+        {
+          "height": 0.1,
+          "action_change": 8.27352781587724e-06,
+          "curvature_per_height_squared": 1.818600732188027,
+          "action_per_height_fourth": 0.0827352781587724,
+          "derivative_check_error": 3.114546220609214e-63
+        },
+        {
+          "height": 0.03,
+          "action_change": 6.745589481455013e-08,
+          "curvature_per_height_squared": 1.835424467685296,
+          "action_per_height_fourth": 0.08327888248709892,
+          "derivative_check_error": 2.595850832497085e-63
+        },
+        {
+          "height": 0.01,
+          "action_change": 8.332727701402573e-10,
+          "curvature_per_height_squared": 1.836928950496717,
+          "action_per_height_fourth": 0.08332727701402573,
+          "derivative_check_error": 2.436577520386567e-64
+        },
+        {
+          "height": 0.003,
+          "action_change": 6.749955844261488e-12,
+          "curvature_per_height_squared": 1.8371003522928062,
+          "action_per_height_fourth": 0.08333278820075912,
+          "derivative_check_error": 8.893980873195183e-65
+        },
+        {
+          "height": 0.001,
+          "action_change": 8.333327276242364e-14,
+          "curvature_per_height_squared": 1.8371154231949258,
+          "action_per_height_fourth": 0.08333327276242364,
+          "derivative_check_error": 7.326431957835384e-65
+        }
+      ]
+    },
+    {
+      "tag": "nested-2",
+      "quartic_coefficient": 0.75463766718107,
+      "rows": [
+        {
+          "height": 0.1,
+          "action_change": 6.955885929158515e-05,
+          "curvature_per_height_squared": 6.835116592958306,
+          "action_per_height_fourth": 0.6955885929158515,
+          "derivative_check_error": 2.7651093275652534e-62
+        },
+        {
+          "height": 0.03,
+          "action_change": 6.06563719678477e-07,
+          "curvature_per_height_squared": 7.28998807112334,
+          "action_per_height_fourth": 0.7488440983684901,
+          "derivative_check_error": 2.7062368075415426e-63
+        },
+        {
+          "height": 0.01,
+          "action_change": 7.539887654348935e-09,
+          "curvature_per_height_squared": 7.334187897167604,
+          "action_per_height_fourth": 0.7539887654348935,
+          "derivative_check_error": 4.777160785593344e-63
+        },
+        {
+          "height": 0.003,
+          "action_change": 6.112091621840648e-11,
+          "curvature_per_height_squared": 7.339263964148424,
+          "action_per_height_fourth": 0.7545792125729196,
+          "derivative_check_error": 5.264847210285726e-64
+        },
+        {
+          "height": 0.001,
+          "action_change": 7.546311717019465e-13,
+          "curvature_per_height_squared": 7.339710689146768,
+          "action_per_height_fourth": 0.7546311717019465,
+          "derivative_check_error": 1.7260906734916124e-64
+        }
+      ]
+    },
+    {
+      "tag": "nested-3",
+      "quartic_coefficient": 0.7590802605449462,
+      "rows": [
+        {
+          "height": 0.1,
+          "action_change": 6.997833292552096e-05,
+          "curvature_per_height_squared": 6.835116592958306,
+          "action_per_height_fourth": 0.6997833292552096,
+          "derivative_check_error": 4.436329250818978e-62
+        },
+        {
+          "height": 0.03,
+          "action_change": 6.101432322343258e-07,
+          "curvature_per_height_squared": 7.28998807112334,
+          "action_per_height_fourth": 0.7532632496720073,
+          "derivative_check_error": 4.567368085710463e-63
+        },
+        {
+          "height": 0.01,
+          "action_change": 7.584287423993875e-09,
+          "curvature_per_height_squared": 7.334187897167604,
+          "action_per_height_fourth": 0.7584287423993876,
+          "derivative_check_error": 6.291407104549977e-63
+        },
+        {
+          "height": 0.003,
+          "action_change": 6.14807471975546e-11,
+          "curvature_per_height_squared": 7.339263964148424,
+          "action_per_height_fourth": 0.7590215703401804,
+          "derivative_check_error": 7.105262572103057e-64
+        },
+        {
+          "height": 0.001,
+          "action_change": 7.590737388872415e-13,
+          "curvature_per_height_squared": 7.339710689146768,
+          "action_per_height_fourth": 0.7590737388872415,
+          "derivative_check_error": 1.01330875529092e-64
+        }
+      ]
+    },
+    {
+      "tag": "nested-4",
+      "quartic_coefficient": 1.421927143682967,
+      "rows": [
+        {
+          "height": 0.1,
+          "action_change": 0.00012642006200710453,
+          "curvature_per_height_squared": 8.458252652135526,
+          "action_per_height_fourth": 1.2642006200710454,
+          "derivative_check_error": 9.115745035929407e-63
+        },
+        {
+          "height": 0.03,
+          "action_change": 1.1381615282856313e-06,
+          "curvature_per_height_squared": 9.748991983580495,
+          "action_per_height_fourth": 1.4051376892415202,
+          "derivative_check_error": 1.3008927811690924e-62
+        },
+        {
+          "height": 0.01,
+          "action_change": 1.4200284718449333e-08,
+          "curvature_per_height_squared": 9.901604027086913,
+          "action_per_height_fourth": 1.4200284718449332,
+          "derivative_check_error": 7.031467915735131e-63
+        },
+        {
+          "height": 0.003,
+          "action_change": 1.151622289843003e-10,
+          "curvature_per_height_squared": 9.919547283515323,
+          "action_per_height_fourth": 1.4217559133864235,
+          "derivative_check_error": 8.29193034986173e-65
+        },
+        {
+          "height": 0.001,
+          "action_change": 1.4219081146658303e-12,
+          "curvature_per_height_squared": 9.921130658461504,
+          "action_per_height_fourth": 1.4219081146658303,
+          "derivative_check_error": 7.430235395980159e-65
+        }
+      ]
+    }
+  ],
+  "regular_exact_action": "12*sqrt(2)*(pi - 2*acos(sqrt(6)/(3*sqrt(u + 1)))) + 4*sqrt(u + 3)*(-3*acos((u - 1)/(2*u + 2)) + 2*pi)",
+  "regular_derivative": "2 delta/sqrt(3+u)",
+  "regular_quartic_coefficient": 2
+}

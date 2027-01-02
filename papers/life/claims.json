@@ -22272,5 +22272,194 @@
   "status": "computed",
   "evidence": "analysis/toe_pass13207_gap.py",
   "kill": "an independent two loop code with a different gap"
+ },
+ {
+  "id": "L3183",
+  "claim": "For a real symmetric dimer matrix with positive lapse the paired oscillator and CAR supercharge produce exact static vacuum cancellation on every invertible finite control",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/mass/susy_dimer.py",
+  "kill": "A failed positive paired Hamiltonian or lapse derivative"
+ },
+ {
+  "id": "L3184",
+  "claim": "The paired dimer boson and fermion excitation gaps and local source derivatives coincide while removing a soft boson independently incurs a much larger vacuum response",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/mass/susy_dimer.py",
+  "kill": "A failed paired gap or strain response"
+ },
+ {
+  "id": "L3185",
+  "claim": "Zero-frequency oscillator coordinates at exact massless nodes have no normalizable Gaussian vacuum and matched low-frequency vacuum response has a nonuniform soft limit",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/mass/susy_dimer.py",
+  "kill": "A normalizable free Cartesian zero mode in the stated model"
+ },
+ {
+  "id": "L3186",
+  "claim": "A bounded smooth additive local superpotential preserves the L2 zero-mode cohomology and bounds all positive finite-system spectra by exponential comparison factors",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/mass/nonlinear_susy.py",
+  "kill": "A failed bounded invertible Hilbert-complex comparison"
+ },
+ {
+  "id": "L3187",
+  "claim": "Ordinary reciprocal electric shifts frustrate conditional supersymmetric matter vacua unless their ground spaces coincide, with a positive two-projector lower bound",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/mass/reciprocal_susy.py",
+  "kill": "A zero common ground when the Gram bound is strictly below one"
+ },
+ {
+  "id": "L3188",
+  "claim": "The native charged binary link graph has flux-independent second, fourth and sixth order effective diagonal coefficients under the stated degree and count constraint",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gauge/cluster.py",
+  "kill": "A failed connected-cluster coefficient or neutral forest census"
+ },
+ {
+  "id": "L3189",
+  "claim": "Fourth-order neutral effective off-diagonal propagation is the negative alternating-square kinetic term with coefficient five halves",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gauge/cluster.py",
+  "kill": "A failed virtual-history or modular effective matrix check"
+ },
+ {
+  "id": "L3190",
+  "claim": "The native induced eighth-order diagonal distinguishes square occupancy classes and yields a nonconstant energy among frozen stripes",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gauge/eighth.py",
+  "kill": "A failed modular eighth-order diagonal or cluster decomposition"
+ },
+ {
+  "id": "L3191",
+  "claim": "Nested tetrahedral refinement flux closure admits six extra coframe jump coordinates per interior vertex and five independent shared metric mismatch directions",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gravity/frame_jump.py",
+  "kill": "A failed exact area closure or induced face-metric rank"
+ },
+ {
+  "id": "L3192",
+  "claim": "Actual Whitney current maps violate shared-face metric matching, even when independent cell rotations are allowed",
+  "status": "exact computed falsifier",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gravity/frame_jump.py",
+  "kill": "A metric-compatible current signature in the stated tested cases"
+ },
+ {
+  "id": "L3193",
+  "claim": "For a continuous piecewise-linear scalar the cofactor I minus its gradient cross-product matrix preserves shared area vectors and induces the metric I plus gradient outer product",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gravity/twist_graph.py",
+  "kill": "A failed cofactor or shared-face metric identity"
+ },
+ {
+  "id": "L3194",
+  "claim": "The fixed-boundary lifted regular tetrahedral insertion has positive radial Regge deficit quadratic in the signed twist, and shape-matched linearized variations have no spin-two curvature mode",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gravity/twist_graph.py",
+  "kill": "A contrary deficit expansion or nonintegrable linear shape match"
+ },
+ {
+  "id": "L3195",
+  "claim": "The static cyclic clock matrix logarithm forces prime-power offset trace coefficients within each holonomy eigenspace with multiplicity prime to the corresponding prime",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/clock/autonomous_cycle.py",
+  "kill": "A failed cyclotomic block trace certificate"
+ },
+ {
+  "id": "L3196",
+  "claim": "For prime-power clock lengths the determinant support implies a range times memory dimension lower bound even when the trace condition is silent",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/clock/autonomous_cycle.py",
+  "kill": "A failed integer determinant cyclotomic certificate"
+ },
+ {
+  "id": "L3197",
+  "claim": "Position-preserving time reversal of a static exact oriented clock requires two orthogonal directions of equal internal dimension",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/clock/autonomous_cycle.py",
+  "kill": "A coincident clockwise and counterclockwise branch for three or more positions"
+ },
+ {
+  "id": "L3198",
+  "claim": "Commuting payload Fourier blocks or a simple gate holonomy eigenspace restore the scalar compulsory hopping graph",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/clock/autonomous_cycle.py",
+  "kill": "A missing required offset in a compatible matrix-log control"
+ },
+ {
+  "id": "L3199",
+  "claim": "For stabilizer combs optimal quantum and classical memory are simultaneously achievable at every cut by compressing the future Choi operator and composing CPTP transitions",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/outside/hybrid_schedule.py",
+  "kill": "A failed causal trace condition or prefix link product"
+ },
+ {
+  "id": "L3200",
+  "claim": "The complete hybrid memory frontier at a stabilizer cut with Bell dimension D and classical cardinality C is f floor(d/D) at least C",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/outside/hybrid_capacity.py",
+  "kill": "A successful smaller exact memory or failed block packing"
+ },
+ {
+  "id": "L3201",
+  "claim": "Every admissible resource schedule on that frontier is simultaneously achievable across cuts by local orthogonal recoding",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/outside/hybrid_schedule.py",
+  "kill": "A failed composition after re-encoding an admissible memory"
+ },
+ {
+  "id": "L3202",
+  "claim": "A pure closed realization of the specified minimal hybrid past state requires an archive of dimension q to the power of prefix rank exponent minus Bell exponent",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/outside/archive.py",
+  "kill": "A failed stabilizer rank or purification lower bound"
+ },
+ {
+  "id": "L3203",
+  "claim": "The bare electric spectral first moment is dominated by virtual gapped charges at second order while the dressed neutral electric first moment starts at fourth order and has a squared momentum bound",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gauge/spectral.py",
+  "kill": "A failed spectral split or native Fourier identity"
+ },
+ {
+  "id": "L3204",
+  "claim": "An exact static cycle at fixed tick duration requires the weighted hopping norm to satisfy one plus duration times norm at least the number of clock positions regardless of coherent memory dimension",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/clock/autonomous_cycle.py",
+  "kill": "A determinant winding with a below-bound generator"
+ },
+ {
+  "id": "L3205",
+  "claim": "The natural averaged-normal vertex shifts on curved cofactor graph geometry have nonzero purely vertical brackets spanning local height variations modulo total integrated height",
+  "status": "exact computed falsifier",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gravity/frame_brackets.py",
+  "kill": "A failed exact bracket witness or rank"
+ },
+ {
+  "id": "L3206",
+  "claim": "For fixed regular tetrahedral boundary data the new twist curvature starts quadratically but the full Regge action starts at fourth order",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/gravity/regge_soft.py",
+  "kill": "A nonzero quadratic action coefficient in the stated regular tetrahedron"
+ },
+ {
+  "id": "L3207",
+  "claim": "For a regular zero-dimensional line scheme of a smooth two-cubic complete intersection the ambient degree-six Pluecker evaluation rank is 1052 with one trivial deck obstruction, while degree seven is surjective",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/flavor/line_residue.py",
+  "kill": "A failed Grassmannian Koszul cohomology or deck character count"
+ },
+ {
+  "id": "L3208",
+  "claim": "In a rational seven-term monad comparator with a finite ambient tear disjoint from the two cubics, lifted matter has nonzero nilpotent tear cup residues obstructing arbitrary simultaneous ambient switching",
+  "status": "exact conditional and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/flavor/tear_cup.py",
+  "kill": "A vanishing certified local quotient residue or invalid class embedding"
+ },
+ {
+  "id": "L3209",
+  "claim": "A shared rank-one complex left spurion can lift both null masses and generate relative CP linearly, while a purely null-column source cannot generate CP in the stated real baseline",
+  "status": "exact and computed",
+  "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/flavor/shared_source.py",
+  "kill": "A failed determinant or commutator cubic trace"
  }
 ]

@@ -1,0 +1,307 @@
+{
+  "cases": [
+    {
+      "tag": "affine-1",
+      "interior_vertices": 1,
+      "tangent_directions": 3,
+      "pair_checks": 3,
+      "nonclosing_pairs": 0,
+      "normal_bracket_rank": 0,
+      "max_vertical_bracket": 0.0,
+      "first_witness": null,
+      "common_cell_normal_vertices": 1,
+      "integrated_height": "1/68",
+      "integrated_height_gradient": [
+        "1/24"
+      ],
+      "tangent_and_bracket_span_rank": 3,
+      "full_embedding_dimension": 4,
+      "integrated_height_checks": 3,
+      "active_bracket_edges": [],
+      "active_bracket_components": [
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "tag": "curved-1",
+      "interior_vertices": 1,
+      "tangent_directions": 3,
+      "pair_checks": 3,
+      "nonclosing_pairs": 0,
+      "normal_bracket_rank": 0,
+      "max_vertical_bracket": 0.0,
+      "first_witness": null,
+      "common_cell_normal_vertices": 0,
+      "integrated_height": "1/120",
+      "integrated_height_gradient": [
+        "1/24"
+      ],
+      "tangent_and_bracket_span_rank": 3,
+      "full_embedding_dimension": 4,
+      "integrated_height_checks": 3,
+      "active_bracket_edges": [],
+      "active_bracket_components": [
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "tag": "affine-2",
+      "interior_vertices": 2,
+      "tangent_directions": 6,
+      "pair_checks": 15,
+      "nonclosing_pairs": 0,
+      "normal_bracket_rank": 0,
+      "max_vertical_bracket": 0.0,
+      "first_witness": null,
+      "common_cell_normal_vertices": 2,
+      "integrated_height": "1/68",
+      "integrated_height_gradient": [
+        "3/88",
+        "1/60"
+      ],
+      "tangent_and_bracket_span_rank": 6,
+      "full_embedding_dimension": 8,
+      "integrated_height_checks": 6,
+      "active_bracket_edges": [],
+      "active_bracket_components": [
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "tag": "curved-2",
+      "interior_vertices": 2,
+      "tangent_directions": 6,
+      "pair_checks": 15,
+      "nonclosing_pairs": 9,
+      "normal_bracket_rank": 1,
+      "max_vertical_bracket": 0.7407407407407407,
+      "first_witness": {
+        "generators": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "vertical_bracket": [
+          "88/243",
+          "-20/27"
+        ]
+      },
+      "common_cell_normal_vertices": 0,
+      "integrated_height": "2/495",
+      "integrated_height_gradient": [
+        "3/88",
+        "1/60"
+      ],
+      "tangent_and_bracket_span_rank": 7,
+      "full_embedding_dimension": 8,
+      "integrated_height_checks": 6,
+      "active_bracket_edges": [
+        [
+          4,
+          5
+        ]
+      ],
+      "active_bracket_components": [
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "tag": "affine-3",
+      "interior_vertices": 3,
+      "tangent_directions": 9,
+      "pair_checks": 36,
+      "nonclosing_pairs": 0,
+      "normal_bracket_rank": 0,
+      "max_vertical_bracket": 0.0,
+      "first_witness": null,
+      "common_cell_normal_vertices": 3,
+      "integrated_height": "1/68",
+      "integrated_height_gradient": [
+        "17/528",
+        "1/60",
+        "1/240"
+      ],
+      "tangent_and_bracket_span_rank": 9,
+      "full_embedding_dimension": 12,
+      "integrated_height_checks": 9,
+      "active_bracket_edges": [],
+      "active_bracket_components": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "tag": "curved-3",
+      "interior_vertices": 3,
+      "tangent_directions": 9,
+      "pair_checks": 36,
+      "nonclosing_pairs": 12,
+      "normal_bracket_rank": 2,
+      "max_vertical_bracket": 24.00560224089636,
+      "first_witness": {
+        "generators": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "vertical_bracket": [
+          "781/6069",
+          "-355/1428",
+          "0"
+        ]
+      },
+      "common_cell_normal_vertices": 0,
+      "integrated_height": "59/13860",
+      "integrated_height_gradient": [
+        "17/528",
+        "1/60",
+        "1/240"
+      ],
+      "tangent_and_bracket_span_rank": 11,
+      "full_embedding_dimension": 12,
+      "integrated_height_checks": 9,
+      "active_bracket_edges": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "active_bracket_components": [
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "tag": "affine-4",
+      "interior_vertices": 4,
+      "tangent_directions": 12,
+      "pair_checks": 66,
+      "nonclosing_pairs": 0,
+      "normal_bracket_rank": 0,
+      "max_vertical_bracket": 0.0,
+      "first_witness": null,
+      "common_cell_normal_vertices": 4,
+      "integrated_height": "1/68",
+      "integrated_height_gradient": [
+        "5/176",
+        "1/60",
+        "1/240",
+        "1/120"
+      ],
+      "tangent_and_bracket_span_rank": 12,
+      "full_embedding_dimension": 16,
+      "integrated_height_checks": 12,
+      "active_bracket_edges": [],
+      "active_bracket_components": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "tag": "curved-4",
+      "interior_vertices": 4,
+      "tangent_directions": 12,
+      "pair_checks": 66,
+      "nonclosing_pairs": 15,
+      "normal_bracket_rank": 3,
+      "max_vertical_bracket": 24.53968253968254,
+      "first_witness": {
+        "generators": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "vertical_bracket": [
+          "319/4725",
+          "-29/252",
+          "0",
+          "0"
+        ]
+      },
+      "common_cell_normal_vertices": 0,
+      "integrated_height": "109/44352",
+      "integrated_height_gradient": [
+        "5/176",
+        "1/60",
+        "1/240",
+        "1/120"
+      ],
+      "tangent_and_bracket_span_rank": 15,
+      "full_embedding_dimension": 16,
+      "integrated_height_checks": 12,
+      "active_bracket_edges": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "active_bracket_components": [
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  ]
+}

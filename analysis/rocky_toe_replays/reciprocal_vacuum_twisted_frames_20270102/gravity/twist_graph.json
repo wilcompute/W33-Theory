@@ -1,0 +1,693 @@
+{
+  "cases": [
+    {
+      "tag": "regular-0",
+      "vertices": 5,
+      "tets": 4,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "cofactor_identities": 4,
+      "edge_metric_checks": 24,
+      "face_cofactor_checks": 16,
+      "shared_area_checks": 6,
+      "closure_checks": 4,
+      "shared_metric_checks": 6,
+      "volume_ratio": 1.0,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": -8.881784197001252e-16
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 3,
+          "deficit": -8.881784197001252e-16
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 3,
+          "deficit": -8.881784197001252e-16
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 3,
+          "deficit": -8.881784197001252e-16
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16,
+      "analytic_deficit": -8.881784197001252e-16
+    },
+    {
+      "tag": "regular-1/20",
+      "vertices": 5,
+      "tets": 4,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/20"
+      ],
+      "cofactor_identities": 4,
+      "edge_metric_checks": 24,
+      "face_cofactor_checks": 16,
+      "shared_area_checks": 6,
+      "closure_checks": 4,
+      "shared_metric_checks": 6,
+      "volume_ratio": 1.0037429949942365,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.008631500273038384
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.008631500273038384
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.008631500273038384
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.008631500273038384
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16,
+      "analytic_deficit": 0.008631500273038384
+    },
+    {
+      "tag": "regular-1/5",
+      "vertices": 5,
+      "tets": 4,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/5"
+      ],
+      "cofactor_identities": 4,
+      "edge_metric_checks": 24,
+      "face_cofactor_checks": 16,
+      "shared_area_checks": 6,
+      "closure_checks": 4,
+      "shared_metric_checks": 6,
+      "volume_ratio": 1.0583005244258363,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.13161041376763816
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.13161041376763816
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.13161041376763816
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.13161041376763816
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16,
+      "analytic_deficit": 0.13161041376763816
+    },
+    {
+      "tag": "regular-1",
+      "vertices": 5,
+      "tets": 4,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "cofactor_identities": 4,
+      "edge_metric_checks": 24,
+      "face_cofactor_checks": 16,
+      "shared_area_checks": 6,
+      "closure_checks": 4,
+      "shared_metric_checks": 6,
+      "volume_ratio": 2.0,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": 1.5707963267948966
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 3,
+          "deficit": 1.5707963267948966
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 3,
+          "deficit": 1.5707963267948966
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 3,
+          "deficit": 1.5707963267948966
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16,
+      "analytic_deficit": 1.5707963267948966
+    },
+    {
+      "tag": "regular-2",
+      "vertices": 5,
+      "tets": 4,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "cofactor_identities": 4,
+      "edge_metric_checks": 24,
+      "face_cofactor_checks": 16,
+      "shared_area_checks": 6,
+      "closure_checks": 4,
+      "shared_metric_checks": 6,
+      "volume_ratio": 3.605551275463989,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": 2.4848742888410893
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 3,
+          "deficit": 2.4848742888410893
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 3,
+          "deficit": 2.4848742888410893
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 3,
+          "deficit": 2.4848742888410893
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16,
+      "analytic_deficit": 2.4848742888410884
+    },
+    {
+      "tag": "nested-1",
+      "vertices": 5,
+      "tets": 4,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/5"
+      ],
+      "cofactor_identities": 4,
+      "edge_metric_checks": 24,
+      "face_cofactor_checks": 16,
+      "shared_area_checks": 6,
+      "closure_checks": 4,
+      "shared_metric_checks": 6,
+      "volume_ratio": 1.396154899983915,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.6318683640305434
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.6240468721614114
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.8659843905075952
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 3,
+          "deficit": 1.043433910483781
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16
+    },
+    {
+      "tag": "nested-2",
+      "vertices": 6,
+      "tets": 7,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/5",
+        "-1/6"
+      ],
+      "cofactor_identities": 7,
+      "edge_metric_checks": 42,
+      "face_cofactor_checks": 28,
+      "shared_area_checks": 12,
+      "closure_checks": 7,
+      "shared_metric_checks": 12,
+      "volume_ratio": 1.9300204746864873,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 3,
+          "deficit": 0.6318683640305434
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 4,
+          "deficit": 0.47619765690606997
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.0766923532023824
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 4,
+          "deficit": 0.6619806912288304
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.429228321201812
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 4,
+          "deficit": 0.8029020494494361
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.578231287492196
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "valence": 3,
+          "deficit": 0.19948838507198374
+        }
+      ],
+      "max_flat_deficit": 8.881784197001252e-16
+    },
+    {
+      "tag": "nested-3",
+      "vertices": 7,
+      "tets": 10,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/5",
+        "-1/6",
+        "1/7"
+      ],
+      "cofactor_identities": 10,
+      "edge_metric_checks": 60,
+      "face_cofactor_checks": 40,
+      "shared_area_checks": 18,
+      "closure_checks": 10,
+      "shared_metric_checks": 18,
+      "volume_ratio": 1.9503444981040898,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 4,
+          "deficit": 0.6149612833877125
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.031092677583331785
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 4,
+          "deficit": 0.47619765690606997
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.0766923532023824
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 5,
+          "deficit": 0.4707498410068549
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.429228321201812
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.3017727550212621
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 5,
+          "deficit": 0.5539302650277564
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.578231287492196
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.35909413826985936
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "valence": 3,
+          "deficit": 0.19948838507198374
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.22205512667323646
+        }
+      ],
+      "max_flat_deficit": 1.7763568394002505e-15
+    },
+    {
+      "tag": "nested-4",
+      "vertices": 8,
+      "tets": 13,
+      "height_values": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/5",
+        "-1/6",
+        "1/7",
+        "-1/8"
+      ],
+      "cofactor_identities": 13,
+      "edge_metric_checks": 78,
+      "face_cofactor_checks": 52,
+      "shared_area_checks": 24,
+      "closure_checks": 13,
+      "shared_metric_checks": 24,
+      "volume_ratio": 2.201970740206983,
+      "curvatures": [
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "valence": 5,
+          "deficit": 0.47261111532746547
+        },
+        {
+          "edge": [
+            0,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.031092677583331785
+        },
+        {
+          "edge": [
+            0,
+            7
+          ],
+          "valence": 3,
+          "deficit": 0.9656828020593409
+        },
+        {
+          "edge": [
+            1,
+            4
+          ],
+          "valence": 5,
+          "deficit": 0.30249974996754325
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.0766923532023824
+        },
+        {
+          "edge": [
+            1,
+            7
+          ],
+          "valence": 3,
+          "deficit": 1.3352325536813439
+        },
+        {
+          "edge": [
+            2,
+            4
+          ],
+          "valence": 5,
+          "deficit": 0.4707498410068549
+        },
+        {
+          "edge": [
+            2,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.429228321201812
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.3017727550212621
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "valence": 6,
+          "deficit": 0.30782374115191935
+        },
+        {
+          "edge": [
+            3,
+            5
+          ],
+          "valence": 3,
+          "deficit": 1.578231287492196
+        },
+        {
+          "edge": [
+            3,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.35909413826985936
+        },
+        {
+          "edge": [
+            3,
+            7
+          ],
+          "valence": 3,
+          "deficit": 1.6214331335624648
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "valence": 3,
+          "deficit": 0.19948838507198374
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "valence": 3,
+          "deficit": 0.22205512667323646
+        },
+        {
+          "edge": [
+            4,
+            7
+          ],
+          "valence": 3,
+          "deficit": 0.25272793194132603
+        }
+      ],
+      "max_flat_deficit": 1.7763568394002505e-15
+    }
+  ]
+}
