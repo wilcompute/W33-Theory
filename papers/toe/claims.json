@@ -2175,5 +2175,26 @@
   "status": "open",
   "evidence": "analysis/toe_pass13208_loops.py",
   "kill": "a computed mixing"
+ },
+ {
+  "id": "I244",
+  "claim": "Copying with random errors makes fourteen measured mass and mixing numbers typical with two whole numbers as the only choice while charges with one small number do equally well",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_rival.py",
+  "kill": "a clear preference after counting all choices"
+ },
+ {
+  "id": "I245",
+  "claim": "With superpartner mixing computed from the lengths of waves and three free numbers twelve masses and mixings come within a factor of 2.5 in eight of ten runs",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_predict.py",
+  "kill": "the same runs with more points and another outcome"
+ },
+ {
+  "id": "I246",
+  "claim": "The kaon effect of the computed mixing exceeds its limit unless its phase is very small and no reason for a small phase is known",
+  "status": "open",
+  "evidence": "analysis/toe_pass13209_gap.py",
+  "kill": "a symmetry that makes the phase small"
  }
 ]

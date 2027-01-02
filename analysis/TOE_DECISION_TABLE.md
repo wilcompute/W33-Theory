@@ -339,6 +339,7 @@
 | ninth number and tiny source (13206) | the 13205 member fails at V_td and J; one source of size 2e-3 repairs m_d, V_td, J together; simplest strings of that size endanger the proton; next: a space with neutral curves |
 | matter outside, Higgs inside (13207) | all matter lifts to P5, H_d does not; three matter couplings vanish when the tear is points (61 of 61); strings on lines cancel for them; forces meet; next: string amplitude for the down mass |
 | silent strings, loops (13208) | wrapped strings give no masses and no proton decay; five line fields give top = charm; gluino loops can give m_u, m_d, V_td, J at a 2 to 5 percent force gap; next: partner mixing from the geometry |
+| ages and computed loops (13209) | noisy copying makes 14 flavour numbers typical (2 integers); computed superpartner mixing gives 12 numbers with 3 free ones; kaon phase is the obstacle; next: a reason for real phases |
 | Birth quiet for all waves? (13156-13159) | exactly silent with a list-fixed squeeze of old lengths; on neighbours only: small noise |
 | Ending without loss? (13156, 13157) | yes, and heirs are quiet |
 | Partner rule from positivity? (13154) | sign count +2 per wrong swap, 50 of 50; general proof missing |

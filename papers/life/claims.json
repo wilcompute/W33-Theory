@@ -22811,5 +22811,54 @@
   "status": "exact conditional and computed",
   "evidence": "analysis/rocky_toe_replays/collective_cone_radiative_optics_20270102/outside/triple_odds.py",
   "kill": "A failed conditional binomial variance or stopping bound"
+ },
+ {
+  "id": "L3260",
+  "claim": "If tens are copied six times and fives once with random tables then fourteen measured mass and mixing numbers are all typical with chi squared 9.8 while worlds without copying give 896",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_layers.py",
+  "kill": "the same random worlds with another outcome"
+ },
+ {
+  "id": "L3261",
+  "claim": "For small copying errors only the error size squared times the number of copies matters and the best ages are near 2.5 for the tens and 0.45 for the fives",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_age.py",
+  "kill": "a best age that changes with the error size"
+ },
+ {
+  "id": "L3262",
+  "claim": "In eight random directions of shape and field the computed mixing of superpartners is weaker for the fives than for the tens by a factor between 0.3 and 0.93",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_mixing.py",
+  "kill": "a direction in which the fives mix much more strongly"
+ },
+ {
+  "id": "L3263",
+  "claim": "With computed superpartner mixing and three free numbers all twelve masses and mixings come within a factor of 2.5 of the measured values in eight of ten runs",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_predict.py",
+  "kill": "the same runs with more points and another outcome"
+ },
+ {
+  "id": "L3264",
+  "claim": "At the point wanted by these loops the forces miss by at most 1.5 percent but the kaon effect exceeds its limit unless the mixing is reduced and its phase is very small",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_gap.py",
+  "kill": "a full kaon calculation that stays below the limit"
+ },
+ {
+  "id": "L3265",
+  "claim": "Between degree two and three of the length rule no mass or mixing number of the best world changes by more than about a fifth while the error of the field equation does not become small",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_hym.py",
+  "kill": "degree four with clearly other numbers"
+ },
+ {
+  "id": "L3266",
+  "claim": "Repairing the sample points changes masses and mixings by less than about a quarter and the world praised in pass 13208 is off by a factor of six with the simpler length rule",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13209_points.py",
+  "kill": "a repaired sample with larger changes"
  }
 ]
