@@ -1,0 +1,59 @@
+{
+  "shape": "tetra 0,e1,e2,e3; moving interior x=.1+eta, y=.2,z=.3; fixed edge integral frame",
+  "harmonic_samples": [
+    {
+      "lambda_": "1/5",
+      "hidden_energy_trace": "196904231920606560481497926509/4936396651077463657868149793933880000",
+      "strain_force_trace": "-50489864089490124741738843709/658186220143661821049086639191184000",
+      "strain_force_rank": 3,
+      "hidden_energy_trace_float": 3.98882516617923e-08,
+      "strain_force_trace_float": -7.67106064275696e-08,
+      "strain_force_eigenvalues": [
+        -4.424961294285478e-08,
+        -4.088706584498775e-08,
+        8.426072360272911e-09
+      ]
+    },
+    {
+      "lambda_": "1/2",
+      "hidden_energy_trace": "1970787933654477778523276509/7849471369762059762791747896752000",
+      "strain_force_trace": "-503430095333087256037229709/1046596182634941301705566386233600",
+      "strain_force_rank": 3,
+      "hidden_energy_trace_float": 2.5107269532141985e-07,
+      "strain_force_trace_float": -4.810165598594453e-07,
+      "strain_force_eigenvalues": [
+        -2.776714654518874e-07,
+        -2.562751965289856e-07,
+        5.29301021214275e-08
+      ]
+    },
+    {
+      "lambda_": "1",
+      "hidden_energy_trace": "59271919258343061753806509/58320855722331955200210255576000",
+      "strain_force_trace": "-45133252681308736508635127/23328342288932782080084102230400",
+      "strain_force_rank": 3,
+      "hidden_energy_trace_float": 1.0163074345228946e-06,
+      "strain_force_trace_float": -1.9346960929461516e-06,
+      "strain_force_eigenvalues": [
+        -1.1184339923192215e-06,
+        -1.0297877016350115e-06,
+        2.135256010080809e-07
+      ]
+    },
+    {
+      "lambda_": "3",
+      "hidden_energy_trace": "152022976434091830813725061/15828423849359616311103471368000",
+      "strain_force_trace": "-112763011417714838029163583/6331369539743846524441388547200",
+      "strain_force_rank": 3,
+      "hidden_energy_trace_float": 9.604429214235525e-06,
+      "strain_force_trace_float": -1.7810208472253695e-05,
+      "strain_force_eigenvalues": [
+        -1.0381966565131221e-05,
+        -9.417814319623783e-06,
+        1.989572412501312e-06
+      ]
+    }
+  ],
+  "moving_geometry_exact_work_controls": 10,
+  "scope": "driven boundary Schur kernel, true stored energy derivative, geometry work in time-dependent Whitney model; no microscopic gravity"
+}

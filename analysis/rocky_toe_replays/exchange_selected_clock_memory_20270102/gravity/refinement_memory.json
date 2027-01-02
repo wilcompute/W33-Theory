@@ -1,0 +1,2045 @@
+{
+  "scope": "flat source-free Gauss quotient, fixed boundary, supplied Whitney Hodge; exact modular full rank witnesses and passive finite-frequency model reduction, not nonlinear gravity",
+  "cases": [
+    {
+      "depth": 1,
+      "physical_coarse": 3,
+      "physical_aux": 3,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        2,
+        3
+      ],
+      "minimum_real_time_auxiliary_state": 6,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ],
+      "floating": {
+        "poles": [
+          70.00017494765619,
+          75.31663256128736,
+          119.08236785756634
+        ],
+        "total_residue_weight": 0.0002821454838052765,
+        "min_nonzero_residue": 3.29814093468933e-05,
+        "sequential_schur_error": 0.0,
+        "reduction": [
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 2,
+            "relative_error": 0.00023664276084991325,
+            "rho_bound": 0.008264462809917356
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 3,
+            "relative_error": 3.168881142188664e-16,
+            "rho_bound": 6.830134553650708e-05
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 2,
+            "relative_error": 0.005628517873212793,
+            "rho_bound": 0.1695501730103806
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 3,
+            "relative_error": 1.604632131450772e-16,
+            "rho_bound": 0.028747261167849997
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 2,
+            "relative_error": 0.0003242315059698686,
+            "rho_bound": 0.010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 3,
+            "relative_error": 3.4660054844871095e-16,
+            "rho_bound": 0.00010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 2,
+            "relative_error": 0.06872904031823722,
+            "rho_bound": 0.48999999999999994
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 3,
+            "relative_error": 9.791387727752418e-17,
+            "rho_bound": 0.24009999999999995
+          }
+        ]
+      }
+    },
+    {
+      "depth": 2,
+      "physical_coarse": 3,
+      "physical_aux": 6,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6
+      ],
+      "minimum_real_time_auxiliary_state": 12,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ],
+      "floating": {
+        "poles": [
+          69.49936129144842,
+          73.00484232856769,
+          74.3630225372347,
+          115.29324903451153,
+          168.59298002692987,
+          303.74000603384735
+        ],
+        "total_residue_weight": 0.0011865038290376447,
+        "min_nonzero_residue": 3.138050336677703e-05,
+        "sequential_schur_error": 1.962615573354719e-17,
+        "reduction": [
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0002410244561354338,
+            "rho_bound": 0.008264462809917356
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.2659223537650452e-16,
+            "rho_bound": 6.830134553650708e-05
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 6,
+            "relative_error": 1.938207676340176e-16,
+            "rho_bound": 5.644739300537775e-07
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 6,
+            "relative_error": 1.2983871706938565e-16,
+            "rho_bound": 4.665073802097335e-09
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.00668450460835375,
+            "rho_bound": 0.1695501730103806
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 2.00767346820473e-16,
+            "rho_bound": 0.028747261167849997
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 6,
+            "relative_error": 3.260572098634152e-16,
+            "rho_bound": 0.004874103104583563
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 6,
+            "relative_error": 1.244562395575603e-16,
+            "rho_bound": 0.0008264050246525763
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.00030978371358862856,
+            "rho_bound": 0.010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 4.61068852756135e-16,
+            "rho_bound": 0.00010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 6,
+            "relative_error": 1.976693227556045e-16,
+            "rho_bound": 1.0000000000000004e-06
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 6,
+            "relative_error": 3.842958548310878e-16,
+            "rho_bound": 1.0000000000000005e-08
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.051944766974738384,
+            "rho_bound": 0.48999999999999994
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 3.171293200021103e-16,
+            "rho_bound": 0.24009999999999995
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 6,
+            "relative_error": 2.078834369792166e-16,
+            "rho_bound": 0.11764899999999996
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 6,
+            "relative_error": 3.9949087676293536e-16,
+            "rho_bound": 0.05764800999999997
+          }
+        ]
+      }
+    },
+    {
+      "depth": 3,
+      "physical_coarse": 3,
+      "physical_aux": 9,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9
+      ],
+      "minimum_real_time_auxiliary_state": 18,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 4,
+      "physical_coarse": 3,
+      "physical_aux": 12,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "minimum_real_time_auxiliary_state": 24,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ],
+      "floating": {
+        "poles": [
+          68.42641635050639,
+          70.17739912074704,
+          72.7314949394598,
+          74.6644925662742,
+          107.65277309528757,
+          122.83937580605635,
+          133.43313624630034,
+          173.49513097868592,
+          242.78763960857694,
+          286.08669377016037,
+          429.1285142576308,
+          676.290228509493
+        ],
+        "total_residue_weight": 0.0022481449515811274,
+        "min_nonzero_residue": 4.689767224321196e-06,
+        "sequential_schur_error": 2.619375006920454e-17,
+        "reduction": [
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.00033144484390630765,
+            "rho_bound": 0.008264462809917356
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.0495035455619257e-07,
+            "rho_bound": 6.830134553650708e-05
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 6.0787784489553985e-12,
+            "rho_bound": 5.644739300537775e-07
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 3.6272005215582215e-16,
+            "rho_bound": 4.665073802097335e-09
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 12,
+            "relative_error": 2.2059314742303005e-16,
+            "rho_bound": 3.855432894295319e-11
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.00917574315109022,
+            "rho_bound": 0.1695501730103806
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 7.464314489300491e-05,
+            "rho_bound": 0.028747261167849997
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 1.583965610915472e-07,
+            "rho_bound": 0.004874103104583563
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 2.455440009430787e-16,
+            "rho_bound": 0.0008264050246525763
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 12,
+            "relative_error": 3.274200301947147e-16,
+            "rho_bound": 0.00014011711490649216
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.00042628596730102074,
+            "rho_bound": 0.010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.7674734583610264e-07,
+            "rho_bound": 0.00010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 1.153846793985039e-11,
+            "rho_bound": 1.0000000000000004e-06
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 2.248187224110067e-16,
+            "rho_bound": 1.0000000000000005e-08
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 12,
+            "relative_error": 6.976182237962958e-16,
+            "rho_bound": 1.0000000000000006e-10
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.07099138645737658,
+            "rho_bound": 0.48999999999999994
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 0.004422314127511976,
+            "rho_bound": 0.24009999999999995
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 2.910304205393584e-05,
+            "rho_bound": 0.11764899999999996
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 2.886307674106085e-16,
+            "rho_bound": 0.05764800999999997
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 12,
+            "relative_error": 4.909756379379452e-16,
+            "rho_bound": 0.028247524899999984
+          }
+        ]
+      }
+    },
+    {
+      "depth": 5,
+      "physical_coarse": 3,
+      "physical_aux": 15,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "minimum_real_time_auxiliary_state": 30,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 6,
+      "physical_coarse": 3,
+      "physical_aux": 18,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18
+      ],
+      "minimum_real_time_auxiliary_state": 36,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ],
+      "floating": {
+        "poles": [
+          68.12625327552259,
+          69.82060459266319,
+          72.47876322578637,
+          72.86711461386126,
+          75.819664999573,
+          105.91957100501303,
+          118.2839241934523,
+          133.33265573541917,
+          142.99672902167904,
+          162.84172218022607,
+          176.5677852571155,
+          226.20430426604375,
+          285.0791674056914,
+          429.12407864762463,
+          473.2024629511657,
+          495.08636192490667,
+          673.7653394274871,
+          680.2514172652275
+        ],
+        "total_residue_weight": 0.0028648065115488915,
+        "min_nonzero_residue": 2.5381797781891075e-06,
+        "sequential_schur_error": 4.4565853017184997e-17,
+        "reduction": [
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.00040537099503540255,
+            "rho_bound": 0.008264462809917356
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.1304136250267652e-07,
+            "rho_bound": 6.830134553650708e-05
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 2.5543109866137438e-11,
+            "rho_bound": 5.644739300537775e-07
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 5.478866995464293e-15,
+            "rho_bound": 4.665073802097335e-09
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 2.9579498549401365e-16,
+            "rho_bound": 3.855432894295319e-11
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.011311156572797278,
+            "rho_bound": 0.1695501730103806
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 8.184447448175858e-05,
+            "rho_bound": 0.028747261167849997
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 6.45284319696861e-07,
+            "rho_bound": 0.004874103104583563
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 4.3084084818155434e-09,
+            "rho_bound": 0.0008264050246525763
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 3.668193789034941e-11,
+            "rho_bound": 0.00014011711490649216
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0005201936106794616,
+            "rho_bound": 0.010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.8927301514088583e-07,
+            "rho_bound": 0.00010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 4.911612041319949e-11,
+            "rho_bound": 1.0000000000000004e-06
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 1.291455623219714e-14,
+            "rho_bound": 1.0000000000000005e-08
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 3.519530843189184e-16,
+            "rho_bound": 1.0000000000000006e-10
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0856572695907756,
+            "rho_bound": 0.48999999999999994
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 0.0047130541654642165,
+            "rho_bound": 0.24009999999999995
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 0.00011808704231883417,
+            "rho_bound": 0.11764899999999996
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 4.5161836105365705e-06,
+            "rho_bound": 0.05764800999999997
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 2.3763776684310668e-07,
+            "rho_bound": 0.028247524899999984
+          }
+        ]
+      }
+    },
+    {
+      "depth": 7,
+      "physical_coarse": 3,
+      "physical_aux": 21,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      "minimum_real_time_auxiliary_state": 42,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 8,
+      "physical_coarse": 3,
+      "physical_aux": 24,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+      ],
+      "minimum_real_time_auxiliary_state": 48,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ],
+      "floating": {
+        "poles": [
+          67.91670581519675,
+          69.51350444779139,
+          72.1269694120209,
+          72.79804682551628,
+          75.80189494455765,
+          105.4383447657346,
+          117.42734916986556,
+          132.96124177682097,
+          133.79576217366827,
+          142.98972324762343,
+          144.1889773254275,
+          162.57191701395226,
+          175.58870950486175,
+          226.16408155497962,
+          277.73939736527194,
+          418.6185802465538,
+          473.1901043573217,
+          492.62623520947307,
+          497.3342096974118,
+          511.8983309655416,
+          537.2997883980006,
+          677.7939774527895,
+          1001.2676919301749,
+          1718.541014118889
+        ],
+        "total_residue_weight": 0.0033219900379934516,
+        "min_nonzero_residue": 5.142307693392797e-07,
+        "sequential_schur_error": 4.96749206466014e-17,
+        "reduction": [
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0005461427066861922,
+            "rho_bound": 0.008264462809917356
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.7448970903514488e-07,
+            "rho_bound": 6.830134553650708e-05
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 3.957825181343031e-11,
+            "rho_bound": 5.644739300537775e-07
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 8.091104967115339e-15,
+            "rho_bound": 4.665073802097335e-09
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 3.1306155603924794e-16,
+            "rho_bound": 3.855432894295319e-11
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.015347150813176603,
+            "rho_bound": 0.1695501730103806
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 0.00013462875438789918,
+            "rho_bound": 0.028747261167849997
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 1.0465074812770443e-06,
+            "rho_bound": 0.004874103104583563
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 6.868123691513824e-09,
+            "rho_bound": 0.0008264050246525763
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 8.377379774939096e-11,
+            "rho_bound": 0.00014011711490649216
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0006968488749927426,
+            "rho_bound": 0.010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 2.8298536213992956e-07,
+            "rho_bound": 0.00010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 7.456497174677776e-11,
+            "rho_bound": 1.0000000000000004e-06
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 1.8376619528187473e-14,
+            "rho_bound": 1.0000000000000005e-08
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 4.502192926626483e-16,
+            "rho_bound": 1.0000000000000006e-10
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.10851652889542476,
+            "rho_bound": 0.48999999999999994
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 0.005904286560764174,
+            "rho_bound": 0.24009999999999995
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 0.00015969634909883225,
+            "rho_bound": 0.11764899999999996
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 5.721648698702249e-06,
+            "rho_bound": 0.05764800999999997
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 4.5659586251104634e-07,
+            "rho_bound": 0.028247524899999984
+          }
+        ]
+      }
+    },
+    {
+      "depth": 9,
+      "physical_coarse": 3,
+      "physical_aux": 27,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27
+      ],
+      "minimum_real_time_auxiliary_state": 54,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 10,
+      "physical_coarse": 3,
+      "physical_aux": 30,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30
+      ],
+      "minimum_real_time_auxiliary_state": 60,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 11,
+      "physical_coarse": 3,
+      "physical_aux": 33,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33
+      ],
+      "minimum_real_time_auxiliary_state": 66,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 12,
+      "physical_coarse": 3,
+      "physical_aux": 36,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36
+      ],
+      "minimum_real_time_auxiliary_state": 72,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ],
+      "floating": {
+        "poles": [
+          67.8616562748511,
+          69.3345017292264,
+          72.11269013032317,
+          72.7282863488167,
+          75.68665666438328,
+          76.69994834684887,
+          105.37110263009447,
+          116.43085819452965,
+          132.95513350163426,
+          133.79479662260172,
+          142.9706704988052,
+          144.08652966213563,
+          155.15533402879188,
+          159.2584217688767,
+          160.28559279364393,
+          164.82503615916482,
+          170.82886066629518,
+          225.9684646916685,
+          275.2760991396733,
+          413.53734112456027,
+          469.49408800195675,
+          477.60813618426806,
+          495.33163567632363,
+          499.31465711022344,
+          522.5621720782581,
+          677.681108174904,
+          715.5062759736476,
+          832.5337306614732,
+          1022.5710796105533,
+          1314.200730421919,
+          1780.541195777702,
+          2058.5960969213575,
+          2538.1525536650643,
+          3661.4078403919393,
+          4398.546199350872,
+          5341.555830271539
+        ],
+        "total_residue_weight": 0.0035386737518405204,
+        "min_nonzero_residue": 3.0591523605991965e-08,
+        "sequential_schur_error": 1.442222014787673e-16,
+        "reduction": [
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0005616958025865792,
+            "rho_bound": 0.008264462809917356
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 1.972259494590647e-07,
+            "rho_bound": 6.830134553650708e-05
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 4.391830278817425e-11,
+            "rho_bound": 5.644739300537775e-07
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 1.0464567770903574e-14,
+            "rho_bound": 4.665073802097335e-09
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 2.352544167547857e-16,
+            "rho_bound": 3.855432894295319e-11
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.01576335605230316,
+            "rho_bound": 0.1695501730103806
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 0.00015635200225213417,
+            "rho_bound": 0.028747261167849997
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 1.1812830690275975e-06,
+            "rho_bound": 0.004874103104583563
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 9.115304689659912e-09,
+            "rho_bound": 0.0008264050246525763
+          },
+          {
+            "sign": -1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 1.8493156472968776e-10,
+            "rho_bound": 0.00014011711490649216
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.0007168240964599506,
+            "rho_bound": 0.010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 3.160663457625157e-07,
+            "rho_bound": 0.00010000000000000002
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 8.230484175145497e-11,
+            "rho_bound": 1.0000000000000004e-06
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 2.4365336785339375e-14,
+            "rho_bound": 1.0000000000000005e-08
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.1,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 1.4316474777979849e-16,
+            "rho_bound": 1.0000000000000006e-10
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 1,
+            "aux_dim": 3,
+            "relative_error": 0.11140828944185552,
+            "rho_bound": 0.48999999999999994
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 2,
+            "aux_dim": 6,
+            "relative_error": 0.0062551727239096334,
+            "rho_bound": 0.24009999999999995
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 3,
+            "aux_dim": 9,
+            "relative_error": 0.00017592101255016265,
+            "rho_bound": 0.11764899999999996
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 4,
+            "aux_dim": 12,
+            "relative_error": 7.2540695212128835e-06,
+            "rho_bound": 0.05764800999999997
+          },
+          {
+            "sign": 1,
+            "frequency_fraction": 0.7,
+            "steps": 5,
+            "aux_dim": 15,
+            "relative_error": 8.259174899057651e-07,
+            "rho_bound": 0.028247524899999984
+          }
+        ]
+      }
+    },
+    {
+      "depth": 13,
+      "physical_coarse": 3,
+      "physical_aux": 39,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39
+      ],
+      "minimum_real_time_auxiliary_state": 78,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 14,
+      "physical_coarse": 3,
+      "physical_aux": 42,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42
+      ],
+      "minimum_real_time_auxiliary_state": 84,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 15,
+      "physical_coarse": 3,
+      "physical_aux": 45,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "minimum_real_time_auxiliary_state": 90,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 16,
+      "physical_coarse": 3,
+      "physical_aux": 48,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45,
+        48
+      ],
+      "minimum_real_time_auxiliary_state": 96,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 17,
+      "physical_coarse": 3,
+      "physical_aux": 51,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45,
+        48,
+        51
+      ],
+      "minimum_real_time_auxiliary_state": 102,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    },
+    {
+      "depth": 18,
+      "physical_coarse": 3,
+      "physical_aux": 54,
+      "prime": 10007,
+      "krylov_rank_growth": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        39,
+        42,
+        45,
+        48,
+        51,
+        54
+      ],
+      "minimum_real_time_auxiliary_state": 108,
+      "coarse_mass_mod_p": [
+        [
+          7130,
+          4524,
+          4524
+        ],
+        [
+          4524,
+          7130,
+          4524
+        ],
+        [
+          4524,
+          4524,
+          7130
+        ]
+      ],
+      "coarse_stiffness_mod_p": [
+        [
+          6672,
+          0,
+          0
+        ],
+        [
+          0,
+          6672,
+          0
+        ],
+        [
+          0,
+          0,
+          6672
+        ]
+      ]
+    }
+  ],
+  "cube": {
+    "integrals": [
+      {
+        "k": 1,
+        "sine": "2/pi",
+        "linear_cosine": "-2/pi**2"
+      },
+      {
+        "k": 2,
+        "sine": "0",
+        "linear_cosine": "0"
+      },
+      {
+        "k": 3,
+        "sine": "2/(3*pi)",
+        "linear_cosine": "-2/(9*pi**2)"
+      },
+      {
+        "k": 4,
+        "sine": "0",
+        "linear_cosine": "0"
+      },
+      {
+        "k": 5,
+        "sine": "2/(5*pi)",
+        "linear_cosine": "-2/(25*pi**2)"
+      },
+      {
+        "k": 6,
+        "sine": "0",
+        "linear_cosine": "0"
+      },
+      {
+        "k": 7,
+        "sine": "2/(7*pi)",
+        "linear_cosine": "-2/(49*pi**2)"
+      },
+      {
+        "k": 8,
+        "sine": "0",
+        "linear_cosine": "0"
+      },
+      {
+        "k": 9,
+        "sine": "2/(9*pi)",
+        "linear_cosine": "-2/(81*pi**2)"
+      },
+      {
+        "k": 10,
+        "sine": "0",
+        "linear_cosine": "0"
+      },
+      {
+        "k": 11,
+        "sine": "2/(11*pi)",
+        "linear_cosine": "-2/(121*pi**2)"
+      },
+      {
+        "k": 12,
+        "sine": "0",
+        "linear_cosine": "0"
+      }
+    ],
+    "examples": [
+      {
+        "n": 1,
+        "m": 1,
+        "pole_over_pi2": 2,
+        "residue_times_pi6": "128"
+      },
+      {
+        "n": 1,
+        "m": 3,
+        "pole_over_pi2": 10,
+        "residue_times_pi6": "128/45"
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "pole_over_pi2": 26,
+        "residue_times_pi6": "128/325"
+      },
+      {
+        "n": 1,
+        "m": 9,
+        "pole_over_pi2": 82,
+        "residue_times_pi6": "128/3321"
+      },
+      {
+        "n": 1,
+        "m": 101,
+        "pole_over_pi2": 10202,
+        "residue_times_pi6": "128/52035301"
+      },
+      {
+        "n": 3,
+        "m": 9,
+        "pole_over_pi2": 90,
+        "residue_times_pi6": "128/32805"
+      },
+      {
+        "n": 2,
+        "m": 3,
+        "pole_over_pi2": 13,
+        "residue_times_pi6": "0"
+      }
+    ],
+    "scope": "Continuum unit cube natural curl boundary condition and Gauss transverse projection. Infinite distinct positive residues for n=1, m odd, no assertion of spectral convergence of the skinny nested tetra meshes."
+  }
+}

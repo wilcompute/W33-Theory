@@ -1,0 +1,236 @@
+{
+  "exact_coercivity_witness": {
+    "mean_quartic_exponents": [
+      "0",
+      "11/20",
+      "11/20",
+      "11/20",
+      "21/20",
+      "13/10"
+    ],
+    "cubic_plane_target": [
+      "1/3",
+      "53/60",
+      "53/60",
+      "53/60",
+      "83/60",
+      "49/30"
+    ],
+    "pure_cube_pair_probabilities": {
+      "(0, 1)": "1/720",
+      "(0, 2)": "1/720",
+      "(0, 3)": "1/720",
+      "(0, 4)": "31/720",
+      "(0, 5)": "23/360",
+      "(1, 2)": "17/360",
+      "(1, 3)": "17/360",
+      "(1, 4)": "4/45",
+      "(1, 5)": "79/720",
+      "(2, 3)": "17/360",
+      "(2, 4)": "4/45",
+      "(2, 5)": "79/720",
+      "(3, 4)": "4/45",
+      "(3, 5)": "79/720",
+      "(4, 5)": "109/720"
+    },
+    "rational_lift_probabilities": {
+      "(0, 1)": "1/720",
+      "(0, 2)": "0",
+      "(0, 3)": "1/360",
+      "(0, 4)": "31/720",
+      "(0, 5)": "23/360",
+      "(1, 2)": "49/360",
+      "(1, 3)": "17/360",
+      "(1, 4)": "0",
+      "(1, 5)": "79/720",
+      "(2, 3)": "17/360",
+      "(2, 4)": "4/45",
+      "(2, 5)": "1/45",
+      "(3, 4)": "4/45",
+      "(3, 5)": "13/120",
+      "(4, 5)": "173/720"
+    }
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 2.6645352591003757e-15,
+      "Hessian_minimum": 1.7019390644939647,
+      "scales": [
+        1.8242109145503178,
+        0.9873984740815065,
+        1.1678553849079947,
+        1.3452190511604412,
+        0.9063376379055069,
+        0.38990643793872415
+      ],
+      "scale_spread": 4.678586289044558,
+      "diagonal_covariance_error": 2.786659791809143e-14,
+      "plane_basis_error": 6.661338147750939e-16,
+      "flat_charm_ratio": 0.4300259665712635,
+      "joint_balanced_charm_ratio": 0.6673892997342309,
+      "zero_up_ratio": 4.04007422559899e-17
+    },
+    {
+      "seed": 1,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 2.220446049250313e-15,
+      "Hessian_minimum": 3.0118725041702272,
+      "scales": [
+        1.3621306658303436,
+        1.2160302929383766,
+        1.0827748236252421,
+        1.0431008671833597,
+        0.7975845234075535,
+        0.6701864793499472
+      ],
+      "scale_spread": 2.03246515380548,
+      "diagonal_covariance_error": 2.975952817507732e-13,
+      "plane_basis_error": 3.8163916471489756e-16,
+      "flat_charm_ratio": 0.3664297840918467,
+      "joint_balanced_charm_ratio": 0.527506161444421,
+      "zero_up_ratio": 1.452621008699145e-17
+    },
+    {
+      "seed": 2,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 1.1097789354153065e-12,
+      "Hessian_minimum": 2.6074541482899036,
+      "scales": [
+        1.4205911385538827,
+        1.1293538812705388,
+        0.9238730670626443,
+        0.9863305521016776,
+        0.9190133612679348,
+        0.744293509797577
+      ],
+      "scale_spread": 1.9086437270428922,
+      "diagonal_covariance_error": 2.7489122089718876e-13,
+      "plane_basis_error": 4.996003610813204e-16,
+      "flat_charm_ratio": 0.18239576905726812,
+      "joint_balanced_charm_ratio": 0.21827964463218097,
+      "zero_up_ratio": 1.3322468384847551e-18
+    },
+    {
+      "seed": 3,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 1.7763568394002505e-15,
+      "Hessian_minimum": 1.684791013056964,
+      "scales": [
+        1.5499460970945707,
+        0.7490519277246562,
+        0.7945834635253033,
+        1.6320448403774015,
+        0.8530048929455555,
+        0.7786608642608039
+      ],
+      "scale_spread": 2.1788140180547324,
+      "diagonal_covariance_error": 4.440892098500626e-16,
+      "plane_basis_error": 6.106226635438361e-16,
+      "flat_charm_ratio": 0.31630919896834664,
+      "joint_balanced_charm_ratio": 0.48875839382406994,
+      "zero_up_ratio": 4.876837378083853e-17
+    },
+    {
+      "seed": 4,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 3.774758283725532e-15,
+      "Hessian_minimum": 2.6248610927698324,
+      "scales": [
+        1.2386502346684085,
+        1.0265281999016238,
+        1.3720110066850313,
+        0.9678230185152604,
+        0.8512633489483302,
+        0.6957655934734013
+      ],
+      "scale_spread": 1.9719443150899105,
+      "diagonal_covariance_error": 3.8941072588727366e-14,
+      "plane_basis_error": 5.551115123125783e-16,
+      "flat_charm_ratio": 0.7505919206870417,
+      "joint_balanced_charm_ratio": 0.7907036485126686,
+      "zero_up_ratio": 2.323138373301119e-17
+    },
+    {
+      "seed": 5,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 2.6645352591003757e-15,
+      "Hessian_minimum": 2.171806954450193,
+      "scales": [
+        1.3899266652077709,
+        1.438565716683699,
+        0.869976933354072,
+        0.9861955677621862,
+        0.6991601876429195,
+        0.8337405656461119
+      ],
+      "scale_spread": 2.0575624043090026,
+      "diagonal_covariance_error": 6.106226635438361e-16,
+      "plane_basis_error": 2.7755575615628914e-16,
+      "flat_charm_ratio": 0.25834870025263634,
+      "joint_balanced_charm_ratio": 0.8083355243112733,
+      "zero_up_ratio": 4.765358609667062e-18
+    },
+    {
+      "seed": 6,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 3.952393967665557e-14,
+      "Hessian_minimum": 1.6439306881302431,
+      "scales": [
+        1.506952394623692,
+        1.0794770000920115,
+        1.0024039979556334,
+        0.838164304162228,
+        0.9893781457064925,
+        0.7395249135108961
+      ],
+      "scale_spread": 2.0377303956798865,
+      "diagonal_covariance_error": 1.454392162258955e-14,
+      "plane_basis_error": 3.3306690738754696e-16,
+      "flat_charm_ratio": 0.333314810243442,
+      "joint_balanced_charm_ratio": 0.5874993846696204,
+      "zero_up_ratio": 6.365384839282183e-17
+    },
+    {
+      "seed": 7,
+      "pure_cube_nonzero_minors": 15,
+      "balance_gradient": 1.7763568394002505e-15,
+      "Hessian_minimum": 1.3607236530128393,
+      "scales": [
+        1.889554902335089,
+        1.1517356075505616,
+        1.1467415746080907,
+        0.8413559874068859,
+        0.8807120156167476,
+        0.5407648093502286
+      ],
+      "scale_spread": 3.4942268240522854,
+      "diagonal_covariance_error": 1.7763568394002505e-15,
+      "plane_basis_error": 3.0531133177191805e-16,
+      "flat_charm_ratio": 0.07630166928810146,
+      "joint_balanced_charm_ratio": 0.14195332404439454,
+      "zero_up_ratio": 1.0422784294314771e-17
+    },
+    {
+      "seed": "rational_lift16960",
+      "pure_cube_nonzero_minors": 13,
+      "balance_gradient": 1.7985612998927536e-13,
+      "Hessian_minimum": 1.8218996402143781,
+      "scales": [
+        1.1625075748549754,
+        0.8785114095922836,
+        1.0324872263251899,
+        1.0951071140294841,
+        1.10856714697355,
+        0.781184308046452
+      ],
+      "scale_spread": 1.4881348266737693,
+      "diagonal_covariance_error": 6.872280522429719e-14,
+      "plane_basis_error": 3.885780586188048e-16
+    }
+  ],
+  "minimum_joint_charm_ratio": 0.14195332404439454,
+  "maximum_joint_charm_ratio": 0.8083355243112733,
+  "scope": "Tracefree diagonal joint norm of quartic tensor and dual cubic-plane Pluecker tensor; no fitted coefficients; not full GIT metric nor physical CY/HYM."
+}

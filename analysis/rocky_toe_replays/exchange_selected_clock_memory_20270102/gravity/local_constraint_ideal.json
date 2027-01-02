@@ -1,0 +1,103 @@
+{
+  "scope": "Actual physical Maxwell Whitney positive local energy pieces. Modular full rank proves real symplectic Lie/derived ideal rank. Independent clocks P_i+H_i with time independent H_i and no compensating shift/geometry fields cannot form a first-class algebra; not a theorem for general discrete gravity.",
+  "cases": [
+    {
+      "tag": "centroid",
+      "vertices": 5,
+      "tetrahedra": 4,
+      "physical_q": 6,
+      "independent_clock_constraints": 4,
+      "nonzero_initial_bracket_pairs": 6,
+      "full_symplectic_lie_dim": 78,
+      "generated_rank": 78,
+      "generated_growth": [
+        4,
+        10,
+        30,
+        60,
+        78
+      ],
+      "commutator_ideal_rank": 78,
+      "ideal_growth": [
+        6,
+        26,
+        56,
+        78
+      ],
+      "prime": 10007
+    },
+    {
+      "tag": "offcenter",
+      "vertices": 5,
+      "tetrahedra": 4,
+      "physical_q": 6,
+      "independent_clock_constraints": 4,
+      "nonzero_initial_bracket_pairs": 6,
+      "full_symplectic_lie_dim": 78,
+      "generated_rank": 78,
+      "generated_growth": [
+        4,
+        10,
+        30,
+        60,
+        78
+      ],
+      "commutator_ideal_rank": 78,
+      "ideal_growth": [
+        6,
+        26,
+        56,
+        78
+      ],
+      "prime": 10007
+    },
+    {
+      "tag": "asymmetric",
+      "vertices": 5,
+      "tetrahedra": 4,
+      "physical_q": 6,
+      "independent_clock_constraints": 4,
+      "nonzero_initial_bracket_pairs": 6,
+      "full_symplectic_lie_dim": 78,
+      "generated_rank": 78,
+      "generated_growth": [
+        4,
+        10,
+        30,
+        60,
+        78
+      ],
+      "commutator_ideal_rank": 78,
+      "ideal_growth": [
+        6,
+        26,
+        56,
+        78
+      ],
+      "prime": 10007
+    },
+    {
+      "tag": "two nested insertions",
+      "vertices": 6,
+      "tetrahedra": 7,
+      "physical_q": 9,
+      "independent_clock_constraints": 7,
+      "nonzero_initial_bracket_pairs": 21,
+      "full_symplectic_lie_dim": 171,
+      "generated_rank": 171,
+      "generated_growth": [
+        7,
+        28,
+        111,
+        171
+      ],
+      "commutator_ideal_rank": 171,
+      "ideal_growth": [
+        21,
+        111,
+        171
+      ],
+      "prime": 10007
+    }
+  ]
+}

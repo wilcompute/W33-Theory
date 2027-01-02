@@ -1,0 +1,121 @@
+{
+  "scope": "Uniform all-Wx=0 RK ground (including components and all transverse windings) in thin Lx1x1 quotient; no bulk photon conclusion; weighted spectrum includes exact zero modes",
+  "small_checks": [
+    {
+      "L": 2,
+      "states": 325,
+      "components": 37,
+      "variance": 0.2923076923076923,
+      "fsum_K": 0.639999999999997,
+      "zero_energy_fraction": 0.007827260458839407
+    },
+    {
+      "L": 3,
+      "states": 5625,
+      "components": 49,
+      "variance": 0.2888888888889017,
+      "fsum_K": 0.4906666666667779,
+      "zero_energy_fraction": 2.696367820648291e-32
+    },
+    {
+      "L": 4,
+      "states": 100625,
+      "components": 195,
+      "variance": 0.2894409937888199,
+      "fsum_K": 0.32596273291885125,
+      "zero_energy_fraction": 3.355215088407228e-33
+    }
+  ],
+  "finite": [
+    {
+      "L": 2,
+      "states": "325",
+      "variance": 0.2923076923076923,
+      "flippability": 0.32,
+      "fsum_K": 0.64,
+      "mean_spectral_energy_bound_K": 2.1894736842105265,
+      "bound_over_q_squared": 0.22184006523796063
+    },
+    {
+      "L": 3,
+      "states": "5625",
+      "variance": 0.28888888888888886,
+      "flippability": 0.32711111111111113,
+      "fsum_K": 0.49066666666666664,
+      "mean_spectral_energy_bound_K": 1.698461538461538,
+      "bound_over_q_squared": 0.3872028002577954
+    },
+    {
+      "L": 4,
+      "states": "100625",
+      "variance": 0.2894409937888199,
+      "flippability": 0.32596273291925465,
+      "fsum_K": 0.3259627329192546,
+      "mean_spectral_energy_bound_K": 1.1261802575107294,
+      "bound_over_q_squared": 0.4564236667424794
+    },
+    {
+      "L": 8,
+      "states": "10112890625",
+      "variance": 0.28936614005948474,
+      "flippability": 0.3261184286762718,
+      "fsum_K": 0.09551787628937855,
+      "mean_spectral_energy_bound_K": 0.3300934804249835,
+      "bound_over_q_squared": 0.5351273943884509
+    },
+    {
+      "L": 16,
+      "states": "102270478668212890625",
+      "variance": 0.28936609374093447,
+      "flippability": 0.32611852501885635,
+      "fsum_K": 0.024824294581164977,
+      "mean_spectral_energy_bound_K": 0.08578853956327666,
+      "bound_over_q_squared": 0.5563005677759177
+    },
+    {
+      "L": 32,
+      "states": "10459250807022336148656904697418212890625",
+      "variance": 0.28936609374091676,
+      "flippability": 0.32611852501889316,
+      "fsum_K": 0.006266276013550114,
+      "mean_spectral_energy_bound_K": 0.021655184035350765,
+      "bound_over_q_squared": 0.5616969928843254
+    },
+    {
+      "L": 64,
+      "states": "109395927444197390010730499092111018253660470467281129458569921553134918212890625",
+      "variance": 0.28936609374091676,
+      "flippability": 0.32611852501889316,
+      "fsum_K": 0.0015703498352259548,
+      "mean_spectral_energy_bound_K": 0.005426861920567527,
+      "bound_over_q_squared": 0.5630526190135627
+    },
+    {
+      "L": 128,
+      "states": "11967468941376099699720127083053305837887528027851147053913731206801904537515397319842311733035843699355391585266301089120200007442917922162450850009918212890625",
+      "variance": 0.28936609374091676,
+      "flippability": 0.32611852501889316,
+      "fsum_K": 0.00039282404568983555,
+      "mean_spectral_energy_bound_K": 0.001357533084168284,
+      "bound_over_q_squared": 0.5633919341427257
+    },
+    {
+      "L": 256,
+      "states": "143220312862801584431381545502156299884460721118066917696222695863119133133251892953007475788261216351920811591978413197176571721516743650621712414784036034052629693098840678365720145554549586164721226289559450165558567978328212954101420923782285228666480060997442958063659152454817624633420791724347509443759918212890625",
+      "variance": 0.28936609374091676,
+      "flippability": 0.32611852501889316,
+      "fsum_K": 9.822080255713717e-05,
+      "mean_spectral_energy_bound_K": 0.0003394343866876087,
+      "bound_over_q_squared": 0.5634767884795822
+    }
+  ],
+  "infinite": {
+    "transfer_per_site": "15/2 + 5*sqrt(17)/2",
+    "variance_exact": "7/20 - sqrt(17)/68",
+    "variance": 0.28936609374091676,
+    "flippability_exact": "13*sqrt(17)/425 + 1/5",
+    "flippability": 0.32611852501889316,
+    "mean_energy_coefficient_exact": "29*sqrt(17)/505 + 33/101",
+    "mean_energy_coefficient": 0.5635050755305191
+  }
+}

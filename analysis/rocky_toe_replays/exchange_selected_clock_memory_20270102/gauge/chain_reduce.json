@@ -1,0 +1,324 @@
+{
+  "integer_local": [
+    {
+      "d": 1,
+      "squares": 1,
+      "axis_faces": 1,
+      "ordinary_face_classes": 0,
+      "duplicate_local_2cycle_face_counts": {}
+    },
+    {
+      "d": 2,
+      "squares": 4,
+      "axis_faces": 2,
+      "ordinary_face_classes": 1,
+      "duplicate_local_2cycle_face_counts": {
+        "6": 1
+      }
+    },
+    {
+      "d": 3,
+      "squares": 9,
+      "axis_faces": 3,
+      "ordinary_face_classes": 3,
+      "duplicate_local_2cycle_face_counts": {
+        "6": 3
+      }
+    },
+    {
+      "d": 4,
+      "squares": 16,
+      "axis_faces": 4,
+      "ordinary_face_classes": 6,
+      "duplicate_local_2cycle_face_counts": {
+        "6": 6
+      }
+    },
+    {
+      "d": 5,
+      "squares": 25,
+      "axis_faces": 5,
+      "ordinary_face_classes": 10,
+      "duplicate_local_2cycle_face_counts": {
+        "6": 10
+      }
+    },
+    {
+      "d": 6,
+      "squares": 36,
+      "axis_faces": 6,
+      "ordinary_face_classes": 15,
+      "duplicate_local_2cycle_face_counts": {
+        "6": 15
+      }
+    }
+  ],
+  "finite_binary": [
+    {
+      "shape": [
+        2
+      ],
+      "vertices": 4,
+      "edges": 6,
+      "faces": 2,
+      "face_rank": 2,
+      "aug_rank": 2,
+      "H1_rank": 1,
+      "H2_rank": 0,
+      "pi_exists": true,
+      "pi_gauge_classes": 2
+    },
+    {
+      "shape": [
+        3
+      ],
+      "vertices": 6,
+      "edges": 9,
+      "faces": 3,
+      "face_rank": 3,
+      "aug_rank": 3,
+      "H1_rank": 1,
+      "H2_rank": 0,
+      "pi_exists": true,
+      "pi_gauge_classes": 2
+    },
+    {
+      "shape": [
+        4
+      ],
+      "vertices": 8,
+      "edges": 12,
+      "faces": 4,
+      "face_rank": 4,
+      "aug_rank": 4,
+      "H1_rank": 1,
+      "H2_rank": 0,
+      "pi_exists": true,
+      "pi_gauge_classes": 2
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "vertices": 8,
+      "edges": 20,
+      "faces": 16,
+      "face_rank": 11,
+      "aug_rank": 11,
+      "H1_rank": 2,
+      "H2_rank": 5,
+      "pi_exists": true,
+      "pi_gauge_classes": 4
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "vertices": 12,
+      "edges": 30,
+      "faces": 24,
+      "face_rank": 17,
+      "aug_rank": 17,
+      "H1_rank": 2,
+      "H2_rank": 7,
+      "pi_exists": true,
+      "pi_gauge_classes": 4
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "vertices": 18,
+      "edges": 45,
+      "faces": 36,
+      "face_rank": 26,
+      "aug_rank": 27,
+      "H1_rank": 2,
+      "H2_rank": 10,
+      "pi_exists": false,
+      "pi_gauge_classes": 0
+    },
+    {
+      "shape": [
+        4,
+        5
+      ],
+      "vertices": 40,
+      "edges": 100,
+      "faces": 80,
+      "face_rank": 59,
+      "aug_rank": 59,
+      "H1_rank": 2,
+      "H2_rank": 21,
+      "pi_exists": true,
+      "pi_gauge_classes": 4
+    },
+    {
+      "shape": [
+        3,
+        5
+      ],
+      "vertices": 30,
+      "edges": 75,
+      "faces": 60,
+      "face_rank": 44,
+      "aug_rank": 45,
+      "H1_rank": 2,
+      "H2_rank": 16,
+      "pi_exists": false,
+      "pi_gauge_classes": 0
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "vertices": 16,
+      "edges": 56,
+      "faces": 72,
+      "face_rank": 38,
+      "aug_rank": 38,
+      "H1_rank": 3,
+      "H2_rank": 34,
+      "pi_exists": true,
+      "pi_gauge_classes": 8
+    },
+    {
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "vertices": 24,
+      "edges": 84,
+      "faces": 108,
+      "face_rank": 58,
+      "aug_rank": 58,
+      "H1_rank": 3,
+      "H2_rank": 50,
+      "pi_exists": true,
+      "pi_gauge_classes": 8
+    },
+    {
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "vertices": 36,
+      "edges": 126,
+      "faces": 162,
+      "face_rank": 88,
+      "aug_rank": 89,
+      "H1_rank": 3,
+      "H2_rank": 74,
+      "pi_exists": false,
+      "pi_gauge_classes": 0
+    },
+    {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "vertices": 54,
+      "edges": 189,
+      "faces": 243,
+      "face_rank": 133,
+      "aug_rank": 134,
+      "H1_rank": 3,
+      "H2_rank": 110,
+      "pi_exists": false,
+      "pi_gauge_classes": 0
+    },
+    {
+      "shape": [
+        4,
+        3,
+        2
+      ],
+      "vertices": 48,
+      "edges": 168,
+      "faces": 216,
+      "face_rank": 118,
+      "aug_rank": 118,
+      "H1_rank": 3,
+      "H2_rank": 98,
+      "pi_exists": true,
+      "pi_gauge_classes": 8
+    },
+    {
+      "shape": [
+        3,
+        2,
+        5
+      ],
+      "vertices": 60,
+      "edges": 210,
+      "faces": 270,
+      "face_rank": 148,
+      "aug_rank": 149,
+      "H1_rank": 3,
+      "H2_rank": 122,
+      "pi_exists": false,
+      "pi_gauge_classes": 0
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "vertices": 48,
+      "edges": 216,
+      "faces": 384,
+      "face_rank": 165,
+      "aug_rank": 165,
+      "H1_rank": 4,
+      "H2_rank": 219,
+      "pi_exists": true,
+      "pi_gauge_classes": 16
+    },
+    {
+      "shape": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "vertices": 72,
+      "edges": 324,
+      "faces": 576,
+      "face_rank": 249,
+      "aug_rank": 250,
+      "H1_rank": 4,
+      "H2_rank": 327,
+      "pi_exists": false,
+      "pi_gauge_classes": 0
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "vertices": 64,
+      "edges": 352,
+      "faces": 800,
+      "face_rank": 284,
+      "aug_rank": 284,
+      "H1_rank": 5,
+      "H2_rank": 516,
+      "pi_exists": true,
+      "pi_gauge_classes": 32
+    }
+  ],
+  "scope": "Integer local elimination proof and independent finite mod-2 tests; no interacting photon claim"
+}

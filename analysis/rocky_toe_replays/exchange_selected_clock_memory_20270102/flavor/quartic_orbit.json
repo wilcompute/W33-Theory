@@ -1,0 +1,32 @@
+{
+  "multinomial_factors": [
+    4,
+    6,
+    12,
+    1,
+    4,
+    12,
+    4
+  ],
+  "algebra": {
+    "generic_residual_exponent_rank": 4,
+    "canonical_invariant": "d7^2/(b2*d4)",
+    "coordinate_invariant_conversion": [
+      "I1_b=4*I1_trace",
+      "I2_b=8/3*I2_trace"
+    ],
+    "one_ps_is_trace_free": true
+  },
+  "exact": {
+    "exact_orbit_transform_checks": 32,
+    "full_catalecticant_congruence_checks": 96,
+    "real_invariants": 16,
+    "complex_nonreal_invariants": 16
+  },
+  "covariant_metric": {
+    "transported_seed_checks": 32,
+    "max_singular_ratio_covariance_error": 4.884981308350689e-15,
+    "untransported_charm_ratio_factor_min": 0.0901808981374975,
+    "untransported_charm_ratio_factor_max": 1.825371724863997
+  }
+}
