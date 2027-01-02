@@ -596,3 +596,15 @@ for k, lab, col in (("ct", "charm / top", "#1f77e0"), ("colour", "lightest colou
 b35.set_ylim(1e-7, 1e3); b35.set_xlabel("second knob q"); b35.set_ylabel("compared with q = 1"); b35.legend(fontsize=8, frameon=False, loc="lower left")
 for x in (a35, b35): x.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(os.path.join(H, "fig_twoknobs.pdf")); fig.savefig(os.path.join(H, "fig_twoknobs.png"), dpi=110)
+
+# pass 13206: the ninth number and the tiny source
+v36 = json.load(open(D8 + "/toe_pass13206_vtd.json"))["rows"]; s36 = [x for x in json.load(open(D8 + "/toe_pass13206_source.json")) if x.get("rank") == 3 and x["ed"] > 0]
+fig, (a36, b36) = plt.subplots(1, 2, figsize=(10, 4.2)); q36 = [x for x in v36 if x["p"] == 1]
+for k, m, lab, col in (("ct", .003, "charm / top", "#1f77e0"), ("Vtd", .0086, "mixing top to down", "#eda100"), ("J", 3e-5, "matter antimatter number J", "#1baf7a")):
+    a36.loglog([x["q"] for x in q36], [x[k] / m for x in q36], "-o", lw=2, ms=6, color=col, label=lab)
+for k, lab, col, mk in (("db", "down / bottom", "#4a3aa7", "s"), ("Vtd", "mixing top to down", "#eda100", "o"), ("J", "matter antimatter number J", "#1baf7a", "o")):
+    b36.loglog([x["ed"] for x in s36], [x["median"][k] for x in s36], "-" + mk, lw=2, ms=6, color=col, label=lab)
+b36.axvline(np.exp(-2 * np.pi), color="#888888", lw=1, ls="--"); b36.text(np.exp(-2 * np.pi) * 1.1, .024, "exp(-2 pi)", fontsize=8, color="#444444")
+for x, t in ((a36, "second knob q"), (b36, "size of the tiny source (bottom = 1)")):
+    x.axhline(1, color="#444444", lw=1); x.set_xlabel(t); x.set_ylabel("computed / measured"); x.legend(fontsize=8, frameon=False, loc="lower left" if x is a36 else "upper left"); x.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(os.path.join(H, "fig_ninth.pdf")); fig.savefig(os.path.join(H, "fig_ninth.png"), dpi=110)

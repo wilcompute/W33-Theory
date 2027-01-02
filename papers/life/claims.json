@@ -22174,5 +22174,54 @@
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_dimer_memory_20270102/outside/cut_census.py",
   "kill": "A mismatch in the exact finite-field rank counts"
+ },
+ {
+  "id": "L3169",
+  "claim": "When the second knob q makes charm light like one over q the top to down mixing and the matter antimatter number fall like one over q squared so the two knob worlds fail at both",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13206_vtd.py",
+  "kill": "a member at large q with a top to down mixing near the measured one"
+ },
+ {
+  "id": "L3170",
+  "claim": "Worlds with complex numbers evolved to fit ten numbers reach a matter antimatter number of the right size with heavy coloured partners while charm stays several times too heavy",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13206_evolve.py",
+  "kill": "a member that fits all ten numbers"
+ },
+ {
+  "id": "L3171",
+  "claim": "None of the seventeen other allowed terms of the Higgs polynomial gives the up or down quark a small mass without extra light particles",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13206_first.py",
+  "kill": "one term that gives a small mass and keeps the particle list"
+ },
+ {
+  "id": "L3172",
+  "claim": "One small random complex source near two thousandths of the bottom mass brings the down mass and the top to down mixing and the matter antimatter number near their measured values together",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13206_source.py",
+  "kill": "the same draws with another outcome"
+ },
+ {
+  "id": "L3173",
+  "claim": "By charge counting strings on the simplest surfaces of this space may also produce the couplings that destroy the proton so a source of the needed size is excluded unless the sum over surfaces cancels",
+  "status": "conditional theorem and computed",
+  "evidence": "analysis/toe_pass13206_price.py",
+  "kill": "a zero of the string amplitude for three matter particles on every surface"
+ },
+ {
+  "id": "L3174",
+  "claim": "With random heavy partners the neutrinos of the best worlds have one large mixing but a mass ratio and second mixing that are typically too small",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13206_nu.py",
+  "kill": "the same calculation with the true lengths and partner masses"
+ },
+ {
+  "id": "L3175",
+  "claim": "With two loop running and split superpartners the forces miss by about a third of a unit at ten million GeV and the Higgs mass asks for scalar partners between about one hundred thousand and a few hundred million GeV",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13206_twoloop.py",
+  "kill": "an independent two loop code with a different gap"
  }
 ]
