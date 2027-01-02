@@ -6,33 +6,33 @@
       "neutral_states": 341,
       "charge_states": 57,
       "allowed_string_transitions": 48,
-      "pure_ring_neutral": -7.0335263275414235,
-      "pure_ring_dipole": -4.550084536827169,
-      "magnetic_only_dipole_cost": 2.483441790714254,
+      "pure_ring_neutral": -7.033526327541422,
+      "pure_ring_dipole": -4.550084536827171,
+      "magnetic_only_dipole_cost": 2.4834417907142505,
       "generated_single_charge_cost": 2.531267217630854,
-      "diagonal_charge_sector_gap": 7.545976225975962,
+      "diagonal_charge_sector_gap": 7.545976225975958,
       "controls": [
         {
-          "string_availability_conditional_neutral": 0.9999996807829505,
+          "string_availability_conditional_neutral": 0.9999996807829534,
           "schur_transfer_probability_upper": 0.9999935487764159,
           "t_over_J": 0.05,
           "tau_over_lambda": 2970.934343434343,
-          "ground": -2972.3311823843787,
-          "gap": 0.46795598623748447,
-          "transferred_charge_probability": 0.4995738745814218,
-          "mean_string_E": 0.00042608522398735133,
-          "hopping_expectation": -0.9999994380314731,
+          "ground": -2972.3311823843756,
+          "gap": 0.467955986236575,
+          "transferred_charge_probability": 0.49957387458142216,
+          "mean_string_E": 0.0004260852239876885,
+          "hopping_expectation": -0.9999994380314746,
           "density_spectrum": {
-            "variance": 0.24999981841712796,
-            "f_sum": 1485.4663369313748,
-            "mean": 5941.8696634925345,
-            "second_moment": 8826449.117368896
+            "variance": 0.24999981841712837,
+            "f_sum": 1485.4663369313764,
+            "mean": 5941.869663492531,
+            "second_moment": 8826449.117368897
           },
           "field_spectrum": {
-            "variance": 0.24999977425018113,
-            "f_sum": 1485.466402566574,
-            "mean": 5941.870975771482,
-            "second_moment": 8826450.481678246
+            "variance": 0.2499997742501815,
+            "f_sum": 1485.4664025665754,
+            "mean": 5941.87097577148,
+            "second_moment": 8826450.481678253
           }
         },
         {
@@ -40,68 +40,68 @@
           "schur_transfer_probability_upper": 0.9999741955803094,
           "t_over_J": 0.1,
           "tau_over_lambda": 1485.4671717171716,
-          "ground": -1486.8656808086696,
-          "gap": 0.4682308363753691,
-          "transferred_charge_probability": 0.49914750843287425,
-          "mean_string_E": 0.000852330115757353,
+          "ground": -1486.8656808086726,
+          "gap": 0.4682308363796892,
+          "transferred_charge_probability": 0.49914750843287453,
+          "mean_string_E": 0.0008523301157572099,
           "hopping_expectation": -0.9999977505906046,
           "density_spectrum": {
-            "variance": 0.249999273258128,
-            "f_sum": 742.7319151466804,
-            "mean": 2970.936297001946,
-            "second_moment": 2206610.960132672
+            "variance": 0.24999927325812807,
+            "f_sum": 742.7319151466813,
+            "mean": 2970.936297001949,
+            "second_moment": 2206610.960132677
           },
           "field_spectrum": {
             "variance": 0.24999909647801338,
-            "f_sum": 742.7320465541594,
-            "mean": 2970.9389234511905,
-            "second_moment": 2206612.325187466
+            "f_sum": 742.7320465541603,
+            "mean": 2970.938923451194,
+            "second_moment": 2206612.325187471
           }
         },
         {
-          "string_availability_conditional_neutral": 0.9999971177952813,
+          "string_availability_conditional_neutral": 0.9999971177952824,
           "schur_transfer_probability_upper": 0.9999419418353114,
           "t_over_J": 0.15,
           "tau_over_lambda": 990.3114478114479,
-          "ground": -991.7116281864529,
-          "gap": 0.46850576362828633,
-          "transferred_charge_probability": 0.49872090098296157,
-          "mean_string_E": 0.0012787342340858426,
-          "hopping_expectation": -0.9999949353639246,
+          "ground": -991.7116281864533,
+          "gap": 0.468505763624421,
+          "transferred_charge_probability": 0.4987209009829616,
+          "mean_string_E": 0.0012787342340860577,
+          "hopping_expectation": -0.999994935363925,
           "density_spectrum": {
-            "variance": 0.24999836390570465,
-            "f_sum": 495.1532161221817,
+            "variance": 0.24999836390570485,
+            "f_sum": 495.1532161221821,
             "mean": 1980.6258264511903,
-            "second_moment": 980715.0030491992
+            "second_moment": 980715.0030492002
           },
           "field_spectrum": {
-            "variance": 0.24999796589761392,
-            "f_sum": 495.1534134395986,
+            "variance": 0.24999796589761414,
+            "f_sum": 495.15341343959903,
             "mean": 1980.6297689733503,
-            "second_moment": 980716.3688491808
+            "second_moment": 980716.3688491813
           }
         },
         {
-          "string_availability_conditional_neutral": 0.9999948678265814,
+          "string_availability_conditional_neutral": 0.9999948678265843,
           "schur_transfer_probability_upper": 0.9998967899133822,
           "t_over_J": 0.2,
           "tau_over_lambda": 742.7335858585858,
-          "ground": -744.1354386626335,
-          "gap": 1.1072324854172848,
-          "transferred_charge_probability": 0.49829405165858803,
-          "mean_string_E": 0.001705297135252953,
-          "hopping_expectation": -0.9999909900238402,
+          "ground": -744.135438662635,
+          "gap": 0.46878076975986005,
+          "transferred_charge_probability": 0.4982940516585887,
+          "mean_string_E": 0.0017052971352530288,
+          "hopping_expectation": -0.9999909900238416,
           "density_spectrum": {
-            "variance": 0.2499970897402565,
-            "f_sum": 371.3634469233418,
-            "mean": 1485.4710801201056,
-            "second_moment": 551651.4164321482
+            "variance": 0.24999708974025683,
+            "f_sum": 371.3634469233427,
+            "mean": 1485.4710801201072,
+            "second_moment": 551651.4164321503
           },
           "field_spectrum": {
-            "variance": 0.2499963817206693,
-            "f_sum": 371.36371028893416,
-            "mean": 1485.476340629095,
-            "second_moment": 551652.782977066
+            "variance": 0.2499963817206697,
+            "f_sum": 371.36371028893507,
+            "mean": 1485.476340629096,
+            "second_moment": 551652.7829770679
           }
         }
       ]
@@ -111,102 +111,102 @@
       "neutral_states": 13825,
       "charge_states": 1407,
       "allowed_string_transitions": 768,
-      "pure_ring_neutral": -11.363410073832188,
-      "pure_ring_dipole": -7.972626781081644,
-      "magnetic_only_dipole_cost": 3.3907832927505446,
+      "pure_ring_neutral": -11.363410073832195,
+      "pure_ring_dipole": -7.9726267810816305,
+      "magnetic_only_dipole_cost": 3.390783292750565,
       "generated_single_charge_cost": 2.531267217630854,
-      "diagonal_charge_sector_gap": 8.453317728012252,
+      "diagonal_charge_sector_gap": 8.453317728012273,
       "controls": [
         {
-          "string_availability_conditional_neutral": 0.024599582952525272,
-          "schur_transfer_probability_upper": 5.151536762513906e-07,
+          "string_availability_conditional_neutral": 0.024599582952525213,
+          "schur_transfer_probability_upper": 5.151536762513869e-07,
           "t_over_J": 0.05,
           "tau_over_lambda": 0.03868404093013468,
-          "ground": -11.363413809475649,
-          "gap": 0.6504646530078393,
-          "transferred_charge_probability": 3.875161150693721e-07,
-          "mean_string_E": -0.04556801717233338,
-          "hopping_expectation": -0.00019314325739706913,
+          "ground": -11.363413809475617,
+          "gap": 0.6504646530078251,
+          "transferred_charge_probability": 3.8751611506937465e-07,
+          "mean_string_E": -0.04556801717233318,
+          "hopping_expectation": -0.00019314325739706894,
           "density_spectrum": {
-            "variance": 3.8751596490063265e-07,
-            "f_sum": 3.7357808372638505e-06,
-            "mean": 9.640327562302586,
-            "second_moment": 3.681272384752527e-05
+            "variance": 3.875159649006352e-07,
+            "f_sum": 3.7357808372638407e-06,
+            "mean": 9.640327562302497,
+            "second_moment": 3.681272384752483e-05
           },
           "field_spectrum": {
-            "variance": 0.05395948024847278,
-            "f_sum": 0.0989525036338883,
-            "mean": 1.8338298141166576,
-            "second_moment": 0.19448420246241396
+            "variance": 0.05395948024847263,
+            "f_sum": 0.0989525036338863,
+            "mean": 1.8338298141166258,
+            "second_moment": 0.1944842024624071
           }
         },
         {
-          "string_availability_conditional_neutral": 0.02460503672783821,
-          "schur_transfer_probability_upper": 2.0610683610449613e-06,
+          "string_availability_conditional_neutral": 0.024605036727838325,
+          "schur_transfer_probability_upper": 2.061068361044961e-06,
           "t_over_J": 0.1,
           "tau_over_lambda": 0.07736808186026936,
-          "ground": -11.363425018054556,
-          "gap": 0.6504644289758108,
-          "transferred_charge_probability": 1.550406128114946e-06,
-          "mean_string_E": -0.045561600877411984,
-          "hopping_expectation": -0.00038637174993976924,
+          "ground": -11.363425018054599,
+          "gap": 0.6504644289758552,
+          "transferred_charge_probability": 1.5504061281150582e-06,
+          "mean_string_E": -0.04556160087741182,
+          "hopping_expectation": -0.00038637174993978247,
           "density_spectrum": {
-            "variance": 1.5504037243557839e-06,
-            "f_sum": 1.4946420588917332e-05,
-            "mean": 9.640340999005144,
-            "second_moment": 0.00014729019520110358
+            "variance": 1.5504037243558961e-06,
+            "f_sum": 1.4946420588918353e-05,
+            "mean": 9.640340999005105,
+            "second_moment": 0.00014729019520111304
           },
           "field_spectrum": {
-            "variance": 0.053961227723179385,
-            "f_sum": 0.09896368986575779,
-            "mean": 1.8339777288508081,
-            "second_moment": 0.19461320737607318
+            "variance": 0.053961227723179496,
+            "f_sum": 0.0989636898657603,
+            "mean": 1.833977728850851,
+            "second_moment": 0.194613207376082
           }
         },
         {
-          "string_availability_conditional_neutral": 0.024614130279181214,
-          "schur_transfer_probability_upper": 4.639105748330344e-06,
+          "string_availability_conditional_neutral": 0.024614130279181173,
+          "schur_transfer_probability_upper": 4.639105748330313e-06,
           "t_over_J": 0.15,
           "tau_over_lambda": 0.11605212279040404,
-          "ground": -11.36344370451609,
-          "gap": 1.0952698034922612,
-          "transferred_charge_probability": 3.489695588096166e-06,
-          "mean_string_E": -0.0455509036098967,
-          "hopping_expectation": -0.0005797708037808572,
+          "ground": -11.363443704516088,
+          "gap": 0.6504640554526162,
+          "transferred_charge_probability": 3.489695588096197e-06,
+          "mean_string_E": -0.04555090360989657,
+          "hopping_expectation": -0.0005797708037808596,
           "density_spectrum": {
-            "variance": 3.4896834101208686e-06,
-            "f_sum": 3.364181625533348e-05,
-            "mean": 9.640363408830906,
-            "second_moment": 0.00033155038066735355
+            "variance": 3.4896834101209e-06,
+            "f_sum": 3.364181625533375e-05,
+            "mean": 9.640363408830897,
+            "second_moment": 0.0003315503806673563
           },
           "field_spectrum": {
-            "variance": 0.0539641412679498,
-            "f_sum": 0.09898234439713814,
-            "mean": 1.8342243955232804,
-            "second_moment": 0.19482835822884625
+            "variance": 0.05396414126794971,
+            "f_sum": 0.09898234439713788,
+            "mean": 1.8342243955232787,
+            "second_moment": 0.19482835822884562
           }
         },
         {
-          "string_availability_conditional_neutral": 0.02462686950102086,
-          "schur_transfer_probability_upper": 8.251537749311705e-06,
+          "string_availability_conditional_neutral": 0.024626869501020877,
+          "schur_transfer_probability_upper": 8.251537749311671e-06,
           "t_over_J": 0.2,
           "tau_over_lambda": 0.15473616372053872,
-          "ground": -11.363469877111388,
-          "gap": 0.6504635322332675,
-          "transferred_charge_probability": 6.20709556281772e-06,
-          "mean_string_E": -0.04553592020179559,
-          "hopping_expectation": -0.0007734259272613165,
+          "ground": -11.363469877111381,
+          "gap": 0.650463532233303,
+          "transferred_charge_probability": 6.207095562818059e-06,
+          "mean_string_E": -0.04553592020179545,
+          "hopping_expectation": -0.0007734259272613364,
           "density_spectrum": {
-            "variance": 6.2070570347823925e-06,
-            "f_sum": 5.983848045320682e-05,
-            "mean": 9.640394814787559,
-            "second_moment": 0.0005897901153475183
+            "variance": 6.207057034782734e-06,
+            "f_sum": 5.983848045320968e-05,
+            "mean": 9.64039481478749,
+            "second_moment": 0.0005897901153475424
           },
           "field_spectrum": {
-            "variance": 0.05396822251455674,
-            "f_sum": 0.0990084834635157,
-            "mean": 1.834570027515921,
-            "second_moment": 0.19512986926637235
+            "variance": 0.05396822251455672,
+            "f_sum": 0.09900848346351532,
+            "mean": 1.8345700275159145,
+            "second_moment": 0.19512986926637105
           }
         }
       ]

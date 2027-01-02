@@ -39,7 +39,14 @@ def run(N):
         # N odd, alternating native detuned virtual propagation.
         tau=(2/(12*16)**((N-1)//2))*eps**(N-4)/float(F(33,470596))
         H=Hmag+2*mu*diags(charge)+tau*T
-        ev,U=eigsh(H,k=2,which='SA',tol=1e-12,v0=np.ones(H.shape[0]));j=np.argsort(ev);ev=ev[j];g=U[:,j[0]]
+        # A uniform initial vector can remain confined to one symmetry
+        # sector and miss the true lowest nontrivial excitation. Use two
+        # independent deterministic nonsymmetric Krylov starts.
+        ev,U=eigsh(H,k=4,which='SA',ncv=40,tol=1e-11,v0=np.random.default_rng(203).normal(size=H.shape[0]))
+        j=np.argsort(ev);ev=ev[j];g=U[:,j[0]]
+        other=eigsh(H,k=4,which='SA',ncv=40,tol=1e-11,v0=np.random.default_rng(997).normal(size=H.shape[0]),return_eigenvectors=False)
+        assert np.max(abs(ev[:2]-np.sort(other)[:2]))<1e-8
+        assert np.linalg.norm(H@g-ev[0]*g)<1e-8
         ave=float((g*g)@charge)
         Ez=np.array([sum((s>>(8*z+4)&1)-.5 for z in range(N))/N for s in a+b])
         # Charge movement exactly changes the total string E by one per link.
