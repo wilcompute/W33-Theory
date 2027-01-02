@@ -1,0 +1,69 @@
+\section{No help from strings, help from loops}
+\label{sec:unloop}
+Section~\ref{sec:torn} ended with an open question. Two particles in our model have no mass at all: the up quark and the down quark. We had guessed that strings wrapped around small surfaces give them their tiny masses. In this section we test that guess. It is wrong. This is good news for the proton and bad news for the two quarks. So we look for another source, and we find one that was in the model all along.
+
+\subsection{Why the strings stay silent}
+A closed string can wrap a small round surface in the hidden space. The number that says how often it wraps is called the degree $n$. Such a wrapped string can change a coupling between three particles, but only if every ingredient of the three waves can exist on the wrapped string.
+
+Every particle wave of our model contains one special ingredient. It is a field called $p$, and it has degree $-2$. On a string of degree $n$ it would have to be a polynomial of degree $-2n$. There is no polynomial of negative degree, in the same way that there is no square with a side of minus two metres. So on every wrapped string $p$ has to be zero. A coupling of three waves contains $p$ at least three times, so it is zero as well. Only the string that does not wrap at all is left, and that one gives the ordinary coupling that we have always computed. \C{L3210}
+
+The rule was found by McOrist and Melnikov (arXiv:0810.0012). Bertolini and Plesser (arXiv:1410.4541) later warned that arguments of this kind can fail if $p$ does not vanish on wrapped strings. In our model it always vanishes. The argument is at the level of care that is usual in physics. It is not a mathematical proof. It covers all surfaces that are spheres, not only lines. It also fixes a gap in Section~\ref{sec:torn}, where we could treat only lines.
+
+So strings cannot hurt the proton, and they cannot give mass to the up and down quarks. Section~\ref{sec:torn} said that the masses are not covered by the argument and might get a string source. That guess is withdrawn.
+
+Could we bend the rules of the field a little instead? The safe proton rests on one equation, which says that two sets of polynomials multiply to zero. One could allow a small remainder, as long as it vanishes on the hidden space. But the hidden space has a three-fold symmetry, and the remainder would have to turn in a different way from everything that is available. The symmetry forbids it exactly.
+
+\subsection{Other hidden spaces: a fast no}
+In Section~\ref{sec:torn} we also listed 35 models on another hidden space in which the proton is exactly safe. In 13 of them the charges allow a mass for the top quark. We had not checked whether these models have a Higgs particle. Now we have. Only 5 of the 13 have one. In 3 of these 5 the top mass is zero for a deeper reason. Two are left. \C{L3211}
+
+Both fail, and the reason is general. In such a model the hidden field is made of five separate pieces. The Higgs always connects two \emph{different} pieces. Then the table of up-type masses has zeros on both diagonal blocks, and the same block appears twice, once on each side. Such a table always gives its masses in equal pairs. The top quark and the charm quark would weigh the same. In nature the top is more than two hundred times heavier. To repair this, the five pieces have to be joined into one field. That is exactly what the field of our own model is. \C{L3212}
+
+\subsection{Loops: the missing source}
+In quantum physics a particle can turn into other particles for a moment and then come back. Such a short detour is called a loop. If nature has superpartners, a quark can become a heavy partner and a gluino, and then return. On the way it can pick up mass from a heavier family. This is an old idea. Altmannshofer, Harnik and Zupan (arXiv:1308.3653) studied it in detail. They found that it can explain the up quark, but that the down quark and the electron are hard to explain together.
+
+Our model fits this idea well. Its electron already has a mass without any loop. Only the up and the down quark are missing.
+
+There are two unknown sizes. One is how strongly the partners of the three \emph{tens} mix. (A ten holds the quarks of a doublet, the up-type antiquark and the charged antilepton.) The other is how strongly the partners of the three \emph{fives} mix. (A five holds the down-type antiquark and the lepton doublet.) The two quark masses fix both sizes. We drew random mixings of those sizes and looked at four numbers that were all zero before: the up mass, the down mass, the mixing between top and down, and the number that measures the difference between matter and antimatter. In 12 percent of the draws all four came out within a factor of three of the measured values, and almost always the other five numbers stayed good as well. Figure~\ref{fig:loops} shows the typical values. Two of the four are typically too small, by a factor of five or six. \C{L3213}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.97\textwidth]{fig_loops.pdf}
+\caption{Left: nine measured numbers when loops of superpartners are the only extra source. The line at one means exact agreement. The blue ones would be zero without loops. Right: how well the lengths of the hidden field solve their equation in one test world. The dashed line is the simple rule of the last section.}
+\label{fig:loops}
+\end{figure}
+
+There is a pattern in the result that we did not put in. The fives have to mix strongly and the tens weakly. The neutrinos sit in the fives, and neutrinos are known to mix strongly. The quarks of the tens mix weakly.
+
+\subsection{The price}
+The loops have a price, and it is not small. We tried 84 settings, and 7 of them pass the basic limits. In all of them the gluino is heavy, a tenth to a third of the mass of the other partners, and the partner of the Higgs is heavier still. Three things follow.
+\begin{itemize}
+\item The three forces then miss each other by 2 to 5 percent. In Section~\ref{sec:torn} the gap had closed, but only with light gluinos. \C{L3214}
+\item A very rare effect in particles called kaons would be too large if the partners weigh 100~TeV, unless a phase is small by chance. Partners of 1000 to 3000~TeV are safer, but there the forces miss by more.
+\item The loops assume that superpartners exist. None has been seen.
+\end{itemize}
+
+\subsection{Better lengths for the hidden field}
+To turn a wave into a particle we need to know its length, and for that we need a length rule for the hidden field. The true rule solves an equation that is a cousin of Maxwell's equations, called the Yang--Mills equation. So far we used a simple rule. Now we built a solver. It writes the rule with polynomials and repeats one averaging step until nothing changes. This is the method of Donaldson.
+
+In a test world the error of the equation falls from 0.48 to 0.44 to 0.33 when the polynomials have degree 1, 2 and 3. The simple rule has an error of 0.45. So the solver goes in the right direction, but it has not arrived. In our best world the error is still about one half, because that world is more strongly curved. The numbers of this best world move by less than a factor of two when we change the rule, so they are roughly stable but not final. \C{L3215}
+
+\subsection{A new fit with the better lengths}
+Our best world was chosen with the crudest lengths of all. With better lengths it is off by more. So we searched again, with the better lengths inside the search. With the solver's lengths the worst miss fell from a factor of 4.2 to a factor of 1.9. When we checked this world with fresh random points it was 2.1. With the simple lengths the worst miss fell from 2.9 to 1.9, and the check gave the same. We made four searches. Three passed the check. In the fourth the worst miss rose from 2.8 to 4.1 on the fresh points, so that world does not count.
+
+Then we put the loops on top of the new world. We drew 3000 random mixings of the partners. In 15 percent of them all twelve numbers were within a factor of three of the measured ones, and in the best draw within a factor of two. The second world did worse, with 2 percent. These twelve numbers are the masses and mixings of the quarks and the charged leptons. This is not yet a prediction. The world was searched for, and the mixings were drawn at random. But all of it now happens inside one model, and the string source that we had to assume before is no longer needed. \C{L3216}
+
+\subsection{Where this leaves us}
+\begin{center}
+\begin{tabular}{p{.30\textwidth}p{.62\textwidth}}
+\toprule
+Question & Answer now\\
+\midrule
+Do strings destroy the proton? & No, for wrapped spheres of every degree.\\
+Do strings give the light masses? & No. The earlier guess is withdrawn.\\
+Do models with five separate pieces work? & Not at the simplest level: top and charm would weigh the same.\\
+What gives the light masses? & Loops of superpartners can, at a price for the forces.\\
+Are the lengths final? & No. The field equation is solved only in part.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The next step is clear. In this section the mixing of the superpartners was drawn at random. But it is not free: it follows from the same lengths of the same waves. If it can be computed, the loops become a prediction that can fail.

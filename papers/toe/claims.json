@@ -2154,5 +2154,26 @@
   "status": "open",
   "evidence": "analysis/toe_pass13207_fit.py",
   "kill": "a computed amplitude"
+ },
+ {
+  "id": "I241",
+  "claim": "Wrapped spherical strings of every degree give nothing to couplings of three polynomial waves in the two cubics model which removes the string source of light masses proposed in pass 13207",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_count.py",
+  "kill": "a zero mode of the field p on a wrapped string"
+ },
+ {
+  "id": "I242",
+  "claim": "In every model whose hidden field is a sum of five line fields the tree masses of up type quarks come in equal pairs",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13208_price.py",
+  "kill": "a Higgs that connects a line field with itself"
+ },
+ {
+  "id": "I243",
+  "claim": "The mixing of the superpartners that would let loops give the up and down masses has not been derived from the geometry",
+  "status": "open",
+  "evidence": "analysis/toe_pass13208_loops.py",
+  "kill": "a computed mixing"
  }
 ]

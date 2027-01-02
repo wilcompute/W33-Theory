@@ -1,0 +1,7 @@
+"""Pass 13208 G: everything in one world.  the refitted members of toe_pass13208_refit.py with their better lengths, plus gluino loops as the only source (settings of toe_pass13208_loops.py).  eleven numbers, fresh points for the lengths."""
+import sys, json
+import numpy as np
+import toe_pass13208_refit as R
+import toe_pass13208_loops as O
+C = R.C; k, seed = int(sys.argv[1]), int(sys.argv[2]); b = json.load(open("../data/toe_pass13208_refit_%d_%d.json" % (k, seed))); M = C.member(np.array(b["power"]), np.array(b["dice"])); T = C.tables(M); W = R.whites(M, T, 60, 21, k); top = lambda A: np.linalg.svd(A, compute_uv=False)[0]
+U, D, E = W["t2"] @ T["U"] @ W["t1"].T, W["t2"] @ T["D"] @ W["b1"].T, W["t0"] @ T["E"] @ W["b0"].T; U, D, E = U / top(U), D / top(D), E / top(D); q = O.row(1e6, .3, 10); p = O.scan(U, D, E, q, 3000); x = C.numbers(U, D, E); p = np.concatenate([p, np.tile([[x[a] / C.ALL[a] for a in ("mutau", "etau", "btau")]], (len(p), 1))], 1); L = np.abs(np.log10(p + 1e-30)); N = O.S.R + ("J", "mutau", "etau", "btau"); i = L.max(1).argmin(); o = dict(k=k, seed=seed, tree_worst=R.worst(x), new4=float((L[:, 5:9].max(1) < .48).mean()), all3=float((L.max(1) < .48).mean()), all2=float((L.max(1) < .302).mean()), best=float(10 ** L[i].max()), best_row=dict(zip(N, p[i].tolist()))); print({a: (round(v, 3) if isinstance(v, float) else v) for a, v in o.items() if a != "best_row"}, {a: round(v, 2) for a, v in o["best_row"].items()}); json.dump(o, open("../data/toe_pass13208_world_%d_%d.json" % (k, seed), "w"), indent=1)

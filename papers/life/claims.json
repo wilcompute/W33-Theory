@@ -22461,5 +22461,54 @@
   "status": "exact and computed",
   "evidence": "analysis/rocky_toe_replays/reciprocal_vacuum_twisted_frames_20270102/flavor/shared_source.py",
   "kill": "A failed determinant or commutator cubic trace"
+ },
+ {
+  "id": "L3210",
+  "claim": "In the two cubics model wrapped spherical strings of every degree give nothing to any coupling of three particle waves so they neither endanger the proton nor give the light quarks a mass",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_count.py",
+  "kill": "a zero mode of the field p on a wrapped string"
+ },
+ {
+  "id": "L3211",
+  "claim": "Of 13 exactly protected models on the tetraquadric whose charges allow a top mass 5 have a Higgs pair and 2 of these have a top mass that does not vanish by type",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_higgs.py",
+  "kill": "an independent cohomology code with other ranks"
+ },
+ {
+  "id": "L3212",
+  "claim": "In every model whose hidden field is a sum of five line fields the tree masses of the up type quarks come in equal pairs so that top and charm weigh the same",
+  "status": "theorem",
+  "evidence": "analysis/toe_pass13208_price.py",
+  "kill": "a Higgs that connects a line field with itself"
+ },
+ {
+  "id": "L3213",
+  "claim": "With superpartner loops as the only source the up and down masses and the top to down mixing and the matter antimatter number come within a factor of three of the measured values in 12 percent of random draws",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_loops.py",
+  "kill": "the same draws with another outcome"
+ },
+ {
+  "id": "L3214",
+  "claim": "The settings in which loops give both masses make the three forces miss each other by two to five percent",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_price.py",
+  "kill": "a two loop calculation with separate partner masses that closes the gap"
+ },
+ {
+  "id": "L3215",
+  "claim": "The balanced method lowers the error of the field equation in one test world from 0.48 to 0.33 and has not solved it in the best world",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_hym.py",
+  "kill": "the same with more points and another error"
+ },
+ {
+  "id": "L3216",
+  "claim": "A new fit with better lengths brings the eight tree numbers within a factor of 2.1 on fresh points and with loops as the only extra source 15 percent of random draws have all twelve numbers within a factor of three",
+  "status": "computed",
+  "evidence": "analysis/toe_pass13208_refit.py",
+  "kill": "the same search with other points and another outcome"
  }
 ]
