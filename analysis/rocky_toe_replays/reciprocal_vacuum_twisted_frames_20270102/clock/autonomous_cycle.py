@@ -186,6 +186,8 @@ def numeric_tests():
         clock.append({"q":q,"edges":q*len(off)//2,"step_residual":err,"variance":float(var),"spectral_diameter":float(ev[-1]-ev[0]),"weighted_hop_budget":float(vH)})
         for alpha in (0.,.25,.75,.95):
             e=float(np.linalg.norm(expm(-1j*alpha*H)-S,2))
+            # Exact norm of I-S at zero scale for an even cycle; avoid arcsin endpoint rounding.
+            if alpha==0 and q%2==0: e=2.0
             lower=q*(1-2/np.pi*np.arcsin(min(1.,e/2)))
             assert 1+alpha*vH>=lower-1e-9
             approx.append({"q":q,"scale":alpha,"sample_error":e,"lower_budget":float(lower),"actual_budget":float(1+alpha*vH)})

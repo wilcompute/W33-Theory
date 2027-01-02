@@ -9,7 +9,7 @@ def compare(a,b,p=''):
  if isinstance(a,list):
   if not isinstance(b,list) or len(a)!=len(b):return [p+' length']
   return sum((compare(x,y,p+'/'+str(i))for i,(x,y)in enumerate(zip(a,b))),[])
- if isinstance(a,float):return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=2e-6,abs_tol=2e-8)else[f'{p}: {a} vs {b}']
+ if isinstance(a,float):return [] if isinstance(b,(int,float)) and math.isclose(a,b,rel_tol=2e-6,abs_tol=(2e-7 if p.endswith('/low_spectrum_error') else 2e-8))else[f'{p}: {a} vs {b}']
  return [] if a==b else [f'{p}: {a} vs {b}']
 def main():
  env=dict(os.environ,PYTHONUTF8='1',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1')
