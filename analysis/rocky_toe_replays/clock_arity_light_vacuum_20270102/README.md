@@ -10,3 +10,5 @@
 - **outside:** static Lindblad H27 syndrome recovery plus exact Fourier renewal clock model and logical error, Fano and memory constraints.
 
 Replays: Python NumPy/SciPy/SymPy as appropriate, python verify.py [group or script]. All exact theorem assumptions and primary refs in the component reports. Reused source files in mass from previous passes are dependencies only. No previous parallel files were changed; latest parallel baseline certificates referenced as appropriate. No uncommitted local checkout edits made. All findings are conditional and not a physical TOE claim.
+
+Cross-platform replay refinement: the trion fourth-order error diagnostic divides small eigensolver cancellation by t^4; only that diagnostic has an explicit narrow comparison tolerance. The narrow ice tube spectral residues are resolved with probe-seeded full reorthogonalized Lanczos rather than a truncation of a degenerate ARPACK eigenspace. The reciprocal tube now reports exact spectral moments instead of underconverged high Ritz pole residuals. See gauge README. Scientific conclusions and original exact path/Schur tests remain unchanged.

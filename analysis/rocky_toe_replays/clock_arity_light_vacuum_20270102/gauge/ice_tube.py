@@ -72,6 +72,31 @@ def probe(states,L,d,k=1):
     ids=(0,2)if d==0 else (1,3)
     return np.array([sum(np.exp(2j*np.pi*k*z/L)*sum((s>>(8*z+i)&1)-.5 for i in ids)for z in range(L))/np.sqrt(2*L)for s in states])
 
+def measure(H,b,maxiter):
+    # Probe-seeded, fully reorthogonalized Lanczos. A degenerate eigenspace
+    # enters through its projection of this probe, not an arbitrary subset
+    # of a truncated degenerate ARPACK block.
+    from scipy.linalg import eigh_tridiagonal
+    norm=np.linalg.norm(b);v=b/norm
+    Q=np.zeros((len(b),maxiter),complex);alpha=[];beta=[]
+    old=np.zeros_like(v);bn=0.
+    for j in range(maxiter):
+        Q[:,j]=v
+        w=H@v-bn*old
+        a=float(np.vdot(v,w).real);w-=a*v
+        for _ in range(2):w-=Q[:,:j+1]@(Q[:,:j+1].conj().T@w)
+        alpha.append(a);bn=float(np.linalg.norm(w))
+        if bn<1e-11 or j==maxiter-1:break
+        beta.append(bn);old=v;v=w/bn
+    ev,U=eigh_tridiagonal(alpha,beta)
+    return ev,abs(U[0])**2
+
+def poles(ev,weights,e):
+    groups=[]
+    for E,w in zip(ev-e,weights):
+        if groups and abs(groups[-1][0]-E)<1e-7:groups[-1][1]+=float(w)
+        else:groups.append([float(E),float(w)])
+    return [x for x in groups if x[1]>1e-6]
 def run(L):
     states=configs(L);H=ring(states,L);idx={s:j for j,s in enumerate(states)};N=len(states)
     ty=np.array([idx[((s<<8)&((1<<(8*L))-1))|(s>>(8*(L-1)))]for s in states])
@@ -80,26 +105,25 @@ def run(L):
     e,g=eigsh(H0,k=1,which='SA',tol=1e-12,v0=np.ones(H0.shape[0],complex));g=P0@g[:,0];e=e[0]
     assert np.linalg.norm(H@g-e*g)<1e-8
     P=momentum_basis(ty,1,L);Hq=P.conj().T@H@P
-    m=min(24,Hq.shape[0]-1)
-    if Hq.shape[0]<=500:
-        ev,U=np.linalg.eigh(Hq.toarray())
-    else:
-        ev,U=eigsh(Hq,k=m,which='SA',tol=1e-10,v0=np.exp(.3j*np.arange(Hq.shape[0])));j=np.argsort(ev);ev=ev[j];U=U[:,j]
+    if Hq.shape[0]<=500:ev,U=np.linalg.eigh(Hq.toarray())
     spectra=[]
     for d in (0,1):
-        q=probe(states,L,d);b=q*g
-        bp=P.conj().T@b
+        q=probe(states,L,d);b=q*g;bp=P.conj().T@b
         assert np.linalg.norm(P@bp-b)<1e-8
         var=float(np.vdot(b,b).real);fs=float(np.vdot(b,H@b-e*b).real)
-        weights=abs(U.conj().T@bp)**2
-        assert weights.sum()<=var+1e-8
-        groups=[]
-        for E,w in zip(ev-e,weights/var):
-            if groups and abs(groups[-1][0]-E)<1e-7:groups[-1][1]+=float(w)
-            else:groups.append([float(E),float(w)])
-        nonzero=[x for x in groups if x[1]>1e-6]
+        if Hq.shape[0]<=500:
+            weights=abs(U.conj().T@bp)**2/var;nonzero=poles(ev,weights,e)[:3];conv=0.
+        else:
+            ev1,w1=measure(Hq,bp,72);ev2,w2=measure(Hq,bp,108)
+            p1=poles(ev1,w1,e)[:3];nonzero=poles(ev2,w2,e)[:3]
+            assert len(nonzero)==len(p1)==3
+            conv=float(np.max(abs(np.array(nonzero)-np.array(p1))))
+            assert conv<2e-5,(L,d,conv,p1,nonzero)
+            weights=w2
+        assert abs(weights.sum()-1)<1e-9
         spectra.append(dict(polarization=d,variance=var,f_sum_over_lambda=fs,mean_frequency_over_lambda=fs/var,
-            captured_fraction=float(weights.sum()/var),first_visible_pole=nonzero[0],visible_poles=nonzero))
+            reported_fraction=float(sum(x[1]for x in nonzero)),first_visible_pole=nonzero[0],visible_poles=nonzero,first_three_convergence=conv))
+    assert abs(spectra[0]['first_visible_pole'][1]-spectra[1]['first_visible_pole'][1])<1e-6
     return dict(length=L,states=N,ring_entries=H.nnz,ground_over_lambda=float(e),momentum_dimension=Hq.shape[0],momentum=2*np.pi/L,spectra=spectra)
 
 if __name__=='__main__':

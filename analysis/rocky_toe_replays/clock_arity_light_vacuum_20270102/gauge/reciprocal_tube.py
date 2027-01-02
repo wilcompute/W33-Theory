@@ -10,19 +10,10 @@ from ice_tube import configs,ring,probe
 def moments(H,e,g,O):
     b=(O-float((g*g)@O))*g
     var=float(b@b);r=H@b-e*b;f=float(b@r)
-    # Energy-weighted and second-moment diagnostics, plus independent Lanczos spectral measure.
-    if var<1e-16:return dict(variance=var,f_sum=f,mean=None,visible_poles=[])
-    n=len(g);v=b/np.sqrt(var);V=[];alpha=[];beta=[];prev=np.zeros(n);last=0.
-    for j in range(min(45,n)):
-        V.append(v.copy());r=H@v-e*v-last*prev;a=float(v@r);r-=a*v
-        for u in V:r-=float(u@r)*u
-        a0=float(np.linalg.norm(r));alpha.append(a)
-        if a0<1e-12 or j==44:break
-        beta.append(a0);prev=v;v=r/a0;last=a0
-    M=np.diag(alpha)+np.diag(beta,1)+np.diag(beta,-1);w,U=np.linalg.eigh(M);p=U[0,:]**2
-    assert abs(p@w-f/var)<1e-8
-    j=np.argsort(p)[-3:][::-1]
-    return dict(variance=var,f_sum=f,mean=f/var,visible_poles=[dict(omega=float(w[i]),fraction=float(p[i]),ritz_residual=float(a0*abs(U[-1,i])))for i in j])
+    # Only exact ground-state spectral moments; high Ritz residuals from
+    # a short Krylov run need not correspond to resolved individual poles.
+    second=float(r@r)
+    return dict(variance=var,f_sum=f,mean=(f/var if var>=1e-16 else None),second_moment=second)
 
 def run(N):
     L=N+1;q0=[np.zeros(4,int)for _ in range(L)];q1=[x.copy()for x in q0]
